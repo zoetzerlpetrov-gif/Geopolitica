@@ -1,11 +1,11 @@
 {
- "generado_utc": "2026-11-28T10:49:23Z",
+ "generado_utc": "2026-11-28T21:52:24Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
    "ok": true,
    "estado": "ok",
-   "nuevas": 6,
+   "nuevas": 7,
    "error": "",
    "hasta": "2026-11-27"
   },
@@ -13,7 +13,7 @@
    "fuente": "Federal Register (API oficial)",
    "ok": true,
    "estado": "ok",
-   "nuevas": 2,
+   "nuevas": 1,
    "error": "",
    "hasta": "2026-11-28"
   },
@@ -29,7 +29,7 @@
    "fuente": "Oficina de Publicaciones de la UE (Cellar)",
    "ok": true,
    "estado": "ok",
-   "nuevas": 6,
+   "nuevas": 2,
    "error": "",
    "hasta": "2026-11-28"
   },
@@ -98,9 +98,9 @@
    "ultimos_30d": 39
   },
   "MEX": {
-   "total": 570,
+   "total": 574,
    "alto": 53,
-   "ultimos_30d": 47
+   "ultimos_30d": 51
   },
   "EUR": {
    "total": 65,
@@ -113,5 +113,5 @@
    "ultimos_30d": 1
   }
  },
- "agregadas_hoy": 3
+ "agregadas_hoy": 4
 }
