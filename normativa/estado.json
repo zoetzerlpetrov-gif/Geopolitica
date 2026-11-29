@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-11-28T21:52:24Z",
+ "generado_utc": "2026-11-29T10:55:46Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
@@ -15,7 +15,7 @@
    "estado": "ok",
    "nuevas": 1,
    "error": "",
-   "hasta": "2026-11-28"
+   "hasta": "2026-11-29"
   },
   "CAN": {
    "fuente": "Canada Gazette, Parte II",
@@ -23,7 +23,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-11-28"
+   "hasta": "2026-11-29"
   },
   "EUR": {
    "fuente": "Oficina de Publicaciones de la UE (Cellar)",
@@ -31,7 +31,7 @@
    "estado": "ok",
    "nuevas": 2,
    "error": "",
-   "hasta": "2026-11-28"
+   "hasta": "2026-11-29"
   },
   "JPN": {
    "fuente": "e-Gov, API de leyes v2",
@@ -39,7 +39,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-11-28"
+   "hasta": "2026-11-29"
   },
   "RUS": {
    "fuente": "Portal oficial de publicación de actos jurídicos",
@@ -47,7 +47,7 @@
    "estado": "ok",
    "nuevas": 3,
    "error": "",
-   "hasta": "2026-11-28"
+   "hasta": "2026-11-29"
   },
   "ARG": {
    "fuente": "Boletín Oficial, primera sección",
@@ -55,7 +55,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-11-28"
+   "hasta": "2026-11-29"
   }
  },
  "sin_fuente": {
@@ -77,13 +77,13 @@
   "MDO": "Sanciones: revisión semanal manual en OFAC, el mapa de sanciones de la UE y la ONU."
  },
  "ultima_fecha": {
-  "USA": "2026-11-28",
-  "CAN": "2026-11-28",
-  "EUR": "2026-11-28",
-  "JPN": "2026-11-28",
-  "RUS": "2026-11-28",
+  "USA": "2026-11-29",
+  "CAN": "2026-11-29",
+  "EUR": "2026-11-29",
+  "JPN": "2026-11-29",
+  "RUS": "2026-11-29",
   "MEX": "2026-11-27",
-  "ARG": "2026-11-28"
+  "ARG": "2026-11-29"
  },
  "desactualizadas": [],
  "por_pais": {
@@ -100,12 +100,12 @@
   "MEX": {
    "total": 574,
    "alto": 53,
-   "ultimos_30d": 51
+   "ultimos_30d": 49
   },
   "EUR": {
    "total": 65,
    "alto": 10,
-   "ultimos_30d": 23
+   "ultimos_30d": 21
   },
   "JPN": {
    "total": 1,
@@ -113,5 +113,5 @@
    "ultimos_30d": 1
   }
  },
- "agregadas_hoy": 4
+ "agregadas_hoy": 0
 }
