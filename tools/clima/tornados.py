@@ -270,7 +270,9 @@ class Nomenclator:
         for i in candidatos:
             k, rango, iso, lat, lon, nombre, pob, raiz = self.lugares[i]
             m = re.search(rf"\b{re.escape(k)}\b", t)
-            if not m and raiz and len(k) >= 6:
+            # Raíz (formas con sufijo: «Mexicanos» → «Mexic…») solo en nombres de una palabra: en «Santa Fe» la raíz sería
+            # «santa » y cualquier «Santa Barbara» o «Santa Ana» caería en Santa Fe (Argentina).
+            if not m and raiz and len(k) >= 6 and " " not in k:
                 m = re.search(rf"\b{re.escape(k[:max(5, len(k) - 2)])}", t)
             if not m:
                 continue

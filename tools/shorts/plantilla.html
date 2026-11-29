@@ -37,6 +37,7 @@
   .tarjeta .mini { position: absolute; top: -70px; right: 34px; font-size: 140px; line-height: 1; }
   .tarjeta .titulo { font-size: 70px; line-height: 1.14; font-weight: 850; text-wrap: pretty; }
   .tarjeta .medio { margin-top: 30px; font-size: 36px; font-weight: 700; opacity: .75; }
+  .tarjeta .detalle { margin-top: 26px; font-size: 38px; line-height: 1.3; opacity: .9; }
   .centro { flex: 1; display: flex; flex-direction: column; justify-content: center; padding-bottom: 60px; position: relative; }
   .centro > .emoji { margin-top: 0; }
   .pie { margin-top: auto; display: flex; justify-content: center; position: relative; }
@@ -66,9 +67,9 @@
     if (e.tipo === "portada") cuerpo = `<div class="emoji" data-e="1">${esc(e.icono)}</div><div class="gancho" data-a="2">${resaltar(e.titulo)}</div>
       <div class="sub" data-a="3">${esc(e.sub || "Quédate hasta el final 👇")}</div>${pasos(0)}`;
     else if (e.tipo === "nota") cuerpo = `${pasos(e.numero)}<div class="tarjeta" data-a="2"><div class="num">${esc(e.numero)}</div><div class="mini" data-e="1">${esc(e.emoji || e.icono)}</div>
-      <div class="titulo">${esc(e.titulo)}</div><div class="medio">📰 ${esc(e.medio)}</div></div>`;
+      <div class="titulo">${esc(e.titulo)}</div>${e.detalle ? `<div class="detalle">${esc(e.detalle)}.</div>` : ""}<div class="medio">📰 ${esc(e.medio)}</div></div>`;
     else cuerpo = `<div class="emoji" data-e="1">${esc(e.icono)}</div><div class="gancho" data-a="2">${resaltar(e.titulo)}</div>
-      <div class="cta" data-a="3"><span>👍 Like</span><span>💬 Comenta</span><span>🔔 Síguenos</span></div>`;
+      <div class="cta" data-a="3">${(e.cta || ["👍 Like", "💬 Comenta", "🔔 Síguenos"]).map((x) => `<span>${esc(x)}</span>`).join("")}</div>`;
     document.getElementById("lienzo").innerHTML = `<div class="confeti">${confeti}</div><div class="marca">${CRUZ} DOMINUS <span>OSINT</span></div>
       <div class="fila"><div class="tema">${esc(e.tema)}</div><div class="hoy">HOY</div></div><div class="centro">${cuerpo}</div><div class="pie"><div class="url">dominusosint.com</div></div><div class="barra" id="barra"></div>`;
     animados = [...document.querySelectorAll("[data-a]")]; emoji = document.querySelector("[data-e]");

@@ -32,7 +32,10 @@ import vigilancia as V  # noqa: E402
 
 # Short de alerta: virus, bacterias o enfermedades nuevas en el mundo (datos de tools/salud/salud.py vía SALUD_DIR).
 TEMA_BROTES = {"seccion": "salud", "nombre": "Vigilancia de brotes", "gancho": "Brotes que hay que tener en la mira", "icono": "🦠",
-               "hashtags": ["Salud", "Brotes", "Epidemiología"]}
+               "hashtags": ["Salud", "Brotes", "Epidemiología"],
+               # Tono informativo: no se pregunta «cuál te gustó más» de una enfermedad ni se pide «like si te sirvió».
+               "sub": "{n} brotes que hay que tener en la mira 👇", "intro": "{gancho}. Estos son {n} brotes que vigilan hoy las autoridades y los medios.",
+               "cierre_titulo": "Infórmate y cuídate", "cta": ["🏥 Centro de salud", "📢 Fuentes oficiales", "🔁 Comparte"], "cierre": "Ante cualquier síntoma, acude a tu centro de salud. Para avisos oficiales, consulta a la Secretaría de Salud o a la autoridad sanitaria de tu país. Comparte para que más personas estén informadas."}
 
 
 def leer_salud(carpeta=None):
@@ -51,7 +54,8 @@ def items_brotes(salud, n=3, ahora=None):
     """Titulares propios («Ébola en Uganda: aviso de OMS») de los focos a vigilar; la alerta va primero."""
     lista = V.focos(salud.get("oficial"), salud.get("noticias"), ahora=ahora, horas=72, n=8)
     orden = V.alerta(lista) + [x for x in lista if x not in V.alerta(lista)]
-    return [{"titulo": V.frase(x), "medio": x["fuente"] or "OMS", "url": x["url"], "seccion": "salud", "alerta": x in V.alerta(lista)} for x in orden[:n]]
+    return [{"titulo": V.frase(x), "detalle": V.descripcion(x), "medio": x["fuente"] or "OMS", "url": x["url"], "seccion": "salud",
+             "alerta": x in V.alerta(lista)} for x in orden[:n]]
 
 NOTICIERO = "https://dominusosint.com/data/vivos/noticiero.json"
 PALABRAS_ES = {"el", "la", "de", "que", "en", "los", "las", "y", "del", "un", "una", "por", "con", "para", "se", "su", "al", "es", "más"}
@@ -138,15 +142,19 @@ def guion(tema, items, dia):
     """Escenas del short, en tono cercano para público general: portada con gancho, una por titular y cierre con llamada a la acción."""
     ic, n = tema.get("icono", ""), len(items)
     d = date.fromisoformat(str(dia)[:10])
-    escenas = [{"tipo": "portada", "titulo": tema["gancho"], "tema": tema["nombre"], "icono": ic, "total": n,
-                "sub": f"{n} cosas que pasaron hoy 👇", "voz": para_voz(f"{tema['gancho']}. Aquí van {n} cosas que pasaron hoy. ¡Quédate hasta el final!")}]
+    sub = tema.get("sub", "{n} cosas que pasaron hoy 👇").format(n=n)
+    intro = tema.get("intro", "{gancho}. Aquí van {n} cosas que pasaron hoy. ¡Quédate hasta el final!").format(gancho=tema["gancho"], n=n)
+    escenas = [{"tipo": "portada", "titulo": tema["gancho"], "tema": tema["nombre"], "icono": ic, "total": n, "sub": sub, "voz": para_voz(intro)}]
     for i, it in enumerate(items):
         ultima = i == n - 1
         entrada = "Y para cerrar" if ultima and n > 1 else f"Número {ORDINALES[i].lower()}"
         escenas.append({"tipo": "nota", "numero": i + 1, "total": n, "titulo": it["titulo"], "medio": it["medio"], "tema": tema["nombre"],
-                        "icono": ic, "emoji": emoji_de(it["titulo"], ic), "voz": f"{entrada}: {voz_titular(it['titulo'].rstrip('.'), it.get('url') or it['medio'], it.get('seccion') or tema.get('seccion'))}. Lo cuenta {medio_para_voz(it['medio'])}."})
-    cierre = CIERRES[d.toordinal() % len(CIERRES)]
-    escenas.append({"tipo": "cierre", "titulo": "¿Cuál te gustó más?", "tema": tema["nombre"], "icono": ic, "total": n, "voz": para_voz(cierre)})
+                        "icono": ic, "emoji": emoji_de(it["titulo"], ic), "detalle": it.get("detalle", ""),
+                        "voz": f"{entrada}: {voz_titular(it['titulo'].rstrip('.'), it.get('url') or it['medio'], it.get('seccion') or tema.get('seccion'))}. "
+                               + (f"{para_voz(it['detalle'])}. " if it.get("detalle") else "") + f"Lo cuenta {medio_para_voz(it['medio'])}."})
+    cierre = tema.get("cierre") or CIERRES[d.toordinal() % len(CIERRES)]
+    escenas.append({"tipo": "cierre", "titulo": tema.get("cierre_titulo", "¿Cuál te gustó más?"), "tema": tema["nombre"], "icono": ic, "total": n, "voz": para_voz(cierre),
+                    **({"cta": tema["cta"]} if tema.get("cta") else {})})
     titulo = f"{ic} {tema['gancho']} | {tema['nombre']} hoy #Shorts".strip()
     fuentes = "\n".join(f"• {it['titulo']} — {it['medio']} ({it['url']})" for it in items)
     tags = " ".join(f"#{h}" for h in tema.get("hashtags", []))
@@ -235,11 +243,11 @@ def main():
     args = a.parse_args()
     os.makedirs(args.salida, exist_ok=True)
     cfg = config()
-    tema = tema_del_dia(cfg["temas"], args.fecha, args.tema)
+    tema = TEMA_BROTES if args.tema == "brotes" else tema_del_dia(cfg["temas"], args.fecha, args.tema)
     noticiero = leer_noticiero(args.noticiero)
     salud = leer_salud()
     brotes = items_brotes(salud, cfg.get("titulares", 3)) if salud else []
-    if not args.tema and any(b["alerta"] for b in brotes):
+    if args.tema != "brotes" and not args.tema and any(b["alerta"] for b in brotes):
         tema = TEMA_BROTES  # algo nuevo y grave: el short del día es la vigilancia de brotes
     items = brotes if tema is TEMA_BROTES else elegir_titulares(noticiero, tema["seccion"], cfg.get("titulares", 3), ligero=tema.get("ligero", False))
     if tema["seccion"] == "salud" and tema is not TEMA_BROTES and len(items) < cfg.get("titulares", 3):

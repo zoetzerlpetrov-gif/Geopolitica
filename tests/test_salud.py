@@ -110,6 +110,30 @@ def test_vigilancia_en_curso_nuevos_y_eco():
     lista = V.focos(None, noticias, ahora=ahora)
     assert [x["kind"] for x in lista] == ["ebola", "indeterminada", "ebola"]  # en curso primero, luego lo nuevo
     assert [x["kind"] for x in V.alerta(lista)] == ["indeterminada"]  # Ébola en Canadá es eco del brote del Congo
-    assert "apenas empieza" in V.frase(lista[1]) and "120 notas" in V.frase(lista[0])
+    # Para el público: nunca el número de notas o fuentes; sí las cifras del titular y qué hace la enfermedad.
+    assert V.frase(lista[1]).endswith("primeros reportes") and V.frase(lista[0]).endswith("brote en curso")
+    assert "notas" not in V.voz(lista) and "fluidos" in V.voz(lista)
     assert V.voz(lista).startswith("Vigilancia de brotes") and V.voz([]) == ""
     assert V.lugar_corto("Kano, Kano, Nigeria", "NGA").startswith("Kano, ")
+
+
+def test_cifras_del_titular_y_lugar_publico():
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools", "salud"))
+    import vigilancia as V
+    assert V.cifras("WHO Reports 5900 Ebola Deaths In DR Congo") == "5,900 muertes"
+    assert V.cifras("En el Congo supera brote de ébola los 12 mil casos") == "12 mil casos"
+    assert V.cifras("Measles cases climb to 1,204 in Texas, 3 dead") == "1,204 casos, 3 muertes"
+    assert V.cifras("Dengue cases rise") == ""
+    # Una ciudad sin el país en el titular se dice tal cual (no se adivina el país).
+    assert V.lugar_publico("Santa Bárbara", "HND", "estado", "Santa Barbara outbreak") == "Santa Bárbara"
+    assert V.lugar_publico("Kano, Kano, Nigeria", "NGA", "ciudad", "Lassa fever in Kano, Nigeria").startswith("Kano, ")
+
+
+def test_golpe_de_calor_no_es_brote_y_santa_barbara_no_es_santa_fe():
+    t = "Santa Barbara half marathon mystery illness investigation points to heat after 30 runners hospitalized"
+    assert S.tipo_de_titulo(t) is None
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools", "clima"))
+    import tornados as T
+    assert T.nomenclator().ubicar("Santa Barbara hospital outbreak")[0] != "Santa Fe"
+    ft = S.fila_a_feature(_fila("Dengue cases rise in Santa Fe province"), "ingles")
+    assert ft["properties"]["pais_iso3"] == "ARG"  # «Dengue» ya no se confunde con Denguélé

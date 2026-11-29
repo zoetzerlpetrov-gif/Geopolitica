@@ -114,5 +114,9 @@ def test_short_de_vigilancia_de_brotes(tmp_path):
     items = S.items_brotes(salud, ahora=AHORA)
     assert items[0]["titulo"].startswith("Nipah en Kerala") and items[0]["alerta"] and items[0]["medio"] == "OMS"
     g = S.guion(S.TEMA_BROTES, items, "2026-11-26")
-    assert g["escenas"][1]["voz"].startswith("Número uno: Nipah")
+    assert g["escenas"][1]["voz"].startswith("Número uno: Nipah") and "cerebro" in g["escenas"][1]["voz"] and "notas" not in g["escenas"][1]["voz"]
+    assert g["escenas"][1]["detalle"].startswith("Virus de murciélagos")
+    cierre = g["escenas"][-1]
+    assert cierre["titulo"] == "Infórmate y cuídate" and "gustó" not in cierre["voz"] and "centro de salud" in cierre["voz"] and cierre["cta"]
+    assert "cosas que pasaron" not in g["escenas"][0]["voz"]
     assert S.leer_salud(str(tmp_path / "no-existe")) == {}

@@ -103,7 +103,9 @@ LABORATORIO = re.compile(r"(fuga|filtraci[oó]n|escape|leak|accident|incident|ac
 CONTEXTO = re.compile(r"brote|outbreak|positiv|epidemi|pandemi|casos|cases|contagi|infect|muert|deaths?\b|died|dead\b|hospitaliz|alerta|alert|emergenc|"
                       r"aumento|surge|spike|rise in|rising|record|r[eé]cord|cluster|confirm|detect|spread|propaga|vigilancia|warning|aviso", re.I)
 NO_ES = re.compile(r"vaccine (stock|maker|shares)|acciones de|stock price|\bnfl\b|\bnba\b|football|f[uú]tbol|pel[ií]cula|\bfilm\b|serie de tv|"
-                   r"videojuego|video game|flu season tips|computer virus|virus inform[aá]tico|malware|ransomware", re.I)
+                   r"videojuego|video game|flu season tips|computer virus|virus inform[aá]tico|malware|ransomware|"
+                   # Golpe de calor o agotamiento: no es un brote de una enfermedad (p. ej. corredores hospitalizados por calor).
+                   r"points to heat|blamed on heat|heat[- ]?(stroke|exhaustion|related|illness)|golpe de calor|insolaci[oó]n|por el calor", re.I)
 GRAVE = re.compile(r"muert|deaths?\b|died|dead\b|fallec|emergenc|record|r[eé]cord|cientos|hundreds|miles|thousands|epidemia|epidemic|pandemi", re.I)
 
 
@@ -287,7 +289,9 @@ def fila_a_feature(f, flujo, nom=None):
     if locs:
         tipo, nombre, _, lat, lon, _ = T.elegir_lugar(locs, None, cuerpo)
     else:
-        u = (nom or T.nomenclator()).ubicar(cuerpo)
+        # Sin el nombre de la enfermedad: «Dengue» se confundía con Denguélé (Costa de Marfil).
+        rx = next((r for i, _, _, r in _ENF if i == e[0]), None)
+        u = (nom or T.nomenclator()).ubicar(rx.sub(" ", cuerpo) if rx else cuerpo)
         if not u:
             return None
         nombre, lat, lon, prec, iso3 = u
@@ -337,6 +341,8 @@ def noticias(archivos):
                     errores.append(f"{u.rsplit('/', 1)[-1]}: {e}"[:120])
         except Exception as e:  # noqa: BLE001
             errores.append(f"{flujo}: {e}"[:160])
+    # Las notas guardadas se vuelven a revisar con las reglas actuales (p. ej. un golpe de calor que antes contó como brote).
+    previos = [n for n in previos if tipo_de_titulo((n.get("properties") or {}).get("title", ""))]
     notas = T.unir(previos, nuevos, datetime.now(timezone.utc), DIAS_NOTICIAS)
     # Se agrupa por enfermedad: el dengue y la gripe de un mismo país son señales distintas.
     feats = []
