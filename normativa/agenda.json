@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-11-29T10:57:50Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-11-29T21:58:00Z",
+ "agregadas_hoy": 2,
  "resumen": {
-  "en_curso": 28,
-  "federal": 28,
+  "en_curso": 30,
+  "federal": 30,
   "estatal": 0,
   "publicadas": 1,
   "alta_probabilidad": 12,
   "por_sector": {
-   "sin sector": 21,
+   "sin sector": 23,
    "energia_electrica": 5,
    "manufactura_immex": 2,
    "logistica": 1,
@@ -18,16 +18,17 @@
   },
   "por_tema": {
    "energia": 6,
+   "otros": 4,
    "salud": 4,
    "mujeres_igualdad": 4,
+   "migracion": 3,
    "animales": 3,
    "familia_civil": 3,
    "trabajo": 3,
    "transporte": 3,
-   "otros": 3,
    "impuestos_dinero": 2,
    "cultura_deporte": 2,
-   "migracion": 2,
+   "vivienda": 1,
    "politica_electoral": 1,
    "ninez": 1,
    "telecom_internet": 1,
@@ -170,6 +171,79 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:defca4af1415",
+   "detectado": "2026-11-29",
+   "actualizado": "2026-11-29",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Israel solicitará pena de muerte contra palestino acusado de asesinar a colono; sería el primer caso bajo nueva ley",
+   "url": "https://telemax.com.mx/blog/2026/11/29/israel-solicitara-pena-de-muerte-contra-palestino-acusado-de-asesinar-a-colono-seria-el-primer-caso-bajo-nueva-ley/",
+   "medio": "telemax.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Israel solicitará pena de muerte contra palestino acusado de asesinar a colono; sería el primer caso bajo nueva ley",
+     "u": "https://telemax.com.mx/blog/2026/11/29/israel-solicitara-pena-de-muerte-contra-palestino-acusado-de-asesinar-a-colono-seria-el-primer-caso-bajo-nueva-ley/",
+     "m": "telemax.com.mx",
+     "f": "2026-11-29"
+    },
+    {
+     "t": "Israel pedirá por primera vez la pena de muerte contra un palestino bajo nueva ley",
+     "u": "https://www.eleconomista.com.mx/internacionales/israel-pedira-primera-vez-pena-muerte-palestino-nueva-ley-20261129-846372.html",
+     "m": "El Economista",
+     "f": "2026-11-29"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2027-08"
+   ]
+  },
+  {
+   "id": "AG:cb19766af86c",
+   "detectado": "2026-11-29",
+   "actualizado": "2026-11-29",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "¿Qué debes revisar de tu inmueble ante la nueva Ley Catastral?",
+   "url": "https://www.eleconomista.com.mx/econohabitat/debes-revisar-inmueble-nueva-ley-catastral-20261129-846303.html",
+   "medio": "El Economista",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda",
+    "migracion"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "¿Qué debes revisar de tu inmueble ante la nueva Ley Catastral?",
+     "u": "https://www.eleconomista.com.mx/econohabitat/debes-revisar-inmueble-nueva-ley-catastral-20261129-846303.html",
+     "m": "El Economista",
+     "f": "2026-11-29"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2026-12",
+    "2027-08"
+   ]
+  },
   {
    "id": "AG:576602014692",
    "detectado": "2026-11-19",
