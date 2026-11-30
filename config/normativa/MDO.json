@@ -318,7 +318,8 @@
      "aplica": "Toda empresa con bancos, socios, accionistas o proveedores sujetos a jurisdicción de EUA o la UE; sanciones secundarias de EUA alcanzan a no estadounidenses en energía, finanzas, transporte y metales.",
      "obligaciones": [
       "No realizar operaciones con Irán sin licencia; filtrar contrapartes, buques y bancos.",
-      "Revisar cláusulas de sanciones en contratos y la exposición a sanciones secundarias."
+      "Revisar cláusulas de sanciones en contratos y la exposición a sanciones secundarias.",
+      "Nov-2026: OFAC designó redes iraníes de «banca en la sombra» y venta de petróleo con casas de cambio y empresas fachada en EAU, Türkiye y Hong Kong (acciones del 18, 20 y 23-nov-2026); volver a filtrar contrapartes en esos países contra la lista SDN (verificar en ofac.treasury.gov/recent-actions)."
      ],
      "tramites": [],
      "sanciones": "Multas civiles y penales de EUA (por operación), bloqueo de activos e inclusión en listas.",

@@ -194,17 +194,18 @@
    "leyes": [
     {
      "id": "cl_datos",
-     "nombre": "Ley de Protección de Datos Personales (Ley 21.719, vigente desde el 1-dic-2026, que reforma la Ley 19.628)",
+     "nombre": "Ley de Protección de Datos Personales (Ley 21.719, vigente desde el 15-oct-2027 por la Ley 21.855, que reforma la Ley 19.628)",
      "sigla": "Ley 21.719 / 19.628",
      "tipo": "ley",
      "autoridad": "Agencia de Protección de Datos Personales",
-     "url": "https://www.bcn.cl/leychile",
-     "ultima_reforma": "2024-12-13 (publicación; vigencia 2026-12-01)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
+     "ultima_reforma": "2026-11-23 (Ley 21.855: vigencia de la Ley 21.719 pasa del 1-dic-2026 al 15-oct-2027)",
      "aplica": "Responsables y encargados que tratan datos de personas en Chile, incluidos extranjeros que les ofrecen bienes o servicios.",
      "obligaciones": [
       "Base de licitud, información y derechos ARCO más portabilidad.",
       "Reportar vulneraciones de seguridad a la Agencia sin dilación.",
-      "Modelo de prevención de infracciones (voluntario, atenúa sanciones)."
+      "Modelo de prevención de infracciones (voluntario, atenúa sanciones).",
+      "Mientras tanto sigue vigente la Ley 19.628 original; usar el plazo hasta el 15-oct-2027 para adecuar procesos, contratos con encargados y el modelo de prevención (Ley 21.855, DOF 23-nov-2026)."
      ],
      "tramites": [
       {

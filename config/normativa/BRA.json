@@ -74,12 +74,13 @@
      "tipo": "ley federal",
      "autoridad": "Receita Federal do Brasil; secretarías de hacienda estatales y municipales",
      "url": "https://www4.planalto.gov.br/legislacao/",
-     "ultima_reforma": "verificar",
+     "ultima_reforma": "2026-11-24 (LC 239/2026: amplía el corte lineal de incentivos fiscales y sube los porcentajes de presunción del lucro presumido; verificar porcentajes en el texto oficial)",
      "aplica": "Toda persona jurídica; régimen de lucro real, presumido o Simples Nacional.",
      "obligaciones": [
       "Emitir nota fiscal electrónica (NF-e o NFS-e) en cada operación.",
       "Escrituración digital: ECD (contable), ECF (fiscal), EFD-Contribuciones y EFD ICMS/IPI.",
-      "Precios de transferencia con el estándar OCDE desde 2024 (Lei 14.596/2023)."
+      "Precios de transferencia con el estándar OCDE desde 2024 (Lei 14.596/2023).",
+      "LC 239/2026 (DOU extra del 24-nov-2026): revisar beneficios fiscales que se reducen y el aumento en la base presumida de IRPJ (desde 1-ene-2027) y CSLL (desde 1-mar-2027); verificar porcentajes en planalto.gov.br."
      ],
      "tramites": [
       {
