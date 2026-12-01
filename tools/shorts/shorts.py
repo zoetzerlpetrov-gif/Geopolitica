@@ -257,6 +257,11 @@ def leer_noticiero(origen):
         return json.load(f)
 
 
+# Topes de tiempo: un ffmpeg o Chromium que se cuelga falla en minutos (y el workflow puede reintentar) en vez de
+# consumir los 40 minutos del job (pasó el 01-dic-2026 después de grabar las 5 escenas).
+TOPE_FFMPEG_S, TOPE_GRABAR_S = 300, 900
+
+
 def armar_video(g, salida, paleta):
     """Voz por escena (Kokoro; si no hay, silencio), video por escena (plantilla.html + grabar.mjs), efectos y música."""
     sys.path.insert(0, os.path.join(RAIZ, "tools", "noticiero_video"))
@@ -274,7 +279,7 @@ def armar_video(g, salida, paleta):
     datos = os.path.join(tmp, "escenas.json")
     with open(datos, "w", encoding="utf-8") as f:
         json.dump({"meta": {"paleta": paleta, "fecha": g["fecha"]}, "escenas": g["escenas"]}, f, ensure_ascii=False)
-    subprocess.run(["node", os.path.join(AQUI, "grabar.mjs"), datos, tmp], check=True)
+    subprocess.run(["node", os.path.join(AQUI, "grabar.mjs"), datos, tmp], check=True, timeout=TOPE_GRABAR_S)
     fx = efectos(tmp)
     # Audio por escena: efecto al entrar + voz con un breve adelanto, recortado a la duración de la escena.
     pistas = []
@@ -290,9 +295,9 @@ def armar_video(g, salida, paleta):
         n = etiquetas.count("[")
         if n:
             mezcla = ";".join(filtro) + f";{etiquetas}amix=inputs={n}:normalize=0,apad,atrim=0:{e['dur']},aresample=44100,aformat=channel_layouts=mono[a]"
-            subprocess.run(["ffmpeg", "-y", "-v", "error", *entradas, "-filter_complex", mezcla, "-map", "[a]", out], check=True)
+            subprocess.run(["ffmpeg", "-y", "-v", "error", *entradas, "-filter_complex", mezcla, "-map", "[a]", out], check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
         else:
-            subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", str(e["dur"]), out], check=True)
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", str(e["dur"]), out], check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
         pistas.append(out)
     lista_a, lista_v = os.path.join(tmp, "audio.txt"), os.path.join(tmp, "video.txt")
     with open(lista_a, "w") as f:
@@ -300,14 +305,14 @@ def armar_video(g, salida, paleta):
     with open(lista_v, "w") as f:
         f.writelines(f"file '{os.path.abspath(os.path.join(tmp, f'{i + 1:02d}.video.mp4'))}'\n" for i in range(len(g["escenas"])))
     voz_total, video_total, fondo = os.path.join(tmp, "voz.wav"), os.path.join(tmp, "video.mp4"), os.path.join(tmp, "musica.wav")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lista_a, "-c", "copy", voz_total], check=True)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lista_v, "-c", "copy", video_total], check=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lista_a, "-c", "copy", voz_total], check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lista_v, "-c", "copy", video_total], check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
     total = sum(e["dur"] for e in g["escenas"])
     musica(total, fondo)
     destino = os.path.join(salida, "short.mp4")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", video_total, "-i", voz_total, "-i", fondo, "-filter_complex",
                     f"[2:a]volume=1.6,afade=t=out:st={max(total - 2, 0):.1f}:d=2[m];[1:a][m]amix=inputs=2:normalize=0[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", destino], check=True)
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", destino], check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
     shutil.copy(os.path.join(tmp, "miniatura.png"), os.path.join(salida, "miniatura.png")) if os.path.exists(os.path.join(tmp, "miniatura.png")) else None
     return destino
 
