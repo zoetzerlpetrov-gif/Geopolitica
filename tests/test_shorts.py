@@ -187,3 +187,16 @@ def test_estafas_que_prometen_consejos_los_dan():
     g = S.guion({"seccion": "ciberseguridad", "nombre": "Estafas", "gancho": "Que no te estafen", "icono": "🛡️"}, r, "2026-12-01")
     assert "Desconfía de precios" in g["escenas"][1]["voz"] and "orientación general" in g["descripcion"]
     assert len(g["escenas"][-1]["voz"]) < 120  # cierre corto cuando ya hubo consejos
+
+
+def test_idioma_casos_reales_dificiles_y_misma_historia():
+    for t, esperado in [("PF cumpre 64 mandados contra esquema de fraude em criptoativos", "pt"), ("COP31: por que é hora de trocar metas por ação", "pt"),
+                        ("Ex-presidente do DAE e dois servidores são alvos de buscas por suspeita de fraude", "pt"),
+                        ("El Niño Is Spoiling the Party for Natural Gas Bulls", "en"), ("Comida para llevar", "es"), ("Contra el fraude digital", "es"),
+                        ("Bolsa Mexicana cierra noviembre con avance del 3.11 %", "es"), ("Peña Nieto reaparece", "es")]:
+        assert S.idioma(t) == esperado, t
+    nota = lambda t, u: {"t": t, "m": u, "u": f"https://{u}", "f": AHORA.isoformat(), "s": ["ciberseguridad"]}  # noqa: E731
+    items = S.elegir_titulares({"notas": [nota("La Policía Nacional detiene en Granada a un hombre por estafar presuntamente más de 2.500 euros en cupones regalo", "a"),
+                                          nota("Detenido un empleado en Granada por estafar 2.500 euros en cupones regalo", "b"),
+                                          nota("Estafa telefónica en Monterrey", "c")]}, "ciberseguridad", ahora=AHORA)
+    assert [i["url"] for i in items] == ["https://a", "https://c"]  # la misma historia de Granada no se repite
