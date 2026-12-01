@@ -120,3 +120,33 @@ def test_short_de_vigilancia_de_brotes(tmp_path):
     assert cierre["titulo"] == "Infórmate y cuídate" and "gustó" not in cierre["voz"] and "centro de salud" in cierre["voz"] and cierre["cta"]
     assert "cosas que pasaron" not in g["escenas"][0]["voz"]
     assert S.leer_salud(str(tmp_path / "no-existe")) == {}
+
+
+def test_idioma_y_traduccion_de_titulares():
+    assert S.idioma("Chasse aux ceintures de sécurité frauduleuses : la ceinture infrarouge est arrivée. Comment ça marche ?") == "fr"
+    assert S.idioma("Polícia prende suspeitos de golpe do Pix em São Paulo") == "pt"
+    assert S.idioma("Scam calls surge ahead of holiday shopping") == "en"
+    assert S.idioma("Truffa del falso operatore bancario: come difendersi") == "it"
+    for t in ["El fraude que se atribuye a Claudio Rivas suma ya más de 182 millones", "Estafa telefónica en Monterrey",
+              'Fraude en examen de la UNAM: vinculan a proceso a Helen "N": ¿cómo operaba?']:
+        assert S.idioma(t) == "es", t
+    nota = lambda t, m, u: {"t": t, "m": m, "u": f"https://{u}", "f": AHORA.isoformat(), "s": ["ciberseguridad"]}  # noqa: E731
+    noticiero = {"notas": [nota("Chasse aux ceintures de sécurité frauduleuses : la ceinture infrarouge est arrivée. Comment ça marche ?", "linternaute.com", "a"),
+                           nota("Estafa telefónica en Monterrey", "milenio.com", "b")]}
+    # Sin traductor: el titular en francés se omite (antes pasaba por tener acentos).
+    assert [i["titulo"] for i in S.elegir_titulares(noticiero, "ciberseguridad", ahora=AHORA)] == ["Estafa telefónica en Monterrey"]
+    trad = lambda t: "Persiguen cinturones de seguridad fraudulentos: llega el cinturón infrarrojo"  # noqa: E731
+    items = S.elegir_titulares(noticiero, "ciberseguridad", ahora=AHORA, traducir=trad)
+    assert items[0]["titulo"].startswith("Persiguen cinturones") and items[0]["traducido"] and items[0]["original"].startswith("Chasse")
+    assert S.traductor_ia(None) is None
+
+
+def test_cierre_de_temas_serios_y_ia_en_el_workflow():
+    items = [{"titulo": "Estafa telefónica en Monterrey", "medio": "milenio.com", "url": "https://b"}] * 2
+    g = S.guion({"seccion": "ciberseguridad", "nombre": "Estafas", "gancho": "Que no te estafen", "icono": "🛡️"}, items, "2026-12-01")
+    c = g["escenas"][-1]
+    assert "gustó" not in c["titulo"] and "CONDUSEF" in c["voz"] and "like" not in c["voz"].lower()
+    g = S.guion({"seccion": "espectaculos", "nombre": "Espectáculos", "gancho": "Lo de hoy", "icono": "🎬", "ligero": True}, items, "2026-12-01")
+    assert g["escenas"][-1]["titulo"] == "¿Cuál te gustó más?"
+    wf = open(os.path.join(RAIZ, ".github", "workflows", "youtube-shorts.yml"), encoding="utf-8").read()
+    assert "IA_LOCAL_URL: ${{ steps.ia.outputs.url }}" in wf and "llama-server" in wf

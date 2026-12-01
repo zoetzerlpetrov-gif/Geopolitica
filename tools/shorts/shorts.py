@@ -71,12 +71,54 @@ def config():
         return json.load(f)
 
 
-def es_espanol(texto):
-    """Heurística simple: acentos o signos del español, o al menos 2 palabras funcionales en español."""
+# Palabras funcionales y letras propias de cada idioma: los acentos solos no bastan (el francés también lleva «é»).
+_IDIOMAS = {
+    "es": ({"el", "la", "de", "que", "en", "los", "las", "y", "del", "un", "una", "por", "con", "para", "se", "su", "al", "es",
+            "más", "como", "tras", "sobre", "ya", "suma", "cómo", "qué", "hoy", "sus", "este", "esta"}, r"[ñ¿¡]|ción\b|ciones\b"),
+    "fr": ({"le", "la", "les", "des", "du", "de", "et", "est", "une", "un", "aux", "au", "pour", "sur", "dans", "par", "avec", "qui",
+            "que", "ce", "ça", "à", "comment", "marche", "pas", "plus", "son", "ses", "été", "arrivée"}, r"[çèêàùœâîôû]|\b(l|d|qu)'|\s[:?!]"),
+    "pt": ({"o", "os", "as", "da", "do", "das", "dos", "em", "no", "na", "e", "é", "um", "uma", "para", "com", "não", "ao", "pelo",
+            "pela", "seu", "sua", "mais"}, r"[ãõ]|ção\b|ções\b"),
+    "en": ({"the", "of", "and", "to", "in", "for", "on", "with", "is", "are", "at", "by", "from", "how", "after", "new", "says"}, r"\b\w+'s\b"),
+    "it": ({"il", "gli", "della", "del", "di", "e", "che", "per", "con", "una", "non", "nella", "sono", "alla", "come", "dei", "delle",
+            "nel", "sul", "questo", "anche"}, r"\b(dell|nell|all)'|zion[ei]\b|ersi\b|\bgli\b"),
+}
+
+
+def idioma(texto):
+    """«es», «fr», «pt», «en» o «it» según palabras funcionales y letras propias (la más probable)."""
     t = str(texto or "").lower()
-    if re.search(r"[áéíóúñ¿¡]", t):
-        return True
-    return len(PALABRAS_ES & set(re.findall(r"[a-záéíóúñ]+", t))) >= 2
+    palabras = re.findall(r"[a-záéíóúñüçèêàùœâîôûãõ']+", t)
+    puntos = {k: sum(1 for w in palabras if w in fun) + 2 * len(re.findall(rx, t)) for k, (fun, rx) in _IDIOMAS.items()}
+    mejor = max(puntos, key=lambda k: (puntos[k], k == "es"))
+    return mejor if puntos[mejor] else "es"
+
+
+def es_espanol(texto):
+    return idioma(texto) == "es"
+
+
+INSTRUCCIONES_TRADUCIR = """Traduce al español de México este titular de noticia. Conserva los nombres propios, cifras y monedas tal
+como vienen (cifras en formato de México: coma para miles, punto para decimales). No agregues nada que no diga el titular.
+Responde solo JSON: {"titulo": "<titular en español>"}"""
+
+
+def traductor_ia(url, timeout=90):
+    """Función titular → titular en español con la IA local (llama.cpp del workflow) o None si no hay IA."""
+    if not url:
+        return None
+    def traducir(titulo):
+        cuerpo = {"model": "local", "temperature": 0.1, "max_tokens": 120, "response_format": {"type": "json_object"},
+                  "messages": [{"role": "system", "content": INSTRUCCIONES_TRADUCIR}, {"role": "user", "content": titulo}]}
+        req = urllib.request.Request(url, data=json.dumps(cuerpo).encode(), headers={"Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                texto = json.loads(r.read())["choices"][0]["message"]["content"]
+            t = re.sub(r"\s+", " ", str(json.loads(re.search(r"\{.*\}", texto, re.S).group(0)).get("titulo") or "")).strip().strip('"«»“”')
+        except Exception:  # noqa: BLE001  sin traducción: el titular se descarta
+            return None
+        return t if 3 <= len(t.split()) <= 30 and es_espanol(t) and not re.search(r"https?://", t) else None
+    return traducir
 
 
 def tema_del_dia(temas, dia, forzado=None):
@@ -89,23 +131,32 @@ def tema_del_dia(temas, dia, forzado=None):
     return temas[date.fromisoformat(str(dia)[:10]).toordinal() % len(temas)]
 
 
-def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False):
-    """Titulares en español más recientes de la sección, de medios distintos y sin repetir título (y sin notas trágicas
-    si el tema es ligero)."""
+def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False, traducir=None, max_traducciones=6):
+    """Titulares más recientes de la sección, de medios distintos y sin repetir título (y sin notas trágicas si el tema
+    es ligero). Los que no están en español se traducen con `traducir` (IA local); sin traductor se omiten."""
     ahora = ahora or datetime.now(timezone.utc)
     limite = (ahora - timedelta(hours=horas)).isoformat()
-    notas = [x for x in (noticiero or {}).get("notas", []) if seccion in (x.get("s") or []) and es_espanol(x.get("t")) and x.get("u", "").startswith("https://")]
+    notas = [x for x in (noticiero or {}).get("notas", []) if seccion in (x.get("s") or []) and x.get("u", "").startswith("https://")
+             and (traducir or es_espanol(x.get("t")))]
+    intentos = 0
     notas.sort(key=lambda x: str(x.get("f", "")), reverse=True)
     out, medios, titulos = [], set(), set()
     for x in notas:
         if str(x.get("f", "")) < limite and len(out) >= 1:
             break
         tit = re.sub(r"\s+", " ", str(x["t"])).strip()
+        original = ""
+        if tit and not es_espanol(tit):
+            if not traducir or intentos >= max_traducciones:
+                continue
+            intentos += 1
+            original, tit = tit, traducir(tit) or ""
         clave = tit.lower()[:60]
         if not tit or clave in titulos or (x.get("m") in medios and len(notas) > n * 2) or VIOLENTO.search(tit) or (ligero and TRAGICO.search(tit)):
             continue
         titulos.add(clave); medios.add(x.get("m"))
-        out.append({"titulo": tit[:180], "medio": str(x.get("m", "")).strip()[:60], "url": x["u"], "fecha": str(x.get("f", ""))[:10]})
+        out.append({"titulo": tit[:180], "medio": str(x.get("m", "")).strip()[:60], "url": x["u"], "fecha": str(x.get("f", ""))[:10],
+                    **({"original": original[:180], "traducido": True} if original else {})})
         if len(out) == n:
             break
     return out
@@ -124,6 +175,13 @@ EMOJIS = [
     (r"ejercicio|deporte|f[úu]tbol|olimp", "⚽"), (r"ni[ñn]os|familia|escuela", "🎈"), (r"ovni|extraterrestre|alien", "🛸"),
     (r"espacio|nasa|luna|marte|cohete", "🚀"), (r"estafa|fraude|phishing|hacker", "🛡️"), (r"planeta|clima|ambiente|bosque|oc[ée]ano", "🌎"),
 ]
+# Temas serios (estafas, política, salud, clima…): sin «¿cuál te gustó más?» ni «like si te sirvió».
+CIERRES_SERIOS = [
+    "Comparte este video para que más personas estén informadas. ¡Nos vemos mañana!",
+    "Infórmate con fuentes confiables y comparte con quien le sirva. ¡Nos vemos mañana!",
+]
+CIERRE_CIBER = ("Nunca compartas contraseñas ni códigos que te lleguen por mensaje o llamada. Si te pasó, avisa de inmediato a tu banco "
+                "y repórtalo a la CONDUSEF. Comparte para que nadie más caiga.")
 CIERRES = [
     "¿Cuál te sorprendió más? Cuéntanos en los comentarios y síguenos para más.",
     "Dale like si te sirvió y síguenos: cada día un tema nuevo.",
@@ -152,9 +210,13 @@ def guion(tema, items, dia):
                         "icono": ic, "emoji": emoji_de(it["titulo"], ic), "detalle": it.get("detalle", ""),
                         "voz": f"{entrada}: {voz_titular(it['titulo'].rstrip('.'), it.get('url') or it['medio'], it.get('seccion') or tema.get('seccion'))}. "
                                + (f"{para_voz(it['detalle'])}. " if it.get("detalle") else "") + f"Lo cuenta {medio_para_voz(it['medio'])}."})
-    cierre = tema.get("cierre") or CIERRES[d.toordinal() % len(CIERRES)]
-    escenas.append({"tipo": "cierre", "titulo": tema.get("cierre_titulo", "¿Cuál te gustó más?"), "tema": tema["nombre"], "icono": ic, "total": n, "voz": para_voz(cierre),
-                    **({"cta": tema["cta"]} if tema.get("cta") else {})})
+    serio = not tema.get("ligero", False)
+    if tema.get("seccion") == "ciberseguridad" and not tema.get("cierre"):
+        tema = {**tema, "cierre": CIERRE_CIBER, "cierre_titulo": "Que no te estafen", "cta": ["🔒 No compartas códigos", "🏦 Avisa a tu banco", "🔁 Comparte"]}
+    lista = CIERRES_SERIOS if serio else CIERRES
+    cierre = tema.get("cierre") or lista[d.toordinal() % len(lista)]
+    escenas.append({"tipo": "cierre", "titulo": tema.get("cierre_titulo", "Mantente informado" if serio else "¿Cuál te gustó más?"), "tema": tema["nombre"], "icono": ic, "total": n, "voz": para_voz(cierre),
+                    **({"cta": tema["cta"]} if tema.get("cta") else {"cta": ["🔁 Comparte", "🔔 Síguenos"]} if serio else {})})
     titulo = f"{ic} {tema['gancho']} | {tema['nombre']} hoy #Shorts".strip()
     fuentes = "\n".join(f"• {it['titulo']} — {it['medio']} ({it['url']})" for it in items)
     tags = " ".join(f"#{h}" for h in tema.get("hashtags", []))
@@ -249,12 +311,13 @@ def main():
     brotes = items_brotes(salud, cfg.get("titulares", 3)) if salud else []
     if args.tema != "brotes" and not args.tema and any(b["alerta"] for b in brotes):
         tema = TEMA_BROTES  # algo nuevo y grave: el short del día es la vigilancia de brotes
-    items = brotes if tema is TEMA_BROTES else elegir_titulares(noticiero, tema["seccion"], cfg.get("titulares", 3), ligero=tema.get("ligero", False))
+    traducir = traductor_ia(os.environ.get("IA_LOCAL_URL", "").strip() or None)
+    items = brotes if tema is TEMA_BROTES else elegir_titulares(noticiero, tema["seccion"], cfg.get("titulares", 3), ligero=tema.get("ligero", False), traducir=traducir)
     if tema["seccion"] == "salud" and tema is not TEMA_BROTES and len(items) < cfg.get("titulares", 3):
         items += brotes[:cfg.get("titulares", 3) - len(items)]  # día de Salud con pocas notas: se completa con la vigilancia
     if len(items) < 2:  # tema sin notas en español: el siguiente de la lista
         for t in cfg["temas"]:
-            items = elegir_titulares(noticiero, t["seccion"], cfg.get("titulares", 3), ligero=t.get("ligero", False))
+            items = elegir_titulares(noticiero, t["seccion"], cfg.get("titulares", 3), ligero=t.get("ligero", False), traducir=traducir)
             if len(items) >= 2:
                 tema = t
                 break
