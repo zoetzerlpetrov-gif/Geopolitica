@@ -79,7 +79,8 @@ _IDIOMAS = {
             "que", "ce", "ça", "à", "comment", "marche", "pas", "plus", "son", "ses", "été", "arrivée"}, r"[çèêàùœâîôû]|\b(l|d|qu)'|\s[:?!]"),
     "pt": ({"o", "os", "as", "da", "do", "das", "dos", "em", "no", "na", "e", "é", "um", "uma", "para", "com", "não", "ao", "pelo",
             "pela", "seu", "sua", "mais"}, r"[ãõ]|ção\b|ções\b"),
-    "en": ({"the", "of", "and", "to", "in", "for", "on", "with", "is", "are", "at", "by", "from", "how", "after", "new", "says"}, r"\b\w+'s\b"),
+    "en": ({"the", "of", "and", "to", "in", "for", "on", "with", "is", "are", "at", "by", "from", "how", "after", "new", "says", "his", "her",
+            "has", "have", "was", "will", "be", "an", "its", "their", "who", "what", "why", "over", "into", "up", "out", "so", "pays"}, r"\b\w+'s\b|[‘’]"),
     "it": ({"il", "gli", "della", "del", "di", "e", "che", "per", "con", "una", "non", "nella", "sono", "alla", "come", "dei", "delle",
             "nel", "sul", "questo", "anche"}, r"\b(dell|nell|all)'|zion[ei]\b|ersi\b|\bgli\b"),
 }
@@ -89,18 +90,28 @@ def idioma(texto):
     """«es», «fr», «pt», «en» o «it» según palabras funcionales y letras propias (la más probable)."""
     t = str(texto or "").lower()
     palabras = re.findall(r"[a-záéíóúñüçèêàùœâîôûãõ']+", t)
+    # Otro alfabeto (hindi, árabe, chino, cirílico…): no es español.
+    letras = re.findall(r"[^\W\d_]", t)
+    if letras and sum(1 for c in letras if c <= "ɏ") < 0.7 * len(letras):
+        return "otro"
     puntos = {k: sum(1 for w in palabras if w in fun) + 2 * len(re.findall(rx, t)) for k, (fun, rx) in _IDIOMAS.items()}
     mejor = max(puntos, key=lambda k: (puntos[k], k == "es"))
-    return mejor if puntos[mejor] else "es"
+    if puntos[mejor]:
+        return mejor
+    # Sin palabras funcionales («Firma Maru Paquete Económico 2027»): acentos del español y ninguna letra de otro idioma.
+    if re.search(r"[áéíóúñ]", t) and not re.search(r"[ěščřžůťňďľĺôäăâđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]", t):
+        return "es"
+    return "otro"  # sin ninguna señal: no se da por español
 
 
 def es_espanol(texto):
     return idioma(texto) == "es"
 
 
-INSTRUCCIONES_TRADUCIR = """Traduce al español de México este titular de noticia. Conserva los nombres propios, cifras y monedas tal
-como vienen (cifras en formato de México: coma para miles, punto para decimales). No agregues nada que no diga el titular.
-Responde solo JSON: {"titulo": "<titular en español>"}"""
+INSTRUCCIONES_TRADUCIR = """Traduce al español de México este titular de noticia, como lo escribiría un periódico mexicano: natural y
+claro, no palabra por palabra (por ejemplo «scammers» = «estafadores», «aggrieved» = «inconformes»). Conserva los nombres
+propios, cifras y monedas (cifras en formato de México: coma para miles, punto para decimales). No agregues nada que no
+diga el titular. Responde solo JSON: {"titulo": "<titular en español>"}"""
 
 
 def traductor_ia(url, timeout=90):
@@ -132,33 +143,39 @@ def tema_del_dia(temas, dia, forzado=None):
 
 
 def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False, traducir=None, max_traducciones=6):
-    """Titulares más recientes de la sección, de medios distintos y sin repetir título (y sin notas trágicas si el tema
-    es ligero). Los que no están en español se traducen con `traducir` (IA local); sin traductor se omiten."""
+    """Titulares recientes de la sección, de medios distintos y sin repetir título (y sin notas trágicas si el tema es
+    ligero). Primero los que ya están en español; solo si faltan se traducen otros con `traducir` (IA local). Sin
+    traductor, los de otro idioma se omiten."""
     ahora = ahora or datetime.now(timezone.utc)
     limite = (ahora - timedelta(hours=horas)).isoformat()
-    notas = [x for x in (noticiero or {}).get("notas", []) if seccion in (x.get("s") or []) and x.get("u", "").startswith("https://")
-             and (traducir or es_espanol(x.get("t")))]
-    intentos = 0
+    notas = [x for x in (noticiero or {}).get("notas", []) if seccion in (x.get("s") or []) and x.get("u", "").startswith("https://")]
     notas.sort(key=lambda x: str(x.get("f", "")), reverse=True)
     out, medios, titulos = [], set(), set()
-    for x in notas:
-        if str(x.get("f", "")) < limite and len(out) >= 1:
-            break
-        tit = re.sub(r"\s+", " ", str(x["t"])).strip()
-        original = ""
-        if tit and not es_espanol(tit):
-            if not traducir or intentos >= max_traducciones:
-                continue
-            intentos += 1
-            original, tit = tit, traducir(tit) or ""
+
+    def agregar(x, tit, original=""):
         clave = tit.lower()[:60]
         if not tit or clave in titulos or (x.get("m") in medios and len(notas) > n * 2) or VIOLENTO.search(tit) or (ligero and TRAGICO.search(tit)):
-            continue
+            return
         titulos.add(clave); medios.add(x.get("m"))
         out.append({"titulo": tit[:180], "medio": str(x.get("m", "")).strip()[:60], "url": x["u"], "fecha": str(x.get("f", ""))[:10],
                     **({"original": original[:180], "traducido": True} if original else {})})
+
+    limpio = lambda x: re.sub(r"\s+", " ", str(x.get("t", ""))).strip()  # noqa: E731
+    recientes = [x for x in notas if str(x.get("f", "")) >= limite]
+    # 1) En español: los recientes y, si no alcanza, el más reciente aunque sea viejo (como antes).
+    for x in (recientes or notas[:1]) + [y for y in notas[:1] if y not in recientes]:
         if len(out) == n:
             break
+        if es_espanol(limpio(x)):
+            agregar(x, limpio(x))
+    # 2) Solo si faltan: traducciones de los recientes en otro idioma.
+    intentos = 0
+    for x in recientes:
+        if len(out) == n or not traducir or intentos >= max_traducciones:
+            break
+        if not es_espanol(limpio(x)):
+            intentos += 1
+            agregar(x, traducir(limpio(x)) or "", limpio(x))
     return out
 
 
