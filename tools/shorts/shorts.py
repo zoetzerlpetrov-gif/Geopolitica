@@ -307,17 +307,42 @@ def leer_noticiero(origen):
 TOPE_FFMPEG_S, TOPE_GRABAR_S = 300, 900
 
 
+def acelerar_voz(voz_s, disponible_s, maximo=1.3):
+    """Factor de velocidad para que `voz_s` segundos de voz quepan en `disponible_s`; None si no hace falta o si haría
+    falta más de `maximo` (se oiría acelerado)."""
+    if disponible_s <= 0 or voz_s <= disponible_s:
+        return None
+    f = voz_s / disponible_s * 1.01
+    return round(f, 3) if f <= maximo else None
+
+
 def armar_video(g, salida, paleta):
     """Voz por escena (Kokoro; si no hay, silencio), video por escena (plantilla.html + grabar.mjs), efectos y música."""
     sys.path.insert(0, os.path.join(RAIZ, "tools", "noticiero_video"))
     from render import voz, duracion, efectos, musica, ADELANTO_VOZ  # noqa: E402  (solo al generar el video)
     tmp = os.path.join(salida, "tmp"); os.makedirs(tmp, exist_ok=True)
+    hay_voz = []
     for i, e in enumerate(g["escenas"]):
         wav = os.path.join(tmp, f"{i:02d}.voz.wav")
-        e["dur"] = round((duracion(wav) + ADELANTO_VOZ + 0.6) if voz(e["voz"], wav, os.environ.get("VOZ_MODELO", "")) else duracion_estimada(e["voz"]), 2)
+        hay_voz.append(voz(e["voz"], wav, os.environ.get("VOZ_MODELO", "")))
+        e["dur"] = round((duracion(wav) + ADELANTO_VOZ + 0.6) if hay_voz[-1] else duracion_estimada(e["voz"]), 2)
     total = sum(e["dur"] for e in g["escenas"])
     tope = config().get("duracion_max_s", 58)
-    if total > tope:  # YouTube Shorts: menos de 60 s
+    # Si no cabe en el tope, primero se acelera la voz (hasta 1.3×, casi no se nota) en lugar de cortar el final de cada
+    # frase: el 01-dic-2026 el recorte proporcional se comía «Lo cuenta …» de cada nota.
+    if total > tope and all(hay_voz):
+        relleno = sum(e["dur"] for e in g["escenas"]) - sum(duracion(os.path.join(tmp, f"{i:02d}.voz.wav")) for i in range(len(g["escenas"])))
+        factor = acelerar_voz(sum(e["dur"] for e in g["escenas"]) - relleno, tope - relleno)
+        if factor:
+            for i, e in enumerate(g["escenas"]):
+                wav = os.path.join(tmp, f"{i:02d}.voz.wav")
+                rapido = wav + ".rapido.wav"
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-filter:a", f"atempo={factor:.3f}", rapido],
+                               check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
+                os.replace(rapido, wav)
+                e["dur"] = round(duracion(wav) + ADELANTO_VOZ + 0.6, 2)
+            total = sum(e["dur"] for e in g["escenas"])
+    if total > tope:  # YouTube Shorts: menos de 60 s (último recurso: recorte proporcional)
         k = tope / total
         for e in g["escenas"]:
             e["dur"] = round(e["dur"] * k, 2)

@@ -201,3 +201,10 @@ def test_idioma_casos_reales_dificiles_y_misma_historia():
                                           nota("Detenido un empleado en Granada por estafar 2.500 euros en cupones regalo", "b"),
                                           nota("Estafa telefónica en Monterrey", "c")]}, "ciberseguridad", ahora=AHORA)
     assert [i["url"] for i in items] == ["https://a", "https://c"]  # la misma historia de Granada no se repite
+
+
+def test_acelerar_voz_en_vez_de_cortar():
+    assert S.acelerar_voz(50, 52) is None  # cabe
+    f = S.acelerar_voz(60, 52)
+    assert 1.15 < f < 1.18  # 60/52 ≈ 1.154 (+1 % de margen)
+    assert S.acelerar_voz(80, 52) is None  # más de 1.3×: se oiría acelerado
