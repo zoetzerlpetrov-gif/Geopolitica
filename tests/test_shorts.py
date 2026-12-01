@@ -167,3 +167,11 @@ def test_primero_espanol_y_solo_si_faltan_traducciones():
     items = S.elegir_titulares(noticiero, "ciberseguridad", ahora=AHORA, traducir=trad)
     assert [i["url"] for i in items] == ["https://c", "https://d", "https://a"]  # los dos en español primero
     assert len(pedidas) == 1 and items[2]["traducido"]
+
+
+def test_titulares_largos_se_omiten():
+    largo = ("Algunas empresas piden a sus empleados registrar salida en el reloj checador mientras los obligan a seguir trabajando, "
+             "una práctica común que afecta directamente en las nóminas, pero también en la salud")
+    nota = lambda t, u: {"t": t, "m": u, "u": f"https://{u}", "f": AHORA.isoformat(), "s": ["ciberseguridad"]}  # noqa: E731
+    items = S.elegir_titulares({"notas": [nota(largo, "a"), nota("Estafa telefónica en Monterrey", "b")]}, "ciberseguridad", ahora=AHORA)
+    assert [i["url"] for i in items] == ["https://b"]
