@@ -92,17 +92,18 @@ def config():
 # Palabras funcionales y letras propias de cada idioma: los acentos solos no bastan (el francés también lleva «é»).
 _IDIOMAS = {
     "es": ({"el", "la", "de", "que", "en", "los", "las", "y", "del", "un", "una", "por", "con", "para", "se", "su", "al", "es",
-            "más", "como", "tras", "sobre", "ya", "suma", "cómo", "qué", "hoy", "sus", "este", "esta"}, r"[ñ¿¡]|ción\b|ciones\b"),
-    "fr": ({"le", "la", "les", "des", "du", "de", "et", "est", "une", "un", "aux", "au", "pour", "sur", "dans", "par", "avec", "qui",
-            "que", "ce", "ça", "à", "comment", "marche", "pas", "plus", "son", "ses", "été", "arrivée"}, r"[çèêàùœâîôû]|\b(l|d|qu)'|\s[:?!]"),
-    "pt": ({"o", "os", "as", "da", "do", "das", "dos", "em", "no", "na", "e", "é", "um", "uma", "para", "com", "não", "ao", "pelo",
-            "pela", "seu", "sua", "mais"}, r"[ãõ]|ção\b|ções\b"),
+            "más", "como", "tras", "sobre", "ya", "suma", "cómo", "qué", "hoy", "sus", "este", "esta"}, r"[¿¡]|ción\b|ciones\b"),
+    # Solo palabras que no existen (o casi no se usan) en español, para que no empaten con él.
+    "fr": ({"le", "les", "des", "du", "et", "est", "une", "aux", "au", "pour", "sur", "dans", "avec", "qui", "ce", "ça", "à",
+            "comment", "pas", "plus", "ses", "été", "arrivée"}, r"[çèêàùœâîôû]|\b(l|d|qu)'|\s[:?!]"),
+    "pt": ({"os", "do", "das", "em", "é", "um", "uma", "com", "não", "ao", "pelo", "pela", "seu", "sua", "mais", "cumpre",
+            "também", "já", "após", "contra", "dois", "são", "foi", "está", "hora"}, r"[ãõ]|ção\b|ções\b|(?<!\w)é(?!\w)"),
     "en": ({"the", "of", "and", "to", "in", "for", "on", "with", "is", "are", "at", "by", "from", "how", "after", "new", "says", "his", "her",
-            "has", "have", "was", "will", "be", "an", "its", "their", "who", "what", "why", "over", "into", "up", "out", "so", "pays"}, r"\b\w+'s\b|[‘’]"),
-    "it": ({"il", "gli", "della", "del", "di", "e", "che", "per", "con", "una", "non", "nella", "sono", "alla", "come", "dei", "delle",
-            "nel", "sul", "questo", "anche"}, r"\b(dell|nell|all)'|zion[ei]\b|ersi\b|\bgli\b"),
+            "has", "have", "was", "will", "be", "an", "its", "their", "who", "what", "why", "over", "into", "up", "out", "so", "pays",
+            "amid", "back", "gets", "years", "risks"}, r"\b\w+'s\b|[‘’]"),
+    "it": ({"il", "gli", "della", "di", "che", "per", "non", "nella", "sono", "alla", "come", "dei", "delle", "nel", "sul",
+            "questo", "anche"}, r"\b(dell|nell|all)'|zion[ei]\b|ersi\b|\bgli\b"),
 }
-
 
 def idioma(texto):
     """«es», «fr», «pt», «en» o «it» según palabras funcionales y letras propias (la más probable)."""
@@ -113,6 +114,8 @@ def idioma(texto):
     if letras and sum(1 for c in letras if c <= "ɏ") < 0.7 * len(letras):
         return "otro"
     puntos = {k: sum(1 for w in palabras if w in fun) + 2 * len(re.findall(rx, t)) for k, (fun, rx) in _IDIOMAS.items()}
+    puntos["es"] += t.count("ñ")  # la «ñ» suma poco: aparece en nombres propios dentro de otros idiomas («El Niño»)
+    # En empate gana el español; las listas de cada idioma solo llevan palabras que no comparte con el español.
     mejor = max(puntos, key=lambda k: (puntos[k], k == "es"))
     if puntos[mejor]:
         return mejor
@@ -163,6 +166,11 @@ def tema_del_dia(temas, dia, forzado=None):
 TITULAR_MAX = 140
 
 
+def normal(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", str(t or "").lower()) if unicodedata.category(c) != "Mn")
+
+
 def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False, traducir=None, max_traducciones=6):
     """Titulares recientes de la sección, de medios distintos y sin repetir título (y sin notas trágicas si el tema es
     ligero). Primero los que ya están en español; solo si faltan se traducen otros con `traducir` (IA local). Sin
@@ -173,14 +181,22 @@ def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False
     notas.sort(key=lambda x: str(x.get("f", "")), reverse=True)
     out, medios, titulos = [], set(), set()
 
+    vistas = []  # palabras clave de cada nota elegida: la misma historia de dos medios no se repite
+
+    def palabras(t):
+        return {w for w in re.findall(r"[a-záéíóúñü0-9]{4,}", normal(t))}
+
     def agregar(x, tit, original=""):
         clave = tit.lower()[:60]
+        pal = palabras(tit)
+        if any(len(pal & v) >= 3 and len(pal & v) / max(1, min(len(pal), len(v))) >= 0.4 for v in vistas):
+            return
         # Más de 140 caracteres suele ser una descripción, no un titular: se cortaría a media palabra en pantalla y voz.
         if len(tit) > TITULAR_MAX:
             return
         if not tit or clave in titulos or (x.get("m") in medios and len(notas) > n * 2) or VIOLENTO.search(tit) or (ligero and TRAGICO.search(tit)):
             return
-        titulos.add(clave); medios.add(x.get("m"))
+        titulos.add(clave); medios.add(x.get("m")); vistas.append(pal)
         out.append({"titulo": tit[:180], "medio": str(x.get("m", "")).strip()[:60], "url": x["u"], "fecha": str(x.get("f", ""))[:10],
                     **({"original": original[:180], "traducido": True} if original else {})})
 
