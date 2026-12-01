@@ -300,8 +300,12 @@ def armar_video(g, salida, paleta):
         etiquetas = "".join(x for x in ("[e]" if efecto else "", "[v]" if os.path.exists(wav) else "") if x)
         n = etiquetas.count("[")
         if n:
-            mezcla = ";".join(filtro) + f";{etiquetas}amix=inputs={n}:normalize=0,apad,atrim=0:{e['dur']},aresample=44100,aformat=channel_layouts=mono[a]"
-            subprocess.run(["ffmpeg", "-y", "-v", "error", *entradas, "-filter_complex", mezcla, "-map", "[a]", out], check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
+            # Relleno con duración fija (apad=whole_dur) y tope de salida (-t): con «apad» infinito ffmpeg a veces no
+            # terminaba la mezcla (01-dic-2026, escena de cierre de 12.1 s).
+            mezcla = (";".join(filtro) + f";{etiquetas}amix=inputs={n}:normalize=0,apad=whole_dur={e['dur']},atrim=0:{e['dur']},"
+                      "aresample=44100,aformat=channel_layouts=mono[a]")
+            subprocess.run(["ffmpeg", "-y", "-v", "error", *entradas, "-filter_complex", mezcla, "-map", "[a]", "-t", str(e["dur"]), out],
+                           check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
         else:
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", str(e["dur"]), out], check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
         pistas.append(out)
