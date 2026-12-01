@@ -127,6 +127,9 @@ def test_idioma_y_traduccion_de_titulares():
     assert S.idioma("Polícia prende suspeitos de golpe do Pix em São Paulo") == "pt"
     assert S.idioma("Scam calls surge ahead of holiday shopping") == "en"
     assert S.idioma("Truffa del falso operatore bancario: come difendersi") == "it"
+    assert S.idioma("Firma Maru Paquete Económico 2027") == "es" and S.idioma("Vítkova CPI Property dál prodává majetek, část aktiv sloučí") == "otro"
+    assert S.idioma("TRNs: South Africa uncovers massive vehicle registration fraud involving foreign crime gangs") != "es"
+    assert S.idioma("लोकबंधु अस्पताल में डिलीवरी के नाम पर वसूली का आरोप - Lok Bandhu Hospital Delivery Scam") == "otro"
     for t in ["El fraude que se atribuye a Claudio Rivas suma ya más de 182 millones", "Estafa telefónica en Monterrey",
               'Fraude en examen de la UNAM: vinculan a proceso a Helen "N": ¿cómo operaba?']:
         assert S.idioma(t) == "es", t
@@ -137,7 +140,8 @@ def test_idioma_y_traduccion_de_titulares():
     assert [i["titulo"] for i in S.elegir_titulares(noticiero, "ciberseguridad", ahora=AHORA)] == ["Estafa telefónica en Monterrey"]
     trad = lambda t: "Persiguen cinturones de seguridad fraudulentos: llega el cinturón infrarrojo"  # noqa: E731
     items = S.elegir_titulares(noticiero, "ciberseguridad", ahora=AHORA, traducir=trad)
-    assert items[0]["titulo"].startswith("Persiguen cinturones") and items[0]["traducido"] and items[0]["original"].startswith("Chasse")
+    assert items[0]["titulo"] == "Estafa telefónica en Monterrey"  # el español va primero
+    assert items[1]["titulo"].startswith("Persiguen cinturones") and items[1]["traducido"] and items[1]["original"].startswith("Chasse")
     assert S.traductor_ia(None) is None
 
 
@@ -150,3 +154,16 @@ def test_cierre_de_temas_serios_y_ia_en_el_workflow():
     assert g["escenas"][-1]["titulo"] == "¿Cuál te gustó más?"
     wf = open(os.path.join(RAIZ, ".github", "workflows", "youtube-shorts.yml"), encoding="utf-8").read()
     assert "IA_LOCAL_URL: ${{ steps.ia.outputs.url }}" in wf and "llama-server" in wf
+
+
+def test_primero_espanol_y_solo_si_faltan_traducciones():
+    nota = lambda t, m, u, h=0: {"t": t, "m": m, "u": f"https://{u}", "f": AHORA.replace(hour=AHORA.hour - h).isoformat(), "s": ["ciberseguridad"]}  # noqa: E731
+    noticiero = {"notas": [nota("Ofcom warns against Christmas party text message by scammers", "oxfordmail.co.uk", "a"),
+                           nota("Jharkhand Cybercrime: Deoghar Police Arrest 8 For Online Fraud", "rediff.com", "b"),
+                           nota("Fraude en examen de la UNAM: vinculan a proceso a Helen N", "ejecentral.com.mx", "c", 3),
+                           nota("El fraude que se atribuye a Claudio Rivas suma ya más de 182 millones", "diariodeleon.es", "d", 4)]}
+    pedidas = []
+    trad = lambda t: pedidas.append(t) or "Ofcom alerta por mensajes de estafadores sobre fiestas de Navidad"  # noqa: E731
+    items = S.elegir_titulares(noticiero, "ciberseguridad", ahora=AHORA, traducir=trad)
+    assert [i["url"] for i in items] == ["https://c", "https://d", "https://a"]  # los dos en español primero
+    assert len(pedidas) == 1 and items[2]["traducido"]
