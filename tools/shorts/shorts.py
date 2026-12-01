@@ -142,6 +142,9 @@ def tema_del_dia(temas, dia, forzado=None):
     return temas[date.fromisoformat(str(dia)[:10]).toordinal() % len(temas)]
 
 
+TITULAR_MAX = 140
+
+
 def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False, traducir=None, max_traducciones=6):
     """Titulares recientes de la sección, de medios distintos y sin repetir título (y sin notas trágicas si el tema es
     ligero). Primero los que ya están en español; solo si faltan se traducen otros con `traducir` (IA local). Sin
@@ -154,6 +157,9 @@ def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False
 
     def agregar(x, tit, original=""):
         clave = tit.lower()[:60]
+        # Más de 140 caracteres suele ser una descripción, no un titular: se cortaría a media palabra en pantalla y voz.
+        if len(tit) > TITULAR_MAX:
+            return
         if not tit or clave in titulos or (x.get("m") in medios and len(notas) > n * 2) or VIOLENTO.search(tit) or (ligero and TRAGICO.search(tit)):
             return
         titulos.add(clave); medios.add(x.get("m"))
