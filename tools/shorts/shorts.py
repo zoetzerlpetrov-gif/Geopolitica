@@ -29,6 +29,24 @@ from paletas import paleta_del_dia  # noqa: E402
 from guion import para_voz, voz_titular, medio_para_voz  # noqa: E402
 sys.path.insert(0, os.path.join(RAIZ, "tools", "salud"))
 import vigilancia as V  # noqa: E402
+sys.path.insert(0, os.path.join(RAIZ, "tools", "red"))
+from estafas_prevencion import perfil_estafa  # noqa: E402
+
+# Titulares que prometen consejos («cómo identificar…», «qué hacer si…»): el público espera oírlos.
+PROMETE_CONSEJOS = re.compile(r"\bc[oó]mo (identificar|evitar|detectar|reconocer|protegerte|protegerse|prevenir|cuidarte)|qu[eé] hacer|"
+                              r"consejos|recomendaciones|se[ñn]ales|tips\b|claves para|evita (caer|ser)", re.I)
+
+
+def con_consejos(items, seccion):
+    """En estafas: si el titular promete consejos, se agregan señales para reconocerla y qué hacer si ya ocurrió
+    (orientación general propia, no del caso)."""
+    if seccion != "ciberseguridad":
+        return items
+    out = []
+    for it in items:
+        p = perfil_estafa(it["titulo"]) if PROMETE_CONSEJOS.search(it["titulo"]) else None
+        out.append({**it, "detalle": f"{p['senales']}. {p['si_te_paso']}", "orientacion": True} if p else it)
+    return out
 
 # Short de alerta: virus, bacterias o enfermedades nuevas en el mundo (datos de tools/salud/salud.py vía SALUD_DIR).
 TEMA_BROTES = {"seccion": "salud", "nombre": "Vigilancia de brotes", "gancho": "Brotes que hay que tener en la mira", "icono": "🦠",
@@ -235,13 +253,18 @@ def guion(tema, items, dia):
                                + (f"{para_voz(it['detalle'])}. " if it.get("detalle") else "") + f"Lo cuenta {medio_para_voz(it['medio'])}."})
     serio = not tema.get("ligero", False)
     if tema.get("seccion") == "ciberseguridad" and not tema.get("cierre"):
-        tema = {**tema, "cierre": CIERRE_CIBER, "cierre_titulo": "Que no te estafen", "cta": ["🔒 No compartas códigos", "🏦 Avisa a tu banco", "🔁 Comparte"]}
+        # Si una nota ya trae las señales y qué hacer, el cierre es corto para no pasar de 60 s.
+        cierre_ciber = "Ante la duda, no pagues ni compartas códigos. Comparte este video para que nadie más caiga." if any(it.get("orientacion") for it in items) else CIERRE_CIBER
+        tema = {**tema, "cierre": cierre_ciber, "cierre_titulo": "Que no te estafen", "cta": ["🔒 No compartas códigos", "🏦 Avisa a tu banco", "🔁 Comparte"]}
     lista = CIERRES_SERIOS if serio else CIERRES
     cierre = tema.get("cierre") or lista[d.toordinal() % len(lista)]
     escenas.append({"tipo": "cierre", "titulo": tema.get("cierre_titulo", "Mantente informado" if serio else "¿Cuál te gustó más?"), "tema": tema["nombre"], "icono": ic, "total": n, "voz": para_voz(cierre),
                     **({"cta": tema["cta"]} if tema.get("cta") else {"cta": ["🔁 Comparte", "🔔 Síguenos"]} if serio else {})})
     titulo = f"{ic} {tema['gancho']} | {tema['nombre']} hoy #Shorts".strip()
     fuentes = "\n".join(f"• {it['titulo']} — {it['medio']} ({it['url']})" for it in items)
+    if any(it.get("orientacion") for it in items):
+        fuentes += ("\nLas señales y qué hacer son orientación general de prevención (CONDUSEF, Profeco, INCIBE), no la descripción del caso "
+                    "de la nota: https://www.condusef.gob.mx/index.php/i?p=tipos-de-fraude")
     tags = " ".join(f"#{h}" for h in tema.get("hashtags", []))
     descripcion = (f"{ic} {tema['gancho']}: {n} titulares del {dia} con su fuente. Abre cada enlace para leer la nota completa en el medio.\n\n"
                    f"Fuentes:\n{fuentes}\n\n👉 Cada día un tema nuevo. Más en https://dominusosint.com\n"
@@ -355,6 +378,7 @@ def main():
                 break
     if len(items) < 2:
         raise SystemExit("No hay titulares suficientes para un short hoy.")
+    items = con_consejos(items, tema["seccion"])
     g = guion(tema, items, args.fecha)
     paleta = paleta_del_dia(args.fecha, desfase=3)  # distinta de la de Brújula Diaria del mismo día
     g["paleta"] = paleta["nombre"]

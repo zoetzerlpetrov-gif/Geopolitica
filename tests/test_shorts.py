@@ -175,3 +175,15 @@ def test_titulares_largos_se_omiten():
     nota = lambda t, u: {"t": t, "m": u, "u": f"https://{u}", "f": AHORA.isoformat(), "s": ["ciberseguridad"]}  # noqa: E731
     items = S.elegir_titulares({"notas": [nota(largo, "a"), nota("Estafa telefónica en Monterrey", "b")]}, "ciberseguridad", ahora=AHORA)
     assert [i["url"] for i in items] == ["https://b"]
+
+
+def test_estafas_que_prometen_consejos_los_dan():
+    it = [{"titulo": "Compras de diciembre 2026: cómo identificar las estafas y qué hacer si es víctima de un fraude", "medio": "telemetro.com", "url": "https://x"},
+          {"titulo": "Detenido un empleado en Granada por estafar 2.500 euros en cupones regalo", "medio": "m", "url": "https://y"}]
+    r = S.con_consejos(it, "ciberseguridad")
+    assert "precios muy por debajo" in r[0]["detalle"] and "Profeco" in r[0]["detalle"] and r[0]["orientacion"]
+    assert "detalle" not in r[1]  # no promete consejos: solo el titular
+    assert S.con_consejos(it, "espectaculos") == it
+    g = S.guion({"seccion": "ciberseguridad", "nombre": "Estafas", "gancho": "Que no te estafen", "icono": "🛡️"}, r, "2026-12-01")
+    assert "Desconfía de precios" in g["escenas"][1]["voz"] and "orientación general" in g["descripcion"]
+    assert len(g["escenas"][-1]["voz"]) < 120  # cierre corto cuando ya hubo consejos

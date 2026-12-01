@@ -49,6 +49,27 @@ PATRONES = [
 ]
 
 
+# Señales para reconocer cada modalidad y qué hacer si ya ocurrió: orientación general propia (apoyada en las guías de
+# CONDUSEF, Profeco e INCIBE), para cuando el titular promete «cómo identificar» o «qué hacer» y el público espera oírlo.
+SENALES = {
+    'compras': 'Desconfía de precios muy por debajo de lo normal, de la prisa por pagar y de pagos por transferencia a una persona o por enlaces que llegan por mensaje',
+    'smishing': 'Desconfía de mensajes urgentes con enlaces acortados que piden datos, pagos o códigos',
+    'vishing': 'Desconfía de llamadas que te presionan, piden NIP, token o códigos, o te piden mover tu dinero a otra cuenta',
+    'phishing': 'Desconfía de correos con urgencia, remitentes que no coinciden con la empresa y enlaces que piden iniciar sesión',
+    'mensajeria': 'Desconfía de contactos nuevos o de siempre que piden dinero urgente o un código de verificación',
+    'bancaria': 'Ningún banco te pide por teléfono o mensaje tu NIP, token, contraseña ni que transfieras a una cuenta «segura»',
+    'inversion': 'Desconfía de ganancias garantizadas, presión para invertir rápido y empresas sin registro ante el regulador',
+    'redes': 'Desconfía de perfiles recién creados, premios que no pediste y ofertas que solo aceptan pago adelantado',
+    'reclamacion': 'Revisa a diario tus movimientos y activa las alertas de tu banco',
+    'sin_detalle': 'Desconfía de cualquier contacto inesperado que te pide dinero, datos o códigos con urgencia',
+}
+SI_TE_PASO = {
+    'compras': 'Si ya pagaste, avisa de inmediato a tu banco para intentar frenar el cargo y presenta tu queja ante Profeco o la CONDUSEF',
+    'inversion': 'Si ya invertiste, deja de enviar dinero, guarda las pruebas y denuncia ante la CONDUSEF y la fiscalía',
+}
+SI_TE_PASO_GENERAL = 'Si ya caíste, avisa de inmediato a tu banco, cambia tus contraseñas y presenta tu queja ante la CONDUSEF'
+
+
 def perfil_estafa(titulo):
     t = normal(titulo)
     if not ESTAFA.search(t) or (re.search(r'fraude (electoral|fiscal|contable)|fraud[e]? (election|tax)|electoral fraud', t) and not re.search(r'phishing|smishing|vishing|whatsapp|sms|llamada|suplant', t)):
@@ -68,4 +89,5 @@ def perfil_estafa(titulo):
         if re.search(patron, t)]
     return {'entidades': entidades, 'modalidad': clave, 'modalidad_nombre': nombre, 'canales': canales,
             'modus': modus, 'prevencion': evitar, 'guia_url': fuente,
+            'senales': SENALES.get(clave, SENALES['sin_detalle']), 'si_te_paso': SI_TE_PASO.get(clave, SI_TE_PASO_GENERAL),
             'alcance': 'Patrón general de prevención, no reconstrucción confirmada de este caso.'}
