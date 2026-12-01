@@ -102,7 +102,7 @@ _IDIOMAS = {
             "has", "have", "was", "will", "be", "an", "its", "their", "who", "what", "why", "over", "into", "up", "out", "so", "pays",
             "amid", "back", "gets", "years", "risks"}, r"\b\w+'s\b|[‘’]"),
     "it": ({"il", "gli", "della", "di", "che", "per", "non", "nella", "sono", "alla", "come", "dei", "delle", "nel", "sul",
-            "questo", "anche"}, r"\b(dell|nell|all)'|zion[ei]\b|ersi\b|\bgli\b"),
+            "questo", "anche", "sopra", "volte", "dopo", "ancora", "oggi"}, r"\b(dell|nell|all)'|zion[ei]\b|ersi\b|\bgli\b|[ìò]|\w[àù](?!\w)"),
 }
 
 def idioma(texto):
