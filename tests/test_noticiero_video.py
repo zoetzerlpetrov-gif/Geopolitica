@@ -445,3 +445,18 @@ def test_jeans_y_escena_de_vigilancia_de_brotes():
     e = G.escena_brotes({"noticias": {"features": [pt]}}, ahora=datetime(2099, 1, 1, 6, tzinfo=timezone.utc))
     assert e["encabezado"] == "Vigilancia de brotes" and e["texto"].startswith("• Marburgo en Kigali") and "autoridad sanitaria" in e["voz"]
     assert G.escena_brotes({}) is None
+
+
+def test_edicion_especial_buffett():
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools", "noticiero_video"))
+    import json
+    import render as R
+    ruta = os.path.join(os.path.dirname(__file__), "..", "config", "especiales", "2026-12-02-buffett-video.json")
+    g = R.guion_especial(ruta)
+    assert g["especial"] and g["usadas"] == [] and g["noticias"] == []  # no bloquea la nota prioritaria de mañana
+    assert g["escenas"][0]["tipo"] == "portada" and g["escenas"][-1]["tipo"] == "cierre"
+    assert "⟪Warren Buffett⟫" in g["escenas"][0]["voz"] and "berkshirehathaway.com" in g["descripcion"]
+    assert all(e.get("url", "").startswith("https://") for e in g["escenas"] if e["tipo"] == "nota")
+    pr = json.load(open(os.path.join(os.path.dirname(__file__), "..", "config", "noticiero_video_prioridades.json"), encoding="utf-8"))
+    n = next(x for x in pr["notas"] if x["id"] == "buffett-2026-12-01")
+    assert n["desde"] <= "2026-12-03" <= n["hasta"] and n["url"] == g["escenas"][1]["url"]

@@ -19,6 +19,7 @@ from zoneinfo import ZoneInfo
 from actualidad import actualizar_cifras, actualizar_clima, sincronizar_economia
 
 sys.path.insert(0, os.path.dirname(__file__))
+from guion import para_voz  # noqa: E402
 from guion import INGLES_A, INGLES_B, ampersands_voz, candidatos_seccion, con_agenda, con_dof, guion, mercados, notas_agenda, notas_dof, consulta_mx, sin_marcas  # noqa: E402
 from redactar import elegir_y_redactar, frases_titulares, redactar_dof  # noqa: E402
 from video_historial import titulares_anteriores
@@ -376,6 +377,20 @@ def sitio_publicado():
         return json.load(f)["url"]
 
 
+def guion_especial(ruta):
+    """Edición especial (p. ej. un fallecimiento o un hecho de última hora): guion escrito a mano y verificado en
+    config/especiales/*.json → mismo formato que guion(). No marca enlaces como «usados», para que el video de la mañana
+    siguiente pueda incluir la noticia con su nota prioritaria."""
+    with open(ruta, encoding="utf-8") as f:
+        d = json.load(f)
+    escenas = [{**e, "voz": para_voz(e.get("voz") or (e.get("encabezado", "") + ". " + e.get("texto", "")))} for e in d["escenas"]]
+    fuentes = "\n".join(f"• {e.get('medio', '')}: {e['url']}" for e in d["escenas"] if e.get("url"))
+    descripcion = (d.get("descripcion", "") + ("\n\nFuentes:\n" + fuentes if fuentes else "")
+                   + "\n\nVoz sintética. Resumen propio a partir de fuentes públicas; no es asesoría de inversión.")[:4900]
+    return {"fecha": d["fecha"], "titulo": d["titulo"][:100], "escenas": escenas, "descripcion": descripcion, "notas": len(escenas),
+            "usadas": [], "noticias": [], "especial": True}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("salida")
@@ -383,7 +398,21 @@ def main():
     ap.add_argument("--sitio", default=os.environ.get("SITIO_DATOS") or sitio_publicado())
     ap.add_argument("--modelo", default=os.environ.get("PIPER_MODELO", ""))
     ap.add_argument("--previos", help="Carpeta con los guiones de los videos anteriores (rama datos-comentarios/guiones)")
+    ap.add_argument("--especial", help="Edición especial: guion verificado en config/especiales/*.json")
     a = ap.parse_args()
+    if a.especial:
+        g = guion_especial(a.especial)
+        os.makedirs(a.salida, exist_ok=True)
+        with open(os.path.join(a.salida, "guion.json"), "w", encoding="utf-8") as f:
+            json.dump(g, f, ensure_ascii=False, indent=1)
+        with open(os.path.join(a.salida, "descripcion.txt"), "w", encoding="utf-8") as f:
+            f.write(g["descripcion"])
+        final = armar(g, a.salida, a.modelo)
+        print(f"{final} · {duracion(final):.0f} s · edición especial {g['fecha']}")
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+                f.write(f"fecha={g['fecha']}-especial\n")
+        return
     fecha_meta = edicion(a.fecha)
     hoy = fecha_meta['fecha_local_generacion']
     fecha = fecha_meta['fecha']

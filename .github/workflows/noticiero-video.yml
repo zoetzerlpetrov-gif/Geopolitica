@@ -10,6 +10,9 @@ on:
       fecha:
         description: "Día del noticiero (AAAA-MM-DD); vacío = hoy en Ciudad de México"
         required: false
+      especial:
+        description: "Edición especial: archivo de config/especiales/ (p. ej. config/especiales/2026-12-02-buffett-video.json); vacío = noticiero normal"
+        required: false
   schedule:
     - cron: "17 13 * * *"  # 07:17 en Ciudad de México
 
@@ -37,7 +40,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           FECHA: ${{ inputs.fecha }}
+          ESPECIAL: ${{ inputs.especial }}
         run: |
+          if [ -n "$ESPECIAL" ]; then echo "Edición especial ($ESPECIAL): se genera."; echo "ya=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           if [ -n "$FECHA" ]; then echo "Fecha indicada a mano ($FECHA): se genera."; echo "ya=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           desde="$(TZ=America/Mexico_City date +%F)T06:00:00Z"  # 00:00 en Ciudad de México (UTC-6, sin horario de verano)
           n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/noticiero-video.yml/runs?branch=main&created=%3E%3D${desde}&per_page=20" \
@@ -135,10 +140,12 @@ jobs:
           VOZ_MOTOR: "kokoro:ef_dora"
           PLAYWRIGHT_MODULE: /tmp/pw/node_modules/playwright
           FECHA: ${{ github.event.inputs.fecha }}
+          ESPECIAL: ${{ github.event.inputs.especial }}
           SITIO_DATOS: https://dominusosint.com
           BANXICO_API_KEY: ${{ secrets.BANXICO_API_KEY }}
         run: |
-          if [ -n "$FECHA" ]; then python3 tools/noticiero_video/render.py salida --previos /tmp/previos/guiones --fecha "$FECHA"
+          if [ -n "$ESPECIAL" ]; then python3 tools/noticiero_video/render.py salida --especial "$ESPECIAL"
+          elif [ -n "$FECHA" ]; then python3 tools/noticiero_video/render.py salida --previos /tmp/previos/guiones --fecha "$FECHA"
           else python3 tools/noticiero_video/render.py salida --previos /tmp/previos/guiones; fi
       - name: Guardar el video como artefacto
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

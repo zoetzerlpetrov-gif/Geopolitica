@@ -1,0 +1,74 @@
+{
+ "_nota": "Edición especial verificada a mano (2-dic-2026). Datos: comunicado de Berkshire Hathaway del 1-dic-2026 y medios que lo citan. Texto propio; no copia las notas.",
+ "fecha": "2026-12-02",
+ "titulo": "Brújula Diaria · Edición especial · Muere Warren Buffett a los 96 años",
+ "descripcion": "Edición especial de Brújula Diaria: murió Warren Buffett, el inversionista que convirtió a Berkshire Hathaway en uno de los conglomerados más grandes del mundo. Quién fue, cómo invertía, su legado filantrópico y quién dirige ahora Berkshire.",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "encabezado": "Edición especial",
+   "texto": "Muere Warren Buffett (1930-2026)",
+   "voz": "Esto es una edición especial de Brújula Diaria. Murió Warren Buffett, el inversionista más conocido del mundo, a los 96 años."
+  },
+  {
+   "tipo": "nota",
+   "encabezado": "Qué pasó",
+   "seccion": "economia",
+   "texto": "Berkshire Hathaway informó que Warren Buffett, su presidente emérito, murió en paz el 1 de diciembre de 2026, a los 96 años. No dio a conocer la causa.",
+   "medio": "Berkshire Hathaway · comunicado oficial",
+   "url": "https://www.berkshirehathaway.com/dec0126.pdf",
+   "voz": "Qué pasó. Berkshire Hathaway informó que Warren Buffett, su presidente emérito, murió en paz el martes 1 de diciembre de 2026, a los 96 años. La empresa no dio a conocer la causa. Su vida se honrará en la próxima asamblea anual de accionistas."
+  },
+  {
+   "tipo": "nota",
+   "encabezado": "Quién fue",
+   "seccion": "economia",
+   "texto": "Nació en Omaha en 1930 y compró su primera acción a los 11 años. Fue alumno de Benjamin Graham y en 1965 tomó el control de Berkshire Hathaway, entonces una fábrica textil.",
+   "medio": "Berkshire Hathaway · Nebraska Examiner",
+   "url": "https://nebraskaexaminer.com/2026/12/01/oracle-of-omaha-warren-buffett-dies-at-96/",
+   "voz": "Quién fue. Nació en Omaha, Nebraska, en 1930 y compró su primera acción a los 11 años. Estudió con Benjamin Graham, padre de la inversión en valor, y en 1965 tomó el control de Berkshire Hathaway, entonces una fábrica textil en problemas."
+  },
+  {
+   "tipo": "nota",
+   "encabezado": "Lo que construyó",
+   "seccion": "economia",
+   "texto": "Hizo de Berkshire un conglomerado con GEICO, el ferrocarril BNSF, energía y acciones de Coca-Cola y American Express. 10,000 dólares invertidos en 1964 valdrían hoy cerca de 697 millones (Yahoo Finanzas).",
+   "medio": "Yahoo Finanzas",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dies-96-10-231908919.html",
+   "voz": "Lo que construyó. Convirtió a Berkshire en un conglomerado con aseguradoras como GEICO, el ferrocarril BNSF, empresas de energía y grandes participaciones en compañías como Coca-Cola y American Express. Según un cálculo citado por Yahoo Finanzas, 10,000 dólares invertidos en Berkshire en 1964 valdrían hoy cerca de 697 millones."
+  },
+  {
+   "tipo": "nota",
+   "encabezado": "Cómo invertía",
+   "seccion": "economia",
+   "texto": "Invertir solo en lo que entiendes, comprar buenas empresas a precio razonable, pensar a muchos años y no endeudarse para invertir. No es asesoría de inversión.",
+   "medio": "Cartas anuales de Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/letters.html",
+   "voz": "Cómo invertía. Sus principios, repetidos durante décadas en sus cartas a los accionistas: invertir solo en negocios que entiendes, comprar empresas buenas a un precio razonable, pensar a muchos años y no endeudarse para invertir. No es asesoría de inversión."
+  },
+  {
+   "tipo": "nota",
+   "encabezado": "Su legado filantrópico",
+   "seccion": "economia",
+   "texto": "Se comprometió a donar más del 99 % de su fortuna. En 2010 fundó el Giving Pledge con Bill y Melinda Gates.",
+   "medio": "The Giving Pledge",
+   "url": "https://givingpledge.org/",
+   "voz": "Su legado filantrópico. Se comprometió a donar más del 99 % de su fortuna. En 2010 fundó junto con Bill y Melinda Gates la iniciativa Giving Pledge, en la que cientos de personas muy ricas prometen donar la mayor parte de su patrimonio."
+  },
+  {
+   "tipo": "nota",
+   "encabezado": "Quién dirige ahora Berkshire",
+   "seccion": "economia",
+   "texto": "Greg Abel es director general desde 2026 y Howard Buffett preside el consejo. Abel escribió que la historia lo recordará como el mejor inversionista de todos los tiempos.",
+   "medio": "Berkshire Hathaway · comunicado oficial",
+   "url": "https://www.berkshirehathaway.com/dec0126.pdf",
+   "voz": "Quién dirige ahora Berkshire. Greg Abel es director general desde el inicio de 2026 y su hijo Howard Buffett preside el consejo desde septiembre. En su homenaje, Abel escribió que la historia lo recordará como el mejor inversionista de todos los tiempos."
+  },
+  {
+   "tipo": "cierre",
+   "encabezado": "Edición especial",
+   "texto": "Fuentes y enlaces en la descripción.\\nVoz sintética.",
+   "voz": "Warren Buffett, 1930 a 2026. Las fuentes y los enlaces están en la descripción. Mañana, más en Brújula Diaria."
+  }
+ ]
+}

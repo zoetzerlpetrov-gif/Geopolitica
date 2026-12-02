@@ -398,9 +398,24 @@ def main():
     a.add_argument("--tema")
     a.add_argument("--fecha", default=datetime.now(timezone.utc).date().isoformat())
     a.add_argument("--sin-video", action="store_true")
+    a.add_argument("--especial", help="Edición especial: tema e items verificados en config/especiales/*.json")
     args = a.parse_args()
     os.makedirs(args.salida, exist_ok=True)
     cfg = config()
+    if args.especial:
+        with open(args.especial, encoding="utf-8") as f:
+            esp = json.load(f)
+        g = guion(esp["tema"], esp["items"], args.fecha)
+        paleta = paleta_del_dia(args.fecha, desfase=5)
+        g["paleta"] = paleta["nombre"]
+        if not args.sin_video:
+            armar_video(g, args.salida, paleta)
+        with open(os.path.join(args.salida, "guion.json"), "w", encoding="utf-8") as f:
+            json.dump(g, f, ensure_ascii=False, indent=1)
+        with open(os.path.join(args.salida, "descripcion.txt"), "w", encoding="utf-8") as f:
+            f.write(g["descripcion"])
+        print(f"Short especial «{g['titulo']}»")
+        return
     tema = TEMA_BROTES if args.tema == "brotes" else tema_del_dia(cfg["temas"], args.fecha, args.tema)
     noticiero = leer_noticiero(args.noticiero)
     salud = leer_salud()
