@@ -1,14 +1,12 @@
 {
  "_nota": "Edición especial verificada a mano (2-dic-2026). Datos: comunicado de Berkshire Hathaway del 1-dic-2026 y medios que lo citan. Texto propio; no copia las notas.",
- "fecha": "2026-12-02",
- "titulo": "Brújula Diaria · Edición especial · Muere Warren Buffett a los 96 años",
  "descripcion": "Edición especial de Brújula Diaria: murió Warren Buffett, el inversionista que convirtió a Berkshire Hathaway en uno de los conglomerados más grandes del mundo. Quién fue, cómo invertía, su legado filantrópico y quién dirige ahora Berkshire.",
  "escenas": [
   {
    "tipo": "portada",
    "encabezado": "Edición especial",
    "texto": "Muere Warren Buffett (1930-2026)",
-   "voz": "Esto es una edición especial de Brújula Diaria. Murió Warren Buffett, el inversionista más conocido del mundo, a los 96 años."
+   "voz": "Murió Warren Buffett, el inversionista más conocido del mundo, a los 96 años."
   },
   {
    "tipo": "nota",
@@ -70,5 +68,6 @@
    "texto": "Fuentes y enlaces en la descripción.\\nVoz sintética.",
    "voz": "Warren Buffett, 1930 a 2026. Las fuentes y los enlaces están en la descripción. Mañana, más en Brújula Diaria."
   }
- ]
+ ],
+ "titulo_corto": "Muere Warren Buffett a los 96 años"
 }

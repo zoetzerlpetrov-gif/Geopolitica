@@ -377,18 +377,29 @@ def sitio_publicado():
         return json.load(f)["url"]
 
 
-def guion_especial(ruta):
+def guion_especial(ruta, ahora=None):
     """Edición especial (p. ej. un fallecimiento o un hecho de última hora): guion escrito a mano y verificado en
     config/especiales/*.json → mismo formato que guion(). No marca enlaces como «usados», para que el video de la mañana
     siguiente pueda incluir la noticia con su nota prioritaria."""
+    from guion import fecha_larga
     with open(ruta, encoding="utf-8") as f:
         d = json.load(f)
-    escenas = [{**e, "voz": para_voz(e.get("voz") or (e.get("encabezado", "") + ". " + e.get("texto", "")))} for e in d["escenas"]]
+    # Fecha de la edición = el día en Ciudad de México en que se genera (la subida valida que coincida).
+    meta = edicion(ahora=ahora)
+    larga = fecha_larga(meta["fecha"])
+    escenas = []
+    for e in d["escenas"]:
+        e = dict(e)
+        if e.get("tipo") == "portada":
+            e["texto"] = f"{e.get('texto', '')}\n{larga[0].upper() + larga[1:]}"
+            e["voz"] = f"Edición especial de Brújula Diaria, {larga}. " + (e.get("voz") or "")
+        escenas.append({**e, "voz": para_voz(e.get("voz") or (e.get("encabezado", "") + ". " + e.get("texto", "")))})
     fuentes = "\n".join(f"• {e.get('medio', '')}: {e['url']}" for e in d["escenas"] if e.get("url"))
-    descripcion = (d.get("descripcion", "") + ("\n\nFuentes:\n" + fuentes if fuentes else "")
+    descripcion = (f"Edición especial · {larga}.\n" + d.get("descripcion", "") + ("\n\nFuentes:\n" + fuentes if fuentes else "")
                    + "\n\nVoz sintética. Resumen propio a partir de fuentes públicas; no es asesoría de inversión.")[:4900]
-    return {"fecha": d["fecha"], "titulo": d["titulo"][:100], "escenas": escenas, "descripcion": descripcion, "notas": len(escenas),
-            "usadas": [], "noticias": [], "especial": True}
+    titulo = f"Edición especial · {larga[0].upper() + larga[1:]} · {d['titulo_corto']}"
+    return {"fecha": meta["fecha"], "titulo": titulo[:100], "escenas": escenas, "descripcion": descripcion, "notas": len(escenas),
+            "usadas": [], "noticias": [], "especial": True, "edicion": meta}
 
 
 def main():
@@ -402,6 +413,7 @@ def main():
     a = ap.parse_args()
     if a.especial:
         g = guion_especial(a.especial)
+        validar_edicion(g, g["descripcion"])
         os.makedirs(a.salida, exist_ok=True)
         with open(os.path.join(a.salida, "guion.json"), "w", encoding="utf-8") as f:
             json.dump(g, f, ensure_ascii=False, indent=1)
