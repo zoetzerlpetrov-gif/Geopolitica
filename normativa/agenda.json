@@ -1,15 +1,16 @@
 {
- "generado_utc": "2026-12-01T19:53:06Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-02T12:41:34Z",
+ "agregadas_hoy": 5,
  "resumen": {
-  "en_curso": 30,
-  "federal": 30,
+  "en_curso": 35,
+  "federal": 35,
   "estatal": 0,
   "publicadas": 1,
-  "alta_probabilidad": 12,
+  "alta_probabilidad": 16,
   "por_sector": {
-   "sin sector": 23,
+   "sin sector": 25,
    "energia_electrica": 5,
+   "seguros": 3,
    "manufactura_immex": 2,
    "logistica": 1,
    "transporte_pasajeros": 1,
@@ -17,24 +18,24 @@
    "hidrocarburos": 1
   },
   "por_tema": {
+   "salud": 6,
    "energia": 6,
-   "otros": 4,
-   "salud": 4,
+   "otros": 5,
    "mujeres_igualdad": 4,
    "migracion": 3,
    "animales": 3,
    "familia_civil": 3,
    "trabajo": 3,
    "transporte": 3,
+   "educacion": 2,
+   "vivienda": 2,
+   "seguridad_justicia": 2,
    "impuestos_dinero": 2,
    "cultura_deporte": 2,
-   "vivienda": 1,
    "politica_electoral": 1,
    "ninez": 1,
    "telecom_internet": 1,
-   "seguridad_justicia": 1,
    "bancos_pagos": 1,
-   "educacion": 1,
    "medio_ambiente": 1,
    "agua": 1
   },
@@ -171,6 +172,199 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:cdc51cebf1a6",
+   "detectado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados aprueban por unanimidad reforma para impedir abusos de aseguradoras",
+   "url": "https://lajornadasanluis.com.mx/diputados-aprueban-por-unanimidad-reforma-para-impedir-abusos-de-aseguradoras/",
+   "medio": "lajornadasanluis.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "seguros"
+   ],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados aprueban por unanimidad reforma para impedir abusos de aseguradoras",
+     "u": "https://lajornadasanluis.com.mx/diputados-aprueban-por-unanimidad-reforma-para-impedir-abusos-de-aseguradoras/",
+     "m": "lajornadasanluis.com.mx",
+     "f": "2026-12-02"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:0c5f23690da5",
+   "detectado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados avalan Ley de la Universidad de Defensa Nacional",
+   "url": "https://mvsnoticias.com/nacional/2026/12/1/diputados-avalan-ley-de-la-universidad-de-defensa-nacional-755444.html",
+   "medio": "MVS Noticias",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "educacion"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados avalan Ley de la Universidad de Defensa Nacional",
+     "u": "https://mvsnoticias.com/nacional/2026/12/1/diputados-avalan-ley-de-la-universidad-de-defensa-nacional-755444.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-02"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:fd467c94b084",
+   "detectado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados aprueban reforma para regular seguros de gastos médicos mayores – Novedades de Tabasco",
+   "url": "https://novedadesdetabasco.com.mx/2026/12/01/diputados-aprueban-reforma-para-regular-seguros-de-gastos-medicos-mayores/",
+   "medio": "novedadesdetabasco.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "seguros"
+   ],
+   "temas": [
+    "salud",
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados aprueban reforma para regular seguros de gastos médicos mayores – Novedades de Tabasco",
+     "u": "https://novedadesdetabasco.com.mx/2026/12/01/diputados-aprueban-reforma-para-regular-seguros-de-gastos-medicos-mayores/",
+     "m": "novedadesdetabasco.com.mx",
+     "f": "2026-12-02"
+    },
+    {
+     "t": "Diputados aprueban reforma a seguros de gastos médicos mayores; pasa al Senado",
+     "u": "https://mvsnoticias.com/nacional/2026/12/1/diputados-aprueban-reforma-a-seguros-de-gastos-medicos-mayores-pasa-al-senado-755425.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-02"
+    },
+    {
+     "t": "Diputados aprueban reforma para controlar a las aseguradoras de gastos médicos: ley fue avalada sin discusión en San Lázaro",
+     "u": "https://www.infobae.com/mexico/2026/12/01/diputados-aprueban-reforma-para-controlar-a-las-aseguradoras-de-gastos-medicos-ley-fue-avalada-sin-discusion-en-san-lazaro/",
+     "m": "Infobae México",
+     "f": "2026-12-01"
+    },
+    {
+     "t": "Diputados aprueban reforma para regular seguros médicos y transparentar precios de hospitales",
+     "u": "https://politica.expansion.mx/congreso/2026/12/01/reforma-seguros-medicos-hospitales-privados",
+     "m": "Expansión Política",
+     "f": "2026-12-01"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:ead1ac72b04f",
+   "detectado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados avalan reforma a aseguradoras y hospitales privados",
+   "url": "https://www.expreso.com.mx/noticias/mexico/diputados-avalan-reforma-a-aseguradoras-y-hospitales-privados/269404",
+   "medio": "expreso.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "seguros"
+   ],
+   "temas": [
+    "salud"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados avalan reforma a aseguradoras y hospitales privados",
+     "u": "https://www.expreso.com.mx/noticias/mexico/diputados-avalan-reforma-a-aseguradoras-y-hospitales-privados/269404",
+     "m": "expreso.com.mx",
+     "f": "2026-12-02"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:0f0182cf668a",
+   "detectado": "2026-12-01",
+   "actualizado": "2026-12-01",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "iniciativa",
+   "etapa_nombre": "Iniciativa presentada",
+   "probabilidad": 0.15,
+   "horizonte_meses": "3–18",
+   "titulo": "Penas de hasta 9 años de prisión propone iniciativa de Ley Vicaria: Pimentel",
+   "url": "https://www.lajornadadeoriente.com.mx/puebla/penas-9-anos-prision-iniciativa-ley-vicaria-pimentel/",
+   "medio": "lajornadadeoriente.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "seguridad_justicia"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Penas de hasta 9 años de prisión propone iniciativa de Ley Vicaria: Pimentel",
+     "u": "https://www.lajornadadeoriente.com.mx/puebla/penas-9-anos-prision-iniciativa-ley-vicaria-pimentel/",
+     "m": "lajornadadeoriente.com.mx",
+     "f": "2026-12-01"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-03",
+    "2028-05"
+   ]
+  },
   {
    "id": "AG:defca4af1415",
    "detectado": "2026-11-29",
