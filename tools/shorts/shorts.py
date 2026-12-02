@@ -102,7 +102,10 @@ _IDIOMAS = {
             "has", "have", "was", "will", "be", "an", "its", "their", "who", "what", "why", "over", "into", "up", "out", "so", "pays",
             "amid", "back", "gets", "years", "risks"}, r"\b\w+'s\b|[‘’]"),
     "it": ({"il", "gli", "della", "di", "che", "per", "non", "nella", "sono", "alla", "come", "dei", "delle", "nel", "sul",
-            "questo", "anche", "sopra", "volte", "dopo", "ancora", "oggi"}, r"\b(dell|nell|all)'|zion[ei]\b|ersi\b|\bgli\b|[ìò]|\w[àù](?!\w)"),
+            "questo", "anche", "sopra", "volte", "dopo", "ancora", "oggi", "nessun", "nessuno", "nessuna", "meglio", "più",
+            "perché", "molto", "sempre", "degli", "dalla", "anni", "ecco"},
+     # «cc» antes de a/o/u, «zz» y «vv» casi no existen en español («accordo», «avvelenato», «prezzi»).
+     r"\b(dell|nell|all|un)'|zion[ei]\b|ersi\b|\bgli\b|[ìò]|\w[àù](?!\w)|cc[aou]|zz|vv"),
 }
 
 def idioma(texto):
@@ -171,6 +174,16 @@ def normal(t):
     return "".join(c for c in unicodedata.normalize("NFD", str(t or "").lower()) if unicodedata.category(c) != "Mn")
 
 
+def sin_medio(titulo, medio):
+    """Quita el nombre del medio pegado al final del titular («… – Publimetro Colombia» de publimetro.co)."""
+    m = re.match(r"(.*\S)\s+[–—|-]\s+([^–—|]{2,45})$", titulo or "")
+    if m:
+        primera = re.sub(r"[^a-z0-9]", "", normal(m.group(2).split()[0]))
+        if len(primera) >= 3 and primera in re.sub(r"[^a-z0-9]", "", normal(medio)):
+            return m.group(1).rstrip(" :–—-|")
+    return titulo
+
+
 def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False, traducir=None, max_traducciones=6):
     """Titulares recientes de la sección, de medios distintos y sin repetir título (y sin notas trágicas si el tema es
     ligero). Primero los que ya están en español; solo si faltan se traducen otros con `traducir` (IA local). Sin
@@ -200,7 +213,7 @@ def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False
         out.append({"titulo": tit[:180], "medio": str(x.get("m", "")).strip()[:60], "url": x["u"], "fecha": str(x.get("f", ""))[:10],
                     **({"original": original[:180], "traducido": True} if original else {})})
 
-    limpio = lambda x: re.sub(r"\s+", " ", str(x.get("t", ""))).strip()  # noqa: E731
+    limpio = lambda x: sin_medio(re.sub(r"\s+", " ", str(x.get("t", ""))).strip(), x.get("m"))  # noqa: E731
     recientes = [x for x in notas if str(x.get("f", "")) >= limite]
     # 1) En español: los recientes y, si no alcanza, el más reciente aunque sea viejo (como antes).
     for x in (recientes or notas[:1]) + [y for y in notas[:1] if y not in recientes]:

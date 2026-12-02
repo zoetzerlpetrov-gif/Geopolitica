@@ -215,3 +215,15 @@ def test_short_especial_buffett():
     g = S.guion(esp["tema"], esp["items"], "2026-12-02")
     assert g["escenas"][0]["voz"].startswith("Edición especial") and "gustó" not in g["escenas"][-1]["voz"]
     assert sum(S.duracion_estimada(e["voz"]) for e in g["escenas"]) < 58
+
+
+def test_italiano_cop31_no_pasa_como_espanol():
+    assert S.idioma("Cop31 meglio nessun accordo che un accordo avvelenato") == "it"
+    assert S.idioma("Sube el precio de la pizza en CDMX") == "es"
+    assert S.idioma("Warren Buffett deja Berkshire con un récord") == "es"
+
+
+def test_quita_medio_al_final_del_titular():
+    assert S.sin_medio("Muhamad cuestiona postura de Colombia en la COP31 – Publimetro Colombia", "publimetro.co") == \
+        "Muhamad cuestiona postura de Colombia en la COP31"
+    assert S.sin_medio("México y EU – acuerdo comercial", "eluniversal.com.mx") == "México y EU – acuerdo comercial"
