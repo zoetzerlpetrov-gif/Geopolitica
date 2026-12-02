@@ -455,7 +455,8 @@ def test_edicion_especial_buffett():
     g = R.guion_especial(ruta)
     assert g["especial"] and g["usadas"] == [] and g["noticias"] == []  # no bloquea la nota prioritaria de mañana
     assert g["escenas"][0]["tipo"] == "portada" and g["escenas"][-1]["tipo"] == "cierre"
-    assert "⟪Warren Buffett⟫" in g["escenas"][0]["voz"] and "berkshirehathaway.com" in g["descripcion"]
+    assert "⟪Warren Buffett⟫" in g["escenas"][0]["voz"]
+    assert "https://www.berkshirehathaway.com/dec0126.pdf" in g["descripcion"].split()
     assert all(e.get("url", "").startswith("https://") for e in g["escenas"] if e["tipo"] == "nota")
     pr = json.load(open(os.path.join(os.path.dirname(__file__), "..", "config", "noticiero_video_prioridades.json"), encoding="utf-8"))
     n = next(x for x in pr["notas"] if x["id"] == "buffett-2026-12-01")
