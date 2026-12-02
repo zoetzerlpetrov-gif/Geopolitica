@@ -339,12 +339,13 @@
      "tipo": "sanciones internacionales",
      "autoridad": "OFAC; Departamento de Comercio de EUA (BIS); Consejo de la UE",
      "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
-     "ultima_reforma": "2025-07-01 (verificar cambios posteriores)",
+     "ultima_reforma": "2026-12-02 (determinación presidencial de EUA sobre artículos y servicios de defensa; verificar alcance)",
      "aplica": "Empresas que evalúan entrar a Siria tras el levantamiento parcial.",
      "obligaciones": [
       "Filtrar contrapartes contra las designaciones vigentes (terrorismo, ex régimen, derechos humanos).",
       "Verificar si los bienes requieren licencia de exportación de EUA o la UE.",
-      "Revisar el estado de la Ley César (verificar derogación)."
+      "Revisar el estado de la Ley César (verificar derogación).",
+      "Defensa y uso dual: desde el 2-dic-2026 EUA declaró a Siria elegible para recibir artículos y servicios de defensa (Federal Register 2026-24499); cada exportación sigue requiriendo su licencia (verificar requisitos ITAR/BIS)."
      ],
      "tramites": [],
      "sanciones": "Multas y bloqueo de activos si se opera con personas designadas.",
