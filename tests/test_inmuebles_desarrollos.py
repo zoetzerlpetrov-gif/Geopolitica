@@ -15,10 +15,12 @@ def test_campos_y_coordenadas():
     for ruta in _archivos():
         d = json.load(open(ruta, encoding="utf-8"))
         for x in d["inmuebles"]:
-            for k in ("id", "pais_iso3", "lat", "lon", "url"):
+            # Sin enlace solo si la página dejó de existir: se conserva la ubicación para el análisis de zona.
+            for k in ("id", "pais_iso3", "lat", "lon") + (() if x.get("enlace_retirado") else ("url",)):
                 assert x.get(k) not in (None, ""), f"{os.path.basename(ruta)} {x.get('id')} sin {k}"
             assert -90 <= x["lat"] <= 90 and -180 <= x["lon"] <= 180, x["id"]
-            assert x["url"].startswith("http"), x["id"]
+            assert x.get("enlace_retirado") or x["url"].startswith("http"), x["id"]
+            assert not (x.get("enlace_retirado") and x.get("url")), x["id"]
 
 
 def test_ids_unicos_entre_archivos():
