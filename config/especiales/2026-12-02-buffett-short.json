@@ -1,0 +1,43 @@
+{
+ "_nota": "Reel especial verificado a mano (2-dic-2026). Mismas fuentes que el video especial.",
+ "tema": {
+  "seccion": "economia",
+  "nombre": "Edición especial",
+  "gancho": "Murió Warren Buffett",
+  "icono": "🕊️",
+  "sub": "Edición especial 👇",
+  "intro": "Edición especial. Murió Warren Buffett, el inversionista más famoso del mundo, a los 96 años.",
+  "cierre_titulo": "1930 – 2026",
+  "cierre": "Warren Buffett, 1930 a 2026. Las fuentes están en la descripción. Comparte para que más personas conozcan su historia.",
+  "cta": [
+   "🔁 Comparte",
+   "🔔 Síguenos"
+  ],
+  "hashtags": [
+   "WarrenBuffett",
+   "Berkshire",
+   "Inversión",
+   "EdiciónEspecial"
+  ]
+ },
+ "items": [
+  {
+   "titulo": "Berkshire Hathaway confirma su muerte el 1 de diciembre, a los 96 años",
+   "detalle": "Murió en paz; la empresa no informó la causa",
+   "medio": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/dec0126.pdf"
+  },
+  {
+   "titulo": "Tomó en 1965 una fábrica textil y la volvió un gigante",
+   "detalle": "Hoy Berkshire tiene GEICO, el ferrocarril BNSF y grandes inversiones en Coca-Cola y American Express",
+   "medio": "Nebraska Examiner",
+   "url": "https://nebraskaexaminer.com/2026/12/01/oracle-of-omaha-warren-buffett-dies-at-96/"
+  },
+  {
+   "titulo": "Prometió donar más del 99 % de su fortuna",
+   "detalle": "En 2010 fundó el Giving Pledge con Bill y Melinda Gates",
+   "medio": "The Giving Pledge",
+   "url": "https://givingpledge.org/"
+  }
+ ]
+}

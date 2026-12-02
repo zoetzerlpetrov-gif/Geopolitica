@@ -97,7 +97,9 @@ def pronunciar(texto, dic=None):
             continue
         parte = pares_divisas(parte)
         for k in sorted(dic, key=len, reverse=True):
-            parte = re.sub(r"(?<![\w&])" + re.escape(k) + r"(?![\w&])", dic[k], parte)
+            # Solo fuera de los tramos en inglés que ya puso otra palabra («Warren Buffett» → ⟪…⟫ y luego «Buffett»).
+            trozos = re.split("(" + _TRAMO_INGLES.pattern + ")", parte)
+            parte = "".join(t if t.startswith(INGLES_A) else re.sub(r"(?<![\w&])" + re.escape(k) + r"(?![\w&])", dic[k], t) for t in trozos)
         partes[i] = parte
     return "".join(partes)
 

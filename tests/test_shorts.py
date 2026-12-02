@@ -208,3 +208,10 @@ def test_acelerar_voz_en_vez_de_cortar():
     f = S.acelerar_voz(60, 52)
     assert 1.15 < f < 1.18  # 60/52 ≈ 1.154 (+1 % de margen)
     assert S.acelerar_voz(80, 52) is None  # más de 1.3×: se oiría acelerado
+
+
+def test_short_especial_buffett():
+    esp = json.load(open(os.path.join(RAIZ, "config", "especiales", "2026-12-02-buffett-short.json"), encoding="utf-8"))
+    g = S.guion(esp["tema"], esp["items"], "2026-12-02")
+    assert g["escenas"][0]["voz"].startswith("Edición especial") and "gustó" not in g["escenas"][-1]["voz"]
+    assert sum(S.duracion_estimada(e["voz"]) for e in g["escenas"]) < 58

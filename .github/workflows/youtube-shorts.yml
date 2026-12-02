@@ -9,6 +9,9 @@ on:
       tema:
         description: "Sección del tema (vacío = el que toca hoy). Ej.: gastronomia_viajes, espectaculos, clima"
         required: false
+      especial:
+        description: "Short especial: archivo de config/especiales/ (p. ej. config/especiales/2026-12-02-buffett-short.json)"
+        required: false
   schedule:
     - cron: "41 18 * * *"  # 12:41 en Ciudad de México (respaldo: el Reloj)
 
@@ -30,8 +33,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TEMA: ${{ inputs.tema }}
+          ESPECIAL: ${{ inputs.especial }}
         run: |
-          if [ -n "$TEMA" ]; then echo "ya=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ -n "$TEMA" ] || [ -n "$ESPECIAL" ]; then echo "ya=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           desde="$(TZ=America/Mexico_City date +%F)T06:00:00Z"
           n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/youtube-shorts.yml/runs?branch=main&created=%3E%3D${desde}&per_page=20" \
             --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID} and .conclusion == \"success\")] | length" || echo 0)
@@ -99,8 +103,10 @@ jobs:
           VOZ_MOTOR: "kokoro:ef_dora"
           PLAYWRIGHT_MODULE: /tmp/pw/node_modules/playwright
           TEMA: ${{ inputs.tema }}
+          ESPECIAL: ${{ inputs.especial }}
         run: |
-          if [ -n "$TEMA" ]; then python3 tools/shorts/shorts.py salida --tema "$TEMA"; else python3 tools/shorts/shorts.py salida; fi
+          if [ -n "$ESPECIAL" ]; then python3 tools/shorts/shorts.py salida --especial "$ESPECIAL"
+          elif [ -n "$TEMA" ]; then python3 tools/shorts/shorts.py salida --tema "$TEMA"; else python3 tools/shorts/shorts.py salida; fi
       - name: Guardar el short como artefacto
         if: steps.hoy.outputs.ya != '1'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

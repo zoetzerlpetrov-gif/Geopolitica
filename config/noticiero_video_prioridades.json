@@ -1,30 +1,59 @@
 {
-  "version": 1,
-  "notas": [
-    {
-      "id": "gdl-conato-2026-11-22",
-      "desde": "2026-11-22",
-      "hasta": "2026-11-23",
-      "seccion": "emergencias",
-      "seccion_nombre": "Emergencias y transporte",
-      "titulo": "Conato de incendio en un restaurante del Aeropuerto de Guadalajara; operaciones normales",
-      "resumen": "El 22 de noviembre, un conato de incendio en un restaurante del Aeropuerto de Guadalajara provocó humo y el desalojo preventivo del área cercana. Según GAP y Protección Civil de Jalisco, fue controlado y no hubo personas lesionadas. No se evacuó toda la terminal y los vuelos continuaron con normalidad.",
-      "medio": "El Informador · reporte de GAP y Protección Civil de Jalisco",
-      "url": "https://www.informador.mx/amp/jalisco/aeropuerto-de-guadalajara-reportan-conato-de-incendio-en-el-area-de-restaurantes-20261122-0091.html",
-      "fecha": "2026-11-22T23:23:00Z",
-      "grupos_evento": [
-        [
-          "aeropuerto"
-        ],
-        [
-          "guadalajara"
-        ],
-        [
-          "incendio",
-          "humo",
-          "fuego"
-        ]
-      ]
-    }
-  ]
+ "version": 1,
+ "notas": [
+  {
+   "id": "gdl-conato-2026-11-22",
+   "desde": "2026-11-22",
+   "hasta": "2026-11-23",
+   "seccion": "emergencias",
+   "seccion_nombre": "Emergencias y transporte",
+   "titulo": "Conato de incendio en un restaurante del Aeropuerto de Guadalajara; operaciones normales",
+   "resumen": "El 22 de noviembre, un conato de incendio en un restaurante del Aeropuerto de Guadalajara provocó humo y el desalojo preventivo del área cercana. Según GAP y Protección Civil de Jalisco, fue controlado y no hubo personas lesionadas. No se evacuó toda la terminal y los vuelos continuaron con normalidad.",
+   "medio": "El Informador · reporte de GAP y Protección Civil de Jalisco",
+   "url": "https://www.informador.mx/amp/jalisco/aeropuerto-de-guadalajara-reportan-conato-de-incendio-en-el-area-de-restaurantes-20261122-0091.html",
+   "fecha": "2026-11-22T23:23:00Z",
+   "grupos_evento": [
+    [
+     "aeropuerto"
+    ],
+    [
+     "guadalajara"
+    ],
+    [
+     "incendio",
+     "humo",
+     "fuego"
+    ]
+   ]
+  },
+  {
+   "id": "buffett-2026-12-01",
+   "desde": "2026-12-02",
+   "hasta": "2026-12-03",
+   "seccion": "economia",
+   "seccion_nombre": "Economía",
+   "titulo": "Muere Warren Buffett a los 96 años, anuncia Berkshire Hathaway",
+   "resumen": "Berkshire Hathaway informó que Warren Buffett murió en paz el 1 de diciembre de 2026, a los 96 años, sin dar a conocer la causa. Convirtió a Berkshire en un conglomerado de seguros, ferrocarril y energía, y se comprometió a donar más del 99 % de su fortuna. Greg Abel dirige la empresa desde 2026 y su hijo Howard preside el consejo.",
+   "medio": "Berkshire Hathaway · comunicado oficial",
+   "url": "https://www.berkshirehathaway.com/dec0126.pdf",
+   "fecha": "2026-12-01T23:01:00Z",
+   "grupos_evento": [
+    [
+     "buffett"
+    ],
+    [
+     "muere",
+     "murio",
+     "fallece",
+     "fallecio",
+     "muerte",
+     "dies",
+     "died",
+     "dead",
+     "death",
+     "passing"
+    ]
+   ]
+  }
+ ]
 }
