@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-02T12:41:34Z",
- "agregadas_hoy": 5,
+ "generado_utc": "2026-12-03T01:01:54Z",
+ "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 35,
-  "federal": 35,
+  "en_curso": 36,
+  "federal": 36,
   "estatal": 0,
   "publicadas": 1,
-  "alta_probabilidad": 16,
+  "alta_probabilidad": 17,
   "por_sector": {
-   "sin sector": 25,
+   "sin sector": 26,
    "energia_electrica": 5,
    "seguros": 3,
    "manufactura_immex": 2,
@@ -18,14 +18,14 @@
    "hidrocarburos": 1
   },
   "por_tema": {
+   "otros": 6,
    "salud": 6,
    "energia": 6,
-   "otros": 5,
    "mujeres_igualdad": 4,
+   "trabajo": 3,
    "migracion": 3,
    "animales": 3,
    "familia_civil": 3,
-   "trabajo": 3,
    "transporte": 3,
    "educacion": 2,
    "vivienda": 2,
@@ -198,9 +198,15 @@
      "u": "https://lajornadasanluis.com.mx/diputados-aprueban-por-unanimidad-reforma-para-impedir-abusos-de-aseguradoras/",
      "m": "lajornadasanluis.com.mx",
      "f": "2026-12-02"
+    },
+    {
+     "t": "Aprietan a las aseguradoras; aprueban nueva ley contra abusos",
+     "u": "https://www.tiempo.com.mx/nacional/camara-diputados-aprobar-nueva-ley-evitar-abusos-aseguradoras/",
+     "m": "tiempo.com.mx",
+     "f": "2026-12-02"
     }
    ],
-   "confirmacion": "un solo medio (sin confirmar)",
+   "confirmacion": "varios medios",
    "ventana": [
     "2027-01",
     "2027-03"
@@ -230,6 +236,12 @@
     {
      "t": "Diputados avalan Ley de la Universidad de Defensa Nacional",
      "u": "https://mvsnoticias.com/nacional/2026/12/1/diputados-avalan-ley-de-la-universidad-de-defensa-nacional-755444.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-02"
+    },
+    {
+     "t": "Aprueba Senado nueva Ley de la Universidad de la Defensa Nacional",
+     "u": "https://mvsnoticias.com/nacional/2026/12/2/aprueba-senado-nueva-ley-de-la-universidad-de-la-defensa-nacional-755553.html",
      "m": "MVS Noticias",
      "f": "2026-12-02"
     }
@@ -287,6 +299,18 @@
      "u": "https://politica.expansion.mx/congreso/2026/12/01/reforma-seguros-medicos-hospitales-privados",
      "m": "Expansión Política",
      "f": "2026-12-01"
+    },
+    {
+     "t": "Diputados aprueban reforma a seguros de gastos médicos",
+     "u": "https://revistapuntodevista.com.mx/seccion/mexico/diputados-aprueban-reforma-a-seguros-de-gastos-medicos/916192/",
+     "m": "revistapuntodevista.com.mx",
+     "f": "2026-12-02"
+    },
+    {
+     "t": "Diputados aprueban reforma a gastos médicos; Sheinbaum renueva PACIC, y Cutzamala llega al 97.5%",
+     "u": "https://www.eleconomista.com.mx/videos/diputados-aprueban-reforma-gastos-medicos-sheinbaum-renueva-pacic-cutzamala-llega-97-20261202-846911.html",
+     "m": "El Economista",
+     "f": "2026-12-02"
     }
    ],
    "confirmacion": "varios medios",
@@ -329,6 +353,97 @@
    "ventana": [
     "2027-01",
     "2027-03"
+   ]
+  },
+  {
+   "id": "AG:216c5d3feb05",
+   "detectado": "2026-11-26",
+   "actualizado": "2026-12-02",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados aprueban nueva Ley del IMSS-Bienestar para regular servicios de salud gratuitos",
+   "url": "https://www.infobae.com/mexico/2026/12/02/diputados-aprueban-nueva-ley-del-imss-bienestar-para-regular-servicios-de-salud-gratuitos/",
+   "medio": "Infobae México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "salud",
+    "trabajo"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados reciben iniciativa de Ley del IMSS-Bienestar",
+     "u": "https://www.excelsior.com.mx/nacional/camara-diputados-iniciativa-ley-servicios-salud-imss-bienestar-sheinbaum",
+     "m": "excelsior.com.mx",
+     "f": "2026-11-26"
+    },
+    {
+     "t": "Envía Presidencia a San Lázaro iniciativa de ley del IMSS-Bienestar",
+     "u": "https://www.jornada.com.mx/2026/11/26/politica/010n2pol?partner=rss",
+     "m": "La Jornada (política)",
+     "f": "2026-11-26"
+    },
+    {
+     "t": "Diputados aprueban nueva Ley del IMSS-Bienestar para regular servicios de salud gratuitos",
+     "u": "https://www.infobae.com/mexico/2026/12/02/diputados-aprueban-nueva-ley-del-imss-bienestar-para-regular-servicios-de-salud-gratuitos/",
+     "m": "Infobae México",
+     "f": "2026-12-02"
+    },
+    {
+     "t": "Prevén Diputados aprobar nueva ley del IMSS-Bienestar",
+     "u": "https://mvsnoticias.com/nacional/2026/12/2/preven-diputados-aprobar-nueva-ley-del-imss-bienestar-755526.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-02"
+    },
+    {
+     "t": "Diputados aprueban nueva ley del IMSS-Bienestar sin respaldo del PAN, PRI y MC",
+     "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-nueva-ley-del-imss-bienestar-sin-respaldo-del-pan-pri-y-mc-33418821",
+     "m": "El Sol de México",
+     "f": "2026-12-02"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2027-02"
+   ]
+  },
+  {
+   "id": "AG:5900ced39c36",
+   "detectado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Hollywood se fue a filmar a otros países para ahorrar costos y Trump quiere cambiarlo con una nueva ley",
+   "url": "https://www.xataka.com.mx/cine-y-tv/hollywood-se-fue-a-filmar-a-otros-paises-para-ahorrar-costos-trump-quiere-cambiarlo-nueva-ley",
+   "medio": "Xataka México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Hollywood se fue a filmar a otros países para ahorrar costos y Trump quiere cambiarlo con una nueva ley",
+     "u": "https://www.xataka.com.mx/cine-y-tv/hollywood-se-fue-a-filmar-a-otros-paises-para-ahorrar-costos-trump-quiere-cambiarlo-nueva-ley",
+     "m": "Xataka México",
+     "f": "2026-12-02"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-08"
    ]
   },
   {
@@ -736,47 +851,6 @@
    "ventana": [
     "2026-12",
     "2027-08"
-   ]
-  },
-  {
-   "id": "AG:216c5d3feb05",
-   "detectado": "2026-11-26",
-   "actualizado": "2026-11-26",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "iniciativa",
-   "etapa_nombre": "Iniciativa presentada",
-   "probabilidad": 0.15,
-   "horizonte_meses": "3–18",
-   "titulo": "Diputados reciben iniciativa de Ley del IMSS-Bienestar",
-   "url": "https://www.excelsior.com.mx/nacional/camara-diputados-iniciativa-ley-servicios-salud-imss-bienestar-sheinbaum",
-   "medio": "excelsior.com.mx",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "salud",
-    "trabajo"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Diputados reciben iniciativa de Ley del IMSS-Bienestar",
-     "u": "https://www.excelsior.com.mx/nacional/camara-diputados-iniciativa-ley-servicios-salud-imss-bienestar-sheinbaum",
-     "m": "excelsior.com.mx",
-     "f": "2026-11-26"
-    },
-    {
-     "t": "Envía Presidencia a San Lázaro iniciativa de ley del IMSS-Bienestar",
-     "u": "https://www.jornada.com.mx/2026/11/26/politica/010n2pol?partner=rss",
-     "m": "La Jornada (política)",
-     "f": "2026-11-26"
-    }
-   ],
-   "confirmacion": "varios medios",
-   "ventana": [
-    "2027-02",
-    "2028-05"
    ]
   },
   {
