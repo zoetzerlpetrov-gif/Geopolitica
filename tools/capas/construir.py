@@ -1097,13 +1097,17 @@ def _sparql(consulta):
     url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": consulta, "format": "json"})
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/sparql-results+json"})
     for i in range(3):
+        # Sin plazo no se consulta: en un día de fallas de Wikidata, los reintentos de «empresas» pasaron del límite
+        # de 90 min del job y se perdió toda la corrida.
+        if queda() < 60:
+            raise TimeoutError("plazo interno agotado")
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=min(120, max(10, queda() - 30))) as r:
                 return json.load(r)
         except Exception as e:  # noqa: BLE001
             print(f"   Wikidata reintento {i + 1}: {e}")
             # 429: Wikidata limita (en sus fallas, a 1 consulta por minuto); se espera más de un minuto.
-            time.sleep(65 if getattr(e, "code", None) == 429 else 20 * (i + 1))
+            time.sleep(max(0, min(65 if getattr(e, "code", None) == 429 else 20 * (i + 1), queda() - 60)))
     raise RuntimeError("Wikidata no respondió")
 
 
@@ -2137,6 +2141,7 @@ def main(pedidas):
         PREVIAS[fid_] = cajas_previas(info)
     for fam in sorted(cfg["familias"], key=orden):
         fid = fam["id"]
+        HASTA[0] = PLAZO  # el tope de la familia anterior no se hereda
         if pedidas and fid not in pedidas:
             continue
         if not fam["habilitada"] or fid not in FAMILIAS:
@@ -2147,7 +2152,13 @@ def main(pedidas):
         if fid in FAMILIAS_OSM and queda() < 600:
             print(f"[{fid}] pendiente: el plazo interno no alcanza; se conserva la versión anterior")
             continue
+        if queda() < 120:
+            print(f"[{fid}] pendiente: el plazo interno se agotó; se conserva la versión anterior")
+            continue
         t0 = time.time()
+        # Las familias de OSM fijan su propio plazo en overpass(); lugares de culto usa el que sobre.
+        if fid not in FAMILIAS_OSM and not fid.startswith("lugares_culto"):
+            HASTA[0] = time.time() + PLAZO_FAMILIA
         print(f"[{fid}] descargando… (quedan {queda() / 60:.0f} min de plazo)")
         try:
             feats = FAMILIAS[fid]()
