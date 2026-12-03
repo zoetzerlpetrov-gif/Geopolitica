@@ -45,10 +45,11 @@ async function leerSesion(request, env, mode = "admin") {
 
 /** Cookie de sesión firmada para `id`, con vencimiento por inactividad y el tope desde `inicio`. */
 async function cookieSesion(env, id, inicio, mode = "admin") {
-  const vence = Math.min(now() + TTL, inicio + MAX_SESION);
+  const ahora = now();  // una sola lectura del reloj: si el segundo cambia durante la firma, Max-Age no debe bajar a 3599
+  const vence = Math.min(ahora + TTL, inicio + MAX_SESION);
   const payload = `${id}.${vence}.${inicio}`;
   const signature = await crypto.subtle.sign("HMAC", await key(env), UTF8.encode((mode === "planes" ? "planes." : "") + payload));
-  return cookie(mode === "planes" ? PLAN_SESSION : SESSION, `${payload}.${b64url(signature)}`, vence - now());
+  return cookie(mode === "planes" ? PLAN_SESSION : SESSION, `${payload}.${b64url(signature)}`, vence - ahora);
 }
 
 export async function sessionId(request, env, mode = "admin") {
