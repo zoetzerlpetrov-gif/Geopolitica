@@ -350,3 +350,17 @@ def test_subtipo_militar():
     assert c.subtipo_militar("Base Aérea Militar No. 1", "", "bases_terrestres") == "bases_aereas"
     assert c.subtipo_militar("Fort Bragg", "United States Army", "bases_terrestres") == "bases_terrestres"
     assert c.subtipo_militar("Pentagon", "", "bases_terrestres") == "cuarteles_mando"
+
+
+def test_wikidata_no_consulta_sin_plazo(monkeypatch):
+    # Con el plazo agotado no se abre conexión: así los reintentos no pasan del límite de 90 min del job.
+    def no_llamar(*a, **k):
+        raise AssertionError("no debe consultar")
+    monkeypatch.setattr(c.urllib.request, "urlopen", no_llamar)
+    monkeypatch.setattr(c, "HASTA", [0])
+    try:
+        c._sparql("SELECT ?x WHERE {}")
+    except TimeoutError:
+        pass
+    else:
+        raise AssertionError("debió fallar por plazo")
