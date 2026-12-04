@@ -6,6 +6,8 @@ ciudadanos a ~13 km del centro y es un promedio de 24 h, así que casi no cambia
 oficial (4-dic-2026 10:00: SIMAT «MALA» por PM10 y PM2.5; sensores: US AQI 52).
 Se lee una sola página pública (último reporte horario) y se guardan solo hechos: hora del reporte, categoría
 del índice, contaminantes, riesgo y la categoría de cada estación. Respeta robots.txt (sin robots.txt = permitido).
+También lee la portada (default.php): el boletín más reciente de contingencia de la CAMe (titular, fecha, enlace) y el
+«Hoy no circulan» oficial, y el pronóstico de calidad del aire del reporte.
 Salida: vivos/aire_simat.json (si falla, se conserva el anterior).
 """
 import html
@@ -21,6 +23,7 @@ sys.path.insert(0, os.path.join(ROOT, "ingest"))
 import fuentes as F  # noqa: E402
 
 URL = "http://www.aire.cdmx.gob.mx/ultima-hora-reporte.php"
+PORTADA = "http://www.aire.cdmx.gob.mx/default.php"  # contingencia vigente (boletín de la CAMe) y Hoy No Circula oficial
 OUT = os.path.join(ROOT, "vivos", "aire_simat.json")
 # Categorías del índice AIRE Y SALUD (NOM-172-SEMARNAT-2019): imagen de la tabla → (nivel 0–5, etiqueta).
 CATEGORIAS = {"buena": (0, "Buena"), "aceptable": (1, "Aceptable"), "mala": (2, "Mala"), "muy-mala": (3, "Muy mala"),
@@ -58,6 +61,68 @@ def leer(pagina):
             "nivel": CATEGORIAS[clave][0] if clave else None, "contaminantes": cont, "riesgo": riesgo.capitalize(), "estaciones": estaciones}
 
 
+def pronostico(pagina):
+    """Pronóstico de calidad del aire del reporte («AIRE Hoy» y «Mañana»); None donde dice N/D."""
+    bloque = (re.search(r'id="pronosticoaire">(.*?)</div>\s*</div>', pagina, re.S) or [None, ""])[1]
+    vals = [_texto(v) for v in re.findall(r"<div[^>]*>(.*?)</div>", bloque, re.S)]
+    pares = dict(zip(vals[0::2], vals[1::2]))
+    limpio = lambda v: None if not v or v.upper() in ("N/D", "ND") else v.capitalize()  # noqa: E731
+    return {"hoy": limpio(next((v for k, v in pares.items() if "HOY" in k.upper()), None)),
+            "manana": limpio(next((v for k, v in pares.items() if "ANA" in k.upper()), None))}
+
+
+def leer_portada(pagina):
+    """Portada del SIMAT → contingencia del boletín más reciente de la CAMe y Hoy No Circula oficial.
+
+    El boletín se reconoce por su enlace (contingencias/notas/comunicadoN_….pdf) y su titular. Si está vigente lo
+    decide fechar() con la fecha de publicación del PDF."""
+    out = {"contingencia": None, "hoy_no_circulan": None}
+    m = re.search(r"href='([^']*contingencias/notas/comunicado(\d+)_\d+\.pdf)'.*?<h3>(.*?)</h3>", pagina, re.S)
+    if m:
+        url, num, titulo = m.groups()
+        titulo = _texto(titulo)
+        fecha = None  # el número del nombre del archivo no es la fecha del boletín (4-dic-2026 se llamaba …_12022026.pdf)
+        t = titulo.upper()
+        accion = "suspende" if "SUSPENDE" in t else "mantiene" if "MANTIENE" in t else "activa" if "ACTIVA" in t else "otra"
+        fase = "Fase II" if "FASE II" in t else "Fase I" if "FASE I" in t else "Precontingencia" if "PRECONTINGENCIA" in t else None
+        contaminante = "ozono" if "OZONO" in t else "partículas" if "PART" in t else "ozono y partículas" if "COMBINADA" in t else None
+        out["contingencia"] = {"titulo": titulo, "fecha": fecha, "boletin": int(num), "fase": fase, "contaminante": contaminante, "accion": accion,
+                               "vigente": False,  # lo decide fechar() con la fecha de publicación del boletín
+                               "url": url if url.startswith("http") else "https://www.aire.cdmx.gob.mx/" + url.lstrip("/")}
+    h = re.search(r"id='colorhnc2'[^>]*>(.*?)</div>", pagina, re.S)
+    if h and _texto(h.group(1)):
+        out["hoy_no_circulan"] = _texto(h.group(1))
+    return out
+
+
+def fechar(cont, publicado, ahora):
+    """Fecha del boletín (Last-Modified del PDF) → vigente si se activa o se mantiene y tiene menos de 30 h."""
+    if not cont or not publicado:
+        return cont
+    cont["fecha"] = publicado.strftime("%Y-%m-%dT%H:%M:%SZ")
+    cont["vigente"] = cont["accion"] in ("activa", "mantiene") and 0 <= (ahora - publicado).total_seconds() < 30 * 3600
+    return cont
+
+
+def _publicado(url):
+    """Last-Modified de un archivo con una sola petición HEAD (no se descarga el boletín)."""
+    from email.utils import parsedate_to_datetime
+    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": F.UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        lm = r.headers.get("Last-Modified")
+    return parsedate_to_datetime(lm).astimezone(timezone.utc) if lm else None
+
+
+def _bajar(url):
+    req = urllib.request.Request(url, headers={"User-Agent": F.UA})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        crudo = r.read()
+    try:
+        return crudo.decode("utf-8")
+    except UnicodeDecodeError:
+        return crudo.decode("latin-1")
+
+
 def main():
     if os.path.exists(OUT):
         try:
@@ -71,21 +136,32 @@ def main():
         print("SIMAT: robots.txt no lo permite; se omite")
         return 0
     try:
-        req = urllib.request.Request(URL, headers={"User-Agent": F.UA})
-        with urllib.request.urlopen(req, timeout=40) as r:
-            datos = leer(r.read().decode("latin-1"))
+        pagina = _bajar(URL)
+        datos = leer(pagina)
+        if datos:
+            datos["pronostico"] = pronostico(pagina)
     except Exception as e:  # noqa: BLE001
         print(f"SIMAT: {e}; se conserva el anterior")
         return 0
     if not datos:
         print("SIMAT: la página no trae el índice; se conserva el anterior")
         return 0
+    try:
+        portada = leer_portada(_bajar(PORTADA))
+        c = portada.get("contingencia")
+        if c and F.permitido_por_robots(c["url"]):
+            fechar(c, _publicado(c["url"]), datetime.now(timezone.utc))
+        datos.update(portada)
+    except Exception as e:  # noqa: BLE001
+        print(f"SIMAT portada: {e}")
     datos = {"generado_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
              "fuente": "SIMAT, SEDEMA (Gobierno de la CDMX)", "url": "https://www.aire.cdmx.gob.mx/", **datos}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(datos, f, ensure_ascii=False, indent=1)
-    print(f"SIMAT {datos['hora_reporte']}: {datos['indice']} ({datos['contaminantes']}); {len(datos['estaciones'])} estaciones")
+    c = datos.get("contingencia") or {}
+    print(f"SIMAT {datos['hora_reporte']}: {datos['indice']} ({datos['contaminantes']}); {len(datos['estaciones'])} estaciones; "
+          f"contingencia {'VIGENTE ' + str(c.get('fase')) if c.get('vigente') else 'no vigente'}; hoy no circulan {datos.get('hoy_no_circulan')}")
     return 0
 
 

@@ -552,3 +552,19 @@ export function simatHTML(d, ahora = Date.now()) {
       <span><b>Índice oficial AIRE Y SALUD</b><br><span class="meta">${escAire(d.contaminantes || "—")} · riesgo ${escAire((d.riesgo || "—").toLowerCase())}${detalle}</span></span></div>
     <p class="meta">Fuente: <a href="https://www.aire.cdmx.gob.mx/" target="_blank" rel="noopener noreferrer">SIMAT, SEDEMA</a> · reporte de las ${escAire(d.hora_reporte || "—")} (se consulta cada hora).</p>`;
 }
+
+/** Aviso de contingencia ambiental de la CAMe (boletín vigente) o línea «sin contingencia»; vacío si el dato es viejo. */
+export function contingenciaHTML(d, ahora = Date.now()) {
+  if (!d?.generado_utc || ahora - Date.parse(d.generado_utc) > 3 * 3600e3) return "";
+  const c = d.contingencia;
+  const hnc = d.hoy_no_circulan ? ` Hoy no circulan (SIMAT): <b>${escAire(d.hoy_no_circulan)}</b>.` : "";
+  if (c?.vigente) {
+    const que = [c.fase, c.contaminante && `por ${c.contaminante}`].filter(Boolean).join(" ");
+    return `<div class="aviso-contingencia" role="alert"><b>⚠️ Contingencia ambiental vigente${que ? `: ${escAire(que)}` : ""}</b><br>
+      ${escAire(c.titulo)}. Aplica el <b>Doble Hoy No Circula</b>: las restricciones exactas del día (hologramas, placas y horarios) están en el
+      <a href="${escAire(c.url)}" target="_blank" rel="noopener noreferrer">boletín ${escAire(c.boletin)} de la CAMe</a>.${hnc}</div>`;
+  }
+  const p = d.pronostico || {};
+  const pron = p.hoy || p.manana ? ` Pronóstico del SIMAT: hoy ${escAire(p.hoy || "N/D")}, mañana ${escAire(p.manana || "N/D")}.` : "";
+  return `<p class="meta">Sin contingencia ambiental vigente según el SIMAT.${hnc}${pron}</p>`;
+}

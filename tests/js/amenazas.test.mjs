@@ -132,3 +132,15 @@ test("índice oficial del SIMAT: bloque con categoría y estaciones; vacío si e
   assert.equal(simatHTML(d, Date.parse("2026-12-04T20:00:00Z")), "");
   assert.equal(simatHTML({ ...d, indice: "<b>x" }, Date.parse("2026-12-04T16:30:00Z")).includes("<b>x"), false);
 });
+
+test("contingencia: aviso con boletín si está vigente; línea simple si no", async () => {
+  const { contingenciaHTML } = await import("../../js/amenazas.js");
+  const base = { generado_utc: "2026-12-04T19:00:00Z", hoy_no_circulan: "9 y 0" };
+  const ahora = Date.parse("2026-12-04T19:30:00Z");
+  const vig = contingenciaHTML({ ...base, contingencia: { vigente: true, fase: "Fase I", contaminante: "ozono", titulo: "SE MANTIENE…", boletin: 54, url: "https://www.aire.cdmx.gob.mx/x.pdf" } }, ahora);
+  assert.match(vig, /Contingencia ambiental vigente: Fase I por ozono/);
+  assert.match(vig, /Doble Hoy No Circula/);
+  assert.match(vig, /9 y 0/);
+  assert.match(contingenciaHTML({ ...base, contingencia: { vigente: false } }, ahora), /Sin contingencia/);
+  assert.equal(contingenciaHTML(base, Date.parse("2026-12-05T19:30:00Z")), "");
+});
