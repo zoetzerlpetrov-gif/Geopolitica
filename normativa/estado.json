@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-03T16:51:34Z",
+ "generado_utc": "2026-12-04T03:32:10Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
@@ -15,7 +15,7 @@
    "estado": "ok",
    "nuevas": 4,
    "error": "",
-   "hasta": "2026-12-03"
+   "hasta": "2026-12-04"
   },
   "CAN": {
    "fuente": "Canada Gazette, Parte II",
@@ -23,7 +23,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-03"
+   "hasta": "2026-12-04"
   },
   "EUR": {
    "fuente": "Oficina de Publicaciones de la UE (Cellar)",
@@ -31,7 +31,7 @@
    "estado": "ok",
    "nuevas": 1,
    "error": "",
-   "hasta": "2026-12-03"
+   "hasta": "2026-12-04"
   },
   "JPN": {
    "fuente": "e-Gov, API de leyes v2",
@@ -39,7 +39,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-03"
+   "hasta": "2026-12-04"
   },
   "RUS": {
    "fuente": "Portal oficial de publicación de actos jurídicos",
@@ -47,7 +47,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-03"
+   "hasta": "2026-12-04"
   },
   "ARG": {
    "fuente": "Boletín Oficial, primera sección",
@@ -55,7 +55,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-03"
+   "hasta": "2026-12-04"
   }
  },
  "sin_fuente": {
@@ -77,20 +77,20 @@
   "MDO": "Sanciones: revisión semanal manual en OFAC, el mapa de sanciones de la UE y la ONU."
  },
  "ultima_fecha": {
-  "USA": "2026-12-03",
-  "CAN": "2026-12-03",
-  "EUR": "2026-12-03",
-  "JPN": "2026-12-03",
-  "RUS": "2026-12-03",
+  "USA": "2026-12-04",
+  "CAN": "2026-12-04",
+  "EUR": "2026-12-04",
+  "JPN": "2026-12-04",
+  "RUS": "2026-12-04",
   "MEX": "2026-12-03",
-  "ARG": "2026-12-03"
+  "ARG": "2026-12-04"
  },
  "desactualizadas": [],
  "por_pais": {
   "USA": {
    "total": 45,
    "alto": 0,
-   "ultimos_30d": 29
+   "ultimos_30d": 28
   },
   "MEX": {
    "total": 577,
@@ -113,5 +113,5 @@
    "ultimos_30d": 1
   }
  },
- "agregadas_hoy": 3
+ "agregadas_hoy": 0
 }

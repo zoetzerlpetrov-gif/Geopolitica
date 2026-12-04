@@ -1,43 +1,45 @@
 {
- "generado_utc": "2026-12-03T16:52:50Z",
- "agregadas_hoy": 1,
+ "generado_utc": "2026-12-04T03:34:06Z",
+ "agregadas_hoy": 5,
  "resumen": {
-  "en_curso": 37,
-  "federal": 37,
+  "en_curso": 42,
+  "federal": 42,
   "estatal": 0,
   "publicadas": 1,
   "alta_probabilidad": 17,
   "por_sector": {
-   "sin sector": 27,
+   "sin sector": 31,
    "energia_electrica": 5,
    "seguros": 3,
    "manufactura_immex": 2,
+   "aeronautico": 1,
    "logistica": 1,
    "transporte_pasajeros": 1,
    "automotriz": 1,
    "hidrocarburos": 1
   },
   "por_tema": {
+   "otros": 7,
    "salud": 6,
-   "otros": 6,
    "energia": 6,
-   "trabajo": 4,
+   "trabajo": 5,
    "mujeres_igualdad": 4,
-   "migracion": 3,
    "animales": 3,
    "familia_civil": 3,
    "transporte": 3,
-   "vivienda": 2,
-   "educacion": 2,
-   "seguridad_justicia": 2,
+   "vivienda": 3,
+   "seguridad_justicia": 3,
+   "migracion": 3,
    "impuestos_dinero": 2,
+   "agua": 2,
+   "telecom_internet": 2,
+   "educacion": 2,
    "cultura_deporte": 2,
+   "empresas": 1,
+   "bancos_pagos": 1,
    "politica_electoral": 1,
    "ninez": 1,
-   "telecom_internet": 1,
-   "bancos_pagos": 1,
-   "medio_ambiente": 1,
-   "agua": 1
+   "medio_ambiente": 1
   },
   "desmentidas": 0
  },
@@ -172,6 +174,124 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:576602014692",
+   "detectado": "2026-11-19",
+   "actualizado": "2026-12-04",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Congreso aprueba nueva Ley de Protección Animal en México; contempla multas de hasta 234 mil pesos por maltrato",
+   "url": "https://rancherita.com.mx/noticias/detalles/200683/congreso-aprueba-nueva-ley-de-proteccion-animal-en-mexico-contempla-multas-de-hasta-234-mil-pesos-por-maltrato.html",
+   "medio": "rancherita.com.mx",
+   "leyes": [],
+   "sectores": [
+    "aeronautico"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Congreso aprueba nueva Ley de Protección Animal en México; contempla multas de hasta 234 mil pesos por maltrato",
+     "u": "https://rancherita.com.mx/noticias/detalles/200683/congreso-aprueba-nueva-ley-de-proteccion-animal-en-mexico-contempla-multas-de-hasta-234-mil-pesos-por-maltrato.html",
+     "m": "rancherita.com.mx",
+     "f": "2026-11-19"
+    },
+    {
+     "t": "Aprueban nueva ley de protección animal - Noticias Quadratín Chihuahua",
+     "u": "https://chihuahua.quadratin.com.mx/principal/aprueban-nueva-ley-de-proteccion-animal/",
+     "m": "quadratin.com.mx",
+     "f": "2026-11-21"
+    },
+    {
+     "t": "Delicias se suma a batalla legal de más de 200 municipios contra nueva ley federal de impuestos",
+     "u": "https://chihuahua.quadratin.com.mx/municipios/delicias-se-suma-a-batalla-legal-de-mas-de-200-municipios-contra-nueva-ley-federal-de-impuestos/",
+     "m": "quadratin.com.mx",
+     "f": "2026-11-22"
+    },
+    {
+     "t": "Avanza protección animal en México con nueva Ley General de Bienestar",
+     "u": "https://www.excelsior.com.mx/politica/avanza-proteccion-animal-mexico-con-nueva-ley-general-bienestar",
+     "m": "excelsior.com.mx",
+     "f": "2026-11-22"
+    },
+    {
+     "t": "Destaca Gudiño aprobación de nueva Ley de Movilidad - Quadratin Querétaro",
+     "u": "https://queretaro.quadratin.com.mx/destaca-gudino-aprobacion-de-nueva-ley-de-movilidad/",
+     "m": "quadratin.com.mx",
+     "f": "2026-11-23"
+    },
+    {
+     "t": "IMSS-Bienestar tendría una nueva ley ¿Qué busca modificar Sheinbaum en los servicios de salud?",
+     "u": "https://www.infobae.com/mexico/2026/11/26/imss-bienestar-tendria-una-nueva-ley-que-busca-modificar-sheinbaum-en-los-servicios-de-salud/",
+     "m": "Infobae México",
+     "f": "2026-11-26"
+    },
+    {
+     "t": "Sheinbaum envía a Diputados iniciativa para reformar leyes en materia de divorcio y protección de menores",
+     "u": "https://latinus.us/mexico/2026/11/26/sheinbaum-envia-a-diputados-iniciativa-para-reformar-leyes-en-materia-de-divorcio-y-proteccion-de-menores-183587.html",
+     "m": "Latinus",
+     "f": "2026-11-27"
+    },
+    {
+     "t": "Claudia Sheinbaum envía a Diputados dos iniciativas para reformar las leyes de Aeropuertos y Aviación Civil",
+     "u": "https://www.infobae.com/mexico/2026/12/04/claudia-sheinbaum-envia-a-diputados-dos-iniciativas-para-reformar-las-leyes-de-aeropuertos-y-aviacion-civil/",
+     "m": "Infobae México",
+     "f": "2026-12-04"
+    }
+   ],
+   "temas": [
+    "animales",
+    "familia_civil",
+    "impuestos_dinero",
+    "salud",
+    "trabajo",
+    "transporte"
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2027-02"
+   ],
+   "leyes_ids": []
+  },
+  {
+   "id": "AG:25fb65ef2a7d",
+   "detectado": "2026-12-04",
+   "actualizado": "2026-12-04",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Nueva Ley Silla entra en vigor: ¿cómo deben adecuarse las empresas?",
+   "url": "https://expansion.mx/carrera/2025/06/16/nueva-ley-silla-entra-en-vigor-empresas",
+   "medio": "expansion.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "empresas",
+    "agua"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Nueva Ley Silla entra en vigor: ¿cómo deben adecuarse las empresas?",
+     "u": "https://expansion.mx/carrera/2025/06/16/nueva-ley-silla-entra-en-vigor-empresas",
+     "m": "expansion.mx",
+     "f": "2026-12-04"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-08"
+   ]
+  },
   {
    "id": "AG:fd467c94b084",
    "detectado": "2026-12-02",
@@ -342,6 +462,181 @@
    "ventana": [
     "2027-01",
     "2027-08"
+   ]
+  },
+  {
+   "id": "AG:54e65082bb4e",
+   "detectado": "2026-11-21",
+   "actualizado": "2026-12-03",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Chihuahua busca frenar restricciones al uso de efectivo ante nueva Ley de Economía Digital",
+   "url": "https://www.imagenzac.com.mx/pais/chihuahua-busca-frenar-restricciones-al-uso-de-efectivo-ante-nueva-ley-de-economia-digital",
+   "medio": "imagenzac.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "bancos_pagos"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Chihuahua busca frenar restricciones al uso de efectivo ante nueva Ley de Economía Digital",
+     "u": "https://www.imagenzac.com.mx/pais/chihuahua-busca-frenar-restricciones-al-uso-de-efectivo-ante-nueva-ley-de-economia-digital",
+     "m": "imagenzac.com.mx",
+     "f": "2026-11-21"
+    },
+    {
+     "t": "Aclaran que el efectivo seguirá vigente pese a nueva Ley de Economía Digital",
+     "u": "https://plumaslibres.com.mx/2026/12/03/aclaran-que-el-efectivo-seguira-vigente-pese-a-nueva-ley-de-economia-digital/",
+     "m": "plumaslibres.com.mx",
+     "f": "2026-12-03"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2027-08"
+   ]
+  },
+  {
+   "id": "AG:9c03f5d5bc9c",
+   "detectado": "2026-12-03",
+   "actualizado": "2026-12-03",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Tendrán trabajadores de pie descansos de 10 minutos con nueva Ley Silla",
+   "url": "https://jalisco.quadratin.com.mx/principal/tendran-trabajadores-de-pie-descansos-de-10-minutos-con-nueva-ley-silla/",
+   "medio": "quadratin.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "trabajo"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Tendrán trabajadores de pie descansos de 10 minutos con nueva Ley Silla",
+     "u": "https://jalisco.quadratin.com.mx/principal/tendran-trabajadores-de-pie-descansos-de-10-minutos-con-nueva-ley-silla/",
+     "m": "quadratin.com.mx",
+     "f": "2026-12-03"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-08"
+   ]
+  },
+  {
+   "id": "AG:d7af0d917567",
+   "detectado": "2026-12-03",
+   "actualizado": "2026-12-03",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Confirma Presidenta del Congreso que magistrados buscan una nueva reforma a la Ley Orgánica del Poder Judicial - Entre Líneas",
+   "url": "https://entrelineas.com.mx/confirma-presidenta-del-congreso-que-magistrado-buscan-una-nueva-reforma-a-la-ley-organica-del-poder-judicial/",
+   "medio": "entrelineas.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "telecom_internet",
+    "seguridad_justicia"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Confirma Presidenta del Congreso que magistrados buscan una nueva reforma a la Ley Orgánica del Poder Judicial - Entre Líneas",
+     "u": "https://entrelineas.com.mx/confirma-presidenta-del-congreso-que-magistrado-buscan-una-nueva-reforma-a-la-ley-organica-del-poder-judicial/",
+     "m": "entrelineas.com.mx",
+     "f": "2026-12-03"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-08"
+   ]
+  },
+  {
+   "id": "AG:2b6e7f02e457",
+   "detectado": "2026-12-03",
+   "actualizado": "2026-12-03",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "La nueva ley de Sheinbaum de Monumentos y Zonas Arqueológicas desata debate por permisos para uso de imágenes",
+   "url": "https://www.infobae.com/mexico/2026/12/03/la-nueva-ley-de-sheinbam-de-monumentos-y-zonas-arqueologicas-desata-debate-por-permisos-para-uso-de-imagenes/",
+   "medio": "Infobae México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "La nueva ley de Sheinbaum de Monumentos y Zonas Arqueológicas desata debate por permisos para uso de imágenes",
+     "u": "https://www.infobae.com/mexico/2026/12/03/la-nueva-ley-de-sheinbam-de-monumentos-y-zonas-arqueologicas-desata-debate-por-permisos-para-uso-de-imagenes/",
+     "m": "Infobae México",
+     "f": "2026-12-03"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-08"
+   ]
+  },
+  {
+   "id": "AG:489649249b40",
+   "detectado": "2026-12-03",
+   "actualizado": "2026-12-03",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "iniciativa",
+   "etapa_nombre": "Iniciativa presentada",
+   "probabilidad": 0.15,
+   "horizonte_meses": "3–18",
+   "titulo": "Ley de Rentas Justas en CDMX recibe más de 658 mil firmas ciudadanas en apoyo a la iniciativa",
+   "url": "https://www.infobae.com/mexico/2026/12/03/ley-de-rentas-justas-en-cdmx-recibe-mas-de-658-mil-firmas-ciudadanas-en-apoyo-a-la-iniciativa/",
+   "medio": "Infobae México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Ley de Rentas Justas en CDMX recibe más de 658 mil firmas ciudadanas en apoyo a la iniciativa",
+     "u": "https://www.infobae.com/mexico/2026/12/03/ley-de-rentas-justas-en-cdmx-recibe-mas-de-658-mil-firmas-ciudadanas-en-apoyo-a-la-iniciativa/",
+     "m": "Infobae México",
+     "f": "2026-12-03"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-03",
+    "2028-05"
    ]
   },
   {
@@ -598,87 +893,6 @@
     "2026-12",
     "2027-08"
    ]
-  },
-  {
-   "id": "AG:576602014692",
-   "detectado": "2026-11-19",
-   "actualizado": "2026-11-27",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "aprobada_camara",
-   "etapa_nombre": "Aprobada en una cámara (minuta)",
-   "probabilidad": 0.8,
-   "horizonte_meses": "1–3",
-   "titulo": "Congreso aprueba nueva Ley de Protección Animal en México; contempla multas de hasta 234 mil pesos por maltrato",
-   "url": "https://rancherita.com.mx/noticias/detalles/200683/congreso-aprueba-nueva-ley-de-proteccion-animal-en-mexico-contempla-multas-de-hasta-234-mil-pesos-por-maltrato.html",
-   "medio": "rancherita.com.mx",
-   "leyes": [],
-   "sectores": [],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Nueva ley contra el maltrato animal obligará a estados y municipios a modificar sus reglamentos: regidora Adriana Muñoz",
-     "u": "https://plumaslibres.com.mx/2026/11/19/nueva-ley-contra-el-maltrato-animal-obligara-a-estados-y-municipios-a-modificar-sus-reglamentos-regidora-adriana-munoz/",
-     "m": "plumaslibres.com.mx",
-     "f": "2026-11-19"
-    },
-    {
-     "t": "Congreso aprueba nueva Ley de Protección Animal en México; contempla multas de hasta 234 mil pesos por maltrato",
-     "u": "https://rancherita.com.mx/noticias/detalles/200683/congreso-aprueba-nueva-ley-de-proteccion-animal-en-mexico-contempla-multas-de-hasta-234-mil-pesos-por-maltrato.html",
-     "m": "rancherita.com.mx",
-     "f": "2026-11-19"
-    },
-    {
-     "t": "Aprueban nueva ley de protección animal - Noticias Quadratín Chihuahua",
-     "u": "https://chihuahua.quadratin.com.mx/principal/aprueban-nueva-ley-de-proteccion-animal/",
-     "m": "quadratin.com.mx",
-     "f": "2026-11-21"
-    },
-    {
-     "t": "Delicias se suma a batalla legal de más de 200 municipios contra nueva ley federal de impuestos",
-     "u": "https://chihuahua.quadratin.com.mx/municipios/delicias-se-suma-a-batalla-legal-de-mas-de-200-municipios-contra-nueva-ley-federal-de-impuestos/",
-     "m": "quadratin.com.mx",
-     "f": "2026-11-22"
-    },
-    {
-     "t": "Avanza protección animal en México con nueva Ley General de Bienestar",
-     "u": "https://www.excelsior.com.mx/politica/avanza-proteccion-animal-mexico-con-nueva-ley-general-bienestar",
-     "m": "excelsior.com.mx",
-     "f": "2026-11-22"
-    },
-    {
-     "t": "Destaca Gudiño aprobación de nueva Ley de Movilidad - Quadratin Querétaro",
-     "u": "https://queretaro.quadratin.com.mx/destaca-gudino-aprobacion-de-nueva-ley-de-movilidad/",
-     "m": "quadratin.com.mx",
-     "f": "2026-11-23"
-    },
-    {
-     "t": "IMSS-Bienestar tendría una nueva ley ¿Qué busca modificar Sheinbaum en los servicios de salud?",
-     "u": "https://www.infobae.com/mexico/2026/11/26/imss-bienestar-tendria-una-nueva-ley-que-busca-modificar-sheinbaum-en-los-servicios-de-salud/",
-     "m": "Infobae México",
-     "f": "2026-11-26"
-    },
-    {
-     "t": "Sheinbaum envía a Diputados iniciativa para reformar leyes en materia de divorcio y protección de menores",
-     "u": "https://latinus.us/mexico/2026/11/26/sheinbaum-envia-a-diputados-iniciativa-para-reformar-leyes-en-materia-de-divorcio-y-proteccion-de-menores-183587.html",
-     "m": "Latinus",
-     "f": "2026-11-27"
-    }
-   ],
-   "temas": [
-    "animales",
-    "familia_civil",
-    "impuestos_dinero",
-    "salud",
-    "trabajo",
-    "transporte"
-   ],
-   "confirmacion": "varios medios",
-   "ventana": [
-    "2026-12",
-    "2027-02"
-   ],
-   "leyes_ids": []
   },
   {
    "id": "AG:fdac94ef9b04",
@@ -1202,40 +1416,6 @@
      "u": "https://www.omnia.com.mx/noticia/450536/con-buenos-ojos-nueva-ley-organica-de-la-fiscalia-anticorrupcion-habra-mesa-tecn",
      "m": "omnia.com.mx",
      "f": "2026-11-23"
-    }
-   ],
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2026-12",
-    "2027-08"
-   ]
-  },
-  {
-   "id": "AG:54e65082bb4e",
-   "detectado": "2026-11-21",
-   "actualizado": "2026-11-21",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "anunciada",
-   "etapa_nombre": "Ley o reforma nueva en discusión pública",
-   "probabilidad": 0.45,
-   "horizonte_meses": "1–9",
-   "titulo": "Chihuahua busca frenar restricciones al uso de efectivo ante nueva Ley de Economía Digital",
-   "url": "https://www.imagenzac.com.mx/pais/chihuahua-busca-frenar-restricciones-al-uso-de-efectivo-ante-nueva-ley-de-economia-digital",
-   "medio": "imagenzac.com.mx",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "bancos_pagos"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Chihuahua busca frenar restricciones al uso de efectivo ante nueva Ley de Economía Digital",
-     "u": "https://www.imagenzac.com.mx/pais/chihuahua-busca-frenar-restricciones-al-uso-de-efectivo-ante-nueva-ley-de-economia-digital",
-     "m": "imagenzac.com.mx",
-     "f": "2026-11-21"
     }
    ],
    "confirmacion": "un solo medio (sin confirmar)",
