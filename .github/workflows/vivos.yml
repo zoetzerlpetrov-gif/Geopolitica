@@ -127,6 +127,11 @@ jobs:
         timeout-minutes: 3
         run: python3 tools/clima/aire.py
 
+      - name: Índice oficial AIRE Y SALUD de la CDMX (SIMAT, cada hora; si falla se conserva el anterior)
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python3 tools/clima/aire_simat.py
+
       - name: Humedad, punto de rocío y agua del aire en ~5,000 aeropuertos (METAR de la NOAA, cada hora; si falla se conservan los anteriores)
         continue-on-error: true
         timeout-minutes: 3

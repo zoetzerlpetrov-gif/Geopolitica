@@ -136,17 +136,20 @@ async function iniciarAireVDM() {
     return;
   }
 
-  const [A, ciudades, regional] = await Promise.all([
-    import("./amenazas.js"), cargarAireCiudades(), comercial ? null : cargarAireRegional()
+  const [A, ciudades, regional, simat] = await Promise.all([
+    import("./amenazas.js"), cargarAireCiudades(), comercial ? null : cargarAireRegional(),
+    // Índice oficial (SIMAT): solo en la vista abierta; la vista de pago usa fuentes con licencia abierta.
+    comercial ? null : getJSON("data/vivos/aire_simat.json", { bust: true }).catch(() => null)
   ]);
+  const oficial = A.simatHTML(simat);
   const esSensorComunitario = (p) => p.fuente?.startsWith("Sensor.Community");
   const cdmx = [...(regional?.features || []), ...(ciudades?.features || [])]
     .map((f) => f.properties)
     .find((p) => p.us_aqi != null && /ciudad de m[eé]xico/i.test(p.name || "") && (!comercial || esSensorComunitario(p)));
   const b = cdmx ? A.bandaAQI(cdmx.us_aqi) : null;
-  const simat = '<a href="https://www.aire.cdmx.gob.mx/" target="_blank" rel="noopener noreferrer">SIMAT</a>';
+  const simatLiga = '<a href="https://www.aire.cdmx.gob.mx/" target="_blank" rel="noopener noreferrer">SIMAT</a>';
   if (!b) {
-    cont.innerHTML = `<p class="meta">Sin datos de US AQI para la CDMX por ahora. Consulta el índice oficial de la ciudad en el ${simat}.</p>`;
+    cont.innerHTML = oficial + `<p class="meta">Sin datos de US AQI para la CDMX por ahora. Consulta el índice oficial de la ciudad en el ${simatLiga}.</p>`;
     return;
   }
 
@@ -154,11 +157,11 @@ async function iniciarAireVDM() {
     ? `<a href="https://sensor.community/" target="_blank" rel="noopener noreferrer">Sensor.Community</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">ODbL</a> · ${esc(cdmx.sensores)} sensores ciudadanos (promedio de 24 h por sensor)`
     : esc(cdmx.fuente || "Modelo CAMS vía generador propio");
   const hora = cdmx.time ? ` · ${esc(cdmx.time.slice(0, 16).replace("T", " "))} UTC` : "";
-  cont.innerHTML = `<div class="aqi-principal"><span class="aqi-num" style="background:${b.color};color:${b.texto}">${esc(cdmx.us_aqi)}</span>
+  cont.innerHTML = oficial + (oficial ? '<p class="meta"><b>Estimación con sensores ciudadanos (US AQI)</b>: aproximada; puede diferir del índice oficial.</p>' : "") + `<div class="aqi-principal"><span class="aqi-num" style="background:${b.color};color:${b.texto}">${esc(cdmx.us_aqi)}</span>
       <span><b>${esc(b.etiqueta)}</b><br><span class="meta">PM2.5 ${esc(cdmx.pm2_5 ?? "—")} µg/m³ · ozono ${esc(cdmx.ozone ?? "—")} µg/m³</span></span></div>
     <div class="aqi-escala">${A.BANDAS_AQI.map(([, n, c]) => `<span style="background:${c}" title="${esc(n)}"></span>`).join("")}<i class="aqi-marca" style="left:${(b.pos * 100).toFixed(1)}%"></i></div>
     <div class="aqi-ejes"><span>0</span><span>50</span><span>100</span><span>150</span><span>200</span><span>300</span><span>+</span></div>
-    <p class="meta">Fuente: ${fuente}${hora}. Consulta el índice oficial de la CDMX en el ${simat}. La CAMe declara las contingencias.</p>`;
+    <p class="meta">Fuente: ${fuente}${hora}. ${oficial ? "" : `Consulta el índice oficial de la CDMX en el ${simatLiga}. `}La CAMe declara las contingencias.</p>`;
 }
 iniciarAireVDM().catch((e) => {
   console.error("calidad del aire CDMX", e);
