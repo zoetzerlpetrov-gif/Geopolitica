@@ -9,6 +9,7 @@
   "data/clima-impactos/panorama.json": "admin",
   "data/comentarios/borradores.json": "admin",
   "data/continuidad/plantilla.json": "admin",
+  "data/covid.json": "recon",
   "data/cuotas/estado.json": "admin",
   "data/fase23/estado.json": "admin",
   "data/finanzas/indice.json": "admin",

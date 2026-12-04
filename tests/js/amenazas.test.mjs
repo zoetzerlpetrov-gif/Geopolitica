@@ -160,3 +160,23 @@ test("concentraciones oficiales por estación: máximo, mediana y estaciones sob
   assert.equal(concentracionesHTML({ generado_utc: d.generado_utc }), "");
   assert.ok(!concentracionesHTML({ ...d, estaciones: [{ clave: "TLI", lugar: "<img src=x>" }] }, Date.parse("2026-12-04T21:30:00Z")).includes("<img"));
 });
+
+test("COVID-19: nivel, listas de la OMS, CDC y noticias traducidas, con todo escapado", async () => {
+  const { covidHTML, covidResumen } = await import("../../js/amenazas.js");
+  const d = { generado_utc: "2026-12-04T22:00:00Z", nivel: "atención", motivos: ["La OMS agregó PJ.2.1 a sus variantes bajo monitoreo (VUM) el 2026-11-19."],
+    oms: { voc: [], voi: [{ linaje: "JN.1", designada: "2023-12-18", url: "https://www.who.int/a" }], vum: [{ linaje: "PJ.2.1", designada: "2026-11-19", url: "https://www.who.int/b" }] },
+    cdc: { periodo: "2026-10-24", anterior: "2026-09-26", linajes: [{ linaje: "PJ.2.1", pct: 19.6, cambio: 11.1, estatus_oms: "VUM" }, { linaje: "TA.1", pct: 5.8, nuevo: true }] },
+    variantes_en_noticias: [{ linaje: "PJ.2.1", notas: 3, estatus_oms: "VUM" }],
+    noticias: [{ titulo: "La actividad de COVID-19 sube <script>", original: "COVID-19 activity rising", traducido: true, idioma: "en", medio: "a.com", fecha: "2026-12-04T10:00:00Z", url: "https://a/1", explicacion: "Reporta un aumento." }] };
+  const h = covidHTML(d, Date.parse("2026-12-04T23:00:00Z"));
+  assert.match(h, /Nivel: atención/);
+  assert.match(h, /PJ\.2\.1<\/a> <span class="meta">\(2026-11-19\)<\/span> <span class="chip">nueva<\/span>/);
+  assert.match(h, /<td>PJ\.2\.1<\/td><td>19\.6<\/td><td>▲ 11\.1<\/td><td>VUM<\/td>/);
+  assert.match(h, /<td>TA\.1<\/td><td>5\.8<\/td><td><span class="chip">nuevo<\/span><\/td><td>—<\/td>/);
+  assert.match(h, /traducido del inglés/);
+  assert.ok(!h.includes("<script>") && h.includes("&lt;script&gt;"));
+  assert.match(h, /De preocupación \(VOC\):<\/b> ninguna/);
+  assert.match(covidHTML(d, Date.parse("2026-12-06T00:00:00Z")), /dato del 2026-12-04 22:00 UTC/);
+  assert.match(covidHTML(null), /Sin datos/);
+  assert.match(covidResumen(d), /^atención/);
+});

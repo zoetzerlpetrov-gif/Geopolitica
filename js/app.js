@@ -169,6 +169,18 @@ async function iniciarAireVDM() {
     <div class="aqi-ejes"><span>0</span><span>50</span><span>100</span><span>150</span><span>200</span><span>300</span><span>+</span></div>
     <p class="meta">Fuente: ${fuente}${hora}. Consulta el índice oficial de la CDMX en el ${simatLiga}. La CAMe declara las contingencias.</p>`;
 }
+// COVID-19: variantes (OMS, CDC) y noticias explicadas en español; se descarga al abrir el bloque (plan Recon o superior).
+$("b-covid")?.addEventListener("toggle", async () => {
+  if (!$("b-covid").open) return;
+  try {
+    const d = await getJSON("data/covid.json", { bust: true });
+    $("riesgos-covid").innerHTML = A.covidHTML(d);
+    $("covid-resumen").textContent = A.covidResumen(d);
+    $("covid-resumen").style.color = A.COLOR_NIVEL_COVID[d.nivel] || "";
+  } catch {
+    $("riesgos-covid").innerHTML = '<p class="meta">Disponible desde el plan Recon (o aún sin datos: se actualiza cada hora).</p>';
+  }
+});
 iniciarAireVDM().catch((e) => {
   console.error("calidad del aire CDMX", e);
   $("rg-vdm-aire").textContent = "No se pudo cargar el US AQI de la CDMX.";

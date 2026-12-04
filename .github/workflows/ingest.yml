@@ -74,6 +74,16 @@ jobs:
           IA_LOCAL_URL: ${{ steps.ia.outputs.url }}
         run: python3 ingest/run.py --salida eventos
 
+      - name: COVID-19 (variantes de la OMS y los CDC, noticias traducidas al español con la IA local)
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          IA_LOCAL_URL: ${{ steps.ia.outputs.url }}
+        run: |
+          mkdir -p /tmp/salud
+          if git fetch -q --depth 1 origin datos-vivos; then git show "FETCH_HEAD:vivos/salud_noticias.geojson" > /tmp/salud/salud_noticias.geojson || rm -f /tmp/salud/salud_noticias.geojson; fi
+          python3 tools/salud/covid.py --salida eventos/covid.json --noticias /tmp/salud/salud_noticias.geojson
+
       - name: Histórico de riesgo de 12 meses por zona y país (matriz por sede de Inteligencia corporativa)
         continue-on-error: true
         timeout-minutes: 3

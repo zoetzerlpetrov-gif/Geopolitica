@@ -597,3 +597,46 @@ export function contingenciaHTML(d, ahora = Date.now()) {
   const pron = p.hoy || p.manana ? ` Pronóstico del SIMAT: hoy ${escAire(p.hoy || "N/D")}, mañana ${escAire(p.manana || "N/D")}.` : "";
   return `<p class="meta">Sin contingencia ambiental vigente según el SIMAT.${hnc}${pron}</p>`;
 }
+
+// ---- COVID-19: variantes (OMS y CDC) y noticias explicadas (data/covid.json, tools/salud/covid.py) ----
+export const COLOR_NIVEL_COVID = { bajo: "#2e9e5b", "atención": "#e0a100", alto: "#ed2124" };
+const IDIOMA_NOMBRE = { en: "inglés", pt: "portugués", fr: "francés", it: "italiano", de: "alemán" };
+
+/** Tarjeta completa: nivel con motivos, listas de la OMS, proporciones de los CDC y noticias con explicación. */
+export function covidHTML(d, ahora = Date.now()) {
+  if (!d?.generado_utc) return '<p class="meta">Sin datos de COVID-19 por ahora.</p>';
+  const e = escAire, color = COLOR_NIVEL_COVID[d.nivel] || "#9aa5a0";
+  const viejo = ahora - Date.parse(d.generado_utc) > 12 * 3600e3 ? ` <span class="meta">(dato del ${e(d.generado_utc.slice(0, 16).replace("T", " "))} UTC)</span>` : "";
+  const reciente = (f) => f && ahora - Date.parse(f) <= 60 * 864e5;
+  const lista = (tipo, nombre) => {
+    const xs = d.oms?.[tipo] || [];
+    return xs.length ? `<li><b>${nombre}:</b> ${xs.map((v) => `<a href="${e(v.url)}" target="_blank" rel="noopener noreferrer">${e(v.linaje)}</a>${v.designada ? ` <span class="meta">(${e(v.designada)})</span>` : ""}${reciente(v.designada) ? ' <span class="chip">nueva</span>' : ""}`).join(", ")}</li>`
+      : `<li><b>${nombre}:</b> ninguna</li>`;
+  };
+  const c = d.cdc;
+  const flecha = (x) => (x.nuevo ? '<span class="chip">nuevo</span>' : x.cambio == null ? "" : x.cambio > 0 ? `▲ ${x.cambio}` : x.cambio < 0 ? `▼ ${Math.abs(x.cambio)}` : "=");
+  const cdc = c?.linajes?.length ? `<p><b>Variantes que circulan en EUA</b> <span class="meta">(CDC, % de casos secuenciados en 4 semanas al ${e(c.periodo)}; cambio contra el ${e(c.anterior || "—")})</span></p>
+    <table class="tabla-mini"><thead><tr><th>Linaje</th><th>%</th><th>Cambio (puntos)</th><th>OMS</th></tr></thead><tbody>${c.linajes.slice(0, 8).map((x) =>
+      `<tr><td>${e(x.linaje)}</td><td>${e(x.pct)}</td><td>${flecha(x)}</td><td>${e(x.estatus_oms || "—")}</td></tr>`).join("")}</tbody></table>
+    <p class="meta">«—» en OMS: el linaje no está en sus listas por ese nombre (puede descender de una variante vigilada con otro alias).</p>` : "";
+  const notas = d.noticias || [];
+  const nota = (n) => `<li><a href="${e(n.url)}" target="_blank" rel="noopener noreferrer">${e(n.titulo)}</a>
+    <span class="meta">· ${e(n.medio)} · ${e(String(n.fecha).slice(0, 10))}${n.traducido ? ` · traducido del ${e(IDIOMA_NOMBRE[n.idioma] || "original")}` : n.idioma && n.idioma !== "es" && n.idioma !== "?" ? ` · en ${e(IDIOMA_NOMBRE[n.idioma] || n.idioma)}` : ""}</span>
+    <br><span class="meta">💡 ${e(n.explicacion)}</span></li>`;
+  const menciones = (d.variantes_en_noticias || []).length ? `<p class="meta">Variantes que más citan las noticias: ${d.variantes_en_noticias.map((v) => `${e(v.linaje)} (${e(v.notas)}${v.estatus_oms ? `, ${e(v.estatus_oms)}` : ""})`).join(", ")}.</p>` : "";
+  return `<div class="covid-nivel" style="--c:${color}"><b>Nivel: ${e(d.nivel)}</b>${viejo}<ul>${(d.motivos || []).map((m) => `<li>${e(m)}</li>`).join("")}</ul></div>
+    <p><b>Variantes que vigila la OMS</b></p><ul>${lista("voc", "De preocupación (VOC)")}${lista("voi", "De interés (VOI)")}${lista("vum", "Bajo monitoreo (VUM)")}</ul>
+    ${cdc}${menciones}
+    <p><b>Noticias de los últimos 7 días</b> <span class="meta">(${notas.length}; primero las que hablan de variantes)</span></p>
+    <ul class="covid-notas">${notas.slice(0, 8).map(nota).join("")}</ul>
+    ${notas.length > 8 ? `<details><summary class="meta">Ver ${notas.length - 8} noticias más</summary><ul class="covid-notas">${notas.slice(8).map(nota).join("")}</ul></details>` : ""}
+    <p class="meta">El nivel es una guía con reglas fijas, no un aviso oficial. Fuentes: <a href="${e(d.oms_url || "https://www.who.int/activities/tracking-SARS-CoV-2-variants")}" target="_blank" rel="noopener noreferrer">OMS</a>,
+    <a href="https://covid.cdc.gov/covid-data-tracker/#variant-proportions" target="_blank" rel="noopener noreferrer">CDC</a> y noticias (GDELT). En México, consulta a la Secretaría de Salud.</p>`;
+}
+
+/** Texto corto para el encabezado del bloque. */
+export function covidResumen(d) {
+  if (!d?.nivel) return "";
+  const vum = (d.oms?.vum || []).length, nuevas = (d.oms?.vum || []).concat(d.oms?.voi || []).filter((v) => v.designada && Date.now() - Date.parse(v.designada) <= 60 * 864e5).map((v) => v.linaje);
+  return `${d.nivel}${nuevas.length ? ` · nueva: ${nuevas.join(", ")}` : ` · ${vum} VUM`}`;
+}
