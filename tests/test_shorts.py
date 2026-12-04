@@ -122,6 +122,19 @@ def test_short_de_vigilancia_de_brotes(tmp_path):
     assert S.leer_salud(str(tmp_path / "no-existe")) == {}
 
 
+def test_la_misma_alerta_no_repite_el_short_de_brotes_al_dia_siguiente(tmp_path):
+    """Una alerta de hace más de 26 h sigue en la lista de brotes, pero ya no desplaza al tema del día."""
+    from datetime import timedelta
+    def con_fecha(fecha):
+        (tmp_path / "salud_oficial.geojson").write_text(json.dumps({"features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [0, 0]},
+            "properties": {"enfermedad": "Nipah", "enf_id": "nipah", "grupo": "grave", "lugar": "Kerala", "pais_iso3": "IND", "nivel": 3, "fuente": "OMS",
+                           "date": fecha.isoformat(), "url": "https://www.who.int/x"}}]}), encoding="utf-8")
+        return S.items_brotes(S.leer_salud(str(tmp_path)), ahora=AHORA)
+    assert con_fecha(AHORA - timedelta(hours=10))[0]["alerta"]
+    ayer = con_fecha(AHORA - timedelta(hours=30))
+    assert ayer and ayer[0]["titulo"].startswith("Nipah") and not ayer[0]["alerta"]
+
+
 def test_idioma_y_traduccion_de_titulares():
     assert S.idioma("Chasse aux ceintures de sécurité frauduleuses : la ceinture infrarouge est arrivée. Comment ça marche ?") == "fr"
     assert S.idioma("Polícia prende suspeitos de golpe do Pix em São Paulo") == "pt"

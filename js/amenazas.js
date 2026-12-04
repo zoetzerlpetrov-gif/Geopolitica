@@ -553,6 +553,35 @@ export function simatHTML(d, ahora = Date.now()) {
     <p class="meta">Fuente: <a href="https://www.aire.cdmx.gob.mx/" target="_blank" rel="noopener noreferrer">SIMAT, SEDEMA</a> · reporte de las ${escAire(d.hora_reporte || "—")} (se consulta cada hora).</p>`;
 }
 
+// NOM-020-SSA1-2021: límite de ozono para el promedio de 1 hora (0.090 ppm = 90 ppb).
+export const LIMITE_O3_1H = 90;
+
+/** Concentraciones oficiales por estación (promedio horario del SIMAT): máximo, mediana y detalle plegable. */
+export function concentracionesHTML(d, ahora = Date.now()) {
+  const c = d?.concentraciones;
+  if (!c || !d.generado_utc || ahora - Date.parse(d.generado_utc) > 3 * 3600e3) return "";
+  const lugar = Object.fromEntries((d.estaciones || []).map((e) => [e.clave, e.lugar]));
+  const nombre = (k) => (lugar[k] ? `${escAire(lugar[k])} (${escAire(k)})` : escAire(k));
+  const filas = [], detalle = [];
+  for (const [clave, x] of Object.entries(c)) {
+    const vals = Object.entries(x.valores || {}).sort((a, b) => b[1] - a[1]);
+    if (!vals.length) continue;
+    const orden = vals.map((v) => v[1]).sort((a, b) => a - b), mitad = orden.length >> 1;
+    const mediana = orden.length % 2 ? orden[mitad] : Math.round((orden[mitad - 1] + orden[mitad]) / 2);
+    const sobre = clave === "o3" ? vals.filter((v) => v[1] > LIMITE_O3_1H).length : 0;
+    const nota = clave === "o3" ? (sobre ? ` · <b>${sobre} de ${vals.length}</b> sobre el límite de 1 h de la NOM-020 (${LIMITE_O3_1H} ppb)` : ` · ninguna sobre el límite de 1 h de la NOM-020 (${LIMITE_O3_1H} ppb)`) : "";
+    filas.push(`<li><b>${escAire(x.nombre)}</b>: máximo <b>${vals[0][1]} ${escAire(x.unidad)}</b> en ${nombre(vals[0][0])} · mediana ${mediana} ${escAire(x.unidad)} (${vals.length} estaciones)${nota}</li>`);
+    detalle.push(`<p class="meta"><b>${escAire(x.nombre)}</b> (${escAire(x.unidad)}): ${vals.map(([k, v]) => `${escAire(k)} ${v}`).join(" · ")}</p>`);
+  }
+  if (!filas.length) return "";
+  const x0 = Object.values(c)[0];
+  return `<div class="aire-conc"><p><b>Concentraciones oficiales por estación</b> <span class="meta">(promedio horario, hora ${escAire(x0.hora)} del ${escAire(x0.fecha)})</span></p>
+    <ul>${filas.join("")}</ul>
+    <details><summary class="meta">Ver todas las estaciones</summary>${detalle.join("")}
+    <p class="meta">Son mediciones de cada estación, no un índice. Los «puntos IMECA» ya no son el índice oficial: desde la NOM-172-SEMARNAT-2019 se usa el Índice AIRE Y SALUD.
+    Fuente: <a href="https://www.aire.cdmx.gob.mx/estadisticas-consultas/concentraciones/" target="_blank" rel="noopener noreferrer">consulta de concentraciones del SIMAT</a>.</p></details></div>`;
+}
+
 /** Aviso de contingencia ambiental de la CAMe (boletín vigente) o línea «sin contingencia»; vacío si el dato es viejo. */
 export function contingenciaHTML(d, ahora = Date.now()) {
   if (!d?.generado_utc || ahora - Date.parse(d.generado_utc) > 3 * 3600e3) return "";

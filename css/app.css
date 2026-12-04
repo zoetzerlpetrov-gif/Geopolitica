@@ -347,6 +347,9 @@ button.mini { font-size: 11px; padding: 1px 6px; border-radius: 10px; border: 1p
 .hnc-dia.claro { color: #1a1a1a; }
 .hnc-dia.hoy { opacity: 1; outline: 2px solid var(--text); outline-offset: 1px; font-weight: 700; }
 .hnc-texto { font-size: 12px; margin: 6px 0 0; }
+.aire-conc { margin: 6px 0; font-size: 12.5px; line-height: 1.4; }
+.aire-conc ul { margin: 4px 0 4px 18px; padding: 0; }
+.aire-conc details p { margin: 4px 0; }
 .aviso-contingencia { margin: 8px 0; padding: 8px 10px; border-radius: 8px; border-left: 4px solid #ed2124; background: color-mix(in srgb, #ed2124 14%, transparent); font-size: 12.5px; line-height: 1.4; }
 .aqi-principal { display: flex; align-items: center; gap: 8px; margin: 8px 0 4px; }
 .aqi-num { min-width: 46px; text-align: center; border-radius: 8px; padding: 4px 6px; font: 700 18px/1.1 var(--mono); }

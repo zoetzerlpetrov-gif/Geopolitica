@@ -13,7 +13,7 @@ on:
         description: "Short especial: archivo de config/especiales/ (p. ej. config/especiales/2026-12-02-buffett-short.json)"
         required: false
   schedule:
-    - cron: "41 18 * * *"  # 12:41 en Ciudad de México (respaldo: el Reloj)
+    - cron: "11 15 * * *"  # 09:11 en Ciudad de México (respaldo: el Reloj); antes 12:41
 
 permissions:
   contents: read

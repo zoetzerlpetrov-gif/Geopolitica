@@ -58,3 +58,40 @@ def test_contingencia_y_hoy_no_circula():
 def test_pronostico_nd():
     p = '<div id="pronosticoaire"><div>AIRE Hoy:</div><div>MALA</div><div>Ma&ntilde;ana:</div><div>N/D</div>\n</div>\n</div>'
     assert S.pronostico(p) == {"hoy": "Mala", "manana": None}
+
+
+def test_concentraciones_por_estacion_toma_la_ultima_hora_con_dato():
+    pagina = """<table><tr><td>Promedios horarios de O3 ppb.</td></tr>
+    <tr><th>&nbsp;Fecha&nbsp;</th><th>Hora</th><th>ACO</th><th>AJM</th><th>BJU</th><th>MER</th><th>PED</th><th>TLI</th></tr>
+    <tr><td>04-12-2026</td><td>14</td><td>103</td><td>124</td><td>nr</td><td>90</td><td>88</td><td>140</td></tr>
+    <tr><td>04-12-2026</td><td>15</td><td>107</td><td>145</td><td>nr</td><td>95</td><td>99.5</td><td>155</td></tr>
+    <tr><td>04-12-2026</td><td>16</td><td>nr</td><td>nr</td><td>nr</td><td>nr</td><td>nr</td><td>nr</td></tr></table>"""
+    r = S.concentraciones(pagina)
+    assert r == {"fecha": "2026-12-04", "hora": 15, "valores": {"ACO": 107, "AJM": 145, "MER": 95, "PED": 99.5, "TLI": 155}}
+    assert S.concentraciones("<html>sin tabla</html>") is None
+
+
+def test_leer_concentraciones_el_dia_1_usa_el_mes_anterior_si_aun_no_hay_dato():
+    from datetime import datetime, timezone
+    pedidos = []
+
+    def bajar(url):
+        pedidos.append(url)
+        if "qmes=11" in url:
+            return "<tr><th>Fecha</th><th>Hora</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr><tr><td>30-11-2026</td><td>24</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>"
+        return "<html></html>"
+    r = S.leer_concentraciones(datetime(2026, 12, 1, 7, tzinfo=timezone.utc), bajar=bajar)
+    assert set(r) == {"o3", "pm2", "pm10"} and r["o3"]["fecha"] == "2026-11-30" and r["o3"]["unidad"] == "ppb"
+    assert any("anio=2026&qmes=12" in u for u in pedidos)
+
+
+def test_titulares_de_contingencia_que_siguen_vigentes_o_terminan():
+    from datetime import datetime, timezone
+    pub, ahora = datetime(2026, 12, 4, 21, 11, tzinfo=timezone.utc), datetime(2026, 12, 4, 22, 0, tzinfo=timezone.utc)
+    def portada(titulo):
+        p = f"<a href='contingencias/notas/comunicado55_12022026.pdf'>x</a><h3>{titulo}</h3>"
+        return S.fechar(S.leer_portada(p)["contingencia"], pub, ahora)
+    assert portada("CONTINÚA LA FASE I DE CONTINGENCIA AMBIENTAL ATMOSFÉRICA POR OZONO")["vigente"] is True
+    assert portada("SE ACTIVA LA FASE I DE CONTINGENCIA AMBIENTAL ATMOSFÉRICA POR OZONO")["vigente"] is True
+    assert portada("SE SUSPENDE LA FASE I DE CONTINGENCIA AMBIENTAL ATMOSFÉRICA POR OZONO")["vigente"] is False
+    assert portada("CONCLUYE LA FASE I DE CONTINGENCIA AMBIENTAL")["vigente"] is False
