@@ -151,14 +151,36 @@ test("concentraciones oficiales por estación: máximo, mediana y estaciones sob
     concentraciones: { o3: { nombre: "Ozono (O₃)", unidad: "ppb", fecha: "2026-12-04", hora: 15, valores: { TLI: 155, ACO: 91, AJM: 80, BJU: 60 } },
       pm2: { nombre: "PM2.5", unidad: "µg/m³", fecha: "2026-12-04", hora: 15, valores: { PED: 43, MER: 20, UIZ: 30 } } } };
   const h = concentracionesHTML(d, Date.parse("2026-12-04T21:30:00Z"));
-  assert.match(h, /máximo <b>155 ppb<\/b> en Tultitlán \(TLI\)/);
+  assert.match(h, /máximo <b>155 ppb<\/b> \(muy mala\) en Tultitlán \(TLI\)/);
   assert.match(h, /mediana 86 ppb/);
   assert.match(h, /<b>2 de 4<\/b> sobre el límite de 1 h de la NOM-020 \(90 ppb\)/);
-  assert.match(h, /PM2\.5<\/b>: máximo <b>43 µg\/m³<\/b> en PED · mediana 30/);
+  assert.match(h, /PM2\.5<\/b>: máximo <b>43 µg\/m³<\/b> \(aceptable\) en Pedregal \(PED\) · mediana 30/);
+  // Agrupado por entidad, CDMX primero, con nombre, municipio y color por categoría.
+  assert.ok(h.indexOf("Ciudad de México") < h.indexOf("Estado de México"));
+  assert.match(h, /<b>AJM<\/b><\/th><td>Ajusco Medio<br><span class="meta">Tlalpan<\/span>/);
+  assert.match(h, /background:#ed2124;color:#fff" title="Muy mala">155</);
+  assert.match(h, /class="conc-sd">—</);
+  assert.match(h, /Extremadamente mala/);
   assert.match(h, /IMECA/);
   assert.equal(concentracionesHTML(d, Date.parse("2026-12-05T02:00:00Z")), "");
   assert.equal(concentracionesHTML({ generado_utc: d.generado_utc }), "");
   assert.ok(!concentracionesHTML({ ...d, estaciones: [{ clave: "TLI", lugar: "<img src=x>" }] }, Date.parse("2026-12-04T21:30:00Z")).includes("<img"));
+  // Sigla fuera del catálogo: usa el lugar y la entidad del SIMAT, escapados.
+  const raro = concentracionesHTML({ ...d, estaciones: [{ clave: "ZZZ", lugar: "<b>x</b>", entidad: "Hidalgo" }],
+    concentraciones: { o3: { ...d.concentraciones.o3, valores: { ZZZ: 40 } } } }, Date.parse("2026-12-04T21:30:00Z"));
+  assert.match(raro, /&lt;b&gt;x&lt;\/b&gt; \(ZZZ\)/);
+  assert.match(raro, /<b>Hidalgo<\/b>/);
+});
+
+test("categoría de concentración según la NOM-172", async () => {
+  const { categoriaConcentracion } = await import("../../js/amenazas.js");
+  assert.equal(categoriaConcentracion("o3", 51), 0);
+  assert.equal(categoriaConcentracion("o3", 52), 1);
+  assert.equal(categoriaConcentracion("o3", 155), 3);
+  assert.equal(categoriaConcentracion("o3", 200), 4);
+  assert.equal(categoriaConcentracion("pm2", 43), 1);
+  assert.equal(categoriaConcentracion("pm10", 116), 2);
+  assert.equal(categoriaConcentracion("co", 3), null);
 });
 
 test("COVID-19: nivel, listas de la OMS, CDC y noticias traducidas, con todo escapado", async () => {
