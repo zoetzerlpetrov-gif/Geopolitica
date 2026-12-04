@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: ffmpeg y fuentes
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-inter || sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - name: Navegador (Playwright con Chromium)
@@ -39,7 +39,7 @@ jobs:
           PLAYWRIGHT_MODULE: /tmp/pw/node_modules/playwright
         run: node tools/marketing/piezas.mjs /tmp/vivos/marketing_borradores.json piezas/marketing/piezas
       - name: Copia descargable (14 días)
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: piezas-marketing-${{ github.run_number }}
           path: piezas/marketing/piezas

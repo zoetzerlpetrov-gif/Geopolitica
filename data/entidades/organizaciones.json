@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-11-30T17:15:47Z",
+ "generado_utc": "2026-11-30T17:49:36Z",
  "fuente": "Wikidata (CC0)",
  "registros": [
   {
@@ -5967,9 +5967,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q127981543",
    "sede": {
-    "lat": -6.17,
-    "lon": 106.82,
-    "ciudad": "Yakarta Central"
+    "lat": -6.1619,
+    "lon": 106.857,
+    "ciudad": "Kemayoran"
    },
    "indices": [],
    "personas": [],
@@ -11409,9 +11409,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q17022457",
    "sede": {
-    "lat": 50.8467,
-    "lon": 4.3525,
-    "ciudad": "Región de Bruselas-Capital"
+    "lat": 50.8331,
+    "lon": 4.3669,
+    "ciudad": "Ixelles"
    },
    "indices": [],
    "personas": [],
@@ -12295,9 +12295,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q176815",
    "sede": {
-    "lat": 46.2,
-    "lon": 6.15,
-    "ciudad": "Ginebra"
+    "lat": 46.2333,
+    "lon": 6.1167,
+    "ciudad": "Grand-Saconnex"
    },
    "indices": [],
    "personas": [],
@@ -16370,7 +16370,7 @@
    "nombre": "Oficina Internacional por la Paz",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "CHE",
+   "pais_iso3": "DEU",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q252420",
    "sede": {
@@ -16478,9 +16478,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q2534166",
    "sede": {
-    "lat": 51.5072,
-    "lon": -0.1275,
-    "ciudad": "Londres"
+    "lat": 51.4995,
+    "lon": -0.1333,
+    "ciudad": "Westminster"
    },
    "indices": [],
    "personas": [],
@@ -17720,9 +17720,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q283639",
    "sede": {
-    "lat": 46.218,
-    "lon": 6.166,
-    "ciudad": "Ginebra"
+    "lat": 46.2333,
+    "lon": 6.1167,
+    "ciudad": "Grand-Saconnex"
    },
    "indices": [],
    "personas": [],
@@ -18990,9 +18990,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q3063211",
    "sede": {
-    "lat": 48.8567,
-    "lon": 2.3522,
-    "ciudad": "París"
+    "lat": 48.8353,
+    "lon": 2.2414,
+    "ciudad": "Boulogne-Billancourt"
    },
    "indices": [],
    "personas": [],
@@ -19404,13 +19404,13 @@
    "nombre": "ABANTU for Development",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "GBR",
+   "pais_iso3": "KEN",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q31837436",
    "sede": {
-    "lat": 51.5072,
-    "lon": -0.1275,
-    "ciudad": "Londres"
+    "lat": -1.2864,
+    "lon": 36.8172,
+    "ciudad": "Nairobi"
    },
    "indices": [],
    "personas": [],
@@ -20896,13 +20896,13 @@
    "nombre": "European Aquatics",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "LUX",
+   "pais_iso3": "CHE",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q383128",
    "sede": {
-    "lat": 49.77,
-    "lon": 6.13,
-    "ciudad": "Luxemburgo"
+    "lat": 46.382,
+    "lon": 6.2389,
+    "ciudad": "Nyon"
    },
    "indices": [],
    "personas": [],
@@ -26396,9 +26396,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q5937516",
    "sede": {
-    "lat": 50.8467,
-    "lon": 4.3517,
-    "ciudad": "Bruselas"
+    "lat": 50.8361,
+    "lon": 4.3861,
+    "ciudad": "Etterbeek"
    },
    "indices": [],
    "personas": [],
@@ -30386,9 +30386,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q731200",
    "sede": {
-    "lat": 48.5343,
-    "lon": -123.0171,
-    "ciudad": "Friday Harbor"
+    "lat": 47.5,
+    "lon": -120.5,
+    "ciudad": "Washington"
    },
    "indices": [],
    "personas": [],
@@ -31254,13 +31254,13 @@
    "nombre": "Intelsat",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "LUX",
+   "pais_iso3": "BMU",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q778126",
    "sede": {
-    "lat": 49.6114,
-    "lon": 6.13,
-    "ciudad": "Luxemburgo"
+    "lat": 32.295,
+    "lon": -64.7831,
+    "ciudad": "Hamilton"
    },
    "indices": [],
    "personas": [],
@@ -32326,9 +32326,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q827927",
    "sede": {
-    "lat": 51.5072,
-    "lon": -0.1275,
-    "ciudad": "Londres"
+    "lat": 53.0,
+    "lon": -1.0,
+    "ciudad": "Inglaterra"
    },
    "indices": [],
    "personas": [],
@@ -42580,9 +42580,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q939743",
    "sede": {
-    "lat": 48.5949,
+    "lat": 48.595,
     "lon": 7.7719,
-    "ciudad": "Consejo de Europa"
+    "ciudad": "Palacio de Europa"
    },
    "indices": [],
    "personas": [],
@@ -45937,8 +45937,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57712",
-    "Q97400315"
+    "Q97400315",
+    "Q57712"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46136,8 +46136,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q28319076",
-    "Q43274"
+    "Q43274",
+    "Q28319076"
    ],
    "fuente": "wikidata",
    "url_fuente": null

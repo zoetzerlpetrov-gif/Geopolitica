@@ -1,30 +1,30 @@
 {
- "generado_utc": "2026-11-30T17:15:47Z",
+ "generado_utc": "2026-11-30T17:49:36Z",
  "pasos": {
   "jefes": {
    "estado": "ok",
    "registros": 343,
-   "segundos": 41
+   "segundos": 1
   },
   "organismos": {
    "estado": "ok",
    "registros": 74,
-   "segundos": 5
+   "segundos": 0
   },
   "organismos_amplio": {
    "estado": "ok",
    "registros": 1422,
-   "segundos": 72
+   "segundos": 2
   },
   "bolsas": {
    "estado": "ok",
    "registros": 1130,
-   "segundos": 17
+   "segundos": 1
   },
   "empresas": {
    "estado": "ok",
    "registros": 122,
-   "segundos": 9
+   "segundos": 1
   }
  },
  "familias": {
@@ -32,11 +32,11 @@
    "archivo": "data/entidades/organismos.geojson",
    "formato": "geojson",
    "objetos": 2196,
-   "bytes": 535765,
+   "bytes": 535777,
    "fuente": "wikidata",
    "estado": "ok",
    "error": null,
-   "actualizado_utc": "2026-11-30T17:15:47Z"
+   "actualizado_utc": "2026-11-30T17:49:36Z"
   }
  }
 }
