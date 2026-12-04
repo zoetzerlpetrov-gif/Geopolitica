@@ -175,7 +175,9 @@ OBJETIVOS = [["audiencia", "Crecer mi audiencia"], ["vender", "Vender un product
              ["educar", "Enseñar lo que sé"], ["comunidad", "Crear una comunidad"], ["diversion", "Compartir un pasatiempo"]]
 
 cfg = {"_nota": "Generado por tools/creadores/generar_config.py. Guía práctica para creadores; lo marcado «verificar» cambia seguido: confírmalo en la fuente oficial enlazada.",
-       "revisado": "2026-11", "objetivos": OBJETIVOS, "nichos": NICHOS, "plataformas": PLATAFORMAS, "monetizacion": MONETIZACION, "legal": LEGAL, "set": SET, "evaluacion": EVALUACION, "planes": PLANES}
+       "revisado": "2026-11", "objetivos": OBJETIVOS, "nichos": NICHOS, "plataformas": PLATAFORMAS, "monetizacion": MONETIZACION, "legal": LEGAL, "set": SET, "evaluacion": EVALUACION, "planes": PLANES,
+       # ID de cliente OAuth (Aplicación web) de Google para «Subir a mi YouTube». Es público, no es un secreto; vacío = botón oculto.
+       "youtube": {"client_id": ""}}
 with open(os.path.join(RAIZ, "config", "creadores.json"), "w", encoding="utf-8") as f:
     json.dump(cfg, f, ensure_ascii=False, indent=1)
     f.write("\n")

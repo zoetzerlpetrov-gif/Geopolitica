@@ -959,5 +959,8 @@
     "Biblioteca libre de imágenes y videos"
    ]
   }
- ]
+ ],
+ "youtube": {
+  "client_id": ""
+ }
 }
