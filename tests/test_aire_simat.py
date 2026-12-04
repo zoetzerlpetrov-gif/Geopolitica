@@ -34,3 +34,27 @@ def test_lee_indice_y_estaciones():
 
 def test_pagina_sin_indice():
     assert S.leer("<html>mantenimiento</html>") is None
+
+
+PORTADA = """<div id='colorhnc2' class='oculto' style='background:url(images/hnc/hnc/azul.gif);'><strong>9 y 0</strong></div>
+<a class='slideshow' href='https://www.aire.cdmx.gob.mx/contingencias/notas/comunicado54_12022026.pdf' target='_blank'>
+  <img src='contingencias/thumbs/thumb.jpg' alt='x'><h3>SE MANTIENE LA FASE I DE CONTINGENCIA AMBIENTAL ATMOSFÉRICA POR OZONO EN LA ZONA METROPOLITANA DEL VALLE DE MÉXICO</h3></a>"""
+
+
+def test_contingencia_y_hoy_no_circula():
+    from datetime import datetime, timezone
+    d = S.leer_portada(PORTADA)
+    c = d["contingencia"]
+    assert d["hoy_no_circulan"] == "9 y 0"
+    assert c["fase"] == "Fase I" and c["contaminante"] == "ozono" and c["accion"] == "mantiene" and c["boletin"] == 54
+    publicado = datetime(2026, 12, 4, 16, 22, tzinfo=timezone.utc)
+    assert S.fechar(dict(c), publicado, datetime(2026, 12, 4, 19, 0, tzinfo=timezone.utc))["vigente"] is True
+    # Un boletín de hace días ya no cuenta como vigente aunque siga en la portada.
+    assert S.fechar(dict(c), publicado, datetime(2026, 12, 7, 9, 0, tzinfo=timezone.utc))["vigente"] is False
+    suspendida = S.leer_portada(PORTADA.replace("SE MANTIENE", "SE SUSPENDE"))["contingencia"]
+    assert S.fechar(suspendida, publicado, datetime(2026, 12, 4, 19, 0, tzinfo=timezone.utc))["vigente"] is False
+
+
+def test_pronostico_nd():
+    p = '<div id="pronosticoaire"><div>AIRE Hoy:</div><div>MALA</div><div>Ma&ntilde;ana:</div><div>N/D</div>\n</div>\n</div>'
+    assert S.pronostico(p) == {"hoy": "Mala", "manana": None}

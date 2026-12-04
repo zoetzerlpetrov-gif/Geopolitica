@@ -141,7 +141,7 @@ async function iniciarAireVDM() {
     // Índice oficial (SIMAT): solo en la vista abierta; la vista de pago usa fuentes con licencia abierta.
     comercial ? null : getJSON("data/vivos/aire_simat.json", { bust: true }).catch(() => null)
   ]);
-  const oficial = A.simatHTML(simat);
+  const oficial = A.simatHTML(simat) + A.contingenciaHTML(simat);
   const esSensorComunitario = (p) => p.fuente?.startsWith("Sensor.Community");
   const cdmx = [...(regional?.features || []), ...(ciudades?.features || [])]
     .map((f) => f.properties)
@@ -2200,7 +2200,11 @@ async function iniciarRiesgos() {
   const hnc = A.hoyNoCircula();
   $("riesgos-vdm").innerHTML = `<div class="hnc-semana">${A.semanaHNC().map((d) => `<div class="hnc-dia${d.claro ? " claro" : ""}${d.hoy ? " hoy" : ""}" style="--c:${d.color}" title="${esc(d.engomado)}: placas ${esc(d.placas)}">
       ${d.hoy ? "HOY" : d.dia}<b>${esc(d.placas.replace(" y ", "·"))}</b>${esc(d.engomado)}</div>`).join("")}</div>
-    <p class="hnc-texto">${esc(hnc.texto)} El Doble No Circula solo aplica con contingencia declarada por la <a href="https://www.gob.mx/comisionambiental" target="_blank" rel="noopener noreferrer">CAMe</a>.</p>`;
+    <p class="hnc-texto">${esc(hnc.texto)} El Doble No Circula solo aplica con contingencia declarada por la <a href="https://www.gob.mx/comisionambiental" target="_blank" rel="noopener noreferrer">CAMe</a>.</p>
+    <div id="hnc-contingencia"></div>`;
+  // Contingencia vigente (boletín de la CAMe vía SIMAT, revisado cada hora): solo en la vista abierta.
+  if (LIC.vistaActual() !== "pago") getJSON("data/vivos/aire_simat.json", { bust: true })
+    .then((d) => { const el = $("hnc-contingencia"); if (el) el.innerHTML = A.contingenciaHTML(d); }).catch(() => {});
   const aireGlobalBloqueado = rv?.riesgos.has("aire") ?? (LIC.vistaActual() === "pago");
   const [man, esp, aireWrv, aireProp, feed] = await Promise.all([riesgos.manifiesto(), riesgos.espacial(),
     aireGlobalBloqueado ? null : cargarAireRegional(),
