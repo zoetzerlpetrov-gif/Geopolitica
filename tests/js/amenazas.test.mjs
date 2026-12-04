@@ -121,3 +121,14 @@ test("red y ciberseguridad: severidad de cortes, C2 y avisos ICS", () => {
   assert.equal(clasificar("avisos_ics", { explotados: 1 }).sev, 4);
   assert.equal(clasificar("avisos_ics", { criticos: 2, explotados: 0 }).sev, 3);
 });
+
+test("índice oficial del SIMAT: bloque con categoría y estaciones; vacío si es viejo", async () => {
+  const { simatHTML } = await import("../../js/amenazas.js");
+  const d = { generado_utc: "2026-12-04T16:10:00Z", indice: "Mala", nivel: 2, contaminantes: "PM10,PM2.5", riesgo: "Alto", hora_reporte: "10:00 h",
+    estaciones: [{ entidad: "CDMX", nivel: 2, categoria: "Mala" }, { entidad: "CDMX", nivel: 1, categoria: "Aceptable" }, { entidad: "CDMX", nivel: null }, { entidad: "Estado de México", nivel: 3 }] };
+  const h = simatHTML(d, Date.parse("2026-12-04T16:30:00Z"));
+  assert.match(h, /Mala/);
+  assert.match(h, /1 de 2 estaciones con dato en «Mala»/);
+  assert.equal(simatHTML(d, Date.parse("2026-12-04T20:00:00Z")), "");
+  assert.equal(simatHTML({ ...d, indice: "<b>x" }, Date.parse("2026-12-04T16:30:00Z")).includes("<b>x"), false);
+});

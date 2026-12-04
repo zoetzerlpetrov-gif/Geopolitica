@@ -533,3 +533,22 @@ export function feedAPuntos(items, estados) {
   }
   return out;
 }
+
+const escAire = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+// Colores del índice AIRE Y SALUD (NOM-172-SEMARNAT-2019), de Buena a Peligrosa.
+const COLOR_AIRE_SALUD = ["#9aca3c", "#f7ec0f", "#f8991d", "#ed2124", "#7d287d", "#7e0023"];
+
+/** Bloque del índice oficial del SIMAT (vacío si no hay dato o tiene más de 3 h). */
+export function simatHTML(d, ahora = Date.now()) {
+  if (!d?.indice || !d.generado_utc || ahora - Date.parse(d.generado_utc) > 3 * 3600e3) return "";
+  const color = COLOR_AIRE_SALUD[d.nivel] || "#9aa5a0";
+  const texto = d.nivel == null || d.nivel <= 2 ? "#111" : "#fff";
+  const cdmx = (d.estaciones || []).filter((e) => e.entidad === "CDMX" && e.nivel != null);
+  const peor = cdmx.length ? Math.max(...cdmx.map((e) => e.nivel)) : null;
+  const enPeor = cdmx.filter((e) => e.nivel === peor).length;
+  const detalle = peor != null ? ` · en la CDMX, ${enPeor} de ${cdmx.length} estaciones con dato en «${escAire(cdmx.find((e) => e.nivel === peor).categoria)}»` : "";
+  return `<div class="aqi-principal"><span class="aqi-num aqi-texto" style="background:${color};color:${texto}">${escAire(d.indice)}</span>
+      <span><b>Índice oficial AIRE Y SALUD</b><br><span class="meta">${escAire(d.contaminantes || "—")} · riesgo ${escAire((d.riesgo || "—").toLowerCase())}${detalle}</span></span></div>
+    <p class="meta">Fuente: <a href="https://www.aire.cdmx.gob.mx/" target="_blank" rel="noopener noreferrer">SIMAT, SEDEMA</a> · reporte de las ${escAire(d.hora_reporte || "—")} (se consulta cada hora).</p>`;
+}

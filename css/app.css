@@ -349,6 +349,7 @@ button.mini { font-size: 11px; padding: 1px 6px; border-radius: 10px; border: 1p
 .hnc-texto { font-size: 12px; margin: 6px 0 0; }
 .aqi-principal { display: flex; align-items: center; gap: 8px; margin: 8px 0 4px; }
 .aqi-num { min-width: 46px; text-align: center; border-radius: 8px; padding: 4px 6px; font: 700 18px/1.1 var(--mono); }
+.aqi-num.aqi-texto { font-size: 14px; max-width: 120px; white-space: normal; }
 .aqi-escala { position: relative; display: grid; grid-template-columns: 50fr 50fr 50fr 50fr 100fr 50fr; height: 10px; margin: 6px 0 2px; }
 .aqi-escala span:first-child { border-radius: 5px 0 0 5px; } .aqi-escala span:last-of-type { border-radius: 0 5px 5px 0; }
 .aqi-escala span { display: block; }
