@@ -3,6 +3,7 @@
 // cuenta activa (demo de 7 días o plan), también en el servidor (/cuenta/creador/datos). Fotos, clips y audio no se suben.
 import * as L from "./creadores-estudio-logica.js";
 import { REDES } from "./creadores-logica.js";
+import { enlaceCompra } from "./planes.js";
 
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const $ = (id) => document.getElementById(id);
@@ -334,7 +335,7 @@ function eventos() {
     try {
       const r = await M.grabarVideo({ canvas: c, escenas: V.escenas, medios: V.medios, estilo: estiloVideo(), audio: V.audio, alProgreso: (p) => { $("vi-prog").style.width = `${Math.round(p * 100)}%`; } });
       const a = document.createElement("a"); a.href = URL.createObjectURL(r.blob); a.download = `video-${$("vi-formato").value.replace(":", "x")}.${r.tipo.includes("mp4") ? "mp4" : "webm"}`; a.click();
-      $("vi-msg").innerHTML = `✅ Video listo (${r.segundos} s, ${r.tipo.includes("mp4") ? "MP4" : "WebM"}). ${r.tipo.includes("mp4") ? "" : "Si una red no acepta WebM, conviértelo a MP4 (YouTube sí lo acepta)."} Súbelo desde la app de cada red con el texto del paso 7.`;
+      $("vi-msg").innerHTML = `✅ Video listo (${r.segundos} s, ${r.tipo.includes("mp4") ? "MP4" : "WebM"}). ${r.tipo.includes("mp4") ? esc(r.aviso || "") : "Este navegador solo pudo hacer WebM, que Instagram no acepta: genera el video en Chrome, Edge o Safari actualizados para obtener MP4 (YouTube sí acepta WebM)."} Súbelo desde la app de cada red con el texto del paso 7.`;
     } catch (err) { $("vi-msg").innerHTML = `<span class="error">${esc(err.message)}</span>`; }
     $("vi-generar").disabled = false;
   });
@@ -360,10 +361,17 @@ function eventos() {
   for (const id of ["ev-inicio", "ev-meta"]) $(id).addEventListener("change", () => { S.evaluacion = { inicio: $("ev-inicio").value, meta: Number($("ev-meta").value) || 3 }; guardar("cr_evaluacion", S.evaluacion); pintarEvaluacion(); });
 }
 
+/** Enlace de pago del plan de creador (solo Mercado Pago en https), o null. */
+const enlacePago = (p) => enlaceCompra(p);
+
 function pintarPlanes() {
+  const conPago = CFG.planes.some((p) => enlacePago(p));
   $("cr-planes").innerHTML = CFG.planes.map((p) => `<div class="plan"><b>${esc(p.nombre)}</b><b class="precio">${p.precio_usd ? `${p.precio_usd} USD/mes` : `Gratis ${p.dias} días`}</b>
-    <ul>${p.incluye.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")
-    + '<p class="meta">Para contratar un plan escribe a DOMINUS desde <a href="soporte.html">Soporte</a>; el acceso se activa en tu misma cuenta.</p>';
+    <ul>${p.incluye.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+    ${enlacePago(p) ? `<a class="btn" href="${esc(enlacePago(p))}" target="_blank" rel="noopener noreferrer">Pagar con Mercado Pago</a>` : ""}</div>`).join("")
+    + (conPago
+      ? '<p class="meta">Paga con <b>el mismo correo con el que entras al estudio</b>: al confirmarse el pago, Mercado Pago avisa a DOMINUS y tu plan se activa solo en unos minutos. Si cancelas la suscripción, el plan termina al acabar el periodo pagado. ¿Dudas? <a href="soporte.html">Soporte</a>.</p>'
+      : '<p class="meta">Para contratar un plan escribe a DOMINUS desde <a href="soporte.html">Soporte</a>; el acceso se activa en tu misma cuenta.</p>');
 }
 
 if (typeof document !== "undefined" && $("cr-indice")) {

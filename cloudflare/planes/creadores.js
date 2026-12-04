@@ -1,11 +1,13 @@
 // DESTINOS_FIJOS: este módulo no llama a servicios externos; solo usa la base D1 (OSINT_PLANS_DB).
 // Cuenta de creador: demo de 7 días desde el primer ingreso, plan de cortesía o pagado (tabla dominus_cortesias con
-// producto «creadores») y lo que el creador guarda del estudio (perfil, ideas, guiones, calendario, métricas y evaluación).
+// producto «creadores»; los pagos con Mercado Pago los escribe mercadopago.js con creada_por «mercadopago») y lo que el creador guarda del estudio (perfil, ideas, guiones, calendario, métricas y evaluación).
 // Las fotos y los videos no se suben: se trabajan y se descargan en su equipo.
 //   GET  /cuenta/creador/estado          → { email, plan, vence, dias_restantes, activo }
 //   GET  /cuenta/creador/datos           → { datos: { clave: valor } }
 //   POST /cuenta/creador/datos           → { cambios: { clave: valor | null } }  (requiere plan activo)
 export const DIAS_DEMO = 7;
+export const TABLA_CORTESIAS = `CREATE TABLE IF NOT EXISTS dominus_cortesias (id INTEGER PRIMARY KEY AUTOINCREMENT, email TEXT NOT NULL, producto TEXT NOT NULL, plan TEXT NOT NULL DEFAULT '',
+    vence INTEGER NOT NULL, nota TEXT NOT NULL DEFAULT '', creada_por TEXT NOT NULL DEFAULT '', creada INTEGER NOT NULL DEFAULT (unixepoch()))`;
 export const CLAVES = /^cr_[a-z_]{1,24}$/;
 export const MAX_VALOR = 200000;
 export const MAX_CLAVES = 40;
@@ -18,8 +20,7 @@ async function asegurar(db) {
   await db.prepare("CREATE TABLE IF NOT EXISTS dominus_creadores (email TEXT PRIMARY KEY NOT NULL, inicio_demo INTEGER NOT NULL) STRICT").run();
   await db.prepare(`CREATE TABLE IF NOT EXISTS dominus_creador_datos (email TEXT NOT NULL, clave TEXT NOT NULL, valor TEXT NOT NULL, actualizado INTEGER NOT NULL,
     PRIMARY KEY (email, clave)) STRICT`).run();
-  await db.prepare(`CREATE TABLE IF NOT EXISTS dominus_cortesias (id INTEGER PRIMARY KEY AUTOINCREMENT, email TEXT NOT NULL, producto TEXT NOT NULL, plan TEXT NOT NULL DEFAULT '',
-    vence INTEGER NOT NULL, nota TEXT NOT NULL DEFAULT '', creada_por TEXT NOT NULL DEFAULT '', creada INTEGER NOT NULL DEFAULT (unixepoch()))`).run();
+  await db.prepare(TABLA_CORTESIAS).run();
   listas.add(db);
 }
 
