@@ -335,9 +335,24 @@ function eventos() {
     try {
       const r = await M.grabarVideo({ canvas: c, escenas: V.escenas, medios: V.medios, estilo: estiloVideo(), audio: V.audio, alProgreso: (p) => { $("vi-prog").style.width = `${Math.round(p * 100)}%`; } });
       const a = document.createElement("a"); a.href = URL.createObjectURL(r.blob); a.download = `video-${$("vi-formato").value.replace(":", "x")}.${r.tipo.includes("mp4") ? "mp4" : "webm"}`; a.click();
-      $("vi-msg").innerHTML = `✅ Video listo (${r.segundos} s, ${r.tipo.includes("mp4") ? "MP4" : "WebM"}). ${r.tipo.includes("mp4") ? esc(r.aviso || "") : "Este navegador solo pudo hacer WebM, que Instagram no acepta: genera el video en Chrome, Edge o Safari actualizados para obtener MP4 (YouTube sí acepta WebM)."} Súbelo desde la app de cada red con el texto del paso 7.`;
+      V.ultimo = r;
+      $("vi-msg").innerHTML = `✅ Video listo (${r.segundos} s, ${r.tipo.includes("mp4") ? "MP4" : "WebM"}). ${r.tipo.includes("mp4") ? esc(r.aviso || "") : "Este navegador solo pudo hacer WebM, que Instagram no acepta: genera el video en Chrome, Edge o Safari actualizados para obtener MP4 (YouTube sí acepta WebM)."} Súbelo desde la app de cada red con el texto del paso 7.${CFG.youtube?.client_id ? ' <button type="button" id="vi-youtube">▶️ Subir a mi YouTube (privado)</button>' : ""}`;
     } catch (err) { $("vi-msg").innerHTML = `<span class="error">${esc(err.message)}</span>`; }
     $("vi-generar").disabled = false;
+  });
+  // Publicar en el canal del creador: siempre privado; el token no se guarda.
+  $("vi-msg").addEventListener("click", async (e) => {
+    if (e.target.id !== "vi-youtube" || !V.ultimo) return;
+    const boton = e.target; boton.disabled = true;
+    try {
+      const Y = await import("./creadores-youtube.js");
+      const token = await Y.pedirPermiso(CFG.youtube.client_id);
+      const meta = Y.metadatosYouTube({ titulo: $("tx-titulo").value || S.guion?.resultado?.partes?.[0]?.texto || "Video",
+        descripcion: [$("tx-cuerpo").value, $("tx-cta").value].filter(Boolean).join("\n\n"), etiquetas: $("tx-etiquetas").value.split(/[,#\s]+/) });
+      boton.textContent = "Subiendo… 0 %";
+      const id = await Y.subirVideo({ token, blob: V.ultimo.blob, meta, alProgreso: (p) => { boton.textContent = `Subiendo… ${Math.round(p * 100)} %`; } });
+      boton.outerHTML = `<span>✅ Subido como <b>privado</b>: <a href="https://studio.youtube.com/video/${encodeURIComponent(id)}/edit" target="_blank" rel="noopener">revísalo en YouTube Studio</a> y hazlo público cuando quieras.</span>`;
+    } catch (err) { boton.disabled = false; boton.textContent = "▶️ Subir a mi YouTube (privado)"; boton.insertAdjacentHTML("afterend", ` <span class="error">${esc(err.message)}</span>`); }
   });
   // 7: trae el guion a los textos por red
   $("pu-desde-guion").addEventListener("click", () => {
