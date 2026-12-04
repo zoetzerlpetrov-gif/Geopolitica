@@ -197,7 +197,7 @@ def focos(oficial, noticias, ahora=None, horas=72, n=5):
                     "pais_iso3": nota.get("pais_iso3") or p.get("pais_iso3") or "", "grupo": p.get("grupo") or "otra",
                     "grave": (p.get("grupo") in GRAVES) or bool(p.get("severe")), "nuevo": bool(ini and ini >= limite), "notas": int(p.get("notas") or 1),
                     "fuente": nota.get("source") or p.get("source") or "", "url": url, "fecha": fin, "oficial": False,
-                    "nivel": 0, "kind": p.get("kind") or "", "cifras": cifras(titulo)})
+                    "nivel": 0, "kind": p.get("kind") or "", "cifras": cifras(titulo), "inicio": ini or fin})
     for f in (oficial or {}).get("features", []):
         p = f.get("properties") or {}
         fecha = _fecha(p.get("date"))
@@ -206,7 +206,7 @@ def focos(oficial, noticias, ahora=None, horas=72, n=5):
         out.append({"enfermedad": p["enfermedad"], "lugar": lugar_corto(p.get("lugar"), p.get("pais_iso3")), "pais_iso3": p.get("pais_iso3") or "", "grupo": p.get("grupo") or "otra",
                     "grave": p.get("grupo") in GRAVES or (p.get("nivel") or 0) >= 3, "nuevo": True, "notas": 1,
                     "fuente": (p.get("fuente") or "").split(" · ")[0], "url": p.get("url") or "", "fecha": fecha, "oficial": True, "nivel": p.get("nivel") or 0,
-                    "kind": p.get("enf_id") or "", "cifras": cifras(p.get("title") or "")})
+                    "kind": p.get("enf_id") or "", "cifras": cifras(p.get("title") or ""), "inicio": fecha})
     # Una sola entrada por enfermedad y país (gana la oficial, luego la de más notas).
     vistos, unicos = set(), []
     for x in sorted(out, key=lambda x: (not x["oficial"], -x["notas"])):

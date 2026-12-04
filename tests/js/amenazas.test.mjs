@@ -144,3 +144,19 @@ test("contingencia: aviso con boletín si está vigente; línea simple si no", a
   assert.match(contingenciaHTML({ ...base, contingencia: { vigente: false } }, ahora), /Sin contingencia/);
   assert.equal(contingenciaHTML(base, Date.parse("2026-12-05T19:30:00Z")), "");
 });
+
+test("concentraciones oficiales por estación: máximo, mediana y estaciones sobre el límite de ozono", async () => {
+  const { concentracionesHTML } = await import("../../js/amenazas.js");
+  const d = { generado_utc: "2026-12-04T21:00:00Z", estaciones: [{ clave: "TLI", lugar: "Tultitlán" }],
+    concentraciones: { o3: { nombre: "Ozono (O₃)", unidad: "ppb", fecha: "2026-12-04", hora: 15, valores: { TLI: 155, ACO: 91, AJM: 80, BJU: 60 } },
+      pm2: { nombre: "PM2.5", unidad: "µg/m³", fecha: "2026-12-04", hora: 15, valores: { PED: 43, MER: 20, UIZ: 30 } } } };
+  const h = concentracionesHTML(d, Date.parse("2026-12-04T21:30:00Z"));
+  assert.match(h, /máximo <b>155 ppb<\/b> en Tultitlán \(TLI\)/);
+  assert.match(h, /mediana 86 ppb/);
+  assert.match(h, /<b>2 de 4<\/b> sobre el límite de 1 h de la NOM-020 \(90 ppb\)/);
+  assert.match(h, /PM2\.5<\/b>: máximo <b>43 µg\/m³<\/b> en PED · mediana 30/);
+  assert.match(h, /IMECA/);
+  assert.equal(concentracionesHTML(d, Date.parse("2026-12-05T02:00:00Z")), "");
+  assert.equal(concentracionesHTML({ generado_utc: d.generado_utc }), "");
+  assert.ok(!concentracionesHTML({ ...d, estaciones: [{ clave: "TLI", lugar: "<img src=x>" }] }, Date.parse("2026-12-04T21:30:00Z")).includes("<img"));
+});

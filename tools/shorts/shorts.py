@@ -68,12 +68,21 @@ def leer_salud(carpeta=None):
     return out
 
 
+# Una alerta desplaza al tema del día solo si apareció en las últimas 26 h: un foco «nuevo» lo es durante 72 h y,
+# sin este límite, el mismo short de brotes salía tres días seguidos (3 y 4-dic-2026).
+ALERTA_HORAS = 26
+
+
 def items_brotes(salud, n=3, ahora=None):
-    """Titulares propios («Ébola en Uganda: aviso de OMS») de los focos a vigilar; la alerta va primero."""
+    """Titulares propios («Ébola en Uganda: aviso de OMS») de los focos a vigilar; la alerta va primero.
+    «alerta» marca solo las alertas que aparecieron en las últimas ALERTA_HORAS (las que cambian el tema del día)."""
+    ahora = ahora or datetime.now(timezone.utc)
     lista = V.focos(salud.get("oficial"), salud.get("noticias"), ahora=ahora, horas=72, n=8)
-    orden = V.alerta(lista) + [x for x in lista if x not in V.alerta(lista)]
+    alertas = V.alerta(lista)
+    orden = alertas + [x for x in lista if x not in alertas]
+    reciente = lambda x: (x.get("inicio") or x["fecha"]) >= ahora - timedelta(hours=ALERTA_HORAS)  # noqa: E731
     return [{"titulo": V.frase(x), "detalle": V.descripcion(x), "medio": x["fuente"] or "OMS", "url": x["url"], "seccion": "salud",
-             "alerta": x in V.alerta(lista)} for x in orden[:n]]
+             "alerta": x in alertas and reciente(x)} for x in orden[:n]]
 
 NOTICIERO = "https://dominusosint.com/data/vivos/noticiero.json"
 PALABRAS_ES = {"el", "la", "de", "que", "en", "los", "las", "y", "del", "un", "una", "por", "con", "para", "se", "su", "al", "es", "más"}

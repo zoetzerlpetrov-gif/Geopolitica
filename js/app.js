@@ -141,7 +141,7 @@ async function iniciarAireVDM() {
     // Índice oficial (SIMAT): solo en la vista abierta; la vista de pago usa fuentes con licencia abierta.
     comercial ? null : getJSON("data/vivos/aire_simat.json", { bust: true }).catch(() => null)
   ]);
-  const oficial = A.simatHTML(simat) + A.contingenciaHTML(simat);
+  const oficial = A.simatHTML(simat) + A.contingenciaHTML(simat) + A.concentracionesHTML(simat);
   const esSensorComunitario = (p) => p.fuente?.startsWith("Sensor.Community");
   const cdmx = [...(regional?.features || []), ...(ciudades?.features || [])]
     .map((f) => f.properties)
