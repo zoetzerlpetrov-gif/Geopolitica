@@ -167,8 +167,8 @@ EVALUACION = {
 
 PLANES = [
     {"id": "demo", "nombre": "Demo", "precio_usd": 0, "dias": 7, "incluye": ["Todo el estudio por 7 días", "Video con tus fotos y clips", "Guiones, textos y calendario"]},
-    {"id": "inicial", "nombre": "Creador inicial", "precio_usd": 5, "incluye": ["Estudio completo", "Videos de hasta 60 segundos", "Guardado en el servidor de tus ideas, guiones y métricas"]},
-    {"id": "creador", "nombre": "Creador", "precio_usd": 10, "incluye": ["Todo lo del plan inicial", "Videos de hasta 3 minutos", "Evaluación de 30 días con recomendaciones", "Biblioteca libre de imágenes y videos"]},
+    {"id": "inicial", "nombre": "Creador inicial", "precio_usd": 5, "compra_url": "", "mp_plan_id": "", "incluye": ["Estudio completo", "Videos de hasta 60 segundos", "Guardado en el servidor de tus ideas, guiones y métricas"]},
+    {"id": "creador", "nombre": "Creador", "precio_usd": 10, "compra_url": "", "mp_plan_id": "", "incluye": ["Todo lo del plan inicial", "Videos de hasta 3 minutos", "Evaluación de 30 días con recomendaciones", "Biblioteca libre de imágenes y videos"]},
 ]
 
 OBJETIVOS = [["audiencia", "Crecer mi audiencia"], ["vender", "Vender un producto o servicio"], ["monetizar", "Ganar dinero con las plataformas"], ["marca", "Construir mi marca personal"],

@@ -938,6 +938,8 @@
    "id": "inicial",
    "nombre": "Creador inicial",
    "precio_usd": 5,
+   "compra_url": "",
+   "mp_plan_id": "",
    "incluye": [
     "Estudio completo",
     "Videos de hasta 60 segundos",
@@ -948,6 +950,8 @@
    "id": "creador",
    "nombre": "Creador",
    "precio_usd": 10,
+   "compra_url": "",
+   "mp_plan_id": "",
    "incluye": [
     "Todo lo del plan inicial",
     "Videos de hasta 3 minutos",

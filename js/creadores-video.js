@@ -121,15 +121,104 @@ export function formatoGrabacion() {
   return (typeof MediaRecorder !== "undefined" && opciones.find((m) => MediaRecorder.isTypeSupported(m))) || "";
 }
 
+// Códecs H.264 que se prueban con WebCodecs (de mayor a menor calidad): High, Main y Baseline nivel 4.0, que cubre 1080×1920.
+const AVC = ["avc1.640028", "avc1.4d0028", "avc1.42e028"];
+
+/** ¿Puede este navegador hacer MP4 con WebCodecs (H.264 del propio navegador)? Devuelve { video, audio } o null. */
+export async function codecsMP4(W, H) {
+  if (typeof VideoEncoder === "undefined" || typeof VideoFrame === "undefined") return null;
+  let video = null;
+  for (const codec of AVC) {
+    try { if ((await VideoEncoder.isConfigSupported({ codec, width: W, height: H, bitrate: 6_000_000, framerate: 30 })).supported) { video = codec; break; } } catch { /* siguiente */ }
+  }
+  if (!video) return null;
+  // Audio: AAC (lo aceptan todas las redes); si el navegador no lo codifica, Opus dentro del MP4.
+  let audio = null;
+  if (typeof AudioEncoder !== "undefined") {
+    for (const codec of ["mp4a.40.2", "opus"]) {
+      try { if ((await AudioEncoder.isConfigSupported({ codec, sampleRate: 48000, numberOfChannels: 2, bitrate: 128000 })).supported) { audio = codec; break; } } catch { /* siguiente */ }
+    }
+  }
+  return { video, audio };
+}
+
+/** Codifica el audio (archivo) a partir de muestras ya decodificadas, recortado a `segundos`. */
+async function codificarAudio(muxer, codec, archivo, segundos) {
+  const ctx = new OfflineAudioContext(2, Math.ceil(48000 * segundos), 48000);
+  const buf = await ctx.decodeAudioData(await archivo.arrayBuffer());
+  const fuente = ctx.createBufferSource(); fuente.buffer = buf; fuente.connect(ctx.destination); fuente.start();
+  const pcm = await ctx.startRendering();  // remuestreado a 48 kHz estéreo y recortado a la duración del video
+  const enc = new AudioEncoder({ output: (c, m) => muxer.addAudioChunk(c, m), error: (e) => { throw e; } });
+  enc.configure({ codec, sampleRate: 48000, numberOfChannels: 2, bitrate: 128000 });
+  const BLOQUE = 4800;  // 0.1 s
+  for (let i = 0; i < pcm.length; i += BLOQUE) {
+    const n = Math.min(BLOQUE, pcm.length - i), datos = new Float32Array(n * 2);
+    datos.set(pcm.getChannelData(0).subarray(i, i + n), 0); datos.set(pcm.getChannelData(1).subarray(i, i + n), n);
+    const ad = new AudioData({ format: "f32-planar", sampleRate: 48000, numberOfFrames: n, numberOfChannels: 2, timestamp: Math.round(i / 48000 * 1e6), data: datos });
+    enc.encode(ad); ad.close();
+  }
+  await enc.flush(); enc.close();
+}
+
+/** Como grabarVideo, pero arma un MP4 con WebCodecs: para navegadores cuyo MediaRecorder solo graba WebM (p. ej. Firefox). */
+async function grabarVideoMP4({ canvas, escenas, medios, estilo, audio, total, codecs, alProgreso, senal }) {
+  const { Muxer, ArrayBufferTarget } = await import("../vendor/mp4-muxer/mp4-muxer.js");
+  const [W, H] = [canvas.width, canvas.height], ctx = canvas.getContext("2d");
+  const conAudio = Boolean(audio && codecs.audio);
+  const muxer = new Muxer({ target: new ArrayBufferTarget(), fastStart: "in-memory", firstTimestampBehavior: "offset",
+    video: { codec: "avc", width: W, height: H, frameRate: 30 },
+    ...(conAudio ? { audio: { codec: codecs.audio === "opus" ? "opus" : "aac", numberOfChannels: 2, sampleRate: 48000 } } : {}) });
+  let fallo = null;
+  const enc = new VideoEncoder({ output: (c, m) => muxer.addVideoChunk(c, m), error: (e) => { fallo = e; } });
+  enc.configure({ codec: codecs.video, width: W, height: H, bitrate: 6_000_000, framerate: 30, avc: { format: "avc" } });
+  let actual = -2, cuadros = 0;
+  const reproducirClip = (k) => {
+    for (const m of medios) if (m.tipo === "video") m.el.pause();
+    const m = k >= 0 ? medios[escenas[k].medio] : null;
+    if (m?.tipo === "video") { m.el.currentTime = 0; m.el.loop = true; m.el.play().catch(() => {}); }
+  };
+  const t0 = performance.now();
+  await new Promise((ok) => {
+    const paso = () => {
+      const t = (performance.now() - t0) / 1000;
+      if (t >= total || senal?.aborted || fallo) return ok();
+      const { escena } = dibujarInstante(ctx, W, H, t, escenas, medios, estilo);
+      if (escena !== actual) { actual = escena; reproducirClip(escena); }
+      // Un cuadro cada 1/30 s de tiempo real (rAF puede ir a 60 o 120 Hz).
+      if (t >= cuadros / 30) {
+        const f = new VideoFrame(canvas, { timestamp: Math.round(t * 1e6), duration: Math.round(1e6 / 30) });
+        enc.encode(f, { keyFrame: cuadros % 60 === 0 }); f.close(); cuadros++;
+      }
+      alProgreso(t / total * (conAudio ? 0.95 : 1));
+      requestAnimationFrame(paso);
+    };
+    requestAnimationFrame(paso);
+  });
+  reproducirClip(-1);
+  await enc.flush(); enc.close();
+  if (fallo) throw new Error(`No se pudo codificar el MP4: ${fallo.message}`);
+  if (conAudio) await codificarAudio(muxer, codecs.audio, audio, total);
+  muxer.finalize();
+  alProgreso(1);
+  return { blob: new Blob([muxer.target.buffer], { type: "video/mp4" }), tipo: "video/mp4", segundos: Math.round(total),
+    aviso: audio && !codecs.audio ? "Este navegador no puede codificar el audio: el MP4 salió sin sonido. Usa Chrome o Edge para incluirlo."
+      : codecs.audio === "opus" ? "El audio va en Opus dentro del MP4: YouTube y TikTok lo aceptan; si Instagram lo rechaza, genera el video en Chrome o Edge (audio AAC)." : "" };
+}
+
 /**
  * Graba el video completo en tiempo real y devuelve { blob, tipo, segundos }.
  * op = { canvas, escenas, medios, estilo, audio (File|Blob|null), creditosSeg, alProgreso(0..1), senal (AbortSignal) }
  */
 export async function grabarVideo({ canvas, escenas, medios, estilo = {}, audio = null, creditosSeg = 3, alProgreso = () => {}, senal = null }) {
   const tipo = formatoGrabacion();
-  if (!tipo || !canvas.captureStream) throw new Error("Este navegador no puede grabar video. Usa Chrome, Edge o Firefox actualizados en computadora.");
   const [W, H] = [canvas.width, canvas.height], ctx = canvas.getContext("2d");
   const total = escenas.reduce((s, e) => s + e.dur, 0) + (medios.some((m) => m.licencia) || estilo.marca ? creditosSeg : 0);
+  // MP4 siempre que se pueda: si MediaRecorder no graba MP4 (p. ej. Firefox), se arma con WebCodecs; WebM solo como último recurso.
+  if (!tipo.startsWith("video/mp4")) {
+    const codecs = await codecsMP4(W, H);
+    if (codecs) return grabarVideoMP4({ canvas, escenas, medios, estilo, audio, total, codecs, alProgreso, senal });
+  }
+  if (!tipo || !canvas.captureStream) throw new Error("Este navegador no puede grabar video. Usa Chrome, Edge o Firefox actualizados en computadora.");
   const flujo = canvas.captureStream(30);
   let audioCtx = null, pista = null;
   if (audio) {

@@ -1,10 +1,13 @@
 // DESTINOS_FIJOS: solo llama a https://api.mercadopago.com/preapproval/{id} y /authorized_payments/{id} (URLs literales).
 // Alta y baja automáticas de planes con Mercado Pago (suscripciones). Mercado Pago avisa a
 // POST /cuenta/mercadopago/aviso; el Worker comprueba la firma (x-signature, HMAC-SHA256 con MP_WEBHOOK_SECRET), consulta
-// la suscripción en la API con MP_ACCESS_TOKEN y activa o desactiva el plan del correo en D1 (dominus_memberships_email).
+// la suscripción en la API con MP_ACCESS_TOKEN y activa o desactiva el plan del correo en D1 (dominus_memberships_email;
+// los planes del Estudio para creadores, en dominus_cortesias con producto «creadores»).
 // Nunca confía en el contenido del aviso: solo toma de él el id y vuelve a preguntar a Mercado Pago.
 // Secretos del Worker: MP_ACCESS_TOKEN (credencial de producción) y MP_WEBHOOK_SECRET (clave secreta de los avisos).
 import config from "../../config/planes.json" with { type: "json" };
+import creadores from "../../config/creadores.json" with { type: "json" };
+import { TABLA_CORTESIAS } from "./creadores.js";
 
 const CORREO = /^[^\s@<>"']{1,64}@[A-Za-z0-9.-]{1,190}\.[A-Za-z]{2,24}$/;
 const ID = /^[A-Za-z0-9_-]{1,64}$/;
@@ -47,6 +50,38 @@ export function planDeSuscripcion(s) {
   return porNombre.length === 1 ? porNombre[0].id : null;
 }
 
+/** Plan del Estudio para creadores de una suscripción (por mp_plan_id o por nombre: «Creador inicial» antes que «Creador»). */
+export function planCreadorDeSuscripcion(s) {
+  const pagados = creadores.planes.filter((p) => p.precio_usd > 0);
+  const porId = pagados.find((p) => p.mp_plan_id && p.mp_plan_id === s?.preapproval_plan_id);
+  if (porId) return porId.id;
+  const nombre = String(s?.reason || "").toLowerCase();
+  // El nombre más largo primero: «Creador inicial» también contiene «Creador».
+  const porNombre = [...pagados].sort((a, b) => b.nombre.length - a.nombre.length).find((p) => new RegExp(`\\b${p.nombre.toLowerCase()}\\b`).test(nombre));
+  return porNombre ? porNombre.id : null;
+}
+
+/** Alta o baja automática de un plan de creador: una fila de dominus_cortesias con creada_por «mercadopago». */
+async function aplicarCreador(db, email, plan, estado, s) {
+  await db.prepare(TABLA_CORTESIAS).run();
+  const t = Math.floor(Date.now() / 1000);
+  if (estado === "authorized") {
+    const prox = Date.parse(s.next_payment_date || "");
+    const vence = (Number.isFinite(prox) ? Math.floor(prox / 1000) : t + 31 * 86400) + GRACIA_S;
+    await db.batch([
+      db.prepare("DELETE FROM dominus_cortesias WHERE email = ? AND producto = 'creadores' AND creada_por = 'mercadopago'").bind(email),
+      db.prepare("INSERT INTO dominus_cortesias (email, producto, plan, vence, nota, creada_por) VALUES (?, 'creadores', ?, ?, ?, 'mercadopago')")
+        .bind(email, plan, vence, `Suscripción de Mercado Pago ${String(s.id || "").slice(0, 64)}`)
+    ]);
+    return { estado: "activado", email, plan: `creadores:${plan}` };
+  }
+  if (["cancelled", "paused"].includes(estado)) {
+    await db.prepare("UPDATE dominus_cortesias SET vence = ? WHERE email = ? AND producto = 'creadores' AND creada_por = 'mercadopago' AND plan = ? AND vence > ?").bind(t, email, plan, t).run();
+    return { estado: estado === "paused" ? "pausado" : "cancelado", email, plan: `creadores:${plan}` };
+  }
+  return { estado: `sin-cambio:${estado.slice(0, 20)}`, email, plan: `creadores:${plan}` };
+}
+
 async function api(ruta, env) {
   const r = await fetch(`https://api.mercadopago.com${ruta}`, { headers: { Authorization: `Bearer ${env.MP_ACCESS_TOKEN.trim()}` }, redirect: "manual", signal: AbortSignal.timeout(15000) });
   if (!r.ok) throw Object.assign(new Error(`Mercado Pago respondió ${r.status}`), { status: r.status });
@@ -64,7 +99,10 @@ async function preparar(db, tablaEmail) {
 export async function aplicarSuscripcion(db, s) {
   const email = String(s?.payer_email || "").toLowerCase(), plan = planDeSuscripcion(s), estado = String(s?.status || "");
   if (!CORREO.test(email)) return { estado: "sin-correo", email: null, plan };
-  if (!plan) return { estado: "plan-desconocido", email, plan: null };
+  if (!plan) {
+    const creador = planCreadorDeSuscripcion(s);
+    return creador ? aplicarCreador(db, email, creador, estado, s) : { estado: "plan-desconocido", email, plan: null };
+  }
   if (estado === "authorized") {
     const prox = Date.parse(s.next_payment_date || "");
     const vence = Number.isFinite(prox) ? Math.floor(prox / 1000) + GRACIA_S : null;
