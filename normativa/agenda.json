@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-04T03:34:06Z",
- "agregadas_hoy": 5,
+ "generado_utc": "2026-12-04T22:13:30Z",
+ "agregadas_hoy": 0,
  "resumen": {
   "en_curso": 42,
   "federal": 42,
@@ -8,11 +8,12 @@
   "publicadas": 1,
   "alta_probabilidad": 17,
   "por_sector": {
-   "sin sector": 31,
+   "sin sector": 30,
    "energia_electrica": 5,
    "seguros": 3,
    "manufactura_immex": 2,
    "aeronautico": 1,
+   "farmaceutico": 1,
    "logistica": 1,
    "transporte_pasajeros": 1,
    "automotriz": 1,
@@ -194,18 +195,6 @@
    "estado": "en curso",
    "notas": [
     {
-     "t": "Congreso aprueba nueva Ley de Protección Animal en México; contempla multas de hasta 234 mil pesos por maltrato",
-     "u": "https://rancherita.com.mx/noticias/detalles/200683/congreso-aprueba-nueva-ley-de-proteccion-animal-en-mexico-contempla-multas-de-hasta-234-mil-pesos-por-maltrato.html",
-     "m": "rancherita.com.mx",
-     "f": "2026-11-19"
-    },
-    {
-     "t": "Aprueban nueva ley de protección animal - Noticias Quadratín Chihuahua",
-     "u": "https://chihuahua.quadratin.com.mx/principal/aprueban-nueva-ley-de-proteccion-animal/",
-     "m": "quadratin.com.mx",
-     "f": "2026-11-21"
-    },
-    {
      "t": "Delicias se suma a batalla legal de más de 200 municipios contra nueva ley federal de impuestos",
      "u": "https://chihuahua.quadratin.com.mx/municipios/delicias-se-suma-a-batalla-legal-de-mas-de-200-municipios-contra-nueva-ley-federal-de-impuestos/",
      "m": "quadratin.com.mx",
@@ -240,6 +229,18 @@
      "u": "https://www.infobae.com/mexico/2026/12/04/claudia-sheinbaum-envia-a-diputados-dos-iniciativas-para-reformar-las-leyes-de-aeropuertos-y-aviacion-civil/",
      "m": "Infobae México",
      "f": "2026-12-04"
+    },
+    {
+     "t": "Sheinbaum envía a Diputados reformas a las leyes de Aviación Civil y de Aeropuertos",
+     "u": "https://mvsnoticias.com/nacional/2026/12/3/sheinbaum-envia-a-diputados-reformas-a-las-leyes-de-aviacion-civil-y-de-aeropuertos-755734.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-04"
+    },
+    {
+     "t": "Sheinbaum propone reformar las leyes de Aeropuertos",
+     "u": "https://pulsoslp.com.mx/nacional/sheinbaum-propone-reformar-las-leyes-de-aeropuertos/2114257",
+     "m": "pulsoslp.com.mx",
+     "f": "2026-12-04"
     }
    ],
    "temas": [
@@ -258,6 +259,85 @@
    "leyes_ids": []
   },
   {
+   "id": "AG:216c5d3feb05",
+   "detectado": "2026-11-26",
+   "actualizado": "2026-12-04",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados aprueban nueva Ley del IMSS-Bienestar para regular servicios de salud gratuitos",
+   "url": "https://www.infobae.com/mexico/2026/12/02/diputados-aprueban-nueva-ley-del-imss-bienestar-para-regular-servicios-de-salud-gratuitos/",
+   "medio": "Infobae México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "farmaceutico"
+   ],
+   "temas": [
+    "salud",
+    "trabajo"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Envía Presidencia a San Lázaro iniciativa de ley del IMSS-Bienestar",
+     "u": "https://www.jornada.com.mx/2026/11/26/politica/010n2pol?partner=rss",
+     "m": "La Jornada (política)",
+     "f": "2026-11-26"
+    },
+    {
+     "t": "Diputados aprueban nueva Ley del IMSS-Bienestar para regular servicios de salud gratuitos",
+     "u": "https://www.infobae.com/mexico/2026/12/02/diputados-aprueban-nueva-ley-del-imss-bienestar-para-regular-servicios-de-salud-gratuitos/",
+     "m": "Infobae México",
+     "f": "2026-12-02"
+    },
+    {
+     "t": "Prevén Diputados aprobar nueva ley del IMSS-Bienestar",
+     "u": "https://mvsnoticias.com/nacional/2026/12/2/preven-diputados-aprobar-nueva-ley-del-imss-bienestar-755526.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-02"
+    },
+    {
+     "t": "Diputados aprueban nueva ley del IMSS-Bienestar sin respaldo del PAN, PRI y MC",
+     "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-nueva-ley-del-imss-bienestar-sin-respaldo-del-pan-pri-y-mc-33418821",
+     "m": "El Sol de México",
+     "f": "2026-12-02"
+    },
+    {
+     "t": "Diputados aprueban en lo general nueva ley del IMSS-Bienestar; estados deberán aportar recursos",
+     "u": "https://www.razon.com.mx/mexico/2026/12/02/diputados-aprueban-en-lo-general-nueva-ley-del-imss-bienestar-estados-deberan-aportar-recursos/",
+     "m": "razon.com.mx",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Nueva Ley IMSS-Bienestar: qué cambia en los recursos de los estados y el abasto de medicamentos",
+     "u": "https://www.infobae.com/mexico/2026/12/04/nueva-ley-imss-bienestar-que-cambia-en-los-recursos-de-los-estados-y-el-abasto-de-medicamentos/",
+     "m": "Infobae México",
+     "f": "2026-12-04"
+    },
+    {
+     "t": "Respalda Gerardo Ulloa nueva Ley del IMSS-Bienestar",
+     "u": "https://edomex.quadratin.com.mx/respalda-gerardo-ulloa-nueva-ley-del-imss-bienestar/",
+     "m": "quadratin.com.mx",
+     "f": "2026-12-04"
+    },
+    {
+     "t": "Acceso universal a la salud, tema presente en los encuentros regionales de Torres Piña ante nueva ley del IMSS-Bienestar",
+     "u": "https://www.lavozdemichoacan.com.mx/michoacan/politica-michoacan/acceso-universal-salud-encuentros-regionales-torres-pina-ley-imss-bienestar-2026/",
+     "m": "lavozdemichoacan.com.mx",
+     "f": "2026-12-04"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2027-02"
+   ]
+  },
+  {
    "id": "AG:25fb65ef2a7d",
    "detectado": "2026-12-04",
    "actualizado": "2026-12-04",
@@ -274,8 +354,8 @@
    "leyes_ids": [],
    "sectores": [],
    "temas": [
-    "empresas",
-    "agua"
+    "agua",
+    "empresas"
    ],
    "estado": "en curso",
    "notas": [
@@ -363,71 +443,6 @@
    "ventana": [
     "2027-01",
     "2027-03"
-   ]
-  },
-  {
-   "id": "AG:216c5d3feb05",
-   "detectado": "2026-11-26",
-   "actualizado": "2026-12-03",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "aprobada_camara",
-   "etapa_nombre": "Aprobada en una cámara (minuta)",
-   "probabilidad": 0.8,
-   "horizonte_meses": "1–3",
-   "titulo": "Diputados aprueban nueva Ley del IMSS-Bienestar para regular servicios de salud gratuitos",
-   "url": "https://www.infobae.com/mexico/2026/12/02/diputados-aprueban-nueva-ley-del-imss-bienestar-para-regular-servicios-de-salud-gratuitos/",
-   "medio": "Infobae México",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "salud",
-    "trabajo"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Diputados reciben iniciativa de Ley del IMSS-Bienestar",
-     "u": "https://www.excelsior.com.mx/nacional/camara-diputados-iniciativa-ley-servicios-salud-imss-bienestar-sheinbaum",
-     "m": "excelsior.com.mx",
-     "f": "2026-11-26"
-    },
-    {
-     "t": "Envía Presidencia a San Lázaro iniciativa de ley del IMSS-Bienestar",
-     "u": "https://www.jornada.com.mx/2026/11/26/politica/010n2pol?partner=rss",
-     "m": "La Jornada (política)",
-     "f": "2026-11-26"
-    },
-    {
-     "t": "Diputados aprueban nueva Ley del IMSS-Bienestar para regular servicios de salud gratuitos",
-     "u": "https://www.infobae.com/mexico/2026/12/02/diputados-aprueban-nueva-ley-del-imss-bienestar-para-regular-servicios-de-salud-gratuitos/",
-     "m": "Infobae México",
-     "f": "2026-12-02"
-    },
-    {
-     "t": "Prevén Diputados aprobar nueva ley del IMSS-Bienestar",
-     "u": "https://mvsnoticias.com/nacional/2026/12/2/preven-diputados-aprobar-nueva-ley-del-imss-bienestar-755526.html",
-     "m": "MVS Noticias",
-     "f": "2026-12-02"
-    },
-    {
-     "t": "Diputados aprueban nueva ley del IMSS-Bienestar sin respaldo del PAN, PRI y MC",
-     "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-nueva-ley-del-imss-bienestar-sin-respaldo-del-pan-pri-y-mc-33418821",
-     "m": "El Sol de México",
-     "f": "2026-12-02"
-    },
-    {
-     "t": "Diputados aprueban en lo general nueva ley del IMSS-Bienestar; estados deberán aportar recursos",
-     "u": "https://www.razon.com.mx/mexico/2026/12/02/diputados-aprueban-en-lo-general-nueva-ley-del-imss-bienestar-estados-deberan-aportar-recursos/",
-     "m": "razon.com.mx",
-     "f": "2026-12-03"
-    }
-   ],
-   "confirmacion": "varios medios",
-   "ventana": [
-    "2026-12",
-    "2027-02"
    ]
   },
   {
@@ -555,8 +570,8 @@
    "leyes_ids": [],
    "sectores": [],
    "temas": [
-    "telecom_internet",
-    "seguridad_justicia"
+    "seguridad_justicia",
+    "telecom_internet"
    ],
    "estado": "en curso",
    "notas": [
