@@ -556,30 +556,102 @@ export function simatHTML(d, ahora = Date.now()) {
 // NOM-020-SSA1-2021: límite de ozono para el promedio de 1 hora (0.090 ppm = 90 ppb).
 export const LIMITE_O3_1H = 90;
 
-/** Concentraciones oficiales por estación (promedio horario del SIMAT): máximo, mediana y detalle plegable. */
+// Catálogo de estaciones de la Red Automática de Monitoreo Atmosférico (RAMA) del SIMAT: sigla → nombre, alcaldía o municipio y entidad.
+export const ESTACIONES_SIMAT = {
+  ACO: ["Acolman", "Acolman", "Estado de México"], AJM: ["Ajusco Medio", "Tlalpan", "CDMX"], AJU: ["Ajusco", "Tlalpan", "CDMX"],
+  ATI: ["Atizapán", "Atizapán de Zaragoza", "Estado de México"], BJU: ["Benito Juárez", "Benito Juárez", "CDMX"],
+  CAM: ["Camarones", "Azcapotzalco", "CDMX"], CCA: ["Centro de Ciencias de la Atmósfera (UNAM)", "Coyoacán", "CDMX"],
+  CHO: ["Chalco", "Chalco", "Estado de México"], CUA: ["Cuajimalpa", "Cuajimalpa de Morelos", "CDMX"],
+  CUT: ["Cuautitlán", "Tepotzotlán", "Estado de México"], FAC: ["FES Acatlán", "Naucalpan de Juárez", "Estado de México"],
+  FAR: ["FES Aragón", "Nezahualcóyotl", "Estado de México"], GAM: ["Gustavo A. Madero", "Gustavo A. Madero", "CDMX"],
+  HGM: ["Hospital General de México", "Cuauhtémoc", "CDMX"], INN: ["Investigaciones Nucleares (ININ)", "Ocoyoacac", "Estado de México"],
+  IZT: ["Iztacalco", "Iztacalco", "CDMX"], LLA: ["Los Laureles", "Ecatepec de Morelos", "Estado de México"],
+  LPR: ["La Presa", "Tlalnepantla de Baz", "Estado de México"], MER: ["Merced", "Venustiano Carranza", "CDMX"],
+  MGH: ["Miguel Hidalgo", "Miguel Hidalgo", "CDMX"], MON: ["Montecillo", "Texcoco", "Estado de México"],
+  MPA: ["Milpa Alta", "Milpa Alta", "CDMX"], NEZ: ["Nezahualcóyotl", "Nezahualcóyotl", "Estado de México"],
+  PED: ["Pedregal", "Álvaro Obregón", "CDMX"], SAC: ["Santiago Acahualtepec", "Iztapalapa", "CDMX"],
+  SAG: ["San Agustín", "Ecatepec de Morelos", "Estado de México"], SFE: ["Santa Fe", "Cuajimalpa de Morelos", "CDMX"],
+  SJA: ["San Juan de Aragón", "Gustavo A. Madero", "CDMX"], TAH: ["Tláhuac", "Tláhuac", "CDMX"],
+  TLA: ["Tlalnepantla", "Tlalnepantla de Baz", "Estado de México"], TLI: ["Tultitlán", "Tultitlán", "Estado de México"],
+  TPN: ["Tlalpan", "Tlalpan", "CDMX"], UAX: ["UAM Xochimilco", "Coyoacán", "CDMX"], UIZ: ["UAM Iztapalapa", "Iztapalapa", "CDMX"],
+  VIF: ["Villa de las Flores", "Coacalco de Berriozábal", "Estado de México"], XAL: ["Xalostoc", "Ecatepec de Morelos", "Estado de México"]
+};
+
+// Bandas de concentración del Índice AIRE Y SALUD (NOM-172-SEMARNAT-2019): límite superior de Buena, Aceptable, Mala y Muy mala.
+// O₃ en ppb (promedio de 1 h); PM2.5 y PM10 en µg/m³ (la norma usa promedio móvil ponderado de 12 h; aquí se compara el dato horario).
+export const BANDAS_NOM172 = { o3: [51, 95, 135, 175], pm2: [25, 45, 79, 147], pm10: [50, 75, 155, 235] };
+export const CATEGORIAS_AIRE = ["Buena", "Aceptable", "Mala", "Muy mala", "Extremadamente mala"];
+
+/** Categoría (0 = Buena … 4 = Extremadamente mala) de una concentración horaria; null si el contaminante no tiene bandas. */
+export function categoriaConcentracion(clave, valor) {
+  const b = BANDAS_NOM172[clave];
+  if (!b || typeof valor !== "number") return null;
+  const i = b.findIndex((lim) => valor <= lim);
+  return i < 0 ? 4 : i;
+}
+
+const celdaConc = (clave, v) => {
+  if (v == null) return '<td class="conc-sd">—</td>';
+  const cat = categoriaConcentracion(clave, v);
+  if (cat == null) return `<td>${v}</td>`;
+  const texto = cat <= 1 ? "#111" : "#fff";
+  return `<td><span class="conc-chip" style="background:${COLOR_AIRE_SALUD[cat]};color:${texto}" title="${CATEGORIAS_AIRE[cat]}">${v}</span></td>`;
+};
+
+/** Concentraciones oficiales por estación (promedio horario del SIMAT): resumen, tabla por entidad con nombres y colores por categoría. */
 export function concentracionesHTML(d, ahora = Date.now()) {
   const c = d?.concentraciones;
   if (!c || !d.generado_utc || ahora - Date.parse(d.generado_utc) > 3 * 3600e3) return "";
-  const lugar = Object.fromEntries((d.estaciones || []).map((e) => [e.clave, e.lugar]));
-  const nombre = (k) => (lugar[k] ? `${escAire(lugar[k])} (${escAire(k)})` : escAire(k));
-  const filas = [], detalle = [];
-  for (const [clave, x] of Object.entries(c)) {
-    const vals = Object.entries(x.valores || {}).sort((a, b) => b[1] - a[1]);
-    if (!vals.length) continue;
+  const vivo = Object.fromEntries((d.estaciones || []).map((e) => [e.clave, e]));
+  const ficha = (k) => {
+    const cat = ESTACIONES_SIMAT[k];
+    if (cat) return { nombre: cat[0], municipio: cat[1], entidad: cat[2] };
+    const e = vivo[k];
+    return { nombre: e?.lugar || k, municipio: e?.lugar || "", entidad: e?.entidad || "Sin entidad registrada" };
+  };
+  const nombre = (k) => `${escAire(ficha(k).nombre)} (${escAire(k)})`;
+  const claves = Object.keys(c).filter((k) => Object.keys(c[k].valores || {}).length);
+  if (!claves.length) return "";
+  const filas = [];
+  for (const clave of claves) {
+    const x = c[clave];
+    const vals = Object.entries(x.valores).sort((a, b) => b[1] - a[1]);
     const orden = vals.map((v) => v[1]).sort((a, b) => a - b), mitad = orden.length >> 1;
     const mediana = orden.length % 2 ? orden[mitad] : Math.round((orden[mitad - 1] + orden[mitad]) / 2);
     const sobre = clave === "o3" ? vals.filter((v) => v[1] > LIMITE_O3_1H).length : 0;
     const nota = clave === "o3" ? (sobre ? ` · <b>${sobre} de ${vals.length}</b> sobre el límite de 1 h de la NOM-020 (${LIMITE_O3_1H} ppb)` : ` · ninguna sobre el límite de 1 h de la NOM-020 (${LIMITE_O3_1H} ppb)`) : "";
-    filas.push(`<li><b>${escAire(x.nombre)}</b>: máximo <b>${vals[0][1]} ${escAire(x.unidad)}</b> en ${nombre(vals[0][0])} · mediana ${mediana} ${escAire(x.unidad)} (${vals.length} estaciones)${nota}</li>`);
-    detalle.push(`<p class="meta"><b>${escAire(x.nombre)}</b> (${escAire(x.unidad)}): ${vals.map(([k, v]) => `${escAire(k)} ${v}`).join(" · ")}</p>`);
+    const cat = categoriaConcentracion(clave, vals[0][1]);
+    const etiqueta = cat == null ? "" : ` (${CATEGORIAS_AIRE[cat].toLowerCase()})`;
+    filas.push(`<li><b>${escAire(x.nombre)}</b>: máximo <b>${vals[0][1]} ${escAire(x.unidad)}</b>${etiqueta} en ${nombre(vals[0][0])} · mediana ${mediana} ${escAire(x.unidad)} (${vals.length} estaciones)${nota}</li>`);
   }
-  if (!filas.length) return "";
-  const x0 = Object.values(c)[0];
+  // Tabla por entidad (CDMX primero, luego el resto en orden alfabético) y, dentro, por sigla.
+  const porEntidad = new Map();
+  for (const k of new Set(claves.flatMap((cl) => Object.keys(c[cl].valores)))) {
+    const ent = ficha(k).entidad;
+    if (!porEntidad.has(ent)) porEntidad.set(ent, []);
+    porEntidad.get(ent).push(k);
+  }
+  const entidades = [...porEntidad.keys()].sort((a, b) => (a === "CDMX" ? -1 : b === "CDMX" ? 1 : a.localeCompare(b, "es")));
+  const cab = claves.map((cl) => `<th>${escAire(c[cl].nombre)}<br><span class="meta">${escAire(c[cl].unidad)}</span></th>`).join("");
+  const tablas = entidades.map((ent) => {
+    const ks = porEntidad.get(ent).sort();
+    const cuerpo = ks.map((k) => { const f = ficha(k);
+      return `<tr><th scope="row"><b>${escAire(k)}</b></th><td>${escAire(f.nombre)}${f.municipio && f.municipio !== f.nombre ? `<br><span class="meta">${escAire(f.municipio)}</span>` : ""}</td>${claves.map((cl) => celdaConc(cl, c[cl].valores[k])).join("")}</tr>`; }).join("");
+    const titulo = ent === "CDMX" ? "Ciudad de México" : ent;
+    return `<details class="conc-entidad" open><summary><b>${escAire(titulo)}</b> <span class="meta">· ${ks.length} estaciones</span></summary>
+      <div class="tabla-scroll"><table class="tabla-mini conc-tabla"><thead><tr><th>Sigla</th><th>Estación · alcaldía o municipio</th>${cab}</tr></thead><tbody>${cuerpo}</tbody></table></div></details>`;
+  }).join("");
+  const leyenda = CATEGORIAS_AIRE.map((n, i) => `<span class="conc-chip" style="background:${COLOR_AIRE_SALUD[i]};color:${i <= 1 ? "#111" : "#fff"}">${n}</span>`).join(" ");
+  const x0 = c[claves[0]];
   return `<div class="aire-conc"><p><b>Concentraciones oficiales por estación</b> <span class="meta">(promedio horario, hora ${escAire(x0.hora)} del ${escAire(x0.fecha)})</span></p>
     <ul>${filas.join("")}</ul>
-    <details><summary class="meta">Ver todas las estaciones</summary>${detalle.join("")}
-    <p class="meta">Son mediciones de cada estación, no un índice. Los «puntos IMECA» ya no son el índice oficial: desde la NOM-172-SEMARNAT-2019 se usa el Índice AIRE Y SALUD.
-    Fuente: <a href="https://www.aire.cdmx.gob.mx/estadisticas-consultas/concentraciones/" target="_blank" rel="noopener noreferrer">consulta de concentraciones del SIMAT</a>.</p></details></div>`;
+    <p class="conc-leyenda">${leyenda}</p>
+    ${tablas}
+    <p class="meta">Colores según las bandas de concentración del Índice AIRE Y SALUD (NOM-172-SEMARNAT-2019): O₃ ≤51 / ≤95 / ≤135 / ≤175 ppb;
+    PM2.5 ≤25 / ≤45 / ≤79 / ≤147 µg/m³; PM10 ≤50 / ≤75 / ≤155 / ≤235 µg/m³. Para partículas la norma usa el promedio móvil de 12 h,
+    así que el color del dato horario es una referencia. «—» = la estación no mide ese contaminante o no reportó.
+    Son mediciones de cada estación, no un índice. Los «puntos IMECA» ya no son el índice oficial: desde la NOM-172-SEMARNAT-2019 se usa el Índice AIRE Y SALUD.
+    Fuente: <a href="https://www.aire.cdmx.gob.mx/estadisticas-consultas/concentraciones/" target="_blank" rel="noopener noreferrer">consulta de concentraciones del SIMAT</a>.</p></div>`;
 }
 
 /** Aviso de contingencia ambiental de la CAMe (boletín vigente) o línea «sin contingencia»; vacío si el dato es viejo. */
