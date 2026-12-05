@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-04T22:13:30Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-05T11:08:19Z",
+ "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 42,
-  "federal": 42,
+  "en_curso": 43,
+  "federal": 43,
   "estatal": 0,
   "publicadas": 1,
   "alta_probabilidad": 17,
   "por_sector": {
-   "sin sector": 30,
+   "sin sector": 31,
    "energia_electrica": 5,
    "seguros": 3,
    "manufactura_immex": 2,
@@ -20,7 +20,7 @@
    "hidrocarburos": 1
   },
   "por_tema": {
-   "otros": 7,
+   "otros": 8,
    "salud": 6,
    "energia": 6,
    "trabajo": 5,
@@ -175,6 +175,38 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:72d08b707ff8",
+   "detectado": "2026-12-05",
+   "actualizado": "2026-12-05",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Impugna San Nicolás ante la SCJN nueva Ley de Catastro",
+   "url": "https://mvsnoticias.com/nuevo-leon/2026/12/4/impugna-san-nicolas-ante-la-scjn-nueva-ley-de-catastro-755844.html",
+   "medio": "MVS Noticias",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Impugna San Nicolás ante la SCJN nueva Ley de Catastro",
+     "u": "https://mvsnoticias.com/nuevo-leon/2026/12/4/impugna-san-nicolas-ante-la-scjn-nueva-ley-de-catastro-755844.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-05"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
   {
    "id": "AG:576602014692",
    "detectado": "2026-11-19",

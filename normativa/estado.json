@@ -1,11 +1,11 @@
 {
- "generado_utc": "2026-12-04T22:10:23Z",
+ "generado_utc": "2026-12-05T11:07:06Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
    "ok": true,
    "estado": "ok",
-   "nuevas": 4,
+   "nuevas": 2,
    "error": "",
    "hasta": "2026-12-04"
   },
@@ -15,7 +15,7 @@
    "estado": "ok",
    "nuevas": 6,
    "error": "",
-   "hasta": "2026-12-04"
+   "hasta": "2026-12-05"
   },
   "CAN": {
    "fuente": "Canada Gazette, Parte II",
@@ -23,7 +23,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-04"
+   "hasta": "2026-12-05"
   },
   "EUR": {
    "fuente": "Oficina de Publicaciones de la UE (Cellar)",
@@ -31,7 +31,7 @@
    "estado": "ok",
    "nuevas": 1,
    "error": "",
-   "hasta": "2026-12-04"
+   "hasta": "2026-12-05"
   },
   "JPN": {
    "fuente": "e-Gov, API de leyes v2",
@@ -39,7 +39,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-04"
+   "hasta": "2026-12-05"
   },
   "RUS": {
    "fuente": "Portal oficial de publicación de actos jurídicos",
@@ -47,7 +47,7 @@
    "estado": "ok",
    "nuevas": 2,
    "error": "",
-   "hasta": "2026-12-04"
+   "hasta": "2026-12-05"
   },
   "ARG": {
    "fuente": "Boletín Oficial, primera sección",
@@ -55,7 +55,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-04"
+   "hasta": "2026-12-05"
   }
  },
  "sin_fuente": {
@@ -77,13 +77,13 @@
   "MDO": "Sanciones: revisión semanal manual en OFAC, el mapa de sanciones de la UE y la ONU."
  },
  "ultima_fecha": {
-  "USA": "2026-12-04",
-  "CAN": "2026-12-04",
-  "EUR": "2026-12-04",
-  "JPN": "2026-12-04",
-  "RUS": "2026-12-04",
+  "USA": "2026-12-05",
+  "CAN": "2026-12-05",
+  "EUR": "2026-12-05",
+  "JPN": "2026-12-05",
+  "RUS": "2026-12-05",
   "MEX": "2026-12-04",
-  "ARG": "2026-12-04"
+  "ARG": "2026-12-05"
  },
  "desactualizadas": [],
  "por_pais": {
@@ -105,7 +105,7 @@
   "EUR": {
    "total": 70,
    "alto": 12,
-   "ultimos_30d": 26
+   "ultimos_30d": 25
   },
   "JPN": {
    "total": 1,
@@ -113,5 +113,5 @@
    "ultimos_30d": 1
   }
  },
- "agregadas_hoy": 5
+ "agregadas_hoy": 0
 }
