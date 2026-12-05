@@ -1,0 +1,327 @@
+{
+ "generado_utc": "2026-12-05T21:11:12Z",
+ "fuente": "SIMAT, SEDEMA (Gobierno de la CDMX)",
+ "url": "https://www.aire.cdmx.gob.mx/",
+ "hora_reporte": "15:00 h, Sábado 05 de diciembre de 2026",
+ "indice": "Mala",
+ "nivel": 2,
+ "contaminantes": "O3",
+ "riesgo": "Alto",
+ "estaciones": [
+  {
+   "clave": "AJM",
+   "lugar": "Tlalpan",
+   "entidad": "CDMX",
+   "nivel": 2,
+   "categoria": "Mala",
+   "parametros": "O3"
+  },
+  {
+   "clave": "BJU",
+   "lugar": "Benito Juárez",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "CAM",
+   "lugar": "Azcapotzalco",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "CCA",
+   "lugar": "Coyoacán",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "CUA",
+   "lugar": "Cuajimalpa",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,CO,PM10"
+  },
+  {
+   "clave": "GAM",
+   "lugar": "Gustavo A. Madero",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "HGM",
+   "lugar": "Cuauhtémoc",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "IZT",
+   "lugar": "Iztacalco",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "MER",
+   "lugar": "Venustiano Carranza",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "MGH",
+   "lugar": "Miguel Hidalgo",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "PED",
+   "lugar": "Álvaro Obregón",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "SFE",
+   "lugar": "Cuajimalpa",
+   "entidad": "CDMX",
+   "nivel": null,
+   "categoria": "Sin dato",
+   "parametros": ""
+  },
+  {
+   "clave": "SAC",
+   "lugar": "Iztapalapa",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "TAH",
+   "lugar": "Tláhuac",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "UAX",
+   "lugar": "Coyoacán",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "NO2,SO2,CO,PM2.5"
+  },
+  {
+   "clave": "UIZ",
+   "lugar": "Iztapalapa",
+   "entidad": "CDMX",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "ATI",
+   "lugar": "Atizapán",
+   "entidad": "Estado de México",
+   "nivel": 2,
+   "categoria": "Mala",
+   "parametros": "O3"
+  },
+  {
+   "clave": "CHO",
+   "lugar": "Chalco",
+   "entidad": "Estado de México",
+   "nivel": null,
+   "categoria": "Sin dato",
+   "parametros": ""
+  },
+  {
+   "clave": "CUT",
+   "lugar": "Cuautitlán Izcalli",
+   "entidad": "Estado de México",
+   "nivel": 2,
+   "categoria": "Mala",
+   "parametros": "O3"
+  },
+  {
+   "clave": "FAC",
+   "lugar": "Naucalpan",
+   "entidad": "Estado de México",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "FAR",
+   "lugar": "Nezahualcóyotl",
+   "entidad": "Estado de México",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "LLA",
+   "lugar": "Ecatepec",
+   "entidad": "Estado de México",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "LPR",
+   "lugar": "Anexo de Tlalnepantla",
+   "entidad": "Estado de México",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "NEZ",
+   "lugar": "Nezahualcóyotl",
+   "entidad": "Estado de México",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "SAG",
+   "lugar": "Ecatepec",
+   "entidad": "Estado de México",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  },
+  {
+   "clave": "TLA",
+   "lugar": "Tlalnepantla",
+   "entidad": "Estado de México",
+   "nivel": null,
+   "categoria": "Sin dato",
+   "parametros": ""
+  },
+  {
+   "clave": "TLI",
+   "lugar": "Tultitlán",
+   "entidad": "Estado de México",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "CO,PM10"
+  },
+  {
+   "clave": "VIF",
+   "lugar": "Coacalco",
+   "entidad": "Estado de México",
+   "nivel": 2,
+   "categoria": "Mala",
+   "parametros": "O3"
+  },
+  {
+   "clave": "XAL",
+   "lugar": "Ecatepec",
+   "entidad": "Estado de México",
+   "nivel": 1,
+   "categoria": "Aceptable",
+   "parametros": "O3"
+  }
+ ],
+ "pronostico": {
+  "hoy": "Mala",
+  "manana": null
+ },
+ "contingencia": null,
+ "hoy_no_circulan": null,
+ "concentraciones": {
+  "o3": {
+   "nombre": "Ozono (O₃)",
+   "unidad": "ppb",
+   "fecha": "2026-12-05",
+   "hora": 15,
+   "valores": {
+    "ACO": 64,
+    "AJM": 95,
+    "ATI": 98,
+    "BJU": 88,
+    "CAM": 85,
+    "CCA": 86,
+    "MON": 56,
+    "CUA": 53,
+    "CUT": 114,
+    "FAC": 85,
+    "FAR": 72,
+    "GAM": 60,
+    "HGM": 86,
+    "IZT": 74,
+    "LLA": 78,
+    "LPR": 73,
+    "MER": 64,
+    "MGH": 88,
+    "NEZ": 63,
+    "PED": 88,
+    "SAC": 60,
+    "SAG": 66,
+    "TAH": 66,
+    "UIZ": 74,
+    "VIF": 93,
+    "XAL": 75
+   }
+  },
+  "pm2": {
+   "nombre": "PM2.5",
+   "unidad": "µg/m³",
+   "fecha": "2026-12-05",
+   "hora": 15,
+   "valores": {
+    "AJM": 17,
+    "BJU": 7,
+    "CAM": 10,
+    "CCA": 1,
+    "FAR": 9,
+    "GAM": 14,
+    "MER": 6,
+    "NEZ": 8,
+    "PED": 10,
+    "UAX": 2
+   }
+  },
+  "pm10": {
+   "nombre": "PM10",
+   "unidad": "µg/m³",
+   "fecha": "2026-12-05",
+   "hora": 15,
+   "valores": {
+    "ACO": 34,
+    "AJM": 26,
+    "ATI": 22,
+    "BJU": 15,
+    "CAM": 18,
+    "CUA": 25,
+    "CUT": 28,
+    "FAC": 20,
+    "GAM": 25,
+    "IZT": 1,
+    "MER": 14,
+    "NEZ": 44,
+    "PED": 17,
+    "TAH": -8,
+    "VIF": 20
+   }
+  }
+ }
+}
