@@ -1,0 +1,495 @@
+{
+ "generado_utc": "2026-12-05T21:28:17Z",
+ "oficial_utc": "2026-12-05T18:09:21Z",
+ "nivel": "atención",
+ "motivos": [
+  "La OMS agregó PJ.2.1 a sus variantes bajo monitoreo (VUM) el 2026-11-19.",
+  "En EUA, PJ.2.1 pasó de 8.5 % a 19.6 % de los casos secuenciados (CDC)."
+ ],
+ "oms": {
+  "voc": [],
+  "voi": [
+   {
+    "linaje": "JN.1",
+    "clado": "24A",
+    "designada": "2023-12-18",
+    "url": "https://www.who.int/docs/default-source/coronaviruse/18122023_jn.1_ire_clean.pdf?sfvrsn=6103754a_3"
+   }
+  ],
+  "vum": [
+   {
+    "linaje": "PQ.16.1.1",
+    "clado": "25B",
+    "designada": "2026-07-27",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/21072026_pq1611_ire.pdf?sfvrsn=5d73f0b_4"
+   },
+   {
+    "linaje": "NB.1.8.1",
+    "clado": "25B",
+    "designada": "2025-05-23",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/23052025_nb.1.8.1_ire.pdf?sfvrsn=7b14df58_5"
+   },
+   {
+    "linaje": "XFG",
+    "clado": "25C",
+    "designada": "2025-06-25",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/25062025_xfg_ire.pdf?sfvrsn=260a9981_4"
+   },
+   {
+    "linaje": "BA.3.2",
+    "clado": "25I",
+    "designada": "2025-12-05",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/05122025_ba.3.2_ire.pdf?sfvrsn=a29c3612_4"
+   },
+   {
+    "linaje": "PJ.2.1",
+    "clado": "",
+    "designada": "2026-11-19",
+    "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
+   }
+  ],
+  "al_dia": {
+   "voi": "2 December 2024",
+   "vum": "19 November 2026"
+  }
+ },
+ "oms_url": "https://www.who.int/activities/tracking-SARS-CoV-2-variants",
+ "cdc": {
+  "periodo": "2026-10-24",
+  "anterior": "2026-09-26",
+  "linajes": [
+   {
+    "linaje": "SW.2",
+    "pct": 20.8,
+    "antes": 25.8,
+    "cambio": -5.0,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "PJ.2.1",
+    "pct": 19.6,
+    "antes": 8.5,
+    "cambio": 11.1,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "SB.1.1",
+    "pct": 8.3,
+    "antes": 5.6,
+    "cambio": 2.7,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "RV.1",
+    "pct": 7.5,
+    "antes": 8.4,
+    "cambio": -0.9,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "RW.1.1",
+    "pct": 6.2,
+    "antes": 6.6,
+    "cambio": -0.4,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "TA.1",
+    "pct": 5.8,
+    "antes": 3.3,
+    "cambio": 2.5,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "BA.3.2",
+    "pct": 4.9,
+    "antes": 5.0,
+    "cambio": -0.1,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "XFG.1.1",
+    "pct": 3.3,
+    "antes": 9.2,
+    "cambio": -5.9,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "NB.1.8.1",
+    "pct": 3.2,
+    "antes": 1.7,
+    "cambio": 1.5,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "XFZ",
+    "pct": 3.2,
+    "antes": 3.3,
+    "cambio": -0.1,
+    "nuevo": false,
+    "estatus_oms": null
+   }
+  ],
+  "url": "https://covid.cdc.gov/covid-data-tracker/#variant-proportions"
+ },
+ "variantes_en_noticias": [
+  {
+   "linaje": "PJ.2.1",
+   "notas": 3,
+   "estatus_oms": "VUM"
+  }
+ ],
+ "noticias": [
+  {
+   "original": "COVID-19 variant PJ.2.1 first detected in Ontario, now quickly spreading in U.S.",
+   "url": "https://www.cp24.com/local/toronto/2026/12/05/a-highly-mutated-covid-19-variant-was-first-detected-in-ontario-heres-what-to-know-about-pj21/",
+   "medio": "cp24.com",
+   "fecha": "2026-12-05T17:00:00Z",
+   "lugar": "Manitoba",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Variante PJ.2.1 de COVID-19 detectada por primera vez en Ontario, ahora se propaga rápidamente en Estados Unidos",
+   "traducido": true,
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 19.6 % de los casos secuenciados (CDC, periodo al 2026-10-24)."
+  },
+  {
+   "url": "https://jalisco.quadratin.com.mx/Internacional/detectan-avance-de-nueva-variante-de-covid-19-en-eu-y-canada/",
+   "medio": "quadratin.com.mx",
+   "fecha": "2026-12-05T16:00:00Z",
+   "lugar": "Manitoba",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Detectan avance de nueva variante de Covid 19 en EU y Canadá",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "New COVID-19 variant is spreading: What Alabama residents should know",
+   "url": "https://www.wsfa.com/2026/12/05/new-covid-19-variant-is-spreading-what-alabama-residents-should-know/",
+   "medio": "wsfa.com",
+   "fecha": "2026-12-05T05:15:00Z",
+   "lugar": "Milwaukee",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Nueva variante del COVID-19 se está propagando: ¿Qué deben saber los habitantes de Alabama?",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "COVID-19 activity rising with new variant spreading in Canada, U.S.",
+   "url": "https://cheknews.ca/covid-19-activity-rising-with-new-variant-spreading-in-canada-u-s-1366818/",
+   "medio": "cheknews.ca",
+   "fecha": "2026-12-05T00:30:00Z",
+   "lugar": "Manitoba",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "La actividad por COVID-19 aumenta con la propagación de una nueva variante en Canadá y Estados Unidos",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "New 'Canadian' Covid variant fuels 'dual-wave' fears as hospitalizations with flu hit four-year seasonal high",
+   "url": "https://www.dailymail.com/health/article-16346193/canadian-covid-variant-flu-hospitalizations.html",
+   "medio": "dailymail.com",
+   "fecha": "2026-12-05T00:00:00Z",
+   "lugar": "Manitoba",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Nueva variante del coronavirus canadiense alimenta los temores a una doble ola mientras las hospitalizaciones por gripe alcanzan un máximo de cuatro años",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Nashville doctors warning of new COVID variant spreading",
+   "url": "https://www.wsmv.com/2026/12/04/new-covid-variant-spreading-across-nashville-doctors-say/",
+   "medio": "wsmv.com",
+   "fecha": "2026-12-04T23:00:00Z",
+   "lugar": "Milwaukee",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Médicos de Nashville advierten de una nueva variante del COVID que se está propagando",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://www.notigape.com/mantienen-vigilancia-en-texas-por-nueva-variante-de-covid-19/299822",
+   "medio": "notigape.com",
+   "fecha": "2026-12-04T20:45:00Z",
+   "lugar": "Milwaukee",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Mantienen vigilancia en Texas por nueva variante de COVID-19",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "New COVID variant Perijove spreads across 18 countries: Should India be concerned? Symptoms, vaccine protection and WHO assessment",
+   "url": "https://www.ibtimes.co.in/new-covid-variant-perijove-spreads-across-18-countries-should-india-be-concerned-symptoms-908892",
+   "medio": "ibtimes.co.in",
+   "fecha": "2026-12-04T12:30:00Z",
+   "lugar": "India",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Nueva variante del COVID-19 Perijove se extiende por 18 países: ¿Debe India preocuparse? Síntomas, protección de las vacunas y evaluación de la OMS",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Trata de vacunas: en México, la Secretaría de Salud publica a quién y dónde se aplica la vacuna de temporada."
+  },
+  {
+   "url": "https://larepublica.pe:443/mundo/2026/12/03/pj21-la-variante-de-covid19-que-se-expande-por-18-paises-y-vuelve-a-encender-las-alertas-en-estados-unidos-246645",
+   "medio": "larepublica.pe",
+   "fecha": "2026-12-03T21:00:00Z",
+   "lugar": "Milwaukee",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "PJ.2.1, la variante de COVID-19 que se expande por 18 países y vuelve a encender las alertas en Estados Unidos",
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 19.6 % de los casos secuenciados (CDC, periodo al 2026-10-24)."
+  },
+  {
+   "original": "New COVID variant emerges; cases 'growing or likely growing' in every Georgia county CDC tracks – WSB-TV Channel 2",
+   "url": "https://www.wsbtv.com/news/local/new-covid-variant-emerges-cases-growing-or-likely-growing-every-georgia-county-cdc-tracks/UTQ4FZJQOBDARLYLOB4MP2OVTQ/",
+   "medio": "wsbtv.com",
+   "fecha": "2026-12-03T17:45:00Z",
+   "lugar": "Georgia",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Nueva variante del COVID-19 emerge; los casos 'están aumentando o probablemente aumentarán' en todos los condados de Georgia que monitorean los CDC",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "COVID ON THE RISE: New Variant Spreading Rapidly Across 47 States; Already Detected In Israel",
+   "url": "https://www.theyeshivaworld.com/news/israel-news/2632067/covid-on-the-rise-new-variant-spreading-rapidly-across-47-states-already-detected-in-israel.html",
+   "medio": "theyeshivaworld.com",
+   "fecha": "2026-12-03T16:15:00Z",
+   "lugar": "Gaza Strip",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "COVID EN AUMENTO: Nueva variante se propaga rápidamente en 47 estados; ya se detectó en Israel",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "url": "https://www.larazon.es/internacional/nueva-variante-covid-que-preocupa-expertos-estados-unidos-sintomas-perijove-contagios-riesgos_202612036b117f8ecbdd9a279d90be64.html",
+   "medio": "larazon.es",
+   "fecha": "2026-12-03T15:00:00Z",
+   "lugar": "Milwaukee",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "La nueva variante de Covid que preocupa a los expertos en Estados Unidos: síntomas del perijove, contagios y riesgos",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://www.ejecentral.com.mx/nuestro-eje/covid-19-en-mexico-alerta-por-nueva-variante-perijove-reportan-contagios-en-18-paises-es-mas-contagiosa-o-peligrosa-sintomas-y-prevencion",
+   "medio": "ejecentral.com.mx",
+   "fecha": "2026-12-02T21:30:00Z",
+   "lugar": "México",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Covid-19 en México: Alerta por nueva variante Perijove; reportan contagios en 18 países ¿es más contagiosa o peligrosa?; síntomas y prevención",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://www.elpais.com.uy/informacion/salud/msp-confirma-presencia-de-nueva-variante-de-covid-19-en-uruguay-pero-descarto-cambios-en-el-riesgo-sanitario",
+   "medio": "elpais.com.uy",
+   "fecha": "2026-12-02T21:30:00Z",
+   "lugar": "Uruguay",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "MSP confirma presencia de nueva variante de Covid-19 en Uruguay, pero descartó cambios en el riesgo sanitario",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "http://www.ellitoral.com.ar/vivir-bien/2026-11-23-9-21-0-detectan-una-nueva-variante-de-covid-en-argentina",
+   "medio": "ellitoral.com.ar",
+   "fecha": "2026-12-02T20:30:00Z",
+   "lugar": "Buenos Aires, Distrito Federal, Argentina",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Detectan una nueva variante de COVID en Argentina",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "http://www.ellitoral.com.ar/nacional/2026-11-21-19-26-0-confirman-que-llego-una-nueva-cepa-mas-contagiosa-del-covid-a-la-argentina",
+   "medio": "ellitoral.com.ar",
+   "fecha": "2026-12-01T15:45:00Z",
+   "lugar": "Buenos Aires, Distrito Federal, Argentina",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Confirman que llegó una nueva cepa más contagiosa del Covid a la Argentina",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://www.noticiasdelacalle.com.ar/noticias/2026/11/29/210627-nuevos-datos-sobre-la-variante-de-covid-pj21-detectada-en-argentina-que-se-sabe-sobre-su-circulacion-y-contagiosidad",
+   "medio": "noticiasdelacalle.com.ar",
+   "fecha": "2026-11-29T22:00:00Z",
+   "lugar": "Buenos Aires, Distrito Federal, Argentina",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Nuevos datos sobre la variante de COVID PJ.2.1 detectada en Argentina: qué se sabe sobre su circulación y contagiosidad",
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 19.6 % de los casos secuenciados (CDC, periodo al 2026-10-24)."
+  },
+  {
+   "original": "'More infectious' wave of Covid on way, Otago public health expert warns",
+   "url": "https://www.odt.co.nz/news/national/more-infectious-wave-of-covid-on-way-otago-public-health-expert-warns-nyh97zqs",
+   "medio": "odt.co.nz",
+   "fecha": "2026-12-05T04:30:00Z",
+   "lugar": "Otago, Otago, New Zealand",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Ola más contagiosa de covid se acerca, advierte experto en salud de Otago",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "São Paulo registra 1.871 casos de covid-19 desde o início do ano",
+   "url": "https://www.acessa.com/noticias/2026/12/345548-sao-paulo-registra-1-871-casos-de-covid-19-desde-o-inicio-do-ano.html",
+   "medio": "acessa.com",
+   "fecha": "2026-12-04T23:30:00Z",
+   "lugar": "Fiocruz, Estado Do Rio, Brazil",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "São Paulo registra 1.871 casos de covid-19 desde el inicio del año",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "'Canadian' Covid Is Rising. Here's What You Need to Know",
+   "url": "https://gizmodo.com/worried-about-the-canadian-covid-variant-heres-what-you-need-to-know-2000849200",
+   "medio": "gizmodo.com",
+   "fecha": "2026-12-04T18:45:00Z",
+   "lugar": "Manitoba",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "El 'canadiense' de Covid aumenta. Aquí lo que necesitas saber",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Massachusetts school chronic absenteeism surged after COVID",
+   "url": "https://www.bostonglobe.com/2026/11/05/metro/massachusetts-school-chronic-absenteeism/",
+   "medio": "bostonglobe.com",
+   "fecha": "2026-12-04T18:15:00Z",
+   "lugar": "Milwaukee",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Absentismo escolar en Massachusetts aumenta después de la pandemia",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Grippe, Covid et bronchiolite : pourquoi les autorités de Martinique tirent la sonnette d'alarme sur les infections respiratoires",
+   "url": "https://www.ilemaurice-tourisme.info/2026/12/04/grippe-covid-et-bronchiolite-pourquoi-les-autorites-de-martinique-tirent-la-sonnette-dalarme-sur-les-infections-respiratoires/",
+   "medio": "ilemaurice-tourisme.info",
+   "fecha": "2026-12-04T18:00:00Z",
+   "lugar": "Martinique",
+   "variante": false,
+   "idioma": "fr",
+   "titulo": "Gripe, covid y bronquiolitis: por qué las autoridades de Martinica alertan sobre infecciones respiratorias",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Covid-19: casos graves crescem em dez estados e no DF, aponta Fiocruz",
+   "url": "https://noticias.r7.com/brasilia/covid-19-casos-graves-crescem-em-dez-estados-e-no-df-aponta-fiocruz-04122026/",
+   "medio": "r7.com",
+   "fecha": "2026-12-04T17:45:00Z",
+   "lugar": "Fiocruz, Estado Do Rio, Brazil",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Covid-19: casos graves aumentan en diez estados y en el DF, indica Fiocruz",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Casos graves de Covid-19 aumentam em dez estados e no Distrito Federal",
+   "url": "https://www.portalaz.com.br/noticia/saude/100363/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-distrito-federal/",
+   "medio": "portalaz.com.br",
+   "fecha": "2026-12-04T17:30:00Z",
+   "lugar": "Fiocruz, Estado Do Rio, Brazil",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Aumentan casos graves de Covid-19 en diez estados y en el Distrito Federal",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Worcester hospital reports steep rise in flu and Covid",
+   "url": "https://www.eveshamjournal.co.uk/news/26788993.worcester-hospital-reports-steep-rise-flu-covid/",
+   "medio": "eveshamjournal.co.uk",
+   "fecha": "2026-12-04T16:45:00Z",
+   "lugar": "Milwaukee",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Hospital de Worcester registra aumento significativo de influenza y covid",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Casos graves de Covid-19 aumentam no Paraná e em outros 10 estados",
+   "url": "https://arede.info/cotidiano/697490/casos-graves-de-covid-19-aumentam-no-parana-e-em-outros-10-estados",
+   "medio": "arede.info",
+   "fecha": "2026-12-04T15:00:00Z",
+   "lugar": "Fiocruz, Estado Do Rio, Brazil",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Casos graves de Covid-19 aumentan en Paraná y en otros 10 estados",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "North Wales health board in immediate change to hospital visiting as flu and Covid surge",
+   "url": "https://www.dailypost.co.uk/news/north-wales-news/north-wales-health-board-immediate-35010575",
+   "medio": "dailypost.co.uk",
+   "fecha": "2026-12-04T15:00:00Z",
+   "lugar": "North",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "El consejo sanitario de North Wales cambia inmediatamente las visitas hospitalarias por el aumento de casos de gripe y Covid",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "A New Pathogen Is Causing COVID-19 Outbreaks in China Amid Rising Influenza A Infections, Insiders Say",
+   "url": "https://www.theepochtimes.com/article/a-new-pathogen-is-causing-covid-19-outbreaks-in-china-amid-rising-influenza-a-infections-insiders-say-6132644",
+   "medio": "theepochtimes.com",
+   "fecha": "2026-12-04T12:30:00Z",
+   "lugar": "China",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Un patógeno nuevo causa brotes de covid-19 en China mientras aumentan los casos de infecciones por influenza A, dicen fuentes",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "At-Home Test for COVID-19 Given Emergency Approval, Could Come to Public in Weeks",
+   "url": "https://www.nbcmiami.com/news/local/at-home-test-for-covid-19-given-emergency-approval-could-come-to-public-in-weeks/2223258/",
+   "medio": "nbcmiami.com",
+   "fecha": "2026-12-04T09:45:00Z",
+   "lugar": "Como",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Prueba en casa para COVID-19 recibe aprobación de emergencia, podría llegar al público en semanas",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Casos graves de Covid-19 aumentam em dez estados e no DF, diz Fiocruz",
+   "url": "https://www.fatimanews.com.br/saude/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz/1006715/",
+   "medio": "fatimanews.com.br",
+   "fecha": "2026-12-04T03:30:00Z",
+   "lugar": "Fiocruz, Estado Do Rio, Brazil",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Se registran casos graves de Covid-19 en diez estados y en la Ciudad de México, indica Fiocruz",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  }
+ ]
+}
