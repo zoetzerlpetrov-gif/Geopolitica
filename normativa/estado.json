@@ -1,11 +1,11 @@
 {
- "generado_utc": "2026-12-05T11:07:06Z",
+ "generado_utc": "2026-12-05T21:59:48Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
    "ok": true,
    "estado": "ok",
-   "nuevas": 2,
+   "nuevas": 4,
    "error": "",
    "hasta": "2026-12-04"
   },
@@ -13,7 +13,7 @@
    "fuente": "Federal Register (API oficial)",
    "ok": true,
    "estado": "ok",
-   "nuevas": 6,
+   "nuevas": 3,
    "error": "",
    "hasta": "2026-12-05"
   },
@@ -98,9 +98,9 @@
    "ultimos_30d": 122
   },
   "MEX": {
-   "total": 578,
+   "total": 581,
    "alto": 53,
-   "ultimos_30d": 49
+   "ultimos_30d": 52
   },
   "EUR": {
    "total": 70,
@@ -113,5 +113,5 @@
    "ultimos_30d": 1
   }
  },
- "agregadas_hoy": 0
+ "agregadas_hoy": 3
 }
