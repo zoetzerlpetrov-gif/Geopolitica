@@ -1,0 +1,436 @@
+{
+ "generado_utc": "2026-12-06T17:11:20Z",
+ "modo": "produccion",
+ "cron": "17 * * * *",
+ "intervalo_minutos": 60,
+ "proxima_ejecucion_utc": "2026-12-06T17:17:00Z",
+ "eventos_total": 3281,
+ "eventos_nuevos": 65,
+ "candidatos": 1012,
+ "descartados": {
+  "fuera_de_ventana": 177,
+  "fuera_de_tema": 19,
+  "sin_clasificar": 302,
+  "red_social_sin_pais": 1,
+  "imagenes_portada": 48
+ },
+ "historial_borrados": 0,
+ "calidad": {
+  "eventos": 3281,
+  "sin_pais": 127,
+  "confianza_baja": 297,
+  "verificados": 29,
+  "con_varias_fuentes": 681,
+  "impacto_mexico": 906,
+  "confianza_media": 0.63,
+  "por_area": {
+   "seguridad": 1823,
+   "instituciones": 370,
+   "geoeconomia": 265,
+   "tecnologia": 195,
+   "identidad": 143,
+   "energia": 124,
+   "clima": 102,
+   "geografia": 96,
+   "demografia": 50,
+   "riesgo": 41,
+   "regional": 38,
+   "infraestructura": 23,
+   "salud_nrbq": 11
+  },
+  "por_tipo_fuente": {
+   "noticia": 1439,
+   "base_datos": 1801,
+   "analisis": 2,
+   "red_social": 39
+  }
+ },
+ "ejemplos_sin_clasificar": [
+  {
+   "titulo": "Iran says women can ride motorcycles - but only if they wear a hijab",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "'Cutting contact with my family was devastating, but I found peace'",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Chicago Med star Marlyne Barrett dies aged 48",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "British runner 'stable' after Colombia crash",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Highway tunnel fire in China kills 26, state media reports",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "One year on from Bondi Beach shooting, Australia remembers",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "She spent millions on her ex-husband and his family - then they brutally killed her",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "The Pakistani dramas winning fans in India – despite the divide",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Sonda china Tianwen-2 recoge muestras de asteroide cercano a la Tierra",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/sonda-china-tianwen-2-recoge-muestras-de-asteroide-cercano-a-la-tierra/a-80151588?maca=spa-rss-sp-all-1122-rdf"
+  },
+  {
+   "titulo": "Hondureño baleado en EE.UU. por un agente ICE está en “estado crítico”",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/hondureño-baleado-en-ee-uu-por-un-agente-ice-está-en-estado-crítico/a-80151459?maca=spa-rss-sp-all-1122-rdf"
+  }
+ ],
+ "resumen_ia": {
+  "proveedor": "local",
+  "modelo": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "resumidos": 2,
+  "rechazados": 4,
+  "motivos": {
+   "copia": 4
+  },
+  "errores": [],
+  "pendientes": 0
+ },
+ "fuentes": [
+  {
+   "id": "gdelt",
+   "nombre": "GDELT 2.0",
+   "estado": "ok",
+   "eventos": 137,
+   "segundos": 1.0,
+   "error": null
+  },
+  {
+   "id": "bbc",
+   "nombre": "BBC World",
+   "estado": "ok",
+   "eventos": 31,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "dw",
+   "nombre": "DW Español",
+   "estado": "ok",
+   "eventos": 21,
+   "segundos": 0.7,
+   "error": null
+  },
+  {
+   "id": "france24",
+   "nombre": "France 24 Español",
+   "estado": "ok",
+   "eventos": 24,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "elpais",
+   "nombre": "El País Internacional",
+   "estado": "error",
+   "eventos": 0,
+   "segundos": 0.1,
+   "error": "PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+  },
+  {
+   "id": "aljazeera",
+   "nombre": "Al Jazeera",
+   "estado": "ok",
+   "eventos": 25,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "crisisgroup",
+   "nombre": "International Crisis Group",
+   "estado": "error",
+   "eventos": 0,
+   "segundos": 0.1,
+   "error": "PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+  },
+  {
+   "id": "cidob_bluesky",
+   "nombre": "CIDOB (Bluesky)",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 0.6,
+   "error": null
+  },
+  {
+   "id": "mastodon_geopolitics",
+   "nombre": "Mastodon #geopolitics",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 0.8,
+   "error": null
+  },
+  {
+   "id": "onu_noticias",
+   "nombre": "Noticias ONU",
+   "estado": "ok",
+   "eventos": 30,
+   "segundos": 0.4,
+   "error": null
+  },
+  {
+   "id": "jornada_politica",
+   "nombre": "La Jornada · Política",
+   "estado": "ok",
+   "eventos": 24,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "jornada_economia",
+   "nombre": "La Jornada · Economía",
+   "estado": "ok",
+   "eventos": 8,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "jornada_estados",
+   "nombre": "La Jornada · Estados",
+   "estado": "ok",
+   "eventos": 9,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "infobae_mx",
+   "nombre": "Infobae México",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.6,
+   "error": null
+  },
+  {
+   "id": "eleconomista",
+   "nombre": "El Economista",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "elfinanciero",
+   "nombre": "El Financiero",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.6,
+   "error": null
+  },
+  {
+   "id": "expansion",
+   "nombre": "Expansión",
+   "estado": "ok",
+   "eventos": 39,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "expansion_politica",
+   "nombre": "Expansión Política",
+   "estado": "ok",
+   "eventos": 38,
+   "segundos": 0.6,
+   "error": null
+  },
+  {
+   "id": "elsoldemexico",
+   "nombre": "El Sol de México",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.6,
+   "error": null
+  },
+  {
+   "id": "zeta",
+   "nombre": "Zeta Tijuana",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "piedepagina",
+   "nombre": "Pie de Página",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 1.4,
+   "error": null
+  },
+  {
+   "id": "mvs",
+   "nombre": "MVS Noticias",
+   "estado": "ok",
+   "eventos": 46,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "latinus",
+   "nombre": "Latinus",
+   "estado": "ok",
+   "eventos": 80,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "informador",
+   "nombre": "El Informador",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "bbc_mundo",
+   "nombre": "BBC Mundo",
+   "estado": "ok",
+   "eventos": 35,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "eltiempo_mundo",
+   "nombre": "El Tiempo · Mundo (Colombia)",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "oms",
+   "nombre": "OMS · Noticias",
+   "estado": "ok",
+   "eventos": 25,
+   "segundos": 0.7,
+   "error": null
+  },
+  {
+   "id": "nasa",
+   "nombre": "NASA · Noticias",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.4,
+   "error": null
+  },
+  {
+   "id": "climatehome",
+   "nombre": "Climate Home News",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 2.6,
+   "error": null
+  },
+  {
+   "id": "bleepingcomputer",
+   "nombre": "BleepingComputer",
+   "estado": "ok",
+   "eventos": 15,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "techcrunch",
+   "nombre": "TechCrunch",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "oilprice",
+   "nombre": "OilPrice",
+   "estado": "ok",
+   "eventos": 15,
+   "segundos": 0.6,
+   "error": null
+  },
+  {
+   "id": "defensenews",
+   "nombre": "Defense News",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.4,
+   "error": null
+  },
+  {
+   "id": "oms",
+   "nombre": "OMS · brotes de enfermedades",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.7,
+   "error": null
+  },
+  {
+   "id": "ifrc",
+   "nombre": "Cruz Roja · emergencias (IFRC GO)",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 1.6,
+   "error": null
+  }
+ ],
+ "errores": [
+  "elpais: PermissionError: el robots.txt del sitio no permite leer este feed: se omite",
+  "crisisgroup: PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+ ],
+ "reportes": {
+  "mexico": {
+   "fecha": "2026-12-06",
+   "total": 197,
+   "pdf": true,
+   "ia": false
+  },
+  "global": {
+   "fecha": "2026-12-06",
+   "total": 999,
+   "pdf": true,
+   "ia": false
+  }
+ }
+}
