@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-05T22:01:04Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-06T10:49:41Z",
+ "agregadas_hoy": 1,
  "resumen": {
   "en_curso": 43,
   "federal": 43,
@@ -24,13 +24,13 @@
    "salud": 6,
    "energia": 6,
    "trabajo": 5,
+   "migracion": 4,
    "mujeres_igualdad": 4,
    "animales": 3,
    "familia_civil": 3,
    "transporte": 3,
    "vivienda": 3,
    "seguridad_justicia": 3,
-   "migracion": 3,
    "impuestos_dinero": 2,
    "agua": 2,
    "telecom_internet": 2,
@@ -42,7 +42,7 @@
    "ninez": 1,
    "medio_ambiente": 1
   },
-  "desmentidas": 0
+  "desmentidas": 1
  },
  "gdelt_historico": false,
  "proximo_periodo": {
@@ -176,41 +176,40 @@
  },
  "senales": [
   {
-   "id": "AG:72d08b707ff8",
-   "detectado": "2026-12-05",
-   "actualizado": "2026-12-05",
-   "fuente": "Monitor de noticias (titular)",
+   "id": "AG:c39e6045a385",
+   "detectado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "fuente": "Monitor de noticias (verificación)",
    "ambito": "federal",
-   "etapa": "anunciada",
-   "etapa_nombre": "Ley o reforma nueva en discusión pública",
-   "probabilidad": 0.45,
-   "horizonte_meses": "1–9",
-   "titulo": "Impugna San Nicolás ante la SCJN nueva Ley de Catastro",
-   "url": "https://mvsnoticias.com/nuevo-leon/2026/12/4/impugna-san-nicolas-ante-la-scjn-nueva-ley-de-catastro-755844.html",
-   "medio": "MVS Noticias",
+   "etapa": "desmentida",
+   "etapa_nombre": "Rumor o versión desmentida por un verificador o por la autoridad",
+   "probabilidad": 0.02,
+   "horizonte_meses": "—",
+   "titulo": "Diputados y senadores que también son alcaldes: qué dicen la ley y los estatutos de los partidos sobre ocupar ambos cargos",
+   "url": "https://www.newtral.es/diputados-senadores-alcaldes-29n/20261206/",
+   "medio": "Newtral",
    "leyes": [],
    "leyes_ids": [],
    "sectores": [],
-   "temas": [],
-   "estado": "en curso",
+   "temas": [
+    "politica_electoral"
+   ],
+   "estado": "desmentida",
    "notas": [
     {
-     "t": "Impugna San Nicolás ante la SCJN nueva Ley de Catastro",
-     "u": "https://mvsnoticias.com/nuevo-leon/2026/12/4/impugna-san-nicolas-ante-la-scjn-nueva-ley-de-catastro-755844.html",
-     "m": "MVS Noticias",
-     "f": "2026-12-05"
+     "t": "Diputados y senadores que también son alcaldes: qué dicen la ley y los estatutos de los partidos sobre ocupar ambos cargos",
+     "u": "https://www.newtral.es/diputados-senadores-alcaldes-29n/20261206/",
+     "m": "Newtral",
+     "f": "2026-12-06"
     }
    ],
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-09"
-   ]
+   "confirmacion": "desmentida o matizada por un verificador",
+   "ventana": null
   },
   {
    "id": "AG:576602014692",
    "detectado": "2026-11-19",
-   "actualizado": "2026-12-04",
+   "actualizado": "2026-12-05",
    "fuente": "Monitor de noticias (titular)",
    "ambito": "federal",
    "etapa": "aprobada_camara",
@@ -226,12 +225,6 @@
    ],
    "estado": "en curso",
    "notas": [
-    {
-     "t": "Delicias se suma a batalla legal de más de 200 municipios contra nueva ley federal de impuestos",
-     "u": "https://chihuahua.quadratin.com.mx/municipios/delicias-se-suma-a-batalla-legal-de-mas-de-200-municipios-contra-nueva-ley-federal-de-impuestos/",
-     "m": "quadratin.com.mx",
-     "f": "2026-11-22"
-    },
     {
      "t": "Avanza protección animal en México con nueva Ley General de Bienestar",
      "u": "https://www.excelsior.com.mx/politica/avanza-proteccion-animal-mexico-con-nueva-ley-general-bienestar",
@@ -273,12 +266,19 @@
      "u": "https://pulsoslp.com.mx/nacional/sheinbaum-propone-reformar-las-leyes-de-aeropuertos/2114257",
      "m": "pulsoslp.com.mx",
      "f": "2026-12-04"
+    },
+    {
+     "t": "Querétaro revisará reglamentos municipales tras aprobación de nueva Ley de Movilidad",
+     "u": "https://plazadearmas.com.mx/queretaro-revisara-reglamentos-municipales-nueva-ley-movilidad/",
+     "m": "plazadearmas.com.mx",
+     "f": "2026-12-05"
     }
    ],
    "temas": [
     "animales",
     "familia_civil",
     "impuestos_dinero",
+    "migracion",
     "salud",
     "trabajo",
     "transporte"
@@ -289,6 +289,38 @@
     "2027-02"
    ],
    "leyes_ids": []
+  },
+  {
+   "id": "AG:72d08b707ff8",
+   "detectado": "2026-12-05",
+   "actualizado": "2026-12-05",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Impugna San Nicolás ante la SCJN nueva Ley de Catastro",
+   "url": "https://mvsnoticias.com/nuevo-leon/2026/12/4/impugna-san-nicolas-ante-la-scjn-nueva-ley-de-catastro-755844.html",
+   "medio": "MVS Noticias",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Impugna San Nicolás ante la SCJN nueva Ley de Catastro",
+     "u": "https://mvsnoticias.com/nuevo-leon/2026/12/4/impugna-san-nicolas-ante-la-scjn-nueva-ley-de-catastro-755844.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-05"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
   },
   {
    "id": "AG:216c5d3feb05",
