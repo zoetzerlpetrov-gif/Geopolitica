@@ -1,0 +1,70 @@
+{
+  "generated": "2026-12-06T11:48:53Z",
+  "sources": {
+    "fires": {
+      "count": 1936,
+      "updated": "2026-12-06T11:48:54Z",
+      "seconds": 1.3
+    },
+    "storms": {
+      "count": 0,
+      "updated": "2026-12-06T11:48:54Z",
+      "seconds": 0.0
+    },
+    "storm_tracks": {
+      "count": 0,
+      "updated": "2026-12-06T11:48:54Z",
+      "seconds": 0.0
+    },
+    "gdacs": {
+      "count": 0,
+      "updated": "2026-12-06T11:48:54Z",
+      "seconds": 0.0
+    },
+    "forecast": {
+      "count": 991,
+      "updated": "2026-12-06T11:52:24Z",
+      "seconds": 209.7
+    },
+    "airquality": {
+      "count": 0,
+      "updated": "2026-12-06T11:52:25Z",
+      "seconds": 1.3
+    },
+    "space": {
+      "count": 0,
+      "updated": "2026-12-06T11:52:26Z",
+      "seconds": 0.5
+    },
+    "security": {
+      "count": 0,
+      "updated": "2026-12-06T11:52:47Z",
+      "seconds": 21.5
+    },
+    "aviation_incidents": {
+      "count": 59,
+      "updated": "2026-12-06T11:52:49Z",
+      "seconds": 2.0
+    },
+    "severe_weather": {
+      "count": 0,
+      "updated": "2026-12-06T11:53:11Z",
+      "seconds": 21.3
+    },
+    "mass_movements": {
+      "count": 0,
+      "updated": "2026-12-06T11:54:16Z",
+      "seconds": 65.7
+    },
+    "advisories": {
+      "count": 0,
+      "updated": "2026-12-06T11:54:17Z",
+      "seconds": 0.5
+    },
+    "volcanoes": {
+      "count": 31,
+      "updated": "2026-12-06T11:54:17Z",
+      "seconds": 0.1
+    }
+  }
+}

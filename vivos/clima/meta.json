@@ -1,0 +1,353 @@
+{
+ "version_datos": 3,
+ "generado_utc": "2026-12-06T16:01:07Z",
+ "corrida": "2026-12-06T12Z",
+ "fuente": "NOAA GFS 1° vía NOMADS",
+ "viento_escala_ms": 40.0,
+ "viento_altura_escala_ms": 90.0,
+ "rejilla_viento": {
+  "lon0": -180,
+  "lat0": 90,
+  "paso": 1,
+  "ancho": 360,
+  "alto": 181
+ },
+ "mercator_lat_max": 85.05112878,
+ "pasos": [
+  {
+   "f": 3,
+   "valido_utc": "2026-12-06T15:00:00Z",
+   "viento": "viento_f003.png",
+   "temp": "temp_f003.png",
+   "lluvia": "lluvia_f003.png",
+   "viento_max_ms": 47.6,
+   "nieve": "nieve_f003.png",
+   "vortice": "vortice_f003.png",
+   "vortice_resumen": {
+    "norte": {
+     "centro": [
+      -56.0,
+      75.0
+     ],
+     "altura_min_dam": 2879.5,
+     "u60_ms": 32.3,
+     "t_polo_c": -73.9,
+     "estado": "normal",
+     "activo": true
+    },
+    "sur": {
+     "centro": [
+      151.0,
+      -45.0
+     ],
+     "altura_min_dam": 3107.6,
+     "u60_ms": -13.9,
+     "t_polo_c": -24.1,
+     "estado": "sin vórtice (verano en este hemisferio: en la estratosfera soplan vientos del este; es lo normal)",
+     "activo": false
+    }
+   },
+   "polar": "polar_f003.png",
+   "isotermas": "isotermas_f003.geojson",
+   "t850_min": -35.8,
+   "bolsas": "bolsas_f003.geojson",
+   "alturas": {
+    "500": {
+     "archivo": "viento500_f003.png",
+     "km": 5.5
+    },
+    "300": {
+     "archivo": "viento300_f003.png",
+     "km": 9.2
+    },
+    "200": {
+     "archivo": "viento200_f003.png",
+     "km": 11.8
+    }
+   }
+  },
+  {
+   "f": 15,
+   "valido_utc": "2026-12-07T03:00:00Z",
+   "viento": "viento_f015.png",
+   "temp": "temp_f015.png",
+   "lluvia": "lluvia_f015.png",
+   "viento_max_ms": 34.6,
+   "nieve": "nieve_f015.png",
+   "vortice": "vortice_f015.png",
+   "vortice_resumen": {
+    "norte": {
+     "centro": [
+      -47.0,
+      78.0
+     ],
+     "altura_min_dam": 2878.5,
+     "u60_ms": 33.4,
+     "t_polo_c": -74.2,
+     "estado": "normal",
+     "activo": true
+    },
+    "sur": {
+     "centro": [
+      149.0,
+      -45.0
+     ],
+     "altura_min_dam": 3108.0,
+     "u60_ms": -14.7,
+     "t_polo_c": -24.2,
+     "estado": "sin vórtice (verano en este hemisferio: en la estratosfera soplan vientos del este; es lo normal)",
+     "activo": false
+    }
+   },
+   "polar": "polar_f015.png",
+   "isotermas": "isotermas_f015.geojson",
+   "t850_min": -33.6,
+   "bolsas": "bolsas_f015.geojson",
+   "alturas": {
+    "500": {
+     "archivo": "viento500_f015.png",
+     "km": 5.5
+    },
+    "300": {
+     "archivo": "viento300_f015.png",
+     "km": 9.2
+    },
+    "200": {
+     "archivo": "viento200_f015.png",
+     "km": 11.8
+    }
+   }
+  },
+  {
+   "f": 27,
+   "valido_utc": "2026-12-07T15:00:00Z",
+   "viento": "viento_f027.png",
+   "temp": "temp_f027.png",
+   "lluvia": "lluvia_f027.png",
+   "viento_max_ms": 48.7,
+   "nieve": "nieve_f027.png",
+   "vortice": "vortice_f027.png",
+   "vortice_resumen": {
+    "norte": {
+     "centro": [
+      -37.0,
+      82.0
+     ],
+     "altura_min_dam": 2874.3,
+     "u60_ms": 36.9,
+     "t_polo_c": -75.1,
+     "estado": "fuerte (el aire ártico tiende a quedar encerrado en el polo)",
+     "activo": true
+    },
+    "sur": {
+     "centro": [
+      153.0,
+      -45.0
+     ],
+     "altura_min_dam": 3104.4,
+     "u60_ms": -15.0,
+     "t_polo_c": -24.4,
+     "estado": "sin vórtice (verano en este hemisferio: en la estratosfera soplan vientos del este; es lo normal)",
+     "activo": false
+    }
+   },
+   "polar": "polar_f027.png",
+   "isotermas": "isotermas_f027.geojson",
+   "t850_min": -34.1
+  },
+  {
+   "f": 51,
+   "valido_utc": "2026-12-08T15:00:00Z",
+   "viento": "viento_f051.png",
+   "temp": "temp_f051.png",
+   "lluvia": "lluvia_f051.png",
+   "viento_max_ms": 40.9,
+   "nieve": "nieve_f051.png",
+   "vortice": "vortice_f051.png",
+   "vortice_resumen": {
+    "norte": {
+     "centro": [
+      30.0,
+      85.0
+     ],
+     "altura_min_dam": 2864.6,
+     "u60_ms": 34.1,
+     "t_polo_c": -76.6,
+     "estado": "normal",
+     "activo": true
+    },
+    "sur": {
+     "centro": [
+      159.0,
+      -45.0
+     ],
+     "altura_min_dam": 3100.8,
+     "u60_ms": -15.4,
+     "t_polo_c": -24.9,
+     "estado": "sin vórtice (verano en este hemisferio: en la estratosfera soplan vientos del este; es lo normal)",
+     "activo": false
+    }
+   },
+   "polar": "polar_f051.png",
+   "isotermas": "isotermas_f051.geojson",
+   "t850_min": -35.6
+  },
+  {
+   "f": 75,
+   "valido_utc": "2026-12-09T15:00:00Z",
+   "viento": "viento_f075.png",
+   "temp": "temp_f075.png",
+   "lluvia": "lluvia_f075.png",
+   "viento_max_ms": 33.1,
+   "nieve": "nieve_f075.png",
+   "vortice": "vortice_f075.png",
+   "vortice_resumen": {
+    "norte": {
+     "centro": [
+      29.0,
+      82.0
+     ],
+     "altura_min_dam": 2856.2,
+     "u60_ms": 36.0,
+     "t_polo_c": -76.0,
+     "estado": "fuerte (el aire ártico tiende a quedar encerrado en el polo)",
+     "activo": true
+    },
+    "sur": {
+     "centro": [
+      144.0,
+      -45.0
+     ],
+     "altura_min_dam": 3099.5,
+     "u60_ms": -15.9,
+     "t_polo_c": -25.1,
+     "estado": "sin vórtice (verano en este hemisferio: en la estratosfera soplan vientos del este; es lo normal)",
+     "activo": false
+    }
+   },
+   "polar": "polar_f075.png",
+   "isotermas": "isotermas_f075.geojson",
+   "t850_min": -37.6
+  }
+ ],
+ "leyendas": {
+  "temp": [
+   [
+    -40,
+    "#6e40aa"
+   ],
+   [
+    -20,
+    "#3b4cc0"
+   ],
+   [
+    0,
+    "#6fa8dc"
+   ],
+   [
+    10,
+    "#7ccf8a"
+   ],
+   [
+    20,
+    "#f2d24b"
+   ],
+   [
+    30,
+    "#f08c3a"
+   ],
+   [
+    40,
+    "#c0392b"
+   ]
+  ],
+  "polar": [
+   [
+    -30,
+    "#6e1ea0"
+   ],
+   [
+    -20,
+    "#3c32c8"
+   ],
+   [
+    -10,
+    "#286ee1"
+   ],
+   [
+    -5,
+    "#5aa5eb"
+   ],
+   [
+    0,
+    "#96cdf5"
+   ]
+  ],
+  "lluvia": [
+   [
+    0.3,
+    "#78beff"
+   ],
+   [
+    1,
+    "#3c78e6"
+   ],
+   [
+    4,
+    "#32b45a"
+   ],
+   [
+    10,
+    "#f0d23c"
+   ],
+   [
+    25,
+    "#dc3c28"
+   ],
+   [
+    50,
+    "#a028a0"
+   ]
+  ],
+  "nieve": [
+   [
+    1,
+    "#e1f0ff"
+   ],
+   [
+    5,
+    "#bedcff"
+   ],
+   [
+    20,
+    "#8cb4f5"
+   ],
+   [
+    50,
+    "#6478dc"
+   ],
+   [
+    100,
+    "#9650c8"
+   ]
+  ],
+  "vortice": [
+   [
+    0,
+    "#5a148c"
+   ],
+   [
+    20,
+    "#3c3cc8"
+   ],
+   [
+    45,
+    "#3c8cdc"
+   ],
+   [
+    80,
+    "#78c8f0"
+   ]
+  ]
+ }
+}
