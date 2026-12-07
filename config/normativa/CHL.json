@@ -1,7 +1,7 @@
 {
  "jurisdiccion": "CHL",
  "nombre": "Chile",
- "revisado": "2026-11",
+ "revisado": "2026-12",
  "nota": "Mapa ley por ley de lo que debe cumplir una empresa en Chile. Cambios recientes con efecto amplio: Ley de Delitos Económicos (2023), Ley Karin (2024), jornada de 40 horas (gradual a 2028) y nueva ley de datos personales (vigente desde diciembre de 2026). Revisado en noviembre de 2026 con fuentes públicas; «verificar» indica que la fecha o el detalle no se confirmó en la fuente oficial. Resumen propio, no es asesoría legal.",
  "fuentes_oficiales": [
   [
@@ -69,9 +69,10 @@
      "tipo": "decreto ley",
      "autoridad": "Servicio de Impuestos Internos (SII)",
      "url": "https://www.bcn.cl/leychile",
-     "ultima_reforma": "verificar",
-     "aplica": "Toda empresa con domicilio o actividad en Chile. Primera categoría: 27 % en régimen general; IVA: 19 %.",
+     "ultima_reforma": "2026-10-17 (Ley 21.850 de Reconstrucción Nacional; verificar qué artículos de la LIR y la Ley IVA modifica)",
+     "aplica": "Toda empresa con domicilio o actividad en Chile. Primera categoría: 27 % en régimen general; IVA: 19 % (verificar cambios de la Ley 21.850).",
      "obligaciones": [
+      "Ley 21.850 (DO 17-10-2026): medidas tributarias para financiar la reconstrucción tras los incendios, con vigencia escalonada entre el 1-nov-2026 y el 1-ene-2027; revisar tasas, plazos y declaraciones afectadas en el texto de Ley Chile (verificar).",
       "Documentos tributarios electrónicos (factura y boleta electrónica).",
       "Declaración mensual F29 (IVA y pagos provisionales) y anual F22.",
       "Declaraciones juradas anuales (incluida la de precios de transferencia, DJ 1907)."
@@ -99,6 +100,7 @@
       "Declaraciones juradas"
      ],
      "preguntas": [
+      "¿Se revisó el efecto de la Ley 21.850 (reconstrucción) en impuestos y plazos de la empresa?",
       "¿Se presentan F29 y F22 en plazo?",
       "¿Se presentó la DJ 1907 de precios de transferencia si aplica?"
      ]
