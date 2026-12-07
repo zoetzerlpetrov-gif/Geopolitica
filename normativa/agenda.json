@@ -1,18 +1,17 @@
 {
- "generado_utc": "2026-12-06T22:04:34Z",
+ "generado_utc": "2026-12-07T12:02:42Z",
  "agregadas_hoy": 0,
  "resumen": {
-  "en_curso": 43,
-  "federal": 43,
+  "en_curso": 42,
+  "federal": 42,
   "estatal": 0,
-  "publicadas": 1,
-  "alta_probabilidad": 17,
+  "publicadas": 2,
+  "alta_probabilidad": 16,
   "por_sector": {
    "sin sector": 31,
    "energia_electrica": 5,
    "seguros": 3,
    "manufactura_immex": 2,
-   "aeronautico": 1,
    "farmaceutico": 1,
    "logistica": 1,
    "transporte_pasajeros": 1,
@@ -21,25 +20,25 @@
   },
   "por_tema": {
    "otros": 8,
-   "salud": 6,
    "energia": 6,
-   "trabajo": 5,
-   "migracion": 4,
+   "salud": 5,
+   "trabajo": 4,
    "mujeres_igualdad": 4,
-   "animales": 3,
-   "familia_civil": 3,
-   "transporte": 3,
    "vivienda": 3,
    "seguridad_justicia": 3,
-   "impuestos_dinero": 2,
+   "migracion": 3,
    "agua": 2,
    "telecom_internet": 2,
    "educacion": 2,
    "cultura_deporte": 2,
+   "familia_civil": 2,
+   "animales": 2,
+   "transporte": 2,
    "empresas": 1,
    "bancos_pagos": 1,
    "politica_electoral": 1,
    "ninez": 1,
+   "impuestos_dinero": 1,
    "medio_ambiente": 1
   },
   "desmentidas": 1
@@ -176,40 +175,9 @@
  },
  "senales": [
   {
-   "id": "AG:c39e6045a385",
-   "detectado": "2026-12-06",
-   "actualizado": "2026-12-06",
-   "fuente": "Monitor de noticias (verificación)",
-   "ambito": "federal",
-   "etapa": "desmentida",
-   "etapa_nombre": "Rumor o versión desmentida por un verificador o por la autoridad",
-   "probabilidad": 0.02,
-   "horizonte_meses": "—",
-   "titulo": "Diputados y senadores que también son alcaldes: qué dicen la ley y los estatutos de los partidos sobre ocupar ambos cargos",
-   "url": "https://www.newtral.es/diputados-senadores-alcaldes-29n/20261206/",
-   "medio": "Newtral",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "politica_electoral"
-   ],
-   "estado": "desmentida",
-   "notas": [
-    {
-     "t": "Diputados y senadores que también son alcaldes: qué dicen la ley y los estatutos de los partidos sobre ocupar ambos cargos",
-     "u": "https://www.newtral.es/diputados-senadores-alcaldes-29n/20261206/",
-     "m": "Newtral",
-     "f": "2026-12-06"
-    }
-   ],
-   "confirmacion": "desmentida o matizada por un verificador",
-   "ventana": null
-  },
-  {
    "id": "AG:576602014692",
    "detectado": "2026-11-19",
-   "actualizado": "2026-12-05",
+   "actualizado": "2026-12-07",
    "fuente": "Monitor de noticias (titular)",
    "ambito": "federal",
    "etapa": "aprobada_camara",
@@ -219,18 +187,14 @@
    "titulo": "Congreso aprueba nueva Ley de Protección Animal en México; contempla multas de hasta 234 mil pesos por maltrato",
    "url": "https://rancherita.com.mx/noticias/detalles/200683/congreso-aprueba-nueva-ley-de-proteccion-animal-en-mexico-contempla-multas-de-hasta-234-mil-pesos-por-maltrato.html",
    "medio": "rancherita.com.mx",
-   "leyes": [],
+   "leyes": [
+    "Ley de Aviación Civil y su Reglamento"
+   ],
    "sectores": [
     "aeronautico"
    ],
-   "estado": "en curso",
+   "estado": "publicada",
    "notas": [
-    {
-     "t": "Avanza protección animal en México con nueva Ley General de Bienestar",
-     "u": "https://www.excelsior.com.mx/politica/avanza-proteccion-animal-mexico-con-nueva-ley-general-bienestar",
-     "m": "excelsior.com.mx",
-     "f": "2026-11-22"
-    },
     {
      "t": "Destaca Gudiño aprobación de nueva Ley de Movilidad - Quadratin Querétaro",
      "u": "https://queretaro.quadratin.com.mx/destaca-gudino-aprobacion-de-nueva-ley-de-movilidad/",
@@ -272,6 +236,12 @@
      "u": "https://plazadearmas.com.mx/queretaro-revisara-reglamentos-municipales-nueva-ley-movilidad/",
      "m": "plazadearmas.com.mx",
      "f": "2026-12-05"
+    },
+    {
+     "t": "Reforma a la Ley de Aviación Civil permitiría a la AFAC utilizar ingresos por multas",
+     "u": "https://www.eleconomista.com.mx/empresas/reforma-ley-aviacion-civil-permitiria-afac-utilizar-ingresos-multas-20261206-847578.html",
+     "m": "El Economista",
+     "f": "2026-12-07"
     }
    ],
    "temas": [
@@ -284,11 +254,42 @@
     "transporte"
    ],
    "confirmacion": "varios medios",
-   "ventana": [
-    "2026-12",
-    "2027-02"
+   "ventana": null,
+   "leyes_ids": [
+    "MEX:lac"
    ],
-   "leyes_ids": []
+   "publicada_el": "2026-12-03"
+  },
+  {
+   "id": "AG:c39e6045a385",
+   "detectado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "fuente": "Monitor de noticias (verificación)",
+   "ambito": "federal",
+   "etapa": "desmentida",
+   "etapa_nombre": "Rumor o versión desmentida por un verificador o por la autoridad",
+   "probabilidad": 0.02,
+   "horizonte_meses": "—",
+   "titulo": "Diputados y senadores que también son alcaldes: qué dicen la ley y los estatutos de los partidos sobre ocupar ambos cargos",
+   "url": "https://www.newtral.es/diputados-senadores-alcaldes-29n/20261206/",
+   "medio": "Newtral",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "politica_electoral"
+   ],
+   "estado": "desmentida",
+   "notas": [
+    {
+     "t": "Diputados y senadores que también son alcaldes: qué dicen la ley y los estatutos de los partidos sobre ocupar ambos cargos",
+     "u": "https://www.newtral.es/diputados-senadores-alcaldes-29n/20261206/",
+     "m": "Newtral",
+     "f": "2026-12-06"
+    }
+   ],
+   "confirmacion": "desmentida o matizada por un verificador",
+   "ventana": null
   },
   {
    "id": "AG:72d08b707ff8",

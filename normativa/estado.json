@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-06T22:03:21Z",
+ "generado_utc": "2026-12-07T12:01:20Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
@@ -15,7 +15,7 @@
    "estado": "ok",
    "nuevas": 2,
    "error": "",
-   "hasta": "2026-12-06"
+   "hasta": "2026-12-07"
   },
   "CAN": {
    "fuente": "Canada Gazette, Parte II",
@@ -23,7 +23,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-06"
+   "hasta": "2026-12-07"
   },
   "EUR": {
    "fuente": "Oficina de Publicaciones de la UE (Cellar)",
@@ -31,7 +31,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-06"
+   "hasta": "2026-12-07"
   },
   "JPN": {
    "fuente": "e-Gov, API de leyes v2",
@@ -39,15 +39,15 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-06"
+   "hasta": "2026-12-07"
   },
   "RUS": {
    "fuente": "Portal oficial de publicación de actos jurídicos",
    "ok": true,
    "estado": "ok",
-   "nuevas": 2,
+   "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-06"
+   "hasta": "2026-12-07"
   },
   "ARG": {
    "fuente": "Boletín Oficial, primera sección",
@@ -55,7 +55,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-06"
+   "hasta": "2026-12-07"
   }
  },
  "sin_fuente": {
@@ -77,30 +77,30 @@
   "MDO": "Sanciones: revisión semanal manual en OFAC, el mapa de sanciones de la UE y la ONU."
  },
  "ultima_fecha": {
-  "USA": "2026-12-06",
-  "CAN": "2026-12-06",
-  "EUR": "2026-12-06",
-  "JPN": "2026-12-06",
-  "RUS": "2026-12-06",
+  "USA": "2026-12-07",
+  "CAN": "2026-12-07",
+  "EUR": "2026-12-07",
+  "JPN": "2026-12-07",
+  "RUS": "2026-12-07",
   "MEX": "2026-12-04",
-  "ARG": "2026-12-06"
+  "ARG": "2026-12-07"
  },
  "desactualizadas": [],
  "por_pais": {
   "USA": {
    "total": 47,
    "alto": 0,
-   "ultimos_30d": 26
+   "ultimos_30d": 23
   },
   "RUS": {
    "total": 122,
    "alto": 21,
-   "ultimos_30d": 122
+   "ultimos_30d": 118
   },
   "MEX": {
    "total": 581,
    "alto": 53,
-   "ultimos_30d": 50
+   "ultimos_30d": 46
   },
   "EUR": {
    "total": 70,
