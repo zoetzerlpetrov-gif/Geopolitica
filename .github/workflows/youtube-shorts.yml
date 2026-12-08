@@ -1,6 +1,7 @@
 name: Shorts temáticos de YouTube
 
-# Cada día un short vertical (menos de 60 s) de un tema distinto (config/shorts.json): 3 titulares recientes en español
+# Cada día 2 o 3 shorts verticales (config/shorts.json, «reels_por_dia»): turno 0 = tema del día, turno 1 = otro tema de
+# noticias, turno 2 = vigilancia de brotes solo si hay una alerta nueva. Cada uno: 3 titulares recientes en español
 # del Noticiero con su medio, paleta de color del día, voz sintética Kokoro y efectos. Queda como artefacto (7 días) y,
 # si existen los secretos de YouTube, se sube SIEMPRE como privado: el admin lo revisa y lo publica en YouTube Studio.
 on:
@@ -27,6 +28,10 @@ jobs:
   short:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        turno: [0, 1, 2]
     steps:
       - name: ¿Ya hay short de hoy? (uno por día; con tema escrito a mano siempre se genera)
         id: hoy
@@ -34,8 +39,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TEMA: ${{ inputs.tema }}
           ESPECIAL: ${{ inputs.especial }}
+          TURNO: ${{ matrix.turno }}
         run: |
-          if [ -n "$TEMA" ] || [ -n "$ESPECIAL" ]; then echo "ya=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # Con tema o especial escrito a mano se genera un solo short (el turno 0).
+          if [ -n "$TEMA" ] || [ -n "$ESPECIAL" ]; then if [ "$TURNO" = "0" ]; then echo "ya=0"; else echo "ya=1"; fi >> "$GITHUB_OUTPUT"; exit 0; fi
           desde="$(TZ=America/Mexico_City date +%F)T06:00:00Z"
           n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/youtube-shorts.yml/runs?branch=main&created=%3E%3D${desde}&per_page=20" \
             --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID} and .conclusion == \"success\")] | length" || echo 0)
@@ -112,14 +119,19 @@ jobs:
           PLAYWRIGHT_MODULE: /tmp/pw/node_modules/playwright
           TEMA: ${{ inputs.tema }}
           ESPECIAL: ${{ inputs.especial }}
+          TURNO: ${{ matrix.turno }}
         run: |
           if [ -n "$ESPECIAL" ]; then python3 tools/shorts/shorts.py salida --especial "$ESPECIAL"
-          elif [ -n "$TEMA" ]; then python3 tools/shorts/shorts.py salida --tema "$TEMA"; else python3 tools/shorts/shorts.py salida; fi
-      - name: Guardar el short como artefacto
+          elif [ -n "$TEMA" ]; then python3 tools/shorts/shorts.py salida --tema "$TEMA"; else python3 tools/shorts/shorts.py salida --turno "$TURNO"; fi
+      - name: ¿Hubo short en este turno? (el de brotes solo sale con alerta nueva)
         if: steps.hoy.outputs.ya != '1'
+        id: hay
+        run: if [ -f salida/guion.json ]; then echo "si=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Guardar el short como artefacto
+        if: steps.hay.outputs.si == '1'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: short-${{ github.run_number }}
+          name: short-${{ github.run_number }}-${{ matrix.turno }}
           path: |
             salida/short.mp4
             salida/miniatura.png
@@ -127,7 +139,7 @@ jobs:
             salida/guion.json
           retention-days: 7
       - name: Subir a YouTube como privado (solo si hay secretos)
-        if: steps.hoy.outputs.ya != '1' && github.ref == 'refs/heads/main'
+        if: steps.hay.outputs.si == '1' && github.ref == 'refs/heads/main'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

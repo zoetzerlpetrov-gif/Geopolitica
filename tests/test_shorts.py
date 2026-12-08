@@ -294,3 +294,43 @@ def test_especial_por_fecha_y_precios_el_miercoles(tmp_path, monkeypatch):
     monkeypatch.setattr(sys, "argv", ["shorts.py", str(tmp_path / "b"), "--fecha", "2026-12-16", "--sin-video"])
     S.main()
     assert json.load(open(tmp_path / "b" / "guion.json", encoding="utf-8"))["titulo"].startswith("🛒 Lo que está subiendo de precio")
+
+
+def test_varios_reels_al_dia_y_brotes_solo_como_extra(tmp_path, monkeypatch):
+    """Turno 0 y 1: dos temas de noticias distintos; turno 2: brotes solo con alerta nueva (ya no desplaza a las noticias)."""
+    from datetime import date, timedelta
+    cfg = S.config()
+    temas = cfg["temas"]
+    assert cfg["reels_por_dia"] == 3
+    for k in range(len(temas)):
+        d = date(2026, 12, 1) + timedelta(days=k)
+        assert S.tema_del_turno(temas, d, 0)["seccion"] != S.tema_del_turno(temas, d, 1)["seccion"]
+    assert {S.tema_del_turno(temas, date(2026, 12, 1) + timedelta(days=k), 1)["seccion"] for k in range(len(temas))} == {t["seccion"] for t in temas}
+    ahora = datetime.now(timezone.utc)
+    alerta = {"oficial": {"features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [0, 0]},
+        "properties": {"enfermedad": "Nipah", "enf_id": "nipah", "grupo": "grave", "lugar": "Kerala", "pais_iso3": "IND", "nivel": 3,
+                       "fuente": "OMS", "date": ahora.isoformat(), "url": "https://www.who.int/x"}},
+        {"type": "Feature", "geometry": {"type": "Point", "coordinates": [30, 0]},
+         "properties": {"enfermedad": "Ébola", "enf_id": "ebola", "grupo": "grave", "lugar": "Kasese", "pais_iso3": "UGA", "nivel": 3,
+                        "fuente": "OMS", "date": (ahora - timedelta(hours=40)).isoformat(), "url": "https://www.who.int/y"}}]}}
+    solo_uno = {"oficial": {"features": alerta["oficial"]["features"][:1]}}
+    falsos = lambda n, seccion, *a, **k: [{"titulo": f"Nota {i} de {seccion} con datos", "medio": f"Medio {i}", "url": f"https://www.a.mx/{i}",  # noqa: E731
+                                           "seccion": seccion} for i in range(3)]
+    monkeypatch.setattr(S, "elegir_titulares", falsos)
+    monkeypatch.setattr(S, "leer_noticiero", lambda *a: {})
+    monkeypatch.setattr(S, "items_precios_de_hoy", lambda *a, **k: [])
+    fecha = "2026-12-10"  # jueves sin especial
+    def turno(n, salud):
+        monkeypatch.setattr(S, "leer_salud", lambda *a: salud)
+        out = tmp_path / f"t{n}-{len(list(tmp_path.iterdir()))}"
+        monkeypatch.setattr(sys, "argv", ["shorts.py", str(out), "--fecha", fecha, "--turno", str(n), "--sin-video"])
+        S.main()
+        g = out / "guion.json"
+        return json.load(open(g, encoding="utf-8"))["titulo"] if g.exists() else None
+    t0, t1, t2 = turno(0, alerta), turno(1, alerta), turno(2, alerta)
+    assert "Brotes" not in t0 and "Brotes" not in t1 and t0 != t1
+    assert t2 and "Brotes" in t2
+    assert turno(2, {}) is None  # sin alerta nueva no hay tercer reel
+    assert turno(2, solo_uno) is None  # con un solo brote tampoco: no se rellena con otro tema de noticias
+    wf = open(os.path.join(RAIZ, ".github", "workflows", "youtube-shorts.yml"), encoding="utf-8").read()
+    assert "turno: [0, 1, 2]" in wf and '--turno "$TURNO"' in wf and "steps.hay.outputs.si == '1'" in wf

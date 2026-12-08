@@ -176,6 +176,15 @@ def tema_del_dia(temas, dia, forzado=None):
     return temas[date.fromisoformat(str(dia)[:10]).toordinal() % len(temas)]
 
 
+# Varios reels al día (config «reels_por_dia»): turno 0 = tema del día (o precios el miércoles, o el especial con fecha),
+# turno 1 = otro tema de noticias a media lista de distancia, turno 2 = vigilancia de brotes SOLO si hay una alerta nueva.
+# Antes una alerta desplazaba al tema del día y el canal repetía brotes (3, 4 y 8-dic-2026) en lugar de noticias.
+def tema_del_turno(temas, dia, turno=0):
+    """Tema de noticias del turno: el 0 rota día a día; el 1 va a media lista para que nunca coincidan."""
+    i = date.fromisoformat(str(dia)[:10]).toordinal() % len(temas)
+    return temas[(i + turno * (len(temas) // 2)) % len(temas)]
+
+
 TITULAR_MAX = 140
 
 
@@ -428,11 +437,12 @@ def main():
     a.add_argument("--fecha", default=datetime.now(timezone.utc).date().isoformat())
     a.add_argument("--sin-video", action="store_true")
     a.add_argument("--especial", help="Edición especial: tema e items verificados en config/especiales/*.json")
+    a.add_argument("--turno", type=int, default=0, help="0 = tema del día, 1 = segundo tema de noticias, 2 = brotes si hay alerta nueva")
     args = a.parse_args()
     os.makedirs(args.salida, exist_ok=True)
     cfg = config()
     hoy_esp = os.path.join(RAIZ, "config", "especiales", f"{str(args.fecha)[:10]}-short.json")
-    if not args.especial and not args.tema and os.path.exists(hoy_esp):
+    if not args.especial and not args.tema and args.turno == 0 and os.path.exists(hoy_esp):
         args.especial = hoy_esp  # reel especial preparado para hoy: tiene prioridad sobre el tema que toca
     if args.especial:
         with open(args.especial, encoding="utf-8") as f:
@@ -448,24 +458,41 @@ def main():
             f.write(g["descripcion"])
         print(f"Short especial «{g['titulo']}»")
         return
-    tema = TEMA_BROTES if args.tema == "brotes" else PRECIOS.TEMA_PRECIOS if args.tema == "precios" else tema_del_dia(cfg["temas"], args.fecha, args.tema)
-    noticiero = leer_noticiero(args.noticiero)
+    if not args.tema and args.turno >= cfg.get("reels_por_dia", 1):
+        print(f"Turno {args.turno}: config «reels_por_dia» = {cfg.get('reels_por_dia', 1)}, no se genera.")
+        return
+    if args.tema:
+        tema = TEMA_BROTES if args.tema == "brotes" else PRECIOS.TEMA_PRECIOS if args.tema == "precios" else tema_del_dia(cfg["temas"], args.fecha, args.tema)
+    else:
+        tema = tema_del_turno(cfg["temas"], args.fecha, min(args.turno, 1))
     salud = leer_salud()
     brotes = items_brotes(salud, cfg.get("titulares", 3)) if salud else []
+    if not args.tema and args.turno >= 2:
+        if not any(b["alerta"] for b in brotes):
+            print("Sin alerta nueva de brotes: hoy no hay tercer reel.")
+            return
+        tema = TEMA_BROTES  # algo nuevo y grave: reel extra, sin quitarle el lugar a las noticias
+    noticiero = leer_noticiero(args.noticiero)
     dia = date.fromisoformat(str(args.fecha)[:10])
     precios = items_precios_de_hoy(dia, cfg.get("titulares", 3))
-    if args.tema != "brotes" and not args.tema and any(b["alerta"] for b in brotes):
-        tema = TEMA_BROTES  # algo nuevo y grave: el short del día es la vigilancia de brotes
-    elif not args.tema and dia.weekday() == cfg.get("precios_dia_semana", -1) and len(precios) >= 2:
+    if not args.tema and args.turno == 0 and dia.weekday() == cfg.get("precios_dia_semana", -1) and len(precios) >= 2:
         tema = PRECIOS.TEMA_PRECIOS  # una vez por semana: lo que está subiendo de precio, con datos oficiales
     traducir = traductor_ia(os.environ.get("IA_LOCAL_URL", "").strip() or None)
     if tema is PRECIOS.TEMA_PRECIOS and len(precios) < 2:
         raise SystemExit("Sin datos de precios suficientes (PRECIOS_MX y config/precios_referencia.json).")
     items = brotes if tema is TEMA_BROTES else precios if tema is PRECIOS.TEMA_PRECIOS else elegir_titulares(noticiero, tema["seccion"], cfg.get("titulares", 3), ligero=tema.get("ligero", False), traducir=traducir)
-    if tema["seccion"] == "salud" and tema is not TEMA_BROTES and len(items) < cfg.get("titulares", 3):
+    reel_brotes = cfg.get("reels_por_dia", 1) >= 3 and any(b["alerta"] for b in brotes)  # hoy ya hay reel propio de brotes
+    if tema["seccion"] == "salud" and tema is not TEMA_BROTES and not reel_brotes and len(items) < cfg.get("titulares", 3):
         items += brotes[:cfg.get("titulares", 3) - len(items)]  # día de Salud con pocas notas: se completa con la vigilancia
-    if len(items) < 2:  # tema sin notas en español: el siguiente de la lista
-        for t in cfg["temas"]:
+    if tema is TEMA_BROTES and args.turno >= 2 and len(items) < 2:
+        print("Un solo brote en la mira: no alcanza para el reel extra.")
+        return
+    if len(items) < 2:  # tema sin notas en español: el siguiente de la lista que no sea el del otro turno
+        otros = {tema_del_turno(cfg["temas"], args.fecha, k)["seccion"] for k in (0, 1)}
+        i = cfg["temas"].index(tema) if tema in cfg["temas"] else 0
+        for t in cfg["temas"][i + 1:] + cfg["temas"][:i]:
+            if t["seccion"] in otros:
+                continue
             items = elegir_titulares(noticiero, t["seccion"], cfg.get("titulares", 3), ligero=t.get("ligero", False), traducir=traducir)
             if len(items) >= 2:
                 tema = t
@@ -474,7 +501,7 @@ def main():
         raise SystemExit("No hay titulares suficientes para un short hoy.")
     items = con_consejos(items, tema["seccion"])
     g = guion(tema, items, args.fecha)
-    paleta = paleta_del_dia(args.fecha, desfase=3)  # distinta de la de Brújula Diaria del mismo día
+    paleta = paleta_del_dia(args.fecha, desfase=3 + 2 * args.turno)  # distinta de Brújula Diaria y de los otros reels del día
     g["paleta"] = paleta["nombre"]
     if not args.sin_video:
         armar_video(g, args.salida, paleta)
