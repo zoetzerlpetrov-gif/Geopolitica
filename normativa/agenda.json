@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-08T03:48:02Z",
- "agregadas_hoy": 2,
+ "generado_utc": "2026-12-08T13:39:33Z",
+ "agregadas_hoy": 0,
  "resumen": {
   "en_curso": 44,
   "federal": 44,
@@ -460,8 +460,8 @@
    "leyes_ids": [],
    "sectores": [],
    "temas": [
-    "transporte",
-    "migracion"
+    "migracion",
+    "transporte"
    ],
    "estado": "en curso",
    "notas": [
