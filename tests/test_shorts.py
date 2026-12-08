@@ -275,13 +275,14 @@ def test_reel_de_precios_con_datos_oficiales():
 def test_especial_por_fecha_y_precios_el_miercoles(tmp_path, monkeypatch):
     cfg = S.config()
     assert cfg["precios_dia_semana"] == 2
-    ruta = os.path.join(RAIZ, "config", "especiales", "2026-12-09-short.json")
+    ruta = os.path.join(RAIZ, "config", "especiales", "2026-12-08-salario-canasta-short.json")
+    # Se lanzó a mano el 8 dic: sin archivo con fecha del 9, ese día no se repite (vuelve el turno normal).
+    assert not os.path.exists(os.path.join(RAIZ, "config", "especiales", "2026-12-09-short.json"))
     esp = json.load(open(ruta, encoding="utf-8"))
     g = S.guion(esp["tema"], esp["items"], "2026-12-09")
     assert sum(S.duracion_estimada(e["voz"]) for e in g["escenas"]) <= cfg["duracion_max_s"] + 5
     assert all(it["url"].startswith("https://www.") for it in esp["items"])
-    # El especial del día se usa solo, sin tema ni archivo en la llamada.
-    monkeypatch.setattr(sys, "argv", ["shorts.py", str(tmp_path), "--fecha", "2026-12-09", "--sin-video"])
+    monkeypatch.setattr(sys, "argv", ["shorts.py", str(tmp_path), "--fecha", "2026-12-08", "--especial", ruta, "--sin-video"])
     S.main()
     assert json.load(open(tmp_path / "guion.json", encoding="utf-8"))["titulo"].startswith("🛒 Sube el salario mínimo")
     # Un miércoles sin especial: reel de precios con los datos de PRECIOS_MX.
