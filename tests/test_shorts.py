@@ -240,3 +240,56 @@ def test_quita_medio_al_final_del_titular():
     assert S.sin_medio("Muhamad cuestiona postura de Colombia en la COP31 – Publimetro Colombia", "publimetro.co") == \
         "Muhamad cuestiona postura de Colombia en la COP31"
     assert S.sin_medio("México y EU – acuerdo comercial", "eluniversal.com.mx") == "México y EU – acuerdo comercial"
+
+
+def _serie(id_, nombre, puntos, grupo="Verduras", unidad="pesos por kg (mayoreo)"):
+    return {"id": id_, "nombre": nombre, "grupo": grupo, "unidad": unidad, "puntos": puntos}
+
+
+PRECIOS_PRUEBA = {"series": [
+    _serie("jitomate_bola", "Jitomate bola", [["2026-10-01", 50.0], ["2026-11-01", 65.95], ["2026-12-01", 111.0]]),
+    _serie("cebolla", "Cebolla bola", [["2026-11-01", 18.58], ["2026-12-01", 19.4]]),  # sube 4 %: no cuenta
+    _serie("papa", "Papa alpha", [["2026-11-01", 18.95], ["2026-12-01", 28.0]]),
+    _serie("mango", "Mango ataulfo", [["2026-09-01", 43.45], ["2026-10-01", 60.0]], grupo="Frutas"),  # dato viejo: no cuenta
+    _serie("gasolina_regular", "Gasolina regular", [["2026-11-08", 23.5], ["2026-12-08", 23.69]], grupo="Combustibles", unidad="pesos por litro"),
+]}
+
+
+def test_reel_de_precios_con_datos_oficiales():
+    import precios as PR
+    from datetime import date
+    ref = PR.leer_json(PR.REFERENCIA)
+    items = PR.items_precios(PRECIOS_PRUEBA, ref, date(2026, 12, 9))
+    assert [i["titulo"] for i in items[:2]] == ["Jitomate bola: 111 pesos el kilo al mayoreo", "Papa alpha: 28 pesos el kilo al mayoreo"]
+    assert "sube 68 % en lo que va de diciembre" in items[0]["detalle"] and items[0]["medio"] == "SNIIM"
+    # Canasta del INEGI (octubre) frente al salario mínimo vigente en diciembre de 2026: 4 × 4,985.47 / (315.04 × 30.4).
+    assert items[2]["titulo"] == "Una familia de 4 necesita 2.1 salarios mínimos para lo básico"
+    assert "19,942 pesos" in items[2]["detalle"]
+    # Desde enero rige el salario 2027; con la canasta vieja (más de 80 días) el cierre es la gasolina.
+    assert PR.salario_vigente(ref, date(2027, 1, 2))["diario"] == 348.12
+    viejo = PR.items_precios(PRECIOS_PRUEBA, ref, date(2027, 1, 20))
+    assert viejo[-1]["titulo"] == "Gasolina regular: 23.69 pesos el litro en promedio"
+    assert PR.items_precios({}, {}, date(2026, 12, 9)) == []
+
+
+def test_especial_por_fecha_y_precios_el_miercoles(tmp_path, monkeypatch):
+    cfg = S.config()
+    assert cfg["precios_dia_semana"] == 2
+    ruta = os.path.join(RAIZ, "config", "especiales", "2026-12-09-short.json")
+    esp = json.load(open(ruta, encoding="utf-8"))
+    g = S.guion(esp["tema"], esp["items"], "2026-12-09")
+    assert sum(S.duracion_estimada(e["voz"]) for e in g["escenas"]) <= cfg["duracion_max_s"] + 5
+    assert all(it["url"].startswith("https://www.") for it in esp["items"])
+    # El especial del día se usa solo, sin tema ni archivo en la llamada.
+    monkeypatch.setattr(sys, "argv", ["shorts.py", str(tmp_path), "--fecha", "2026-12-09", "--sin-video"])
+    S.main()
+    assert json.load(open(tmp_path / "guion.json", encoding="utf-8"))["titulo"].startswith("🛒 Sube el salario mínimo")
+    # Un miércoles sin especial: reel de precios con los datos de PRECIOS_MX.
+    datos = tmp_path / "precios_mx.json"
+    datos.write_text(json.dumps(PRECIOS_PRUEBA), encoding="utf-8")
+    monkeypatch.setenv("PRECIOS_MX", str(datos))
+    monkeypatch.setattr(S, "leer_noticiero", lambda *a: [])
+    monkeypatch.setattr(S, "leer_salud", lambda *a: {})
+    monkeypatch.setattr(sys, "argv", ["shorts.py", str(tmp_path / "b"), "--fecha", "2026-12-16", "--sin-video"])
+    S.main()
+    assert json.load(open(tmp_path / "b" / "guion.json", encoding="utf-8"))["titulo"].startswith("🛒 Lo que está subiendo de precio")

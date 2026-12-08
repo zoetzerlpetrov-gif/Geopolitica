@@ -1,0 +1,45 @@
+{
+ "_nota": "Reel del 9-dic-2026 (se usa solo por la fecha). Cifras verificadas a mano: Conasami (7-dic-2026) y boletín 689/26 de Líneas de Pobreza del INEGI (octubre de 2026). La familia de 4 es cálculo propio: 4 × LPI urbana (4,985.47) frente al salario mínimo 2027 × 30.4 días.",
+ "tema": {
+  "seccion": "economia",
+  "nombre": "Precios y bolsillo",
+  "gancho": "Sube el salario mínimo… ¿te alcanza?",
+  "icono": "🛒",
+  "sub": "Hagamos cuentas 👇",
+  "intro": "El salario mínimo sube en 2027. ¿Alcanza con lo que ya cuesta todo? Hagamos cuentas.",
+  "cierre_titulo": "¿Te alcanza?",
+  "cierre": "El aumento le gana a la inflación, pero un solo salario mínimo no cubre lo básico de una familia de cuatro. Comparte este video.",
+  "cta": [
+   "💬 Cuéntanos",
+   "🔁 Comparte",
+   "🔔 Síguenos"
+  ],
+  "hashtags": [
+   "SalarioMínimo",
+   "CanastaBásica",
+   "Inflación",
+   "Precios",
+   "México"
+  ]
+ },
+ "items": [
+  {
+   "titulo": "Salario mínimo 2027: 348.12 pesos al día, 10.5 % más",
+   "detalle": "Unos 10,583 pesos al mes desde el 1 de enero",
+   "medio": "Conasami",
+   "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2027?idiom=es"
+  },
+  {
+   "titulo": "Comer cuesta 5.9 % más que hace un año",
+   "detalle": "La cebolla subió 82 % y el jitomate 44 %",
+   "medio": "INEGI",
+   "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/lp/lp2026_11.pdf"
+  },
+  {
+   "titulo": "Una familia de 4 necesita casi 2 salarios mínimos",
+   "detalle": "Comida, transporte, vivienda y servicios: unos 19,942 pesos al mes",
+   "medio": "DOMINUS con datos del INEGI",
+   "url": "https://www.inegi.org.mx/desarrollosocial/lp/"
+  }
+ ]
+}

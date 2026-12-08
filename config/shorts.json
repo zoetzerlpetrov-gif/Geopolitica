@@ -1,7 +1,8 @@
 {
- "_nota": "Shorts temáticos del canal (tools/shorts/shorts.py): cada día un tema distinto, que no repite las noticias de Brújula Diaria. Se toman 3 titulares recientes en español de la sección del Noticiero, con su medio; la voz es sintética (se declara a YouTube). Agrega, quita o reordena temas aquí; «seccion» es el id del Noticiero. «ligero»: true salta titulares de muertes, violencia o accidentes (temas de entretenimiento). «icono»: emoji grande del tema; cada titular lleva además un emoji alusivo. «gancho»: frase corta y cercana para público general.",
+ "_nota": "Shorts temáticos del canal (tools/shorts/shorts.py): cada día un tema distinto, que no repite las noticias de Brújula Diaria. Se toman 3 titulares recientes en español de la sección del Noticiero, con su medio; la voz es sintética (se declara a YouTube). Agrega, quita o reordena temas aquí; «seccion» es el id del Noticiero. «ligero»: true salta titulares de muertes, violencia o accidentes (temas de entretenimiento). «icono»: emoji grande del tema; cada titular lleva además un emoji alusivo. «gancho»: frase corta y cercana para público general. «precios_dia_semana» (0 = lunes): ese día el reel es «Lo que está subiendo de precio» con datos del SNIIM, la CRE, el INEGI y la Conasami (tools/shorts/precios.py). Un archivo config/especiales/AAAA-MM-DD-short.json se usa solo ese día en lugar del tema.",
  "duracion_max_s": 58,
  "titulares": 3,
+ "precios_dia_semana": 2,
  "temas": [
   {
    "seccion": "gastronomia_viajes",
