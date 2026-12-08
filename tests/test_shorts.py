@@ -376,3 +376,17 @@ def test_portugues_no_pasa_como_espanol():
     assert S.idioma("Ciência e memória: a distância entre os dois") == "pt"
     for t in ("El golpe de calor afecta a la CDMX", "Le da un golpe al crimen la policía de Jalisco", "Diario de Yucatán: la ciencia y la memoria"):
         assert S.es_espanol(t), t
+
+
+def test_misma_historia_con_un_nombre_propio_y_otra_palabra():
+    """Reel de ciberseguridad del 8-dic: «WhatsApp» y «alerta» salieron dos veces con titulares distintos."""
+    nota = lambda t, u: {"t": t, "m": u, "u": f"https://{u}", "f": AHORA.isoformat(), "s": ["ciberseguridad"]}  # noqa: E731
+    items = S.elegir_titulares({"notas": [nota("WhatsApp introduce alerta de estafas para mensajes sospechosos", "a"),
+                                          nota("Estados Unidos acusa a 31 extranjeros de fraude en seguros", "b"),
+                                          nota("WhatsApp lanza función de alerta contra fraudes", "c"),
+                                          nota("Bloquean páginas falsas que suplantan al SAT", "d")]}, "ciberseguridad", ahora=AHORA)
+    assert [i["url"] for i in items] == ["https://a", "https://b", "https://d"]
+    # Dos historias distintas que solo comparten un verbo común sí entran.
+    items = S.elegir_titulares({"notas": [nota("Detienen en Puebla a red de fraude telefónico", "a"),
+                                          nota("Detienen en Jalisco a falsos agentes del SAT", "b")]}, "ciberseguridad", ahora=AHORA)
+    assert len(items) == 2

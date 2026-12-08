@@ -312,17 +312,25 @@ def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False
     def palabras(t):
         return {w for w in re.findall(r"[a-záéíóúñü0-9]{4,}", normal(t))}
 
+    def nombres(t):
+        """Nombres propios: con mayúscula fuera del inicio («… de WhatsApp») o con mayúscula interna (WhatsApp, OpenAI)."""
+        ws = re.findall(r"[\wáéíóúñüÁÉÍÓÚÑÜ]+", t)
+        return {normal(w) for i, w in enumerate(ws) if len(w) >= 3 and ((i and w[0].isupper()) or any(c.isupper() for c in w[1:]))}
+
     def agregar(x, tit, original=""):
         clave = tit.lower()[:60]
         pal = palabras(tit)
-        if any(len(pal & v) >= 3 and len(pal & v) / max(1, min(len(pal), len(v))) >= 0.4 for v in vistas):
+        # La misma historia de dos medios: 3 palabras clave en común, o un nombre propio y otra palabra
+        # («WhatsApp introduce alerta de estafas…» y «WhatsApp lanza función de alerta contra fraudes»).
+        if any((len(pal & v) >= 3 and len(pal & v) / max(1, min(len(pal), len(v))) >= 0.4)
+               or (len(pal & v) >= 2 and (nombres(tit) | vn) & pal & v) for v, vn in vistas):
             return
         # Más de 140 caracteres suele ser una descripción, no un titular: se cortaría a media palabra en pantalla y voz.
         if len(tit) > TITULAR_MAX:
             return
         if not tit or clave in titulos or (x.get("m") in medios and len(notas) > n * 2) or VIOLENTO.search(tit) or (ligero and TRAGICO.search(tit)):
             return
-        titulos.add(clave); medios.add(x.get("m")); vistas.append(pal)
+        titulos.add(clave); medios.add(x.get("m")); vistas.append((pal, nombres(tit)))
         out.append({"titulo": tit[:180], "medio": str(x.get("m", "")).strip()[:60], "url": x["u"], "fecha": str(x.get("f", ""))[:10],
                     **({"original": original[:180], "traducido": True} if original else {})})
 
