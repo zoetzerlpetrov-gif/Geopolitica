@@ -11,6 +11,8 @@ on:
   workflow_dispatch:
   # Resucitador: si la cadena se corta (p. ej. un 502 de la API al programar el siguiente tic, como el 4 nov 2026
   # a las 09:41 UTC), este horario la vuelve a encender. Si ya hay un tic en curso o en cola, no hace nada.
+  # Un tic «en cola» de más de 1 h no cuenta: el 7 dic 2026 uno quedó atorado en cola desde las 19:18 UTC y el
+  # resucitador lo tomó por vivo durante horas, mientras datos vivos e ingesta solo corrían con el cron irregular.
   schedule:
     - cron: "23 * * * *"
 
@@ -36,7 +38,7 @@ jobs:
         if: github.event_name == 'schedule'
         run: |
           n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/reloj.yml/runs?per_page=20" \
-            --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID} and (.status == \"in_progress\" or .status == \"queued\" or .status == \"waiting\" or .status == \"pending\"))] | length" || echo 1)
+            --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID} and (.status == \"in_progress\" or ((.status == \"queued\" or .status == \"waiting\" or .status == \"pending\") and (.created_at | fromdateiso8601) > (now - 3600))))] | length" || echo 1)
           if [ "$n" != "0" ]; then echo "La cadena del reloj sigue viva ($n en curso o en cola): nada que hacer"; echo "sigue=1" >> "$GITHUB_OUTPUT"; else echo "La cadena estaba cortada: se vuelve a encender"; fi
 
       - name: Esperar al siguiente horario y lanzar el workflow que toca (si no corrió ya)
