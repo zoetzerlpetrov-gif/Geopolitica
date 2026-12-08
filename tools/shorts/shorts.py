@@ -110,7 +110,10 @@ _IDIOMAS = {
     "fr": ({"le", "les", "des", "du", "et", "est", "une", "aux", "au", "pour", "sur", "dans", "avec", "qui", "ce", "ça", "à",
             "comment", "pas", "plus", "ses", "été", "arrivée"}, r"[çèêàùœâîôû]|\b(l|d|qu)'|\s[:?!]"),
     "pt": ({"os", "do", "das", "em", "é", "um", "uma", "com", "não", "ao", "pelo", "pela", "seu", "sua", "mais", "cumpre",
-            "também", "já", "após", "contra", "dois", "são", "foi", "está", "hora"}, r"[ãõ]|ção\b|ções\b|(?<!\w)é(?!\w)"),
+            "também", "já", "após", "contra", "dois", "são", "foi", "está", "hora", "diz", "dizem", "da", "deve", "devem", "pode",
+            "podem", "ainda", "isso", "essa", "esse", "você", "aos", "às", "muito", "nova", "novo", "pelos", "pelas", "diretor"},
+     # Terminaciones con acento que el español escribe sin él: litígio, bancário, memória, ciência, distância (8-dic-2026).
+     r"[ãõ]|ção\b|ções\b|(?<!\w)é(?!\w)|ário\b|ários\b|ória\b|ório\b|ência\b|ância\b|ígio\b"),
     "en": ({"the", "of", "and", "to", "in", "for", "on", "with", "is", "are", "at", "by", "from", "how", "after", "new", "says", "his", "her",
             "has", "have", "was", "will", "be", "an", "its", "their", "who", "what", "why", "over", "into", "up", "out", "so", "pays",
             "amid", "back", "gets", "years", "risks"}, r"\b\w+'s\b|[‘’]"),
