@@ -368,3 +368,11 @@ def test_contexto_de_la_nota_y_titular_en_tercera_persona(monkeypatch):
     assert mal[0]["titulo"].startswith("Reseña de Xataka México: «") and "detalle" not in mal[0]
     g = S.guion(S.tema_del_dia(S.config()["temas"], "2026-12-08", "tecnologia"), bien * 3, "2026-12-08")
     assert "El análisis revisa batería" in g["escenas"][1]["voz"] and "Probé" not in g["escenas"][1]["voz"]
+
+
+def test_portugues_no_pasa_como_espanol():
+    """8-dic-2026: «Litígio bancário deve distinguir golpe de fraude, diz diretor da Caixa» se leyó como español."""
+    assert S.idioma("Litígio bancário deve distinguir golpe de fraude, diz diretor da Caixa") == "pt"
+    assert S.idioma("Ciência e memória: a distância entre os dois") == "pt"
+    for t in ("El golpe de calor afecta a la CDMX", "Le da un golpe al crimen la policía de Jalisco", "Diario de Yucatán: la ciencia y la memoria"):
+        assert S.es_espanol(t), t
