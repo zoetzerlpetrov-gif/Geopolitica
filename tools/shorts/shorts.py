@@ -31,6 +31,7 @@ sys.path.insert(0, os.path.join(RAIZ, "tools", "salud"))
 import vigilancia as V  # noqa: E402
 sys.path.insert(0, os.path.join(RAIZ, "tools", "red"))
 from estafas_prevencion import perfil_estafa  # noqa: E402
+import precios as PRECIOS  # noqa: E402
 
 # Titulares que prometen consejos («cómo identificar…», «qué hacer si…»): el público espera oírlos.
 PROMETE_CONSEJOS = re.compile(r"\bc[oó]mo (identificar|evitar|detectar|reconocer|protegerte|protegerse|prevenir|cuidarte)|qu[eé] hacer|"
@@ -413,6 +414,12 @@ def armar_video(g, salida, paleta):
     return destino
 
 
+def items_precios_de_hoy(dia, n=3, ruta=None):
+    """Escenas del reel de precios con economia/precios_mx.json (ruta o PRECIOS_MX) y la referencia de salario y canasta."""
+    datos = PRECIOS.leer_json(ruta or os.environ.get("PRECIOS_MX", ""))
+    return PRECIOS.items_precios(datos, PRECIOS.leer_json(PRECIOS.REFERENCIA), dia, n)
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("salida")
@@ -424,6 +431,9 @@ def main():
     args = a.parse_args()
     os.makedirs(args.salida, exist_ok=True)
     cfg = config()
+    hoy_esp = os.path.join(RAIZ, "config", "especiales", f"{str(args.fecha)[:10]}-short.json")
+    if not args.especial and not args.tema and os.path.exists(hoy_esp):
+        args.especial = hoy_esp  # reel especial preparado para hoy: tiene prioridad sobre el tema que toca
     if args.especial:
         with open(args.especial, encoding="utf-8") as f:
             esp = json.load(f)
@@ -438,14 +448,20 @@ def main():
             f.write(g["descripcion"])
         print(f"Short especial «{g['titulo']}»")
         return
-    tema = TEMA_BROTES if args.tema == "brotes" else tema_del_dia(cfg["temas"], args.fecha, args.tema)
+    tema = TEMA_BROTES if args.tema == "brotes" else PRECIOS.TEMA_PRECIOS if args.tema == "precios" else tema_del_dia(cfg["temas"], args.fecha, args.tema)
     noticiero = leer_noticiero(args.noticiero)
     salud = leer_salud()
     brotes = items_brotes(salud, cfg.get("titulares", 3)) if salud else []
+    dia = date.fromisoformat(str(args.fecha)[:10])
+    precios = items_precios_de_hoy(dia, cfg.get("titulares", 3))
     if args.tema != "brotes" and not args.tema and any(b["alerta"] for b in brotes):
         tema = TEMA_BROTES  # algo nuevo y grave: el short del día es la vigilancia de brotes
+    elif not args.tema and dia.weekday() == cfg.get("precios_dia_semana", -1) and len(precios) >= 2:
+        tema = PRECIOS.TEMA_PRECIOS  # una vez por semana: lo que está subiendo de precio, con datos oficiales
     traducir = traductor_ia(os.environ.get("IA_LOCAL_URL", "").strip() or None)
-    items = brotes if tema is TEMA_BROTES else elegir_titulares(noticiero, tema["seccion"], cfg.get("titulares", 3), ligero=tema.get("ligero", False), traducir=traducir)
+    if tema is PRECIOS.TEMA_PRECIOS and len(precios) < 2:
+        raise SystemExit("Sin datos de precios suficientes (PRECIOS_MX y config/precios_referencia.json).")
+    items = brotes if tema is TEMA_BROTES else precios if tema is PRECIOS.TEMA_PRECIOS else elegir_titulares(noticiero, tema["seccion"], cfg.get("titulares", 3), ligero=tema.get("ligero", False), traducir=traducir)
     if tema["seccion"] == "salud" and tema is not TEMA_BROTES and len(items) < cfg.get("titulares", 3):
         items += brotes[:cfg.get("titulares", 3) - len(items)]  # día de Salud con pocas notas: se completa con la vigilancia
     if len(items) < 2:  # tema sin notas en español: el siguiente de la lista

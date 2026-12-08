@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       tema:
-        description: "Sección del tema (vacío = el que toca hoy). Ej.: gastronomia_viajes, espectaculos, clima"
+        description: "Sección del tema (vacío = el que toca hoy). Ej.: gastronomia_viajes, espectaculos, clima, precios"
         required: false
       especial:
         description: "Short especial: archivo de config/especiales/ (p. ej. config/especiales/2026-12-02-buffett-short.json)"
@@ -95,10 +95,18 @@ jobs:
             for f in salud_oficial salud_noticias; do git show "FETCH_HEAD:vivos/$f.geojson" > "/tmp/salud/$f.geojson" || rm -f "/tmp/salud/$f.geojson"; done
           fi
           ls -l /tmp/salud
+      - name: Traer los precios oficiales (rama datos-economia; para el reel semanal de precios)
+        if: steps.hoy.outputs.ya != '1'
+        continue-on-error: true
+        run: |
+          mkdir -p /tmp/economia
+          if git fetch -q --depth 1 origin datos-economia; then git show FETCH_HEAD:economia/precios_mx.json > /tmp/economia/precios_mx.json || rm -f /tmp/economia/precios_mx.json; fi
+          ls -l /tmp/economia
       - name: Armar el short
         if: steps.hoy.outputs.ya != '1'
         env:
           SALUD_DIR: /tmp/salud
+          PRECIOS_MX: /tmp/economia/precios_mx.json
           IA_LOCAL_URL: ${{ steps.ia.outputs.url }}
           VOZ_MOTOR: "kokoro:ef_dora"
           PLAYWRIGHT_MODULE: /tmp/pw/node_modules/playwright
