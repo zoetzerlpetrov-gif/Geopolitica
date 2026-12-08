@@ -27,7 +27,7 @@ concurrency:
 jobs:
   short:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 55
     strategy:
       fail-fast: false
       matrix:
@@ -55,8 +55,16 @@ jobs:
           python-version: "3.12"
       - name: ffmpeg, voz Kokoro y navegador
         if: steps.hoy.outputs.ya != '1'
+        timeout-minutes: 30
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core espeak-ng fonts-noto-color-emoji
+          A="-o Acquire::Retries=3 -o Acquire::http::Timeout=30 -o DPkg::Lock::Timeout=120"
+          # El 8-dic-2026 apt se quedó 40 min sin responder y canceló el short: cada intento tiene tope y se reintenta.
+          for i in 1 2 3; do
+            sudo dpkg --configure -a || true
+            timeout 300 sudo apt-get $A update -qq && timeout 600 sudo apt-get $A install -y -qq ffmpeg fonts-dejavu-core espeak-ng fonts-noto-color-emoji && break
+            echo "::warning::apt no respondió (intento $i de 3)"; sleep 10
+          done
+          command -v ffmpeg
           sudo apt-get install -y -qq fonts-inter || true
           pip install -q piper-tts==1.3.0 pillow==11.3.0
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "kokoro==0.9.4" soundfile==0.13.1 || echo "Kokoro no se instaló: se usa Piper"
