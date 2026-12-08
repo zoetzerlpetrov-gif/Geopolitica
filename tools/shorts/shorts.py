@@ -16,7 +16,10 @@ import re
 import shutil
 import subprocess
 import sys
+import html
+import urllib.parse
 import urllib.request
+import urllib.robotparser
 from datetime import date, datetime, timedelta, timezone
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -164,6 +167,94 @@ def traductor_ia(url, timeout=90):
             return None
         return t if 3 <= len(t.split()) <= 30 and es_espanol(t) and not re.search(r"https?://", t) else None
     return traducir
+
+
+# Contexto de cada nota (8-dic-2026): el titular solo no siempre explica nada, y uno en primera persona («Probé el
+# Google Watch 5») sonaba como si lo hubiera probado el canal. Se usa el resumen corto que el propio medio publica para
+# compartir la nota (og:description), respetando robots.txt; NO se guarda: solo sirve para que la IA local escriba una o
+# dos frases propias, en tercera persona y sin inventar datos.
+AGENTE = "DOMINUS-shorts/1.0 (+https://dominusosint.com)"
+PRIMERA_PERSONA = re.compile(r"^[¿¡«\"']?\s*(prob[ée]|probamos|us[ée]\b|usamos|viaj[ée]|com[íi]\b|estuve|fui\b|me\s|mi\s|mis\s|nos\s|nuestr|"
+                             r"lo prob|la prob|los prob|las prob|as[íi] (fue|es) mi|he\s|hemos\s|compr[ée]\b|vi\b|le[íi]\b|jugu[ée]|escuch[ée])", re.I)
+INSTRUCCIONES_CONTEXTO = """Eres editor de un canal de noticias en español de México para público general. Recibes el titular de una
+nota, el nombre del medio y el resumen breve que el propio medio publica. Responde SOLO un JSON {"titular": "...", "contexto": "..."}.
+- titular: el mismo hecho, en tercera persona, claro y neutral, de 6 a 16 palabras. Si el titular original está en primera persona
+  («Probé…», «Mi experiencia con…»), atribúyelo al medio («Una reseña de <medio> pone a prueba…»). Nunca escribas en primera persona.
+- contexto: una o dos frases, de 12 a 24 palabras en total, que expliquen de qué trata la nota y por qué le importa a alguien,
+  usando SOLO datos del titular y del resumen. No inventes cifras, fechas, precios ni opiniones; no repitas el titular.
+  Si el resumen no aporta nada nuevo, deja «contexto» vacío."""
+
+
+def leer_url(url, timeout=10, limite=300_000):
+    req = urllib.request.Request(url, headers={"User-Agent": AGENTE, "Accept-Language": "es-MX,es;q=0.9"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read(limite).decode(r.headers.get_content_charset() or "utf-8", "replace")
+
+
+def permitido(url, leer=leer_url):
+    """robots.txt del sitio: si lo prohíbe o no se puede leer (salvo que no exista), la nota se queda sin resumen."""
+    u = urllib.parse.urlsplit(url)
+    rp = urllib.robotparser.RobotFileParser()
+    try:
+        rp.parse(leer(f"{u.scheme}://{u.netloc}/robots.txt").splitlines())
+    except urllib.error.HTTPError as e:
+        return e.code == 404
+    except Exception:  # noqa: BLE001
+        return False
+    return rp.can_fetch(AGENTE, url)
+
+
+def resumen_del_medio(url, leer=leer_url):
+    """og:description o description de la página (máximo 400 caracteres) o «» si robots.txt no lo permite o no hay."""
+    try:
+        if not permitido(url, leer):
+            return ""
+        pagina = leer(url)
+    except Exception:  # noqa: BLE001
+        return ""
+    for patron in (r'<meta[^>]+property=["\']og:description["\'][^>]*content=["\']([^"\']+)', r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*property=["\']og:description',
+                   r'<meta[^>]+name=["\']description["\'][^>]*content=["\']([^"\']+)', r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*name=["\']description'):
+        m = re.search(patron, pagina, re.I)
+        if m:
+            return re.sub(r"\s+", " ", html.unescape(m.group(1))).strip()[:400]
+    return ""
+
+
+def titular_en_tercera(titulo, medio):
+    """Sin IA: un titular en primera persona se cita como reseña del medio para que no parezca del canal."""
+    citado = titulo.strip(' «»"')
+    return f"Reseña de {medio}: «{citado}»" if PRIMERA_PERSONA.search(titulo) else titulo
+
+
+def contextualizador(url, timeout=90, resumen=resumen_del_medio):
+    """Función item → item con «titular» en tercera persona y «detalle» de contexto (IA local); sin IA solo corrige la
+    primera persona."""
+    def ia(it, res):
+        cuerpo = {"model": "local", "temperature": 0.1, "max_tokens": 200, "response_format": {"type": "json_object"},
+                  "messages": [{"role": "system", "content": INSTRUCCIONES_CONTEXTO},
+                               {"role": "user", "content": json.dumps({"titular": it["titulo"], "medio": it["medio"], "resumen": res}, ensure_ascii=False)}]}
+        req = urllib.request.Request(url, data=json.dumps(cuerpo).encode(), headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            texto = json.loads(r.read())["choices"][0]["message"]["content"]
+        return json.loads(re.search(r"\{.*\}", texto, re.S).group(0))
+
+    def aplicar(it):
+        base = {**it, "titulo": titular_en_tercera(it["titulo"], it["medio"])}
+        if not url or it.get("detalle"):
+            return base
+        res = resumen(it["url"])
+        try:
+            d = ia(it, res)
+        except Exception:  # noqa: BLE001  sin IA o respuesta inválida: titular corregido, sin contexto
+            return base
+        limpio = lambda t: re.sub(r"\s+", " ", str(t or "")).strip().strip('"«»“”')  # noqa: E731
+        tit, ctx = limpio(d.get("titular")), limpio(d.get("contexto"))
+        if 4 <= len(tit.split()) <= 20 and es_espanol(tit) and not PRIMERA_PERSONA.search(tit) and not re.search(r"https?://", tit):
+            base["titulo"] = tit[:TITULAR_MAX]
+        if res and 6 <= len(ctx.split()) <= 30 and es_espanol(ctx) and not re.search(r"https?://|\b(yo|probé|nosotros)\b", ctx, re.I):
+            base["detalle"] = ctx.rstrip(".")
+        return base
+    return lambda items: [aplicar(it) for it in items]
 
 
 def tema_del_dia(temas, dia, forzado=None):
@@ -499,8 +590,17 @@ def main():
                 break
     if len(items) < 2:
         raise SystemExit("No hay titulares suficientes para un short hoy.")
+    if tema is not TEMA_BROTES and tema is not PRECIOS.TEMA_PRECIOS:
+        items = contextualizador(os.environ.get("IA_LOCAL_URL", "").strip() or None)(items)
     items = con_consejos(items, tema["seccion"])
     g = guion(tema, items, args.fecha)
+    tope = cfg.get("duracion_max_s", 58) * 1.25  # la voz se acelera hasta 1.3×; si aún no cabe, se quita el contexto de las últimas notas
+    for it in reversed(items):
+        if sum(duracion_estimada(e["voz"]) for e in g["escenas"]) <= tope:
+            break
+        if it.get("detalle") and not it.get("orientacion"):
+            it.pop("detalle")
+            g = guion(tema, items, args.fecha)
     paleta = paleta_del_dia(args.fecha, desfase=3 + 2 * args.turno)  # distinta de Brújula Diaria y de los otros reels del día
     g["paleta"] = paleta["nombre"]
     if not args.sin_video:

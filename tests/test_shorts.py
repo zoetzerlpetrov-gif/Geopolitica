@@ -334,3 +334,37 @@ def test_varios_reels_al_dia_y_brotes_solo_como_extra(tmp_path, monkeypatch):
     assert turno(2, solo_uno) is None  # con un solo brote tampoco: no se rellena con otro tema de noticias
     wf = open(os.path.join(RAIZ, ".github", "workflows", "youtube-shorts.yml"), encoding="utf-8").read()
     assert "turno: [0, 1, 2]" in wf and '--turno "$TURNO"' in wf and "steps.hay.outputs.si == '1'" in wf
+
+
+def test_contexto_de_la_nota_y_titular_en_tercera_persona(monkeypatch):
+    """«Probé el Google Pixel Watch 5» no puede sonar como si lo hubiera probado el canal; cada nota lleva contexto."""
+    it = {"titulo": "Probé el Google Pixel Watch 5: ¿vale la pena?", "medio": "Xataka México", "url": "https://www.xataka.com.mx/r"}
+    # Sin IA: se cita como reseña del medio y no se inventa contexto.
+    sin_ia = S.contextualizador(None)([it])[0]
+    assert sin_ia["titulo"] == "Reseña de Xataka México: «Probé el Google Pixel Watch 5: ¿vale la pena?»" and "detalle" not in sin_ia
+    assert S.titular_en_tercera("Apple lanza un nuevo iPhone", "X") == "Apple lanza un nuevo iPhone"
+    # Resumen del medio: solo si robots.txt lo permite.
+    pag = '<meta property="og:description" content="Análisis del reloj &amp; su batería en México">'
+    assert S.resumen_del_medio("https://a.mx/n", leer=lambda u: "" if u.endswith("robots.txt") else pag) == "Análisis del reloj & su batería en México"
+    assert S.resumen_del_medio("https://a.mx/n", leer=lambda u: "User-agent: *\nDisallow: /" if u.endswith("robots.txt") else pag) == ""
+    # Con IA: titular neutral y una frase de contexto; si la IA responde en primera persona, se descarta.
+    respuestas = iter([
+        {"titular": "Una reseña de Xataka pone a prueba el Google Pixel Watch 5", "contexto": "El análisis revisa batería, pantalla y funciones de salud del reloj, y si conviene comprarlo en México"},
+        {"titular": "Probé el reloj y me encantó", "contexto": "Yo lo usé una semana"}])
+
+    class R:
+        def __init__(self, d):
+            self.d = d
+        def __enter__(self):
+            return self
+        def __exit__(self, *a):
+            return False
+        def read(self):
+            return json.dumps({"choices": [{"message": {"content": json.dumps(self.d, ensure_ascii=False)}}]}).encode()
+    monkeypatch.setattr(S.urllib.request, "urlopen", lambda *a, **k: R(next(respuestas)))
+    ctx = S.contextualizador("http://ia", resumen=lambda u: "Análisis del reloj en México")
+    bien, mal = ctx([it]), ctx([it])
+    assert bien[0]["titulo"].startswith("Una reseña de Xataka") and bien[0]["detalle"].startswith("El análisis revisa")
+    assert mal[0]["titulo"].startswith("Reseña de Xataka México: «") and "detalle" not in mal[0]
+    g = S.guion(S.tema_del_dia(S.config()["temas"], "2026-12-08", "tecnologia"), bien * 3, "2026-12-08")
+    assert "El análisis revisa batería" in g["escenas"][1]["voz"] and "Probé" not in g["escenas"][1]["voz"]
