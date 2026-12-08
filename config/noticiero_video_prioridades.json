@@ -54,6 +54,73 @@
      "passing"
     ]
    ]
+  },
+  {
+   "desde": "2026-12-09",
+   "hasta": "2026-12-09",
+   "seccion": "politica_mx",
+   "seccion_nombre": "Política en México",
+   "id": "valle-de-bravo-2026-12-07",
+   "titulo": "Michelle Núñez, exalcaldesa de Valle de Bravo, enfrenta una segunda orden de aprehensión por presunto secuestro",
+   "resumen": "Michelle Núñez Ponce, exalcaldesa de Valle de Bravo, fue detenida el 2 de diciembre en la Operación Enjambre y un juez le dictó prisión preventiva por presunta extorsión agravada. El 7 de diciembre la Fiscalía del Estado de México le cumplimentó una segunda orden de aprehensión por presunto secuestro, que según la Fiscalía es una investigación independiente. Permanece en el penal de Santiaguito y mantiene la presunción de inocencia.",
+   "medio": "SDP Noticias",
+   "url": "https://www.sdpnoticias.com/estados/edomex/michelle-nunez-enfrenta-una-segunda-orden-de-aprehension-ahora-por-presunto-secuestro/",
+   "fecha": "2026-12-07T23:00:00Z",
+   "grupos_evento": [
+    [
+     "núñez",
+     "nunez"
+    ],
+    [
+     "secuestro"
+    ]
+   ]
+  },
+  {
+   "desde": "2026-12-09",
+   "hasta": "2026-12-09",
+   "seccion": "politica_mx",
+   "seccion_nombre": "Política en México",
+   "id": "enjambre-alcaldes-2026-12-03",
+   "titulo": "Operación Enjambre: detienen a los alcaldes de Jilotzingo, Villa Guerrero y Texcaltitlán y al exedil de Malinalco",
+   "resumen": "El secretario de Seguridad federal, Omar García Harfuch, confirmó la detención de los alcaldes de Jilotzingo, Villa Guerrero y Texcaltitlán y del exalcalde de Malinalco, Roberto Cabañas, en un operativo de la Fiscalía mexiquense con la Guardia Nacional. Se investigan presuntos delitos de extorsión, secuestro y abuso de autoridad. Los medios reportan entre 13 y 28 detenidos, y García Harfuch anticipó más detenciones.",
+   "medio": "La Jornada",
+   "url": "https://www.jornada.com.mx/noticia/2026/12/03/estados/garcia-harfuch-confirma-detencion-de-4-alcaldes-y-un-ex-edil-del-edomex-por-extorsion",
+   "fecha": "2026-12-03T18:00:00Z",
+   "grupos_evento": [
+    [
+     "enjambre"
+    ],
+    [
+     "jilotzingo",
+     "texcaltitlán",
+     "texcaltitlan"
+    ]
+   ]
+  },
+  {
+   "desde": "2026-12-09",
+   "hasta": "2026-12-09",
+   "seccion": "politica_mx",
+   "seccion_nombre": "Política en México",
+   "id": "malinalco-2026-12-07",
+   "titulo": "Alcaldesa de Malinalco pidió licencia y no ha sido localizada; hay una carpeta de investigación",
+   "resumen": "Marlen Nieto Vázquez, alcaldesa de Malinalco por Movimiento Ciudadano, pidió el 4 de diciembre licencia de hasta 15 días por motivos personales y el Cabildo nombró a María Fernanda Durán como encargada de despacho. La dirigente estatal de Movimiento Ciudadano, Juanita Bonilla, dijo que no la han podido localizar. El secretario de Seguridad mexiquense, Cristóbal Castañeda, informó que existe una carpeta de investigación. La Fiscalía no ha confirmado una orden de aprehensión en su contra.",
+   "medio": "Expansión Política",
+   "url": "https://politica.expansion.mx/mexico/2026/12/07/alcaldesa-malinalco-desaparece-operativo-enjambre",
+   "fecha": "2026-12-07T20:00:00Z",
+   "grupos_evento": [
+    [
+     "malinalco"
+    ],
+    [
+     "licencia",
+     "localizada",
+     "localizar",
+     "desaparece",
+     "paradero"
+    ]
+   ]
   }
  ]
 }

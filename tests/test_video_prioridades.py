@@ -38,3 +38,11 @@ def test_sustituye_duplicados_sin_borrar_las_demas_noticias():
     r = con_prioridades([otra, duplicada], '2026-11-23')
     assert len(r) == 2 and otra in r and duplicada not in r
     assert len(con_prioridades(r, '2026-11-23')) == 2
+
+
+def test_enjambre_y_malinalco_entran_juntas_el_9_de_diciembre():
+    """Las tres notas del Edomex no se anulan entre sí ni las descarta el titular del 5-dic."""
+    viejo = {clave_titular('Detienen a 28 servidores públicos por Operación Enjambre en Edomex')}
+    ids = [n['id'] for n in con_prioridades([], '2026-12-09', titulares_usados=viejo)]
+    assert ids[:3] == ['valle-de-bravo-2026-12-07', 'enjambre-alcaldes-2026-12-03', 'malinalco-2026-12-07']
+    assert con_prioridades([], '2026-12-10') == []
