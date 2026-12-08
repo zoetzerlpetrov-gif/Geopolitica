@@ -461,3 +461,19 @@ def test_edicion_especial_buffett():
     pr = json.load(open(os.path.join(os.path.dirname(__file__), "..", "config", "noticiero_video_prioridades.json"), encoding="utf-8"))
     n = next(x for x in pr["notas"] if x["id"] == "buffett-2026-12-01")
     assert n["desde"] <= "2026-12-03" <= n["hasta"] and n["url"] == g["escenas"][1]["url"]
+
+
+def test_documental_de_programas_sociales_neutral_y_con_fuentes():
+    """Documental del 9-dic-2026: narración en tercera persona, fuentes oficiales y de dónde sale el dinero."""
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools", "noticiero_video"))
+    import re
+    import render as R
+    g = R.guion_especial(os.path.join(os.path.dirname(__file__), "..", "config", "especiales", "2026-12-09-programas-sociales-video.json"))
+    voz = " ".join(e["voz"] for e in g["escenas"])
+    assert g["escenas"][0]["tipo"] == "portada" and g["escenas"][-1]["tipo"] == "cierre"
+    assert all(e.get("url", "").startswith("https://") for e in g["escenas"] if e["tipo"] == "nota")
+    assert not re.search(r"\b(yo|nosotros|creemos|opinamos|en mi opinión|nuestra opinión)\b", voz, re.I)
+    assert "impuestos" in voz and "contribuyentes" in voz and "Ley de Ingresos" in voz
+    for presidente in ("Cárdenas", "Ávila Camacho", "Zedillo", "Fox", "Calderón", "Peña Nieto", "López Obrador", "Sheinbaum"):
+        assert presidente in voz
+    assert len(voz.split()) < 1000  # unos 5 a 6 minutos
