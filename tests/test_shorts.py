@@ -390,3 +390,11 @@ def test_misma_historia_con_un_nombre_propio_y_otra_palabra():
     items = S.elegir_titulares({"notas": [nota("Detienen en Puebla a red de fraude telefónico", "a"),
                                           nota("Detienen en Jalisco a falsos agentes del SAT", "b")]}, "ciberseguridad", ahora=AHORA)
     assert len(items) == 2
+
+
+def test_reels_a_mano_no_saltan_los_reels_del_dia():
+    """9-dic-2026: rehacer dos reels a mano en la madrugada hizo que el horario de las 09:11 creyera que ya había reels."""
+    wf = open(os.path.join(RAIZ, ".github", "workflows", "youtube-shorts.yml"), encoding="utf-8").read()
+    bloque = wf[wf.index("¿Ya hay short de hoy?"):wf.index("actions/checkout", wf.index("¿Ya hay short de hoy?"))]
+    assert '"short (1)"' in bloque and '"Armar el short"' in bloque
+    assert 'select(.name == "Armar el short" and .conclusion == "success")' in bloque
