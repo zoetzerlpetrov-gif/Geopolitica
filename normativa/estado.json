@@ -1,13 +1,13 @@
 {
- "generado_utc": "2026-12-08T13:38:27Z",
+ "generado_utc": "2026-12-09T00:57:41Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
    "ok": true,
    "estado": "ok",
-   "nuevas": 0,
+   "nuevas": 3,
    "error": "",
-   "hasta": "2026-12-07"
+   "hasta": "2026-12-08"
   },
   "USA": {
    "fuente": "Federal Register (API oficial)",
@@ -15,7 +15,7 @@
    "estado": "ok",
    "nuevas": 2,
    "error": "",
-   "hasta": "2026-12-08"
+   "hasta": "2026-12-09"
   },
   "CAN": {
    "fuente": "Canada Gazette, Parte II",
@@ -23,7 +23,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-08"
+   "hasta": "2026-12-09"
   },
   "EUR": {
    "fuente": "Oficina de Publicaciones de la UE (Cellar)",
@@ -31,7 +31,7 @@
    "estado": "ok",
    "nuevas": 2,
    "error": "",
-   "hasta": "2026-12-08"
+   "hasta": "2026-12-09"
   },
   "JPN": {
    "fuente": "e-Gov, API de leyes v2",
@@ -39,15 +39,15 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-08"
+   "hasta": "2026-12-09"
   },
   "RUS": {
    "fuente": "Portal oficial de publicación de actos jurídicos",
    "ok": true,
    "estado": "ok",
-   "nuevas": 0,
+   "nuevas": 2,
    "error": "",
-   "hasta": "2026-12-08"
+   "hasta": "2026-12-09"
   },
   "ARG": {
    "fuente": "Boletín Oficial, primera sección",
@@ -55,7 +55,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-08"
+   "hasta": "2026-12-09"
   }
  },
  "sin_fuente": {
@@ -77,13 +77,13 @@
   "MDO": "Sanciones: revisión semanal manual en OFAC, el mapa de sanciones de la UE y la ONU."
  },
  "ultima_fecha": {
-  "USA": "2026-12-08",
-  "CAN": "2026-12-08",
-  "EUR": "2026-12-08",
-  "JPN": "2026-12-08",
-  "RUS": "2026-12-08",
-  "MEX": "2026-12-07",
-  "ARG": "2026-12-08"
+  "USA": "2026-12-09",
+  "CAN": "2026-12-09",
+  "EUR": "2026-12-09",
+  "JPN": "2026-12-09",
+  "RUS": "2026-12-09",
+  "MEX": "2026-12-08",
+  "ARG": "2026-12-09"
  },
  "desactualizadas": [],
  "por_pais": {
@@ -93,19 +93,19 @@
    "ultimos_30d": 25
   },
   "RUS": {
-   "total": 129,
+   "total": 131,
    "alto": 21,
-   "ultimos_30d": 125
+   "ultimos_30d": 127
+  },
+  "MEX": {
+   "total": 584,
+   "alto": 53,
+   "ultimos_30d": 49
   },
   "EUR": {
    "total": 72,
    "alto": 12,
    "ultimos_30d": 26
-  },
-  "MEX": {
-   "total": 581,
-   "alto": 53,
-   "ultimos_30d": 46
   },
   "JPN": {
    "total": 1,
@@ -113,5 +113,5 @@
    "ultimos_30d": 1
   }
  },
- "agregadas_hoy": 4
+ "agregadas_hoy": 5
 }

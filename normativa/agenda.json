@@ -1,41 +1,43 @@
 {
- "generado_utc": "2026-12-08T13:39:33Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-09T00:58:55Z",
+ "agregadas_hoy": 8,
  "resumen": {
-  "en_curso": 44,
-  "federal": 44,
-  "estatal": 0,
+  "en_curso": 52,
+  "federal": 51,
+  "estatal": 1,
   "publicadas": 2,
-  "alta_probabilidad": 16,
+  "alta_probabilidad": 21,
   "por_sector": {
-   "sin sector": 32,
+   "sin sector": 37,
+   "manufactura_immex": 5,
    "energia_electrica": 5,
+   "automotriz": 3,
+   "hidrocarburos": 3,
    "seguros": 3,
-   "manufactura_immex": 2,
    "farmaceutico": 1,
+   "construccion": 1,
+   "comercio_minorista": 1,
    "aeronautico": 1,
    "logistica": 1,
-   "transporte_pasajeros": 1,
-   "automotriz": 1,
-   "hidrocarburos": 1
+   "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 8,
-   "energia": 6,
+   "otros": 12,
+   "energia": 7,
    "salud": 5,
+   "transporte": 5,
    "trabajo": 4,
-   "transporte": 4,
    "migracion": 4,
    "mujeres_igualdad": 4,
+   "telecom_internet": 3,
+   "agua": 3,
    "vivienda": 3,
    "seguridad_justicia": 3,
-   "agua": 2,
-   "telecom_internet": 2,
+   "empresas": 2,
    "educacion": 2,
    "cultura_deporte": 2,
    "familia_civil": 2,
    "animales": 2,
-   "empresas": 1,
    "bancos_pagos": 1,
    "politica_electoral": 1,
    "ninez": 1,
@@ -176,6 +178,362 @@
  },
  "senales": [
   {
+   "id": "AG:216c5d3feb05",
+   "detectado": "2026-11-26",
+   "actualizado": "2026-12-09",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados aprueban nueva Ley del IMSS-Bienestar para regular servicios de salud gratuitos",
+   "url": "https://www.infobae.com/mexico/2026/12/02/diputados-aprueban-nueva-ley-del-imss-bienestar-para-regular-servicios-de-salud-gratuitos/",
+   "medio": "Infobae México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "farmaceutico"
+   ],
+   "temas": [
+    "salud",
+    "trabajo"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Prevén Diputados aprobar nueva ley del IMSS-Bienestar",
+     "u": "https://mvsnoticias.com/nacional/2026/12/2/preven-diputados-aprobar-nueva-ley-del-imss-bienestar-755526.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-02"
+    },
+    {
+     "t": "Diputados aprueban nueva ley del IMSS-Bienestar sin respaldo del PAN, PRI y MC",
+     "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-nueva-ley-del-imss-bienestar-sin-respaldo-del-pan-pri-y-mc-33418821",
+     "m": "El Sol de México",
+     "f": "2026-12-02"
+    },
+    {
+     "t": "Diputados aprueban en lo general nueva ley del IMSS-Bienestar; estados deberán aportar recursos",
+     "u": "https://www.razon.com.mx/mexico/2026/12/02/diputados-aprueban-en-lo-general-nueva-ley-del-imss-bienestar-estados-deberan-aportar-recursos/",
+     "m": "razon.com.mx",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Nueva Ley IMSS-Bienestar: qué cambia en los recursos de los estados y el abasto de medicamentos",
+     "u": "https://www.infobae.com/mexico/2026/12/04/nueva-ley-imss-bienestar-que-cambia-en-los-recursos-de-los-estados-y-el-abasto-de-medicamentos/",
+     "m": "Infobae México",
+     "f": "2026-12-04"
+    },
+    {
+     "t": "Respalda Gerardo Ulloa nueva Ley del IMSS-Bienestar",
+     "u": "https://edomex.quadratin.com.mx/respalda-gerardo-ulloa-nueva-ley-del-imss-bienestar/",
+     "m": "quadratin.com.mx",
+     "f": "2026-12-04"
+    },
+    {
+     "t": "Acceso universal a la salud, tema presente en los encuentros regionales de Torres Piña ante nueva ley del IMSS-Bienestar",
+     "u": "https://www.lavozdemichoacan.com.mx/michoacan/politica-michoacan/acceso-universal-salud-encuentros-regionales-torres-pina-ley-imss-bienestar-2026/",
+     "m": "lavozdemichoacan.com.mx",
+     "f": "2026-12-04"
+    },
+    {
+     "t": "Nueva ley del IMSS-Bienestar avanza en el Senado tras votación de 26 a favor y seis en contra",
+     "u": "https://www.infobae.com/mexico/2026/12/07/nueva-ley-del-imss-bienestar-avanza-en-el-senado-tras-votacion-de-26-a-favor-y-seis-en-contra/",
+     "m": "Infobae México",
+     "f": "2026-12-07"
+    },
+    {
+     "t": "Avala Senado nueva Ley de Servicios de Salud del IMSS-Bienestar",
+     "u": "https://mvsnoticias.com/nacional/2026/12/8/avala-senado-nueva-ley-de-servicios-de-salud-del-imss-bienestar-756220.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-09"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2027-02"
+   ]
+  },
+  {
+   "id": "AG:20928ba2fa62",
+   "detectado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados aprueban reforma contra cargos ocultos en plataformas digitales",
+   "url": "https://www.globalmedia.mx/articles/diputados_aprueban_reforma_contra_cargos_ocultos_en_plataformas_digitales",
+   "medio": "globalmedia.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "telecom_internet"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados aprueban reforma contra cargos ocultos en plataformas digitales",
+     "u": "https://www.globalmedia.mx/articles/diputados_aprueban_reforma_contra_cargos_ocultos_en_plataformas_digitales",
+     "m": "globalmedia.mx",
+     "f": "2026-12-09"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:c97912eabd26",
+   "detectado": "2026-12-08",
+   "actualizado": "2026-12-08",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados aprueban reforma contra goteo de precios",
+   "url": "https://www.excelsior.com.mx/nacional/diputados-aprueban-reforma-goteo-precios-plataformas-digitales-senado",
+   "medio": "excelsior.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados aprueban reforma contra goteo de precios",
+     "u": "https://www.excelsior.com.mx/nacional/diputados-aprueban-reforma-goteo-precios-plataformas-digitales-senado",
+     "m": "excelsior.com.mx",
+     "f": "2026-12-08"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:7fcaf43e7660",
+   "detectado": "2026-12-08",
+   "actualizado": "2026-12-08",
+   "fuente": "Diario Oficial de la Federación (sumario)",
+   "ambito": "federal",
+   "etapa": "consulta",
+   "etapa_nombre": "Proyecto en consulta pública",
+   "probabilidad": 0.75,
+   "horizonte_meses": "1–6",
+   "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-086-SE-2026, Industria hulera-Llantas nuevas de construcción radial que son empleadas para cualquier vehículo automotor con un peso bruto vehicular igual o menor a 4 536 kg (10 000 lb) o llantas de construcción radial que exce",
+   "url": "https://dof.gob.mx/index.php?year=2026&month=12&day=08",
+   "medio": "DOF",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "automotriz",
+    "construccion",
+    "manufactura_immex"
+   ],
+   "temas": [
+    "transporte"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-086-SE-2026, Industria hulera-Llantas nuevas de construcción radial que son empleadas para cualquier vehículo automotor con un peso bruto vehicular igual o menor a 4 536 kg (10 000 lb) o llantas de construcción radial que exce",
+     "u": "https://dof.gob.mx/index.php?year=2026&month=12&day=08",
+     "m": "DOF",
+     "f": "2026-12-08"
+    }
+   ],
+   "confirmacion": "oficial (DOF)",
+   "ventana": [
+    "2027-01",
+    "2027-06"
+   ]
+  },
+  {
+   "id": "AG:3c1592b29e25",
+   "detectado": "2026-12-08",
+   "actualizado": "2026-12-08",
+   "fuente": "Diario Oficial de la Federación (sumario)",
+   "ambito": "federal",
+   "etapa": "consulta",
+   "etapa_nombre": "Proyecto en consulta pública",
+   "probabilidad": 0.75,
+   "horizonte_meses": "1–6",
+   "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-116-SE-2026, Industria automotriz-Aceites lubricantes para motores a gasolina y diésel- Especificaciones, métodos de prueba e información comercial (cancela a la NOM-116-SCFI- 2018).",
+   "url": "https://dof.gob.mx/index.php?year=2026&month=12&day=08",
+   "medio": "DOF",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "automotriz",
+    "comercio_minorista",
+    "hidrocarburos",
+    "manufactura_immex"
+   ],
+   "temas": [
+    "empresas",
+    "energia"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-116-SE-2026, Industria automotriz-Aceites lubricantes para motores a gasolina y diésel- Especificaciones, métodos de prueba e información comercial (cancela a la NOM-116-SCFI- 2018).",
+     "u": "https://dof.gob.mx/index.php?year=2026&month=12&day=08",
+     "m": "DOF",
+     "f": "2026-12-08"
+    }
+   ],
+   "confirmacion": "oficial (DOF)",
+   "ventana": [
+    "2027-01",
+    "2027-06"
+   ]
+  },
+  {
+   "id": "AG:b2b4e7a5369c",
+   "detectado": "2026-12-08",
+   "actualizado": "2026-12-08",
+   "fuente": "Diario Oficial de la Federación (sumario)",
+   "ambito": "federal",
+   "etapa": "consulta",
+   "etapa_nombre": "Proyecto en consulta pública",
+   "probabilidad": 0.75,
+   "horizonte_meses": "1–6",
+   "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-263-SE-2026, Calentadores de agua de uso doméstico o comercial que utilizan como combustible Gas L.P. o Gas Natural-Requisitos de seguridad, especificaciones, métodos de prueba, marcado e información comercial (cancelará a la",
+   "url": "https://dof.gob.mx/index.php?year=2026&month=12&day=08",
+   "medio": "DOF",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "hidrocarburos",
+    "manufactura_immex"
+   ],
+   "temas": [
+    "agua"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-263-SE-2026, Calentadores de agua de uso doméstico o comercial que utilizan como combustible Gas L.P. o Gas Natural-Requisitos de seguridad, especificaciones, métodos de prueba, marcado e información comercial (cancelará a la",
+     "u": "https://dof.gob.mx/index.php?year=2026&month=12&day=08",
+     "m": "DOF",
+     "f": "2026-12-08"
+    }
+   ],
+   "confirmacion": "oficial (DOF)",
+   "ventana": [
+    "2027-01",
+    "2027-06"
+   ]
+  },
+  {
+   "id": "AG:b9a05039f97f",
+   "detectado": "2026-12-08",
+   "actualizado": "2026-12-08",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "estatal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Aprueba Congreso de Sonora nueva ley para digitalizar trámites y servicios públicos",
+   "url": "https://eldiariodesonora.com.mx/sonora/2026/12/08/aprueba-congreso-sonora-nueva-ley-digitalizar-tramites-servicios-publicos.html",
+   "medio": "eldiariodesonora.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aprueba Congreso de Sonora nueva ley para digitalizar trámites y servicios públicos",
+     "u": "https://eldiariodesonora.com.mx/sonora/2026/12/08/aprueba-congreso-sonora-nueva-ley-digitalizar-tramites-servicios-publicos.html",
+     "m": "eldiariodesonora.com.mx",
+     "f": "2026-12-08"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:866276d65f7e",
+   "detectado": "2026-12-08",
+   "actualizado": "2026-12-08",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Plantean nueva Ley de las Juventudes en Tlaxcala",
+   "url": "https://sintesis.mx/2026/12/08/presenta-emilio-de-la-pena-iniciativa-para-renovar-el-marco-juridico-de-proteccion-y-desarrollo-de-las-juventudes-en-tlaxcala/",
+   "medio": "sintesis.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Plantean nueva Ley de las Juventudes en Tlaxcala",
+     "u": "https://sintesis.mx/2026/12/08/presenta-emilio-de-la-pena-iniciativa-para-renovar-el-marco-juridico-de-proteccion-y-desarrollo-de-las-juventudes-en-tlaxcala/",
+     "m": "sintesis.mx",
+     "f": "2026-12-08"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:62458b4d7621",
+   "detectado": "2026-12-08",
+   "actualizado": "2026-12-08",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Los riesgos de la nueva ley catastral y registral",
+   "url": "https://federalismo.nexos.com.mx/los-riesgos-de-la-nueva-ley-catastral-y-registral/",
+   "medio": "nexos.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Los riesgos de la nueva ley catastral y registral",
+     "u": "https://federalismo.nexos.com.mx/los-riesgos-de-la-nueva-ley-catastral-y-registral/",
+     "m": "nexos.com.mx",
+     "f": "2026-12-08"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
    "id": "AG:576602014692",
    "detectado": "2026-11-19",
    "actualizado": "2026-12-07",
@@ -260,85 +618,6 @@
     "MEX:lac"
    ],
    "publicada_el": "2026-12-03"
-  },
-  {
-   "id": "AG:216c5d3feb05",
-   "detectado": "2026-11-26",
-   "actualizado": "2026-12-07",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "aprobada_camara",
-   "etapa_nombre": "Aprobada en una cámara (minuta)",
-   "probabilidad": 0.8,
-   "horizonte_meses": "1–3",
-   "titulo": "Diputados aprueban nueva Ley del IMSS-Bienestar para regular servicios de salud gratuitos",
-   "url": "https://www.infobae.com/mexico/2026/12/02/diputados-aprueban-nueva-ley-del-imss-bienestar-para-regular-servicios-de-salud-gratuitos/",
-   "medio": "Infobae México",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [
-    "farmaceutico"
-   ],
-   "temas": [
-    "salud",
-    "trabajo"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Diputados aprueban nueva Ley del IMSS-Bienestar para regular servicios de salud gratuitos",
-     "u": "https://www.infobae.com/mexico/2026/12/02/diputados-aprueban-nueva-ley-del-imss-bienestar-para-regular-servicios-de-salud-gratuitos/",
-     "m": "Infobae México",
-     "f": "2026-12-02"
-    },
-    {
-     "t": "Prevén Diputados aprobar nueva ley del IMSS-Bienestar",
-     "u": "https://mvsnoticias.com/nacional/2026/12/2/preven-diputados-aprobar-nueva-ley-del-imss-bienestar-755526.html",
-     "m": "MVS Noticias",
-     "f": "2026-12-02"
-    },
-    {
-     "t": "Diputados aprueban nueva ley del IMSS-Bienestar sin respaldo del PAN, PRI y MC",
-     "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-nueva-ley-del-imss-bienestar-sin-respaldo-del-pan-pri-y-mc-33418821",
-     "m": "El Sol de México",
-     "f": "2026-12-02"
-    },
-    {
-     "t": "Diputados aprueban en lo general nueva ley del IMSS-Bienestar; estados deberán aportar recursos",
-     "u": "https://www.razon.com.mx/mexico/2026/12/02/diputados-aprueban-en-lo-general-nueva-ley-del-imss-bienestar-estados-deberan-aportar-recursos/",
-     "m": "razon.com.mx",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Nueva Ley IMSS-Bienestar: qué cambia en los recursos de los estados y el abasto de medicamentos",
-     "u": "https://www.infobae.com/mexico/2026/12/04/nueva-ley-imss-bienestar-que-cambia-en-los-recursos-de-los-estados-y-el-abasto-de-medicamentos/",
-     "m": "Infobae México",
-     "f": "2026-12-04"
-    },
-    {
-     "t": "Respalda Gerardo Ulloa nueva Ley del IMSS-Bienestar",
-     "u": "https://edomex.quadratin.com.mx/respalda-gerardo-ulloa-nueva-ley-del-imss-bienestar/",
-     "m": "quadratin.com.mx",
-     "f": "2026-12-04"
-    },
-    {
-     "t": "Acceso universal a la salud, tema presente en los encuentros regionales de Torres Piña ante nueva ley del IMSS-Bienestar",
-     "u": "https://www.lavozdemichoacan.com.mx/michoacan/politica-michoacan/acceso-universal-salud-encuentros-regionales-torres-pina-ley-imss-bienestar-2026/",
-     "m": "lavozdemichoacan.com.mx",
-     "f": "2026-12-04"
-    },
-    {
-     "t": "Nueva ley del IMSS-Bienestar avanza en el Senado tras votación de 26 a favor y seis en contra",
-     "u": "https://www.infobae.com/mexico/2026/12/07/nueva-ley-del-imss-bienestar-avanza-en-el-senado-tras-votacion-de-26-a-favor-y-seis-en-contra/",
-     "m": "Infobae México",
-     "f": "2026-12-07"
-    }
-   ],
-   "confirmacion": "varios medios",
-   "ventana": [
-    "2026-12",
-    "2027-02"
-   ]
   },
   {
    "id": "AG:e9232389bd5e",
