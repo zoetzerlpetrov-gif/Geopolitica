@@ -44,5 +44,17 @@ def test_enjambre_y_malinalco_entran_juntas_el_9_de_diciembre():
     """Las tres notas del Edomex no se anulan entre sí ni las descarta el titular del 5-dic."""
     viejo = {clave_titular('Detienen a 28 servidores públicos por Operación Enjambre en Edomex')}
     ids = [n['id'] for n in con_prioridades([], '2026-12-09', titulares_usados=viejo)]
-    assert ids[:3] == ['valle-de-bravo-2026-12-07', 'enjambre-alcaldes-2026-12-03', 'malinalco-2026-12-07']
+    # La de los alcaldes era de La Jornada, que el video solo acepta en Cultura: se omite (y así salió el 9-dic).
+    assert ids[:2] == ['valle-de-bravo-2026-12-07', 'malinalco-2026-12-07']
     assert con_prioridades([], '2026-12-10') == []
+
+
+def test_notas_prioritarias_con_medio_permitido_en_el_video():
+    """Desde el 10-dic-2026, toda nota prioritaria usa un medio que el video acepta en su sección (La Jornada: solo Cultura)."""
+    from guion import fuente_video_permitida
+    notas = json.loads(CONFIG.read_text(encoding='utf-8'))['notas']
+    malas = [n['id'] for n in notas if n['hasta'] >= '2026-12-10' and not fuente_video_permitida(n.get('medio'), n['url'], n['seccion'])]
+    assert malas == []
+    nota = {**notas[-1], 'id': 'x', 'desde': '2027-01-01', 'hasta': '2027-01-01', 'medio': 'La Jornada',
+            'url': 'https://www.jornada.com.mx/noticia/x', 'titulo': 'Prueba de medio no permitido', 'grupos_evento': []}
+    assert con_prioridades([], '2027-01-01', config={'notas': [nota]}) == []
