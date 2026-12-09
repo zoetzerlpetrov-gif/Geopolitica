@@ -60,6 +60,35 @@
   .zocalo .nota { color: var(--gris); font-size: 22px; margin-top: 12px; }
   @keyframes sube { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
 
+  /* Mapa con marcador (tools/noticiero_video/mapa.py): el país o la región entran con un acercamiento suave, el pin
+     cae con rebote y late con ondas. Solo aparece si el titular o el resumen nombran el lugar. */
+  .con-mapa .texto, .con-mapa .dato { right: 740px; }
+  .mapa { position: absolute; right: 110px; top: 200px; width: 560px; animation: sube .7s .5s cubic-bezier(.2,.8,.2,1) both; }
+  .mapa svg { display: block; width: 560px; height: 470px; border-radius: 18px; background: rgba(255,255,255,.04); overflow: hidden; }
+  .mapa .g { transform-origin: var(--px) var(--py); animation: acerca 2.4s .5s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes acerca { from { transform: scale(1.5); opacity: 0; } to { transform: none; opacity: 1; } }
+  .mapa .f { fill: rgba(255,255,255,.07); stroke: rgba(255,255,255,.28); stroke-width: 1; }
+  .mapa .r { fill: color-mix(in srgb, var(--acento) 38%, transparent); stroke: var(--acento); stroke-width: 2; }
+  .mapa .onda { fill: none; stroke: var(--acento); stroke-width: 3; transform-box: fill-box; transform-origin: center;
+                animation: onda 1.8s ease-out infinite; }
+  .mapa .onda.o2 { animation-delay: -.9s; }
+  @keyframes onda { from { transform: scale(.2); opacity: .9; } to { transform: scale(2.4); opacity: 0; } }
+  .mapa .pin { transform-box: fill-box; transform-origin: 50% 100%; animation: cae .9s 1.3s cubic-bezier(.3,1.6,.5,1) both; }
+  @keyframes cae { from { transform: translateY(-160px); opacity: 0; } 30% { opacity: 1; } to { transform: none; opacity: 1; } }
+  .mapa .lugar { margin-top: 14px; font-size: 30px; font-weight: 800; animation: sube .5s 2s both; }
+  .mapa .lugar small { display: block; color: var(--gris); font-weight: 600; font-size: 20px; margin-top: 4px; }
+
+  /* Ícono de la sección: se dibuja trazo a trazo al entrar. */
+  .seccion .ico { width: 74px; height: 74px; color: var(--acento); }
+  .seccion .ico * { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
+                    stroke-dasharray: 1; stroke-dashoffset: 1; animation: trazo 1.2s .6s ease-out forwards; }
+  @keyframes trazo { to { stroke-dashoffset: 0; } }
+
+  /* Mercados: barra proporcional al cambio del día (crece desde la izquierda). */
+  .instr .bar { grid-column: 1 / -1; height: 8px; border-radius: 4px; transform-origin: left; animation: crece .9s both; }
+  .instr .bar.up { background: #2ec478; } .instr .bar.down { background: #ff6b6b; }
+  @keyframes crece { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
   /* Cifra del día junto a la nota (divisas, tasas, inflación, bonos, cripto). */
   .dato { position: absolute; left: 110px; right: 160px; bottom: 260px; display: inline-flex; gap: 14px; align-items: center;
           background: rgba(255,255,255,.08); border-left: 6px solid var(--acento); padding: 14px 22px; font-size: 30px; font-weight: 700; white-space: pre-line; line-height: 1.35;
@@ -138,6 +167,41 @@ const ROSA = `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="no
   <g class="aguja"><path d="M50 10 L58 50 L50 90 L42 50 Z" fill="#d9a826"/><path d="M50 10 L58 50 L42 50 Z" fill="#d7263d"/></g>
   <circle cx="50" cy="50" r="5" fill="#eef2f6"/></svg>`;
 
+// Íconos de sección (trazo de 24×24). pathLength="1" permite dibujarlos con la misma animación.
+const T = (d) => d.split("|").map((x) => `<path pathLength="1" d="${x}"/>`).join("");
+const ICONOS = {
+  politica_mx: T("M3 21h18|M5 21V10|M9 21V10|M15 21V10|M19 21V10|M2 10h20|M12 3 2 8h20z"),
+  geopolitica: T("M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18|M3 12h18|M12 3c3 3 3 15 0 18|M12 3c-3 3-3 15 0 18"),
+  organismos: T("M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18|M3 12h18|M12 3c3 3 3 15 0 18|M12 3c-3 3-3 15 0 18"),
+  economia: T("M3 3v18h18|M7 15l4-4 3 3 6-7|M16 7h4v4"), indicadores: T("M3 3v18h18|M7 15l4-4 3 3 6-7|M16 7h4v4"),
+  empresas: T("M4 21V7l8-4 8 4v14|M9 21v-5h6v5|M8 10h2|M14 10h2"), sectores: T("M4 21V7l8-4 8 4v14|M9 21v-5h6v5|M8 10h2|M14 10h2"),
+  nearshoring: T("M3 17h13l3-5h2|M6 17v-6h7v6|M7 20a1.5 1.5 0 1 0 0 .1|M17 20a1.5 1.5 0 1 0 0 .1"),
+  energia: T("M13 2 4 14h7l-1 8 9-12h-7z"), crisis_energetica: T("M13 2 4 14h7l-1 8 9-12h-7z"),
+  salud: T("M20.8 8.6a5 5 0 0 0-8.8-3.2 5 5 0 0 0-8.8 3.2c0 5.4 8.8 11.4 8.8 11.4s8.8-6 8.8-11.4|M7 12h3l1-2 2 4 1-2h3"),
+  nutricion: T("M12 7c4-4 9 0 7 6s-5 8-7 6c-2 2-5 0-7-6s3-10 7-6|M12 7c0-2 1-4 3-4"),
+  clima: T("M7 18a4 4 0 0 1-.6-8 6 6 0 0 1 11.6 1.5A3.5 3.5 0 0 1 17.5 18z|M8 21l1-2|M12 21l1-2|M16 21l1-2"),
+  eventos_impacto: T("M7 18a4 4 0 0 1-.6-8 6 6 0 0 1 11.6 1.5A3.5 3.5 0 0 1 17.5 18z|M8 21l1-2|M12 21l1-2|M16 21l1-2"),
+  ciberseguridad: T("M5 11h14v10H5z|M8 11V7a4 4 0 0 1 8 0v4|M12 15v2"),
+  tecnologia: T("M7 7h10v10H7z|M10 10h4v4h-4z|M9 3v4|M15 3v4|M9 17v4|M15 17v4|M3 9h4|M3 15h4|M17 9h4|M17 15h4"),
+  cripto: T("M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18|M9.5 8h4a2 2 0 0 1 0 4h-4zM9.5 12h4.5a2 2 0 0 1 0 4H9.5z|M11 6.5v1.5|M11 16v1.5"),
+  cultura: T("M4 4h16v8a8 8 0 0 1-16 0z|M9 9h.01|M15 9h.01|M9 14c1.5 1.5 4.5 1.5 6 0"),
+  espectaculos: T("M4 4h16v8a8 8 0 0 1-16 0z|M9 9h.01|M15 9h.01|M9 14c1.5 1.5 4.5 1.5 6 0"),
+  agenda2030: T("M12 21c-5-3-8-7-8-11a8 8 0 0 1 16 0c0 4-3 8-8 11|M12 21V10|M12 14l-3-3|M12 12l3-3"),
+};
+const ICONO_NOTA = T("M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z|M17 9h3v10a2 2 0 0 1-2 2|M8 9h5|M8 13h5|M8 17h3");
+const icono = (sec) => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICONOS[sec] || ICONO_NOTA}</svg>`;
+function mapa(m) {
+  if (!m || !m.fondo && !m.resalta) return "";
+  const x = Number(m.x) || 0, y = Number(m.y) || 0;
+  const aprox = m.precision === "país" ? "ubicación del país" : "ubicación aproximada";
+  return `<div class="mapa"><svg viewBox="0 0 ${Number(m.ancho) || 560} ${Number(m.alto) || 470}" aria-hidden="true">
+    <g class="g" style="--px:${x}px;--py:${y}px"><path class="f" d="${esc(m.fondo)}"/><path class="r" d="${esc(m.resalta)}"/></g>
+    <circle class="onda" cx="${x}" cy="${y}" r="26"/><circle class="onda o2" cx="${x}" cy="${y}" r="26"/>
+    <path class="pin" fill="var(--acento)" stroke="#111" stroke-width="2" d="M${x} ${y}c-4-9-17-17-17-30a17 17 0 0 1 34 0c0 13-13 21-17 30z"/>
+    <circle class="pin" cx="${x}" cy="${y - 30}" r="6" fill="#111"/></svg>
+    <div class="lugar">${esc(m.lugar)}<small>${aprox}</small></div></div>`;
+}
+
 function arriba(m) {
   return `<div class="arriba"><div class="logo">${ROSA}<span>BRÚJULA DIARIA</span></div><span class="hoy">HOY</span>
     <span class="fecha">${esc(m.fecha)}</span><div class="avance"></div></div>`;
@@ -170,10 +234,12 @@ window.escena = (e, m) => {
     h = `<div class="clima"><h2>${esc(e.encabezado)}</h2><div class="cols">${col("México", e.mx, 0.7)}${col("El mundo", e.mundo, 1.0)}</div>
          ${e.nota_clima ? `<div style="font-size:23px;color:var(--gris);margin-top:18px">${esc(e.nota_clima)}</div>` : ""}${al.length ? `<div class="alertas">${al.map(esc).join(" · ")}</div>` : ""}</div>`;
   } else if (e.tipo === "mercados") {
+    const maxPct = Math.max(0.01, ...(e.filas || []).slice(0, 8).map((f) => Math.abs(Number(f.pct) || 0)));
     h = `<div class="merc"><h2>${esc(e.encabezado)}</h2>${(e.filas || []).slice(0, 8).map((f, i) => `<div class="instr" style="animation-delay:${(0.6 + i * 0.18).toFixed(2)}s">
          <b>${esc(f.nombre)} <span style="color:var(--gris);font-weight:600;font-size:24px">${esc(f.ticker)}</span></b>
          <span class="p">${Number(f.precio).toLocaleString("es-MX", { minimumFractionDigits: f.precio < 1 ? 4 : 2, maximumFractionDigits: f.precio < 1 ? 4 : 2 })} ${esc(f.moneda)}</span>
          <span class="c ${f.pct > 0 ? "up" : f.pct < 0 ? "down" : ""}">${f.pct > 0 ? "▲" : f.pct < 0 ? "▼" : "■"} ${Math.abs(f.pct).toFixed(2)} %</span>
+         ${f.pct ? `<span class="bar ${f.pct > 0 ? "up" : "down"}" style="width:${Math.max(3, Math.abs(f.pct) / maxPct * 100).toFixed(1)}%;animation-delay:${(0.9 + i * 0.18).toFixed(2)}s"></span>` : ""}
          ${f.frase ? `<span class="n">${esc(f.frase)}</span>` : ""}${f.aviso_patrocinador ? `<span class="n">(patrocinador del programa)</span>` : ""}</div>`).join("")}<div class="aviso">${esc(e.texto || "")}</div></div>`;
   } else if (e.tipo === "patrocinio") {
     const logo = /^data:image\/(png|jpeg|webp|svg\+xml);base64,/.test(e.logo || "") ? `<img src="${e.logo}" alt="">` : "";
@@ -184,13 +250,13 @@ window.escena = (e, m) => {
     h = `<div class="indic"><h2>${esc(e.encabezado)}</h2>${filas.map((f, i) => `<div class="fila" style="animation-delay:${(0.6 + i * 0.25).toFixed(2)}s">
          <span class="e">${esc(f.etiqueta)}</span><span><span class="v">${esc(f.valor)}</span>${f.referencia || f.fecha ? `<small>${esc(f.referencia || `dato del ${String(f.fecha).slice(0, 10)}`)}</small>` : ""}</span></div>`).join("")}</div>`;
   } else {
-    h = `<div class="marca">${esc(e.encabezado)}</div>
-      <div class="seccion"><div class="barra"></div><b>${esc(e.encabezado)}</b></div>
+    h = `<div class="${e.mapa ? "con-mapa" : ""}"><div class="marca">${esc(e.encabezado)}</div>
+      <div class="seccion"><div class="barra"></div>${icono(e.seccion)}<b>${esc(e.encabezado)}</b></div>${mapa(e.mapa)}
       ${e.dato ? `<div class="dato"><small>ÚLTIMO DATO DISPONIBLE</small>${esc(e.dato)}</div>` : ""}
-      <div class="texto" style="font-size:${((e.texto || "").length > 230 ? 52 : (e.texto || "").length > 160 ? 58 : 64) - (e.dato ? 8 : 0)}px">${palabras(e.texto || "")}</div>
+      <div class="texto" style="font-size:${((e.texto || "").length > 230 ? 52 : (e.texto || "").length > 160 ? 58 : 64) - (e.dato ? 8 : 0) - (e.mapa ? 10 : 0)}px">${palabras(e.texto || "")}</div>
       ${e.medio ? `<div class="zocalo"><div><div style="display:flex"><span class="tag">FUENTE</span><span class="medio">${esc(e.medio)}</span></div>
         <div class="nota">${e.titular ? "Titular del medio" : "Resumen propio"} · nota completa en la descripción</div></div></div>` : ""}
-      ${e.aviso_patrocinador ? `<div class="avisopat">${esc(e.aviso_patrocinador)}</div>` : ""}`;
+      ${e.aviso_patrocinador ? `<div class="avisopat">${esc(e.aviso_patrocinador)}</div>` : ""}</div>`;
   }
   document.getElementById("lienzo").innerHTML = arriba(m) + h + (e.tipo === "portada" ? "" : cinta(m)) + (m.cortina ? '<div class="cortina"></div>' : "");
   // Cintillo legible: velocidad fija (VEL px/s, unas 4 palabras por segundo) y continuo entre escenas (no vuelve a empezar).
