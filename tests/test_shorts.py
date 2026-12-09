@@ -398,3 +398,16 @@ def test_reels_a_mano_no_saltan_los_reels_del_dia():
     bloque = wf[wf.index("¿Ya hay short de hoy?"):wf.index("actions/checkout", wf.index("¿Ya hay short de hoy?"))]
     assert '"short (1)"' in bloque and '"Armar el short"' in bloque
     assert 'select(.name == "Armar el short" and .conclusion == "success")' in bloque
+
+
+def test_portada_con_dato_grande():
+    import sys
+    sys.path.insert(0, "tools/shorts")
+    from shorts import dato_portada
+    d = dato_portada([{"titulo": "Sin cifras hoy", "medio": "A"}, {"titulo": "El jitomate subió 86 % en un mes", "medio": "SNIIM"}])
+    assert d == {"dato": "86 %", "flecha": "sube", "contexto": "El jitomate subió 86 % en un mes", "fuente": "SNIIM"}
+    assert dato_portada([{"titulo": "Cae 12.5% la venta de autos", "medio": "B"}])["flecha"] == "baja"
+    assert dato_portada([{"titulo": "Pemex pierde $4,500 millones", "medio": "C"}])["dato"] == "$4,500 millones"
+    # Ni años sueltos, ni nombres con número, ni cifras de víctimas en grande.
+    assert dato_portada([{"titulo": "Inflación de 2026 en México", "medio": "D"}, {"titulo": "COVID-19 repunta", "medio": "E"},
+                         {"titulo": "Sismo deja 300 muertos", "medio": "F"}]) is None

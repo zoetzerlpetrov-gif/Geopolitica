@@ -387,13 +387,35 @@ def emoji_de(titulo, defecto=""):
     return defecto
 
 
+# Cifra para la portada (diseño «dato grande»): porcentaje, dinero o cantidad con unidad; nunca un año suelto
+# ni cifras de muertos o víctimas (en grande y en color se verían sensacionalistas).
+_CIFRA = re.compile(r"(?<![\w.,])(?:(?:US)?\$\s?\d[\d,.]*(?:\s(?:mil millones|millones|mil|mdp|mdd))?"
+                    r"|\d+(?:[.,]\d+)?\s?%"
+                    r"|\d[\d,.]*\s(?:mil millones|millones|mil|toneladas|personas|casos|detenidos|"
+                    r"empleos|grados|°C|km|kilómetros|hectáreas|dólares|pesos|años|días))", re.I)
+_SUBE = re.compile(r"\b(sub[eií]\w*|aument\w*|alza|increment\w*|dispar\w*|crec\w*|r[eé]cord|eleva\w*)\b", re.I)
+_BAJA = re.compile(r"\b(baj[aóo]\w*|ca[eíy]\w*|reduc\w*|descien\w*|disminu\w*|desplom\w*|retroce\w*|recort\w*)\b", re.I)
+
+
+def dato_portada(items):
+    """Primera cifra de los titulares → {dato, flecha (sube/baja/""), contexto, fuente}; None si ninguno trae cifra."""
+    for it in items:
+        m = _CIFRA.search(it.get("titulo", ""))
+        if m:
+            t = it["titulo"]
+            flecha = "sube" if _SUBE.search(t) else "baja" if _BAJA.search(t) else ""
+            return {"dato": m.group(0).strip(), "flecha": flecha, "contexto": t.strip().rstrip("."), "fuente": it.get("medio", "")}
+    return None
+
+
 def guion(tema, items, dia):
     """Escenas del short, en tono cercano para público general: portada con gancho, una por titular y cierre con llamada a la acción."""
     ic, n = tema.get("icono", ""), len(items)
     d = date.fromisoformat(str(dia)[:10])
     sub = tema.get("sub", "{n} cosas que pasaron hoy 👇").format(n=n)
     intro = tema.get("intro", "{gancho}. Aquí van {n} cosas que pasaron hoy. ¡Quédate hasta el final!").format(gancho=tema["gancho"], n=n)
-    escenas = [{"tipo": "portada", "titulo": tema["gancho"], "tema": tema["nombre"], "icono": ic, "total": n, "sub": sub, "voz": para_voz(intro)}]
+    escenas = [{"tipo": "portada", "titulo": tema["gancho"], "tema": tema["nombre"], "icono": ic, "total": n, "sub": sub, "voz": para_voz(intro),
+                **(dato_portada(items) or {})}]
     for i, it in enumerate(items):
         ultima = i == n - 1
         entrada = "Y para cerrar" if ultima and n > 1 else f"Número {ORDINALES[i].lower()}"

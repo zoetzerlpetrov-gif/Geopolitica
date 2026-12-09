@@ -16,6 +16,34 @@ from fecha_edicion import validar_edicion
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 SUBIDA_URL = "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
 SUBIDA_URL_PATROCINIO = SUBIDA_URL + ",paidProductPlacementDetails"
+MINIATURA_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId="
+MINIATURA_MAX = 2 * 1024 * 1024  # límite de YouTube para miniaturas propias
+
+
+def poner_miniatura(acceso, video_id, archivo, abrir=urllib.request.urlopen):
+    """Miniatura propia (thumbnails.set, 50 unidades de cuota). Requiere el canal verificado por teléfono.
+    Nunca detiene la corrida: si YouTube la rechaza, avisa y el video queda con la miniatura automática."""
+    if not (video_id and os.path.exists(archivo)):
+        return False
+    if os.path.getsize(archivo) > MINIATURA_MAX:
+        print("::warning title=Miniatura::La miniatura pesa más de 2 MB; YouTube no la acepta. Se queda la automática.")
+        return False
+    with open(archivo, "rb") as f:
+        req = urllib.request.Request(MINIATURA_URL + urllib.parse.quote(video_id), data=f.read(), method="POST",
+                                     headers={"Authorization": f"Bearer {acceso}", "Content-Type": "image/png"})
+    try:
+        with abrir(req, timeout=120):
+            pass
+    except urllib.error.HTTPError as e:
+        motivo, texto = explicar_error(e.read().decode("utf-8", "replace"))
+        extra = " Verifica el canal por teléfono en youtube.com/verify para poder usar miniaturas propias." if e.code == 403 else ""
+        print(f"::warning title=YouTube no aceptó la miniatura (HTTP {e.code} {motivo})::{texto}{extra} El video sí se subió.")
+        return False
+    except (urllib.error.URLError, TimeoutError) as e:
+        print(f"::warning title=Miniatura::No se pudo enviar la miniatura ({e}). El video sí se subió.")
+        return False
+    print("Miniatura propia puesta.")
+    return True
 
 
 def metadatos(g, descripcion, privacidad="private"):
@@ -119,6 +147,7 @@ def subir(directorio):
     with urllib.request.urlopen(put, timeout=600) as r:
         res = json.load(r)
     print(f"Subido: https://youtu.be/{res.get('id')} ({res.get('status', {}).get('privacyStatus')})")
+    poner_miniatura(acceso, res.get("id"), os.path.join(directorio, "miniatura.png"))
     if os.environ.get("GITHUB_OUTPUT") and res.get("id"):
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
             f.write(f"video={res['id']}\n")  # el workflow guarda el guion para responder comentarios de este video
