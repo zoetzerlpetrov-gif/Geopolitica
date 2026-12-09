@@ -473,6 +473,11 @@ def main():
     with open(os.path.join(a.salida, "descripcion.txt"), "w", encoding="utf-8") as f:
         f.write(g["descripcion"])
     final = armar(g, a.salida, a.modelo)
+    try:  # miniatura con el titular del día; si falla, queda la captura de la portada
+        from miniatura import armar as armar_miniatura
+        armar_miniatura(a.salida)
+    except Exception as exc:  # noqa: BLE001
+        print(f"::warning title=Miniatura::{exc}")
     print(f"{final} · {duracion(final):.0f} s · {g['notas']} notas · edición {fecha}")
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:

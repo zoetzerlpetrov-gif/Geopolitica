@@ -917,7 +917,7 @@ def guion(fecha, elegidas, indicadores=None, portafolio=None, clima=None, cifras
                 bloque_c = None
             anterior = n["seccion"]
         esc.append({"tipo": "nota", "encabezado": n["seccion_nombre"], "seccion": n["seccion"], "texto": n["resumen"], "medio": n["medio"], "url": n["url"], "dato": n.get("dato"),
-                    "titular": bool(n.get("titular")),
+                    "titular": bool(n.get("titular")), "titulo_original": n.get("titulo", ""),
                     "voz": (f"{n['seccion_nombre']}. " if not esc or esc[-1].get("encabezado") != n["seccion_nombre"] else "") + n["voz"]})
         # La orientación solo se agrega si el titular permite identificar la modalidad; si no, no se dice nada genérico.
         if n["seccion"] == "ciberseguridad" and (perfil := perfil_estafa(n["titulo"])) and perfil.get("modalidad") != "sin_detalle":

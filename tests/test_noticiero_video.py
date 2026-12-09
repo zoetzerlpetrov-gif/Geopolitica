@@ -477,3 +477,72 @@ def test_documental_de_programas_sociales_neutral_y_con_fuentes():
     for presidente in ("Cárdenas", "Ávila Camacho", "Zedillo", "Fox", "Calderón", "Peña Nieto", "López Obrador", "Sheinbaum"):
         assert presidente in voz
     assert len(voz.split()) < 1000  # unos 5 a 6 minutos
+
+
+# --- Miniatura de Brújula Diaria (diseño «titular grande») -------------------------------------------------------------
+
+def _miniatura():
+    import importlib
+    import sys
+    sys.path.insert(0, "tools/noticiero_video")
+    return importlib.import_module("miniatura")
+
+
+def test_miniatura_titular_sin_medio_y_recortado():
+    m = _miniatura()
+    assert m.limpiar("Edomex: giran segunda orden contra exalcaldesa de Valle de Bravo - SDP Noticias", "SDP Noticias") == \
+        "Edomex: giran segunda orden contra exalcaldesa de Valle de Bravo"
+    assert m.limpiar("Alcaldesa de Malinalco pide licencia y no se sabe dónde está | Expansión Política") == \
+        "Alcaldesa de Malinalco pide licencia y no se sabe dónde está"
+    largo = m.limpiar("palabra " * 30)
+    assert len(largo) <= 80 and largo.endswith("…")
+
+
+def test_miniatura_resalta_dos_palabras_despues_de_los_dos_puntos():
+    m = _miniatura()
+    assert m.resaltado("Edomex: segunda orden contra exalcaldesa") == ("Edomex: ", "segunda orden", " contra exalcaldesa")
+
+
+def test_miniatura_datos_del_guion():
+    m = _miniatura()
+    g = {"fecha": "2026-12-09", "escenas": [{"tipo": "portada"},
+         {"tipo": "nota", "encabezado": "Política MX", "seccion": "politica_mx", "titulo_original": "Nota uno", "medio": "A"},
+         {"tipo": "nota", "encabezado": "Política MX", "seccion": "politica_mx", "titulo_original": "Nota dos", "medio": "B"},
+         {"tipo": "nota", "encabezado": "Mundo", "seccion": "mundo", "titulo_original": "Nota tres", "medio": "C"},
+         {"tipo": "nota", "encabezado": "Modus operandi", "seccion": "ciberseguridad", "texto": "orientación"}]}
+    d = m.datos(g)
+    assert d == {"seccion": "POLÍTICA MX", "titular": "Nota uno", "ademas": "Nota tres", "fecha": "9 DIC", "mas": 1}
+    assert "HOY · 9 DIC" in m.pagina(d) and "<script" not in m.pagina({**d, "titular": "<script>x</script>"})
+    assert m.datos({"fecha": "2026-12-09", "escenas": [{"tipo": "portada"}]}) is None  # edición especial: sin titulares
+
+
+def test_subir_pone_la_miniatura_y_no_falla_si_youtube_la_rechaza(tmp_path, capsys):
+    import io
+    import sys
+    import urllib.error
+    sys.path.insert(0, "tools/noticiero_video")
+    from subir import poner_miniatura
+    png = tmp_path / "miniatura.png"
+    png.write_bytes(b"\x89PNG")
+    vistos = []
+
+    class R:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    def ok(req, timeout=0):
+        vistos.append(req.full_url)
+        return R()
+
+    assert poner_miniatura("tok", "abc", str(png), abrir=ok) is True
+    assert vistos == ["https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=abc"]
+
+    def rechaza(req, timeout=0):
+        raise urllib.error.HTTPError(req.full_url, 403, "x", {}, io.BytesIO(b'{"error":{"errors":[{"reason":"forbidden"}]}}'))
+
+    assert poner_miniatura("tok", "abc", str(png), abrir=rechaza) is False
+    assert "youtube.com/verify" in capsys.readouterr().out
+    assert poner_miniatura("tok", "abc", str(tmp_path / "no.png"), abrir=ok) is False

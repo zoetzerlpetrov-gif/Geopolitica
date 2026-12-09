@@ -45,6 +45,18 @@
   .cta { display: flex; gap: 22px; justify-content: center; margin-top: 46px; position: relative; }
   .cta span { padding: 18px 28px; border-radius: 22px; background: color-mix(in srgb, var(--tinta) 14%, transparent); border: 3px solid var(--acento); font-size: 40px; font-weight: 800; }
   .barra { position: absolute; left: 0; bottom: 0; height: 16px; background: var(--acento); }
+  /* Portada «dato grande»: fondo del color de acento, cifra enorme con flecha, titular y fuente. Todo en la parte de
+     arriba: la franja inferior (~25 %) la tapa la interfaz de YouTube Shorts. */
+  .lienzo.dato { background: var(--acento); color: var(--fondo); padding-bottom: 520px; }
+  .lienzo.dato .confeti, .lienzo.dato .pie, .lienzo.dato .barra { display: none; }
+  .lienzo.dato .marca span, .lienzo.dato .marca svg { color: var(--fondo); }
+  .lienzo.dato .tema { background: var(--fondo); color: var(--acento); }
+  .lienzo.dato .centro { justify-content: center; padding: 0; gap: 44px; }
+  .cifra { display: flex; align-items: center; gap: 22px; }
+  .cifra svg { width: 110px; height: 160px; flex-shrink: 0; }
+  .cifra b { font-weight: 900; line-height: 1; letter-spacing: -.03em; }
+  .contexto { font-size: 84px; line-height: 1.06; font-weight: 900; text-wrap: balance; }
+  .fuente { font-size: 34px; font-weight: 700; opacity: .8; }
 </style>
 </head>
 <body>
@@ -64,7 +76,12 @@
       : `<i style="width:${18 + (i * 7) % 40}px;height:${18 + (i * 7) % 40}px;left:${(i * 131) % 1040}px;top:${(i * 211) % 1880}px"></i>`).join("");
     const pasos = (n) => `<div class="pasos" data-a="1">${Array.from({ length: total }, (_, i) => `<i class="${i + 1 === n ? "activo" : ""}">${i + 1}</i>`).join("")}</div>`;
     let cuerpo = "";
-    if (e.tipo === "portada") cuerpo = `<div class="emoji" data-e="1">${esc(e.icono)}</div><div class="gancho" data-a="2">${resaltar(e.titulo)}</div>
+    const flecha = (f) => f ? `<svg viewBox="0 0 150 220" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${
+      f === "sube" ? '<path d="M75 205 V20"/><path d="M15 80 L75 20 L135 80"/>' : '<path d="M75 15 V200"/><path d="M15 140 L75 200 L135 140"/>'}</svg>` : "";
+    const enGrande = (d) => { const n = [...String(d)].length; return n <= 4 ? 300 : n <= 7 ? 220 : n <= 10 ? 150 : n <= 14 ? 112 : 90; };
+    if (e.tipo === "portada" && e.dato) cuerpo = `<div class="cifra" data-a="1">${flecha(e.flecha)}<b style="font-size:${enGrande(e.dato)}px">${esc(e.dato)}</b></div>
+      <div class="contexto" data-a="2" style="font-size:${String(e.contexto).length > 90 ? 66 : 84}px">${esc(e.contexto)}</div><div class="fuente" data-a="3">Fuente: ${esc(e.fuente)}</div>`;
+    else if (e.tipo === "portada") cuerpo = `<div class="emoji" data-e="1">${esc(e.icono)}</div><div class="gancho" data-a="2">${resaltar(e.titulo)}</div>
       <div class="sub" data-a="3">${esc(e.sub || "Quédate hasta el final 👇")}</div>${pasos(0)}`;
     else if (e.tipo === "nota") cuerpo = `${pasos(e.numero)}<div class="tarjeta" data-a="2"><div class="num">${esc(e.numero)}</div><div class="mini" data-e="1">${esc(e.emoji || e.icono)}</div>
       <div class="titulo">${esc(e.titulo)}</div>${e.detalle ? `<div class="detalle">${esc(e.detalle)}.</div>` : ""}<div class="medio">📰 ${esc(e.medio)}</div></div>`;
@@ -72,6 +89,7 @@
       <div class="cta" data-a="3">${(e.cta || ["👍 Like", "💬 Comenta", "🔔 Síguenos"]).map((x) => `<span>${esc(x)}</span>`).join("")}</div>`;
     document.getElementById("lienzo").innerHTML = `<div class="confeti">${confeti}</div><div class="marca">${CRUZ} DOMINUS <span>OSINT</span></div>
       <div class="fila"><div class="tema">${esc(e.tema)}</div><div class="hoy">HOY</div></div><div class="centro">${cuerpo}</div><div class="pie"><div class="url">dominusosint.com</div></div><div class="barra" id="barra"></div>`;
+    document.getElementById("lienzo").classList.toggle("dato", e.tipo === "portada" && !!e.dato);
     animados = [...document.querySelectorAll("[data-a]")]; emoji = document.querySelector("[data-e]");
     window.aTiempo(0);
   };
