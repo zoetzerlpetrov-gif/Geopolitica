@@ -1,7 +1,7 @@
 """Notas verificadas por edición: sobreviven a la selección de IA, caducan y no se repiten."""
 from pathlib import Path
 import json
-from guion import _clave, _propios, ORDEN
+from guion import _clave, _propios, ORDEN, fuente_video_permitida
 from video_historial import clave_url, ya_publicada
 
 CONFIG = Path(__file__).resolve().parents[2] / 'config/noticiero_video_prioridades.json'
@@ -20,6 +20,10 @@ def con_prioridades(elegidas, fecha, usadas=frozenset(), titulares_usados=frozen
             palabras = _clave(titulo)
             return bool(grupos) and all(any(p in palabras for p in grupo) for grupo in grupos)
 
+        if not fuente_video_permitida(n.get('medio'), n['url'], n['seccion']):
+            # El guion la quitaría sin avisar (9-dic-2026: la nota de La Jornada sobre la Operación Enjambre no salió).
+            print(f"aviso: la nota prioritaria {n['id']} usa un medio que el video no permite en {n['seccion']}; se omite")
+            continue
         # Las claves de titulares del historial siguen conservando estas palabras.
         if ya_publicada(n['url'], n['titulo'], urls, titulares_usados) or any(mismo_evento(t) for t in titulares_usados):
             continue
