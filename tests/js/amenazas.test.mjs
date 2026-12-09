@@ -202,3 +202,11 @@ test("COVID-19: nivel, listas de la OMS, CDC y noticias traducidas, con todo esc
   assert.match(covidHTML(null), /Sin datos/);
   assert.match(covidResumen(d), /^atención/);
 });
+
+test("COVID-19: el bloque del mapa importa sus funciones (antes usaba una «A» de otra función y fallaba para todos)", async () => {
+  const fs = await import("node:fs");
+  const app = fs.readFileSync(new URL("../../js/app.js", import.meta.url), "utf8");
+  const bloque = app.slice(app.indexOf('$("b-covid")'), app.indexOf("iniciarAireVDM().catch"));
+  assert.match(bloque, /import\("\.\/amenazas\.js"\)/);
+  assert.match(bloque, /tu plan no incluye/);  // el aviso de plan solo sale con un 403 real
+});

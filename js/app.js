@@ -174,12 +174,17 @@ async function iniciarAireVDM() {
 $("b-covid")?.addEventListener("toggle", async () => {
   if (!$("b-covid").open) return;
   try {
-    const d = await getJSON("data/covid.json", { bust: true });
+    // «A» se importa aquí: el de la calidad del aire vive dentro de iniciarAireVDM y aquí no existía (ReferenceError
+    // que se mostraba como si faltara el plan, incluso para Admin).
+    const [A, d] = await Promise.all([import("./amenazas.js"), getJSON("data/covid.json", { bust: true })]);
     $("riesgos-covid").innerHTML = A.covidHTML(d);
     $("covid-resumen").textContent = A.covidResumen(d);
     $("covid-resumen").style.color = A.COLOR_NIVEL_COVID[d.nivel] || "";
-  } catch {
-    $("riesgos-covid").innerHTML = '<p class="meta">Disponible desde el plan Recon (o aún sin datos: se actualiza cada hora).</p>';
+  } catch (e) {
+    console.error("COVID-19", e);
+    $("riesgos-covid").innerHTML = /tu plan no incluye/.test(e?.message || "")
+      ? '<p class="meta">Disponible desde el plan Recon.</p>'
+      : '<p class="meta">No se pudieron cargar los datos de COVID-19 (se actualizan cada hora). Inténtalo de nuevo en unos minutos.</p>';
   }
 });
 iniciarAireVDM().catch((e) => {
