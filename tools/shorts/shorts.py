@@ -30,6 +30,7 @@ from paletas import paleta_del_dia  # noqa: E402
 # Mismas reglas de pronunciación que Brújula Diaria: cifras a la mexicana (12,000 = doce mil; 12.00 = doce punto cero cero;
 # 12,01 = doce punto cero uno; 12.000 de España = doce mil), fechas, palabras en inglés como en inglés y nombres de medios.
 from guion import para_voz, voz_titular, medio_para_voz  # noqa: E402
+from mapa import mapa_de  # noqa: E402
 sys.path.insert(0, os.path.join(RAIZ, "tools", "salud"))
 import vigilancia as V  # noqa: E402
 sys.path.insert(0, os.path.join(RAIZ, "tools", "red"))
@@ -408,6 +409,9 @@ def dato_portada(items):
     return None
 
 
+MAX_TEXTO_CON_MAPA = 170  # caracteres de titular + detalle; con más, el mapa no cabe en la pantalla
+
+
 def guion(tema, items, dia):
     """Escenas del short, en tono cercano para público general: portada con gancho, una por titular y cierre con llamada a la acción."""
     ic, n = tema.get("icono", ""), len(items)
@@ -421,6 +425,9 @@ def guion(tema, items, dia):
         entrada = "Y para cerrar" if ultima and n > 1 else f"Número {ORDINALES[i].lower()}"
         escenas.append({"tipo": "nota", "numero": i + 1, "total": n, "titulo": it["titulo"], "medio": it["medio"], "tema": tema["nombre"],
                         "icono": ic, "emoji": emoji_de(it["titulo"], ic), "detalle": it.get("detalle", ""),
+                        # Mapa solo si cabe con el texto de la tarjeta (arriba de la franja que tapa la interfaz).
+                        "mapa": mapa_de(it["titulo"], it.get("seccion") or tema.get("seccion"), ancho=936, alto=330)
+                        if len(it["titulo"]) + len(it.get("detalle") or "") <= MAX_TEXTO_CON_MAPA else None,
                         "voz": f"{entrada}: {voz_titular(it['titulo'].rstrip('.'), it.get('url') or it['medio'], it.get('seccion') or tema.get('seccion'))}. "
                                + (f"{para_voz(it['detalle'])}. " if it.get("detalle") else "") + f"Lo cuenta {medio_para_voz(it['medio'])}."})
     serio = not tema.get("ligero", False)

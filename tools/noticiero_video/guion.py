@@ -22,6 +22,7 @@ from datetime import date, datetime
 from zoneinfo import ZoneInfo
 from video_historial import clave_url, ya_publicada
 from fechas_voz import expandir_fechas
+from mapa import mapa_de
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
@@ -917,7 +918,7 @@ def guion(fecha, elegidas, indicadores=None, portafolio=None, clima=None, cifras
                 bloque_c = None
             anterior = n["seccion"]
         esc.append({"tipo": "nota", "encabezado": n["seccion_nombre"], "seccion": n["seccion"], "texto": n["resumen"], "medio": n["medio"], "url": n["url"], "dato": n.get("dato"),
-                    "titular": bool(n.get("titular")), "titulo_original": n.get("titulo", ""),
+                    "titular": bool(n.get("titular")), "titulo_original": n.get("titulo", ""), "mapa": mapa_de(n.get("titulo", ""), n["seccion"]) or mapa_de(n.get("resumen", ""), n["seccion"]),
                     "voz": (f"{n['seccion_nombre']}. " if not esc or esc[-1].get("encabezado") != n["seccion_nombre"] else "") + n["voz"]})
         # La orientación solo se agrega si el titular permite identificar la modalidad; si no, no se dice nada genérico.
         if n["seccion"] == "ciberseguridad" and (perfil := perfil_estafa(n["titulo"])) and perfil.get("modalidad") != "sin_detalle":

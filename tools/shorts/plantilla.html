@@ -45,6 +45,15 @@
   .cta { display: flex; gap: 22px; justify-content: center; margin-top: 46px; position: relative; }
   .cta span { padding: 18px 28px; border-radius: 22px; background: color-mix(in srgb, var(--tinta) 14%, transparent); border: 3px solid var(--acento); font-size: 40px; font-weight: 800; }
   .barra { position: absolute; left: 0; bottom: 0; height: 16px; background: var(--acento); }
+  /* Mapa con marcador debajo de la tarjeta (tools/noticiero_video/mapa.py): solo si el titular nombra el lugar. */
+  .mapa-r { position: relative; margin-top: 40px; }
+  .mapa-r svg { display: block; width: 936px; height: 330px; border-radius: 28px; background: color-mix(in srgb, var(--tinta) 8%, transparent); }
+  .mapa-r .f { fill: color-mix(in srgb, var(--tinta) 10%, transparent); stroke: color-mix(in srgb, var(--tinta) 35%, transparent); stroke-width: 1.5; }
+  .mapa-r .r { fill: color-mix(in srgb, var(--acento) 45%, transparent); stroke: var(--acento); stroke-width: 2.5; }
+  .mapa-r .onda { fill: none; stroke: var(--acento); stroke-width: 4; transform-box: fill-box; transform-origin: center; }
+  .mapa-r .pin { transform-box: fill-box; transform-origin: 50% 100%; }
+  .mapa-r .lugar { margin-top: 14px; font-size: 36px; font-weight: 800; }
+  .mapa-r .lugar small { font-weight: 600; font-size: 26px; opacity: .75; margin-left: 10px; }
   /* Portada «dato grande»: fondo del color de acento, cifra enorme con flecha, titular y fuente. Todo en la parte de
      arriba: la franja inferior (~25 %) la tapa la interfaz de YouTube Shorts. */
   .lienzo.dato { background: var(--acento); color: var(--fondo); padding-bottom: 520px; }
@@ -68,6 +77,13 @@
   /** Resalta las dos primeras palabras con peso del gancho (marcador de color). */
   const resaltar = (t) => { const p = esc(t).split(" "); const k = p.findIndex((w) => w.replace(/[^\p{L}\p{N}]/gu, "").length > 3);
     if (k < 0) return p.join(" "); return [...p.slice(0, k), `<mark>${p.slice(k, k + 2).join(" ")}</mark>`, ...p.slice(k + 2)].join(" "); };
+  const mapaR = (m) => { const x = Number(m.x) || 0, y = Number(m.y) || 0;
+    return `<div class="mapa-r" data-a="3"><svg viewBox="0 0 ${Number(m.ancho) || 936} ${Number(m.alto) || 330}" aria-hidden="true">
+      <path class="f" d="${esc(m.fondo)}"/><path class="r" d="${esc(m.resalta)}"/>
+      <circle class="onda" cx="${x}" cy="${y}" r="26"/><circle class="onda" cx="${x}" cy="${y}" r="26"/>
+      <g class="pin"><path fill="var(--acento)" stroke="#111" stroke-width="3" d="M${x} ${y}c-5-11-21-21-21-37a21 21 0 0 1 42 0c0 16-16 26-21 37z"/>
+      <circle cx="${x}" cy="${y - 37}" r="8" fill="#111"/></g></svg>
+      <div class="lugar">📍 ${esc(m.lugar)}<small>${m.precision === "país" ? "país" : "ubicación aproximada"}</small></div></div>`; };
   window.escena = (e, m) => {
     for (const [k, v] of Object.entries(m.paleta || {})) if (/^#[0-9a-f]{6}$/i.test(String(v))) document.documentElement.style.setProperty(`--${k}`, v);
     dur = e.dur || 5; total = e.total || 3;
@@ -84,7 +100,8 @@
     else if (e.tipo === "portada") cuerpo = `<div class="emoji" data-e="1">${esc(e.icono)}</div><div class="gancho" data-a="2">${resaltar(e.titulo)}</div>
       <div class="sub" data-a="3">${esc(e.sub || "Quédate hasta el final 👇")}</div>${pasos(0)}`;
     else if (e.tipo === "nota") cuerpo = `${pasos(e.numero)}<div class="tarjeta" data-a="2"><div class="num">${esc(e.numero)}</div><div class="mini" data-e="1">${esc(e.emoji || e.icono)}</div>
-      <div class="titulo">${esc(e.titulo)}</div>${e.detalle ? `<div class="detalle">${esc(e.detalle)}.</div>` : ""}<div class="medio">📰 ${esc(e.medio)}</div></div>`;
+      <div class="titulo">${esc(e.titulo)}</div>${e.detalle ? `<div class="detalle">${esc(e.detalle)}.</div>` : ""}<div class="medio">📰 ${esc(e.medio)}</div></div>
+      ${e.mapa ? mapaR(e.mapa) : ""}`;
     else cuerpo = `<div class="emoji" data-e="1">${esc(e.icono)}</div><div class="gancho" data-a="2">${resaltar(e.titulo)}</div>
       <div class="cta" data-a="3">${(e.cta || ["👍 Like", "💬 Comenta", "🔔 Síguenos"]).map((x) => `<span>${esc(x)}</span>`).join("")}</div>`;
     document.getElementById("lienzo").innerHTML = `<div class="confeti">${confeti}</div><div class="marca">${CRUZ} DOMINUS <span>OSINT</span></div>
@@ -107,6 +124,10 @@
     }
     document.querySelectorAll(".confeti > *").forEach((f, i) => { f.style.translate = `${Math.sin(t * 0.8 + i) * 22}px ${((t * (22 + i * 3)) % 60) - 30}px`; });
     const b = document.getElementById("barra"); if (b) b.style.width = `${Math.min(100, (t / dur) * 100)}%`;
+    const pin = document.querySelector(".mapa-r .pin");
+    if (pin) { const k = rebote((t - 1.1) / 0.7); pin.style.opacity = t < 1.1 ? 0 : 1; pin.style.transform = `translateY(${(1 - k) * -140}px)`; }
+    document.querySelectorAll(".mapa-r .onda").forEach((o, i) => { const f = ((t + i * 0.9) % 1.8) / 1.8;
+      o.style.opacity = t < 1.6 ? 0 : (1 - f) * 0.9; o.style.transform = `scale(${0.2 + f * 2.2})`; });
   };
 </script>
 </body>
