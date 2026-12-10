@@ -1,11 +1,13 @@
 """Sube el video de Brújula Diaria a YouTube (API de datos v3, subida reanudable). Sin dependencias externas.
 
 Uso:  python3 tools/noticiero_video/subir.py DIR   (DIR con noticiero.mp4, guion.json y descripcion.txt)
+      python3 tools/noticiero_video/subir.py --miniatura VIDEO_ID DIR   (solo pone DIR/miniatura.png a un video ya subido)
 Variables de entorno (GitHub → Settings → Secrets; nunca en el código): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
 El noticiero es solo para administración: los videos siempre se suben como privados (solo los ve la cuenta del canal). Si faltan las llaves, no hace nada y termina sin error.
 """
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
@@ -154,5 +156,24 @@ def subir(directorio):
     return res.get("id")
 
 
+def solo_miniatura(video_id, directorio):
+    """Pone la miniatura a un video ya subido (p. ej. cuando YouTube la rechazó porque el canal no estaba verificado)."""
+    if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id or ""):
+        print(f"::error title=Miniatura::«{video_id}» no es un identificador de video de YouTube (11 caracteres).")
+        return False
+    cid, secreto, refresco = (os.environ.get(k, "") for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+    if not (cid and secreto and refresco):
+        print("Sin llaves de YouTube (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN): no se pone la miniatura.")
+        return False
+    try:
+        acceso = token_de_acceso(cid, secreto, refresco)
+    except PermisoCaducado:
+        print(AVISO_CADUCO)
+        return False
+    return poner_miniatura(acceso, video_id, os.path.join(directorio, "miniatura.png"))
+
+
 if __name__ == "__main__":
+    if len(sys.argv) > 2 and sys.argv[1] == "--miniatura":
+        sys.exit(0 if solo_miniatura(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "salida") else 1)
     subir(sys.argv[1] if len(sys.argv) > 1 else "salida")

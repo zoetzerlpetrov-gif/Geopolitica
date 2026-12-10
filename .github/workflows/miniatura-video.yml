@@ -1,0 +1,58 @@
+name: Miniatura de un video ya subido
+
+# Pone la miniatura con el titular a un video de Brújula Diaria que ya está en YouTube, sin volver a subirlo.
+# Sirve cuando YouTube la rechazó en la subida (p. ej. HTTP 403 porque el canal aún no estaba verificado por teléfono).
+# Usa el guion guardado como artefacto de la corrida que hizo el video (se guarda 7 días) y vuelve a armar la imagen
+# con el código actual. Cuesta 50 unidades de cuota de YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Identificador del video en YouTube (lo que va después de youtu.be/)"
+        required: true
+      corrida:
+        description: "Número de la corrida de «noticiero-video» que hizo el video (el que sale en la dirección de la corrida)"
+        required: true
+
+permissions:
+  actions: read  # para bajar el artefacto de la corrida del video
+
+jobs:
+  miniatura:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Revisar los datos escritos a mano
+        env:
+          VIDEO: ${{ inputs.video }}
+          CORRIDA: ${{ inputs.corrida }}
+        run: |
+          [[ "$VIDEO" =~ ^[A-Za-z0-9_-]{11}$ ]] || { echo "::error::El video debe ser el identificador de 11 caracteres de YouTube."; exit 1; }
+          [[ "$CORRIDA" =~ ^[0-9]+$ ]] || { echo "::error::La corrida debe ser un número."; exit 1; }
+      - name: Bajar el guion de la corrida del video
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CORRIDA: ${{ inputs.corrida }}
+        run: |
+          gh run download "$CORRIDA" --repo "$GITHUB_REPOSITORY" --pattern 'noticiero-*' --dir /tmp/artefacto
+          mkdir -p salida
+          cp "$(find /tmp/artefacto -name guion.json | head -1)" salida/guion.json
+          cp "$(find /tmp/artefacto -name miniatura.png | head -1)" salida/miniatura.png 2>/dev/null || true
+      - name: Navegador y fuente para armar la miniatura
+        continue-on-error: true  # sin navegador se usa la miniatura guardada en el artefacto
+        run: |
+          sudo apt-get install -y -qq fonts-inter || true
+          npm install --prefix /tmp/pw --no-save --no-audit --no-fund playwright@1.48.2
+          /tmp/pw/node_modules/.bin/playwright install --with-deps chromium
+      - name: Armar la miniatura con el código actual
+        env:
+          PLAYWRIGHT_MODULE: /tmp/pw/node_modules/playwright
+        run: python3 tools/noticiero_video/miniatura.py salida
+      - name: Ponerla en YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VIDEO: ${{ inputs.video }}
+        run: python3 tools/noticiero_video/subir.py --miniatura "$VIDEO" salida
