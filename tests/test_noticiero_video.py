@@ -552,3 +552,20 @@ def test_miniatura_no_termina_en_preposicion():
     m = _miniatura()
     t = m.limpiar("Van nueve funcionarios del Edomex procesados tras ser detenidos en el operativo Enjambre contra la corrupción municipal")
     assert t == "Van nueve funcionarios del Edomex procesados tras ser detenidos…"
+
+
+def test_solo_miniatura_valida_el_video_y_las_llaves(monkeypatch, tmp_path):
+    for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
+        monkeypatch.delenv(k, raising=False)
+    assert S.solo_miniatura("no-valido", str(tmp_path)) is False
+    assert S.solo_miniatura("WWnwoTZ51Wg", str(tmp_path)) is False  # sin llaves no hace nada
+
+
+def test_solo_miniatura_usa_la_imagen_del_directorio(monkeypatch, tmp_path):
+    for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
+        monkeypatch.setenv(k, "x")
+    monkeypatch.setattr(S, "token_de_acceso", lambda *a: "acceso")
+    vistos = []
+    monkeypatch.setattr(S, "poner_miniatura", lambda acceso, vid, archivo: vistos.append((acceso, vid, archivo)) or True)
+    assert S.solo_miniatura("WWnwoTZ51Wg", str(tmp_path)) is True
+    assert vistos == [("acceso", "WWnwoTZ51Wg", os.path.join(str(tmp_path), "miniatura.png"))]
