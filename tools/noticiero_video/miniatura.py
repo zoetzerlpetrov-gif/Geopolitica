@@ -16,6 +16,9 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 MESES = ["ENE", "FEB", "MAR", "ABR", "MAY", "JUN", "JUL", "AGO", "SEP", "OCT", "NOV", "DIC"]
 # Separadores con el nombre del medio que algunos titulares traen al final («… - El Universal», «… | Expansión»).
 SEPARADORES = (" | ", " - ", " – ", " — ")
+# Palabras que no pueden quedar al final de un titular recortado.
+COLGANTES = {"a", "al", "con", "de", "del", "el", "en", "la", "las", "lo", "los", "o", "para", "por", "que", "se", "sin",
+             "su", "sus", "tras", "un", "una", "y", "e", "ante", "entre", "sobre", "hacia", "desde", "contra"}
 
 
 def limpiar(titulo, medio="", maximo=80):
@@ -30,7 +33,10 @@ def limpiar(titulo, medio="", maximo=80):
                 t = cabeza
                 break
     if len(t) > maximo:
-        t = t[: maximo - 1].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
+        palabras = t[: maximo - 1].rsplit(" ", 1)[0].split(" ")
+        while len(palabras) > 3 and palabras[-1].lower().strip(",;:.") in COLGANTES:  # sin «…detenidos en el…»
+            palabras.pop()
+        t = " ".join(palabras).rstrip(",;:.") + "…"
     return t
 
 

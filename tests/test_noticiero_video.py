@@ -546,3 +546,9 @@ def test_subir_pone_la_miniatura_y_no_falla_si_youtube_la_rechaza(tmp_path, caps
     assert poner_miniatura("tok", "abc", str(png), abrir=rechaza) is False
     assert "youtube.com/verify" in capsys.readouterr().out
     assert poner_miniatura("tok", "abc", str(tmp_path / "no.png"), abrir=ok) is False
+
+
+def test_miniatura_no_termina_en_preposicion():
+    m = _miniatura()
+    t = m.limpiar("Van nueve funcionarios del Edomex procesados tras ser detenidos en el operativo Enjambre contra la corrupción municipal")
+    assert t == "Van nueve funcionarios del Edomex procesados tras ser detenidos…"
