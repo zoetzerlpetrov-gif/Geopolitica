@@ -61,6 +61,12 @@ jobs:
           desde=$(date -u -d "-${ventana} minutes" +%Y-%m-%dT%H:%M:%SZ)
           n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/${wf}/runs?branch=main&created=%3E${desde}&per_page=1" --jq '.total_count' || echo 0)
           if [ "$n" = "0" ]; then echo "Lanzando $wf"; gh workflow run "$wf" --ref main; else echo "$wf ya corrió en los últimos ${ventana} min: no se duplica"; fi
+          # Vigía de seguridad (cron cada 10 min): GitHub solo lo disparó ~2 veces al día (4 corridas del 8 al 10 dic
+          # de 2026), así que el aviso de sitio caído o alterado llegaba con hasta 12 h de retraso. En cada tic, si no
+          # corrió en los últimos 9 min, se lanza.
+          desde=$(date -u -d "-9 minutes" +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/vigia.yml/runs?branch=main&created=%3E${desde}&per_page=1" --jq '.total_count' || echo 1)
+          if [ "$n" = "0" ]; then echo "Lanzando vigia.yml"; gh workflow run vigia.yml --ref main; fi
           # Revisión diaria de procesos (estado.html): a las 13 h UTC, si no ha corrido hoy desde las 12:00 UTC.
           # (Antes se miraban las últimas 20 h: una corrida manual de la tarde anterior bastaba para saltarse
           # la revisión del día siguiente, como pasó el 30 oct 2026 tras la corrida manual de las 19:14 UTC.)
