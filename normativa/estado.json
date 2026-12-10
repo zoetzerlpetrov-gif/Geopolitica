@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-09T15:25:14Z",
+ "generado_utc": "2026-12-10T05:14:35Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
@@ -15,7 +15,7 @@
    "estado": "ok",
    "nuevas": 7,
    "error": "",
-   "hasta": "2026-12-09"
+   "hasta": "2026-12-10"
   },
   "CAN": {
    "fuente": "Canada Gazette, Parte II",
@@ -23,7 +23,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-09"
+   "hasta": "2026-12-10"
   },
   "EUR": {
    "fuente": "Oficina de Publicaciones de la UE (Cellar)",
@@ -31,7 +31,7 @@
    "estado": "ok",
    "nuevas": 5,
    "error": "",
-   "hasta": "2026-12-09"
+   "hasta": "2026-12-10"
   },
   "JPN": {
    "fuente": "e-Gov, API de leyes v2",
@@ -39,15 +39,15 @@
    "estado": "ok",
    "nuevas": 2,
    "error": "",
-   "hasta": "2026-12-09"
+   "hasta": "2026-12-10"
   },
   "RUS": {
    "fuente": "Portal oficial de publicación de actos jurídicos",
    "ok": true,
    "estado": "ok",
-   "nuevas": 3,
+   "nuevas": 4,
    "error": "",
-   "hasta": "2026-12-09"
+   "hasta": "2026-12-10"
   },
   "ARG": {
    "fuente": "Boletín Oficial, primera sección",
@@ -55,7 +55,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-09"
+   "hasta": "2026-12-10"
   }
  },
  "sin_fuente": {
@@ -77,25 +77,25 @@
   "MDO": "Sanciones: revisión semanal manual en OFAC, el mapa de sanciones de la UE y la ONU."
  },
  "ultima_fecha": {
-  "USA": "2026-12-09",
-  "CAN": "2026-12-09",
-  "EUR": "2026-12-09",
-  "JPN": "2026-12-09",
-  "RUS": "2026-12-09",
+  "USA": "2026-12-10",
+  "CAN": "2026-12-10",
+  "EUR": "2026-12-10",
+  "JPN": "2026-12-10",
+  "RUS": "2026-12-10",
   "MEX": "2026-12-09",
-  "ARG": "2026-12-09"
+  "ARG": "2026-12-10"
  },
  "desactualizadas": [],
  "por_pais": {
   "USA": {
    "total": 54,
    "alto": 0,
-   "ultimos_30d": 30
+   "ultimos_30d": 28
   },
   "RUS": {
-   "total": 134,
+   "total": 135,
    "alto": 21,
-   "ultimos_30d": 130
+   "ultimos_30d": 128
   },
   "JPN": {
    "total": 3,
@@ -110,8 +110,8 @@
   "EUR": {
    "total": 75,
    "alto": 12,
-   "ultimos_30d": 29
+   "ultimos_30d": 27
   }
  },
- "agregadas_hoy": 13
+ "agregadas_hoy": 1
 }

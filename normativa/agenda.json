@@ -1,18 +1,18 @@
 {
- "generado_utc": "2026-12-09T15:26:38Z",
- "agregadas_hoy": 8,
+ "generado_utc": "2026-12-10T05:17:44Z",
+ "agregadas_hoy": 6,
  "resumen": {
-  "en_curso": 60,
-  "federal": 58,
+  "en_curso": 66,
+  "federal": 64,
   "estatal": 2,
   "publicadas": 2,
-  "alta_probabilidad": 26,
+  "alta_probabilidad": 30,
   "por_sector": {
-   "sin sector": 41,
+   "sin sector": 46,
    "manufactura_immex": 9,
+   "seguros": 5,
    "hidrocarburos": 5,
    "energia_electrica": 5,
-   "seguros": 3,
    "automotriz": 3,
    "comercio_minorista": 2,
    "farmaceutico": 1,
@@ -22,27 +22,27 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 17,
+   "otros": 20,
    "energia": 9,
    "salud": 6,
    "trabajo": 5,
    "transporte": 5,
+   "telecom_internet": 4,
+   "seguridad_justicia": 4,
    "migracion": 4,
    "mujeres_igualdad": 4,
-   "telecom_internet": 3,
+   "animales": 3,
    "vivienda": 3,
+   "medio_ambiente": 3,
    "empresas": 3,
    "agua": 3,
-   "seguridad_justicia": 3,
    "educacion": 2,
    "cultura_deporte": 2,
    "familia_civil": 2,
-   "animales": 2,
    "bancos_pagos": 1,
    "politica_electoral": 1,
    "ninez": 1,
-   "impuestos_dinero": 1,
-   "medio_ambiente": 1
+   "impuestos_dinero": 1
   },
   "desmentidas": 1
  },
@@ -178,9 +178,44 @@
  },
  "senales": [
   {
+   "id": "AG:ef7442fd19cb",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-10",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "por_entrar_en_vigor",
+   "etapa_nombre": "Ya aprobada o publicada; entra en vigor más adelante",
+   "probabilidad": 0.97,
+   "horizonte_meses": "según la fecha",
+   "titulo": "Diputados van por reforma para que el país tenga interconexión judicial obligatoria a partir del 2030",
+   "url": "https://latinus.us/mexico/2026/12/9/diputados-van-por-reforma-para-que-el-pais-tenga-interconexion-judicial-obligatoria-a-partir-del-2030-184850.html",
+   "medio": "Latinus",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "animales"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados van por reforma para que el país tenga interconexión judicial obligatoria a partir del 2030",
+     "u": "https://latinus.us/mexico/2026/12/9/diputados-van-por-reforma-para-que-el-pais-tenga-interconexion-judicial-obligatoria-a-partir-del-2030-184850.html",
+     "m": "Latinus",
+     "f": "2026-12-10"
+    }
+   ],
+   "vigor_desde": "2030-01",
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2030-01",
+    "2030-01"
+   ]
+  },
+  {
    "id": "AG:216c5d3feb05",
    "detectado": "2026-11-26",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-10",
    "fuente": "Monitor de noticias (titular)",
    "ambito": "federal",
    "etapa": "aprobada_congreso",
@@ -193,48 +228,44 @@
    "leyes": [],
    "leyes_ids": [],
    "sectores": [
-    "farmaceutico"
+    "farmaceutico",
+    "seguros"
    ],
    "temas": [
     "salud",
+    "telecom_internet",
     "trabajo"
    ],
    "estado": "en curso",
    "notas": [
     {
-     "t": "Nueva Ley IMSS-Bienestar: qué cambia en los recursos de los estados y el abasto de medicamentos",
-     "u": "https://www.infobae.com/mexico/2026/12/04/nueva-ley-imss-bienestar-que-cambia-en-los-recursos-de-los-estados-y-el-abasto-de-medicamentos/",
-     "m": "Infobae México",
-     "f": "2026-12-04"
+     "t": "Senado aprueba reforma para regular los seguros de gastos médicos mayores",
+     "u": "https://oem.com.mx/elsoldemexico/mexico/senado-aprueba-reforma-para-regular-los-seguros-de-gastos-medicos-mayores-33519406",
+     "m": "El Sol de México",
+     "f": "2026-12-09"
     },
     {
-     "t": "Respalda Gerardo Ulloa nueva Ley del IMSS-Bienestar",
-     "u": "https://edomex.quadratin.com.mx/respalda-gerardo-ulloa-nueva-ley-del-imss-bienestar/",
-     "m": "quadratin.com.mx",
-     "f": "2026-12-04"
-    },
-    {
-     "t": "Acceso universal a la salud, tema presente en los encuentros regionales de Torres Piña ante nueva ley del IMSS-Bienestar",
-     "u": "https://www.lavozdemichoacan.com.mx/michoacan/politica-michoacan/acceso-universal-salud-encuentros-regionales-torres-pina-ley-imss-bienestar-2026/",
-     "m": "lavozdemichoacan.com.mx",
-     "f": "2026-12-04"
-    },
-    {
-     "t": "Nueva ley del IMSS-Bienestar avanza en el Senado tras votación de 26 a favor y seis en contra",
-     "u": "https://www.infobae.com/mexico/2026/12/07/nueva-ley-del-imss-bienestar-avanza-en-el-senado-tras-votacion-de-26-a-favor-y-seis-en-contra/",
-     "m": "Infobae México",
-     "f": "2026-12-07"
-    },
-    {
-     "t": "Avala Senado nueva Ley de Servicios de Salud del IMSS-Bienestar",
-     "u": "https://mvsnoticias.com/nacional/2026/12/8/avala-senado-nueva-ley-de-servicios-de-salud-del-imss-bienestar-756220.html",
-     "m": "MVS Noticias",
+     "t": "Por unanimidad, Senado aprueba en lo general la reforma para regular los seguros de gastos médicos mayores",
+     "u": "https://oem.com.mx/elsoldemexico/mexico/senado-aprueba-por-unanimidad-la-reforma-para-regular-los-seguros-de-gastos-medicos-mayores-33519406",
+     "m": "El Sol de México",
      "f": "2026-12-09"
     },
     {
      "t": "Senado aprueba nueva Ley del IMSS-Bienestar para garantizar servicios médicos gratuitos",
      "u": "https://www.infobae.com/mexico/2026/12/09/senado-aprueba-nueva-ley-del-imss-bienestar-para-garantizar-servicios-medicos-gratuitos/",
      "m": "Infobae México",
+     "f": "2026-12-09"
+    },
+    {
+     "t": "Distribuyen dictamen de reforma de gastos médicos mayores entre senadores",
+     "u": "https://www.eluniversal.com.mx/nacion/distribuyen-dictamen-de-reforma-de-gastos-medicos-mayores-entre-senadores-no-contiene-modificaciones/",
+     "m": "eluniversal.com.mx",
+     "f": "2026-12-09"
+    },
+    {
+     "t": "Senado destraba reforma a seguros médicos; dictamen se discutirá este miércoles",
+     "u": "https://www.razon.com.mx:443/mexico/2026/12/08/senado-destraba-reforma-a-seguros-medicos-dictamen-se-discutira-este-miercoles/",
+     "m": "razon.com.mx",
      "f": "2026-12-09"
     },
     {
@@ -248,6 +279,12 @@
      "u": "https://www.eleconomista.com.mx/politica/senado-avala-nueva-ley-imss-bienestar-turnan-ejecutivo-publicacion-20261208-848026.html",
      "m": "El Economista",
      "f": "2026-12-09"
+    },
+    {
+     "t": "Avala Senado nueva Ley de Servicios de Salud del IMSS-Bienestar",
+     "u": "https://mvsnoticias.com/nacional/2026/12/8/avala-senado-nueva-ley-de-servicios-de-salud-del-imss-bienestar-756220.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-09"
     }
    ],
    "confirmacion": "varios medios",
@@ -257,43 +294,9 @@
    ]
   },
   {
-   "id": "AG:20928ba2fa62",
-   "detectado": "2026-12-09",
-   "actualizado": "2026-12-09",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "aprobada_camara",
-   "etapa_nombre": "Aprobada en una cámara (minuta)",
-   "probabilidad": 0.8,
-   "horizonte_meses": "1–3",
-   "titulo": "Diputados aprueban reforma contra cargos ocultos en plataformas digitales",
-   "url": "https://www.globalmedia.mx/articles/diputados_aprueban_reforma_contra_cargos_ocultos_en_plataformas_digitales",
-   "medio": "globalmedia.mx",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "telecom_internet"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Diputados aprueban reforma contra cargos ocultos en plataformas digitales",
-     "u": "https://www.globalmedia.mx/articles/diputados_aprueban_reforma_contra_cargos_ocultos_en_plataformas_digitales",
-     "m": "globalmedia.mx",
-     "f": "2026-12-09"
-    }
-   ],
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-03"
-   ]
-  },
-  {
    "id": "AG:fd467c94b084",
    "detectado": "2026-12-02",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-10",
    "fuente": "Monitor de noticias (titular)",
    "ambito": "federal",
    "etapa": "aprobada_camara",
@@ -314,12 +317,6 @@
    ],
    "estado": "en curso",
    "notas": [
-    {
-     "t": "Diputados aprueban reforma a seguros de gastos médicos mayores; pasa al Senado",
-     "u": "https://mvsnoticias.com/nacional/2026/12/1/diputados-aprueban-reforma-a-seguros-de-gastos-medicos-mayores-pasa-al-senado-755425.html",
-     "m": "MVS Noticias",
-     "f": "2026-12-02"
-    },
     {
      "t": "Diputados aprueban reforma para controlar a las aseguradoras de gastos médicos: ley fue avalada sin discusión en San Lázaro",
      "u": "https://www.infobae.com/mexico/2026/12/01/diputados-aprueban-reforma-para-controlar-a-las-aseguradoras-de-gastos-medicos-ley-fue-avalada-sin-discusion-en-san-lazaro/",
@@ -361,9 +358,190 @@
      "u": "https://www.razon.com.mx:443/mexico/2026/12/08/senado-destraba-reforma-a-seguros-medicos-dictamen-se-discutira-este-miercoles/",
      "m": "razon.com.mx",
      "f": "2026-12-09"
+    },
+    {
+     "t": "Senado aprueba reforma a seguros de gastos médicos con cúmulo de cambios",
+     "u": "https://mvsnoticias.com/nacional/2026/12/9/senado-aprueba-reforma-a-seguros-de-gastos-medicos-con-cumulo-de-cambios-756389.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-10"
     }
    ],
    "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:570c1741dbd9",
+   "detectado": "2026-11-19",
+   "actualizado": "2026-12-10",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Senado avala reforma contra violencia sexual en escuelas: establece sancionar a agresores y erradicar estereotipos sexistas",
+   "url": "https://www.infobae.com/mexico/2026/11/19/senado-avala-reforma-contra-violencia-sexual-en-escuelas-establece-sancionar-a-agresores-y-erradicar-estereotipos-sexistas/",
+   "medio": "Infobae México",
+   "leyes": [],
+   "sectores": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Senado avala reforma contra violencia sexual en escuelas: establece sancionar a agresores y erradicar estereotipos sexistas",
+     "u": "https://www.infobae.com/mexico/2026/11/19/senado-avala-reforma-contra-violencia-sexual-en-escuelas-establece-sancionar-a-agresores-y-erradicar-estereotipos-sexistas/",
+     "m": "Infobae México",
+     "f": "2026-11-19"
+    },
+    {
+     "t": "Diputados aprueban reforma al Código Penal que protege a víctimas de violencia sexual",
+     "u": "https://latinus.us/mexico/2026/12/9/diputados-aprueban-reforma-al-codigo-penal-que-protege-a-victimas-de-violencia-sexual-184826.html",
+     "m": "Latinus",
+     "f": "2026-12-10"
+    }
+   ],
+   "temas": [
+    "educacion",
+    "seguridad_justicia"
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2027-02"
+   ],
+   "leyes_ids": []
+  },
+  {
+   "id": "AG:7031f5cb9982",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-10",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados aprueban reforma que regula cabildeo: eliminan multas económicas para cabilderos por ofrecer \"moches\"",
+   "url": "https://politica.expansion.mx/congreso/2026/12/09/nueva-ley-cabildeo-congreso-elimina-multas-moches",
+   "medio": "Expansión Política",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados aprueban reforma que regula cabildeo: eliminan multas económicas para cabilderos por ofrecer \"moches\"",
+     "u": "https://politica.expansion.mx/congreso/2026/12/09/nueva-ley-cabildeo-congreso-elimina-multas-moches",
+     "m": "Expansión Política",
+     "f": "2026-12-10"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:98fabb80547a",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-10",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Ambientalistas alertan que nueva ley ambiental debilita la protección de los ecosistemas – Periódico Zócalo",
+   "url": "https://www.zocalo.com.mx/ambientalistas-alertan-que-nueva-ley-ambiental-debilita-la-proteccion-de-los-ecosistemas/",
+   "medio": "zocalo.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "medio_ambiente"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Ambientalistas alertan que nueva ley ambiental debilita la protección de los ecosistemas – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/ambientalistas-alertan-que-nueva-ley-ambiental-debilita-la-proteccion-de-los-ecosistemas/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:0f70a9532def",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-10",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Adiós a la Profepa como la conocemos: México tendrá nueva ley ambiental con sanciones más duras",
+   "url": "https://www.infobae.com/mexico/2026/12/10/adios-a-la-profepa-como-la-conocemos-mexico-tendra-nueva-ley-ambiental-con-sanciones-mas-duras/",
+   "medio": "Infobae México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "medio_ambiente"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Adiós a la Profepa como la conocemos: México tendrá nueva ley ambiental con sanciones más duras",
+     "u": "https://www.infobae.com/mexico/2026/12/10/adios-a-la-profepa-como-la-conocemos-mexico-tendra-nueva-ley-ambiental-con-sanciones-mas-duras/",
+     "m": "Infobae México",
+     "f": "2026-12-10"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:20928ba2fa62",
+   "detectado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados aprueban reforma contra cargos ocultos en plataformas digitales",
+   "url": "https://www.globalmedia.mx/articles/diputados_aprueban_reforma_contra_cargos_ocultos_en_plataformas_digitales",
+   "medio": "globalmedia.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "telecom_internet"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados aprueban reforma contra cargos ocultos en plataformas digitales",
+     "u": "https://www.globalmedia.mx/articles/diputados_aprueban_reforma_contra_cargos_ocultos_en_plataformas_digitales",
+     "m": "globalmedia.mx",
+     "f": "2026-12-09"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
    "ventana": [
     "2027-01",
     "2027-03"
@@ -386,8 +564,8 @@
    "leyes_ids": [],
    "sectores": [],
    "temas": [
-    "trabajo",
-    "salud"
+    "salud",
+    "trabajo"
    ],
    "estado": "en curso",
    "notas": [
@@ -395,6 +573,72 @@
      "t": "Senado aprueba reforma que amplía atribuciones del IMSS-Bienestar",
      "u": "https://horacero.com.mx/nacional/reforma-imss-bienestar-senado",
      "m": "horacero.com.mx",
+     "f": "2026-12-09"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:f828cf7b8079",
+   "detectado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Senado aprueba en lo general reforma sobre aseguradoras",
+   "url": "https://www.eluniversal.com.mx/nacion/senado-aprueba-en-lo-general-reforma-sobre-aseguradoras-sigue-discusion-en-los-particular/",
+   "medio": "eluniversal.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "seguros"
+   ],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Senado aprueba en lo general reforma sobre aseguradoras",
+     "u": "https://www.eluniversal.com.mx/nacion/senado-aprueba-en-lo-general-reforma-sobre-aseguradoras-sigue-discusion-en-los-particular/",
+     "m": "eluniversal.com.mx",
+     "f": "2026-12-09"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:c5698feeb74f",
+   "detectado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados avalan en comisiones ley para regular cabilderos",
+   "url": "https://www.eluniversal.com.mx/nacion/diputados-avalan-en-comisiones-ley-para-regular-cabilderos-oposicion-acusa-que-iniciativa-queda-corta/",
+   "medio": "eluniversal.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados avalan en comisiones ley para regular cabilderos",
+     "u": "https://www.eluniversal.com.mx/nacion/diputados-avalan-en-comisiones-ley-para-regular-cabilderos-oposicion-acusa-que-iniciativa-queda-corta/",
+     "m": "eluniversal.com.mx",
      "f": "2026-12-09"
     }
    ],
@@ -425,8 +669,8 @@
     "manufactura_immex"
    ],
    "temas": [
-    "energia",
-    "empresas"
+    "empresas",
+    "energia"
    ],
    "estado": "en curso",
    "notas": [
@@ -2138,39 +2382,6 @@
    "ventana": [
     "2026-12",
     "2027-08"
-   ]
-  },
-  {
-   "id": "AG:570c1741dbd9",
-   "detectado": "2026-11-19",
-   "actualizado": "2026-11-19",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "aprobada_camara",
-   "etapa_nombre": "Aprobada en una cámara (minuta)",
-   "probabilidad": 0.8,
-   "horizonte_meses": "1–3",
-   "titulo": "Senado avala reforma contra violencia sexual en escuelas: establece sancionar a agresores y erradicar estereotipos sexistas",
-   "url": "https://www.infobae.com/mexico/2026/11/19/senado-avala-reforma-contra-violencia-sexual-en-escuelas-establece-sancionar-a-agresores-y-erradicar-estereotipos-sexistas/",
-   "medio": "Infobae México",
-   "leyes": [],
-   "sectores": [],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Senado avala reforma contra violencia sexual en escuelas: establece sancionar a agresores y erradicar estereotipos sexistas",
-     "u": "https://www.infobae.com/mexico/2026/11/19/senado-avala-reforma-contra-violencia-sexual-en-escuelas-establece-sancionar-a-agresores-y-erradicar-estereotipos-sexistas/",
-     "m": "Infobae México",
-     "f": "2026-11-19"
-    }
-   ],
-   "temas": [
-    "educacion"
-   ],
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2026-12",
-    "2027-02"
    ]
   },
   {
