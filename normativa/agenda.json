@@ -1,17 +1,17 @@
 {
- "generado_utc": "2026-12-10T05:17:44Z",
+ "generado_utc": "2026-12-10T17:15:29Z",
  "agregadas_hoy": 6,
  "resumen": {
-  "en_curso": 66,
-  "federal": 64,
+  "en_curso": 71,
+  "federal": 69,
   "estatal": 2,
   "publicadas": 2,
-  "alta_probabilidad": 30,
+  "alta_probabilidad": 33,
   "por_sector": {
-   "sin sector": 46,
+   "sin sector": 49,
    "manufactura_immex": 9,
-   "seguros": 5,
-   "hidrocarburos": 5,
+   "seguros": 6,
+   "hidrocarburos": 6,
    "energia_electrica": 5,
    "automotriz": 3,
    "comercio_minorista": 2,
@@ -22,18 +22,18 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 20,
+   "otros": 22,
    "energia": 9,
    "salud": 6,
+   "telecom_internet": 5,
    "trabajo": 5,
+   "medio_ambiente": 5,
    "transporte": 5,
-   "telecom_internet": 4,
    "seguridad_justicia": 4,
    "migracion": 4,
    "mujeres_igualdad": 4,
    "animales": 3,
    "vivienda": 3,
-   "medio_ambiente": 3,
    "empresas": 3,
    "agua": 3,
    "educacion": 2,
@@ -44,7 +44,7 @@
    "ninez": 1,
    "impuestos_dinero": 1
   },
-  "desmentidas": 1
+  "desmentidas": 2
  },
  "gdelt_historico": false,
  "proximo_periodo": {
@@ -318,12 +318,6 @@
    "estado": "en curso",
    "notas": [
     {
-     "t": "Diputados aprueban reforma para controlar a las aseguradoras de gastos médicos: ley fue avalada sin discusión en San Lázaro",
-     "u": "https://www.infobae.com/mexico/2026/12/01/diputados-aprueban-reforma-para-controlar-a-las-aseguradoras-de-gastos-medicos-ley-fue-avalada-sin-discusion-en-san-lazaro/",
-     "m": "Infobae México",
-     "f": "2026-12-01"
-    },
-    {
      "t": "Diputados aprueban reforma para regular seguros médicos y transparentar precios de hospitales",
      "u": "https://politica.expansion.mx/congreso/2026/12/01/reforma-seguros-medicos-hospitales-privados",
      "m": "Expansión Política",
@@ -363,6 +357,12 @@
      "t": "Senado aprueba reforma a seguros de gastos médicos con cúmulo de cambios",
      "u": "https://mvsnoticias.com/nacional/2026/12/9/senado-aprueba-reforma-a-seguros-de-gastos-medicos-con-cumulo-de-cambios-756389.html",
      "m": "MVS Noticias",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "La Mañanera de la presidenta Claudia Sheinbaum hoy jueves 10 de diciembre: iniciativa “Aquí no estás sola”, reunión con gobernadores y gobernadoras, ley de aseguradoras, entre lo relevante",
+     "u": "https://www.infobae.com/mexico/2026/12/10/en-vivo-la-mananera-de-la-presidenta-claudia-sheinbaum-hoy-jueves-10-de-diciembre/",
+     "m": "Infobae México",
      "f": "2026-12-10"
     }
    ],
@@ -446,6 +446,106 @@
    ]
   },
   {
+   "id": "AG:dcb0aab25cce",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-10",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Morena y aliados en Senado avalan reforma a aseguradoras con cambios",
+   "url": "https://www.elsiglodetorreon.com.mx/noticia/2026/avalan-reforma-a-aseguradoras.html",
+   "medio": "elsiglodetorreon.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "seguros"
+   ],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Morena y aliados en Senado avalan reforma a aseguradoras con cambios",
+     "u": "https://www.elsiglodetorreon.com.mx/noticia/2026/avalan-reforma-a-aseguradoras.html",
+     "m": "elsiglodetorreon.com.mx",
+     "f": "2026-12-10"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:0bf22e3150bb",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-10",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Tras ignorar a especialistas, Senado avala reforma a Ley de Monumentos",
+   "url": "https://www.proceso.com.mx/cultura/2026/12/10/tras-ignorar-a-especialistas-senado-avala-reforma-a-ley-de-monumentos-385200.html",
+   "medio": "proceso.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Tras ignorar a especialistas, Senado avala reforma a Ley de Monumentos",
+     "u": "https://www.proceso.com.mx/cultura/2026/12/10/tras-ignorar-a-especialistas-senado-avala-reforma-a-ley-de-monumentos-385200.html",
+     "m": "proceso.com.mx",
+     "f": "2026-12-10"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:ac7fdc0d3f1e",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-10",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Diputados aprueban nueva ley ambiental y sustituyen legislación vigente desde 1988",
+   "url": "https://www.razon.com.mx/mexico/2026/12/09/diputados-aprueban-nueva-ley-ambiental-y-sustituyen-legislacion-vigente-desde-1988/",
+   "medio": "razon.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "medio_ambiente"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados aprueban nueva ley ambiental y sustituyen legislación vigente desde 1988",
+     "u": "https://www.razon.com.mx/mexico/2026/12/09/diputados-aprueban-nueva-ley-ambiental-y-sustituyen-legislacion-vigente-desde-1988/",
+     "m": "razon.com.mx",
+     "f": "2026-12-10"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
    "id": "AG:98fabb80547a",
    "detectado": "2026-12-10",
    "actualizado": "2026-12-10",
@@ -469,6 +569,12 @@
     {
      "t": "Ambientalistas alertan que nueva ley ambiental debilita la protección de los ecosistemas – Periódico Zócalo",
      "u": "https://www.zocalo.com.mx/ambientalistas-alertan-que-nueva-ley-ambiental-debilita-la-proteccion-de-los-ecosistemas/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Aprueba Senado de la República reforma a la Ley federal sobre Monumentos y Zonas Arqueológicos – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/aprueba-senado-de-la-republica-reforma-a-la-ley-federal-sobre-monumentos-y-zonas-arqueologicos/",
      "m": "zocalo.com.mx",
      "f": "2026-12-10"
     }
@@ -512,6 +618,105 @@
     "2027-01",
     "2027-09"
    ]
+  },
+  {
+   "id": "AG:b2e935dda798",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-10",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Avanza nueva ley ambiental en San Lázaro",
+   "url": "https://www.eleconomista.com.mx/politica/avanza-nueva-ley-ambiental-san-lazaro-20261210-848290.html",
+   "medio": "El Economista",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "medio_ambiente"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Avanza nueva ley ambiental en San Lázaro",
+     "u": "https://www.eleconomista.com.mx/politica/avanza-nueva-ley-ambiental-san-lazaro-20261210-848290.html",
+     "m": "El Economista",
+     "f": "2026-12-10"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:4bdf6d0a377f",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-10",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "iniciativa",
+   "etapa_nombre": "Iniciativa presentada",
+   "probabilidad": 0.15,
+   "horizonte_meses": "3–18",
+   "titulo": "La UE propone una ley de productos para bloquear la venta de artículos inseguros por internet",
+   "url": "https://www.eleconomista.com.mx/internacionales/ue-propone-ley-productos-bloquear-venta-articulos-inseguros-internet-20261210-848317.html",
+   "medio": "El Economista",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "hidrocarburos"
+   ],
+   "temas": [
+    "telecom_internet"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "La UE propone una ley de productos para bloquear la venta de artículos inseguros por internet",
+     "u": "https://www.eleconomista.com.mx/internacionales/ue-propone-ley-productos-bloquear-venta-articulos-inseguros-internet-20261210-848317.html",
+     "m": "El Economista",
+     "f": "2026-12-10"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-03",
+    "2028-06"
+   ]
+  },
+  {
+   "id": "AG:a833c1e1a2ff",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-10",
+   "fuente": "Monitor de noticias (verificación)",
+   "ambito": "federal",
+   "etapa": "desmentida",
+   "etapa_nombre": "Rumor o versión desmentida por un verificador o por la autoridad",
+   "probabilidad": 0.02,
+   "horizonte_meses": "—",
+   "titulo": "Qué dice la ley sobre recurrir el voto exterior y cómo afecta a la entrega de actas a diputados",
+   "url": "https://www.newtral.es/actas-diputados-voto-exterior-cera-vox/20261210/",
+   "medio": "Newtral",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "desmentida",
+   "notas": [
+    {
+     "t": "Qué dice la ley sobre recurrir el voto exterior y cómo afecta a la entrega de actas a diputados",
+     "u": "https://www.newtral.es/actas-diputados-voto-exterior-cera-vox/20261210/",
+     "m": "Newtral",
+     "f": "2026-12-10"
+    }
+   ],
+   "confirmacion": "desmentida o matizada por un verificador",
+   "ventana": null
   },
   {
    "id": "AG:20928ba2fa62",
