@@ -5,11 +5,11 @@
   {"desde": "2027-01-01", "diario": 348.12, "fuente": "Conasami (7-dic-2026)", "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2027?idiom=es"}
  ],
  "canasta": {
-  "periodo": "2026-10",
-  "alimentaria_urbana": 2594.39,
-  "pobreza_ingresos_urbana": 4985.47,
-  "var_anual_alimentaria_urbana": 5.9,
-  "fuente": "INEGI, Líneas de Pobreza (boletín 689/26)",
-  "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/lp/lp2026_11.pdf"
+  "periodo": "2026-11",
+  "alimentaria_urbana": 2623.54,
+  "pobreza_ingresos_urbana": 5044.55,
+  "var_anual_alimentaria_urbana": 6.5,
+  "fuente": "INEGI, Líneas de Pobreza (boletín 794/26)",
+  "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/lp/lp2026_12.pdf"
  }
 }
