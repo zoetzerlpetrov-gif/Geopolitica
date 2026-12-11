@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-11T07:21:27Z",
- "agregadas_hoy": 5,
+ "generado_utc": "2026-12-11T18:39:40Z",
+ "agregadas_hoy": 2,
  "resumen": {
-  "en_curso": 76,
-  "federal": 74,
+  "en_curso": 78,
+  "federal": 76,
   "estatal": 2,
   "publicadas": 2,
-  "alta_probabilidad": 36,
+  "alta_probabilidad": 37,
   "por_sector": {
-   "sin sector": 52,
+   "sin sector": 54,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -22,12 +22,12 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 25,
+   "otros": 26,
    "energia": 9,
+   "trabajo": 6,
    "salud": 6,
    "medio_ambiente": 6,
    "telecom_internet": 5,
-   "trabajo": 5,
    "transporte": 5,
    "vivienda": 4,
    "seguridad_justicia": 4,
@@ -178,6 +178,41 @@
  },
  "senales": [
   {
+   "id": "AG:4bfa1ceae7e0",
+   "detectado": "2026-12-11",
+   "actualizado": "2026-12-11",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "por_entrar_en_vigor",
+   "etapa_nombre": "Ya aprobada o publicada; entra en vigor más adelante",
+   "probabilidad": 0.97,
+   "horizonte_meses": "según la fecha",
+   "titulo": "Reforma Laboral: registro de asistencia, horas extra y multas, las disposiciones que entran en vigor a partir de enero de 2027",
+   "url": "https://www.infobae.com/mexico/2026/12/11/reforma-laboral-registro-de-asistencia-horas-extra-y-multas-las-disposiciones-que-entran-en-vigor-a-partir-de-enero-de-2027/",
+   "medio": "Infobae México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "trabajo"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Reforma Laboral: registro de asistencia, horas extra y multas, las disposiciones que entran en vigor a partir de enero de 2027",
+     "u": "https://www.infobae.com/mexico/2026/12/11/reforma-laboral-registro-de-asistencia-horas-extra-y-multas-las-disposiciones-que-entran-en-vigor-a-partir-de-enero-de-2027/",
+     "m": "Infobae México",
+     "f": "2026-12-11"
+    }
+   ],
+   "vigor_desde": "2027-01",
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-01"
+   ]
+  },
+  {
    "id": "AG:216c5d3feb05",
    "detectado": "2026-11-26",
    "actualizado": "2026-12-11",
@@ -203,6 +238,18 @@
    ],
    "estado": "en curso",
    "notas": [
+    {
+     "t": "Senado avala reforma a seguros de gastos médicos mayores – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/senado-avala-reforma-a-seguros-de-gastos-medicos-mayores/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Senado aprueba reforma a seguros de gastos médicos con cúmulo de cambios",
+     "u": "https://mvsnoticias.com/nacional/2026/12/9/senado-aprueba-reforma-a-seguros-de-gastos-medicos-con-cumulo-de-cambios-756389.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-10"
+    },
     {
      "t": "Senado aprueba reforma a seguros de gastos médicos mayores: ¿qué cambia y cómo te beneficia?",
      "u": "https://www.ejecentral.com.mx/nuestro-eje/senado-aprueba-reforma-a-seguros-de-gastos-medicos-mayores-que-cambia-y-como-te-beneficia",
@@ -237,18 +284,6 @@
      "t": "Senado aprueba de forma unánime, en lo general, la reforma a seguros",
      "u": "https://www.eleconomista.com.mx/sectorfinanciero/senado-aprueba-forma-unanime-general-reforma-seguros-20261209-848183.html",
      "m": "El Economista",
-     "f": "2026-12-09"
-    },
-    {
-     "t": "Comisiones Unidas del Senado aprueban reforma de seguros de gastos médicos",
-     "u": "https://www.elsiglodetorreon.com.mx/noticia/2026/en-vivo-comisiones-unidas-del-senado-discuten-reforma-de-seguros-de-gastos-medicos.html",
-     "m": "elsiglodetorreon.com.mx",
-     "f": "2026-12-09"
-    },
-    {
-     "t": "Senado aprueba en lo general la reforma de seguros médicos; se prevén cambios en lo particular",
-     "u": "https://politica.expansion.mx/congreso/2026/12/09/senado-discusion-de-reforma-de-gastos-medicos",
-     "m": "Expansión Política",
      "f": "2026-12-09"
     }
    ],
@@ -393,12 +428,50 @@
      "u": "https://plazadearmas.com.mx/mexico-aumenta-el-25-6-en-produccion-cinematografica-y-publicara-reglamento-de-nueva-ley/",
      "m": "plazadearmas.com.mx",
      "f": "2026-12-11"
+    },
+    {
+     "t": "Cine mexicano aumenta 25.6% su producción: nueva ley duplicará sus días de exhibición en salas",
+     "u": "https://www.infobae.com/mexico/2026/12/11/cine-mexicano-aumenta-256-su-produccion-nueva-ley-duplicara-sus-dias-de-exhibicion-en-salas/",
+     "m": "Infobae México",
+     "f": "2026-12-11"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:f03f699e0a3e",
+   "detectado": "2026-12-11",
+   "actualizado": "2026-12-11",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "iniciativa",
+   "etapa_nombre": "Iniciativa presentada",
+   "probabilidad": 0.15,
+   "horizonte_meses": "3–18",
+   "titulo": "Reforma a seguros: palomean iniciativa descafeinada; en febrero, revisión",
+   "url": "https://www.razon.com.mx/mexico/2026/12/11/reforma-a-seguros-palomean-iniciativa-descafeinada-en-febrero-revision/",
+   "medio": "razon.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Reforma a seguros: palomean iniciativa descafeinada; en febrero, revisión",
+     "u": "https://www.razon.com.mx/mexico/2026/12/11/reforma-a-seguros-palomean-iniciativa-descafeinada-en-febrero-revision/",
+     "m": "razon.com.mx",
+     "f": "2026-12-11"
     }
    ],
    "confirmacion": "un solo medio (sin confirmar)",
    "ventana": [
-    "2027-01",
-    "2027-09"
+    "2027-03",
+    "2028-06"
    ]
   },
   {

@@ -1,19 +1,19 @@
 {
- "generado_utc": "2026-12-11T07:17:39Z",
+ "generado_utc": "2026-12-11T18:37:14Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
    "ok": true,
    "estado": "ok",
-   "nuevas": 3,
+   "nuevas": 4,
    "error": "",
-   "hasta": "2026-12-10"
+   "hasta": "2026-12-11"
   },
   "USA": {
    "fuente": "Federal Register (API oficial)",
    "ok": true,
    "estado": "ok",
-   "nuevas": 8,
+   "nuevas": 7,
    "error": "",
    "hasta": "2026-12-11"
   },
@@ -29,7 +29,7 @@
    "fuente": "Oficina de Publicaciones de la UE (Cellar)",
    "ok": true,
    "estado": "ok",
-   "nuevas": 4,
+   "nuevas": 3,
    "error": "",
    "hasta": "2026-12-11"
   },
@@ -45,7 +45,7 @@
    "fuente": "Portal oficial de publicación de actos jurídicos",
    "ok": true,
    "estado": "ok",
-   "nuevas": 1,
+   "nuevas": 8,
    "error": "",
    "hasta": "2026-12-11"
   },
@@ -82,30 +82,30 @@
   "EUR": "2026-12-11",
   "JPN": "2026-12-11",
   "RUS": "2026-12-11",
-  "MEX": "2026-12-10",
+  "MEX": "2026-12-11",
   "ARG": "2026-12-11"
  },
  "desactualizadas": [],
  "por_pais": {
   "USA": {
-   "total": 55,
+   "total": 56,
    "alto": 0,
-   "ultimos_30d": 26
+   "ultimos_30d": 27
   },
   "RUS": {
-   "total": 136,
+   "total": 144,
    "alto": 21,
-   "ultimos_30d": 128
+   "ultimos_30d": 136
   },
   "MEX": {
-   "total": 585,
+   "total": 586,
    "alto": 53,
-   "ultimos_30d": 49
+   "ultimos_30d": 50
   },
   "EUR": {
-   "total": 76,
+   "total": 78,
    "alto": 12,
-   "ultimos_30d": 27
+   "ultimos_30d": 29
   },
   "JPN": {
    "total": 3,
@@ -113,5 +113,5 @@
    "ultimos_30d": 3
   }
  },
- "agregadas_hoy": 0
+ "agregadas_hoy": 12
 }
