@@ -298,10 +298,13 @@ def sin_medio(titulo, medio):
     return titulo
 
 
-def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False, traducir=None, max_traducciones=6):
+def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False, traducir=None, max_traducciones=6,
+                     requiere=None, preferir=None):
     """Titulares recientes de la sección, de medios distintos y sin repetir título (y sin notas trágicas si el tema es
     ligero). Primero los que ya están en español; solo si faltan se traducen otros con `traducir` (IA local). Sin
-    traductor, los de otro idioma se omiten."""
+    traductor, los de otro idioma se omiten. `requiere` (regex): el titular debe nombrar el tema, porque la sección
+    se arma con el texto completo de la nota y un titular sin relación confunde (11-dic-2026: «alertas tempranas» en el
+    reel de teorías y verificaciones). `preferir` (regex): esos titulares van primero aunque haya otros más recientes."""
     ahora = ahora or datetime.now(timezone.utc)
     limite = (ahora - timedelta(hours=horas)).isoformat()
     notas = [x for x in (noticiero or {}).get("notas", []) if seccion in (x.get("s") or []) and x.get("u", "").startswith("https://")]
@@ -331,12 +334,16 @@ def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False
             return
         if not tit or clave in titulos or (x.get("m") in medios and len(notas) > n * 2) or VIOLENTO.search(tit) or (ligero and TRAGICO.search(tit)):
             return
+        if requiere and not re.search(requiere, normal(tit)):
+            return
         titulos.add(clave); medios.add(x.get("m")); vistas.append((pal, nombres(tit)))
         out.append({"titulo": tit[:180], "medio": str(x.get("m", "")).strip()[:60], "url": x["u"], "fecha": str(x.get("f", ""))[:10],
                     **({"original": original[:180], "traducido": True} if original else {})})
 
     limpio = lambda x: sin_medio(re.sub(r"\s+", " ", str(x.get("t", ""))).strip(), x.get("m"))  # noqa: E731
     recientes = [x for x in notas if str(x.get("f", "")) >= limite]
+    if preferir:  # orden estable: dentro de cada grupo se conserva el más reciente primero
+        recientes.sort(key=lambda x: not re.search(preferir, normal(limpio(x))))
     # 1) En español: los recientes y, si no alcanza, el más reciente aunque sea viejo (como antes).
     for x in (recientes or notas[:1]) + [y for y in notas[:1] if y not in recientes]:
         if len(out) == n:
@@ -410,6 +417,22 @@ def dato_portada(items):
 
 
 MAX_TEXTO_CON_MAPA = 170  # caracteres de titular + detalle; con más, el mapa no cabe en la pantalla
+
+
+def elegir_de(tema, noticiero, n, traducir=None, ahora=None):
+    """Titulares del tema con sus filtros de config/shorts.json («requiere» y la «variante» preferida)."""
+    var = tema.get("variante") or {}
+    return elegir_titulares(noticiero, tema["seccion"], n, ahora=ahora, ligero=tema.get("ligero", False), traducir=traducir,
+                            requiere=tema.get("requiere"), preferir=var.get("patron"))
+
+
+def tema_para(tema, items):
+    """Si al menos 2 titulares son de la «variante» del tema (p. ej. ovnis dentro de teorías y verificaciones), el reel
+    usa su gancho, nombre, icono y hashtags; si no, los generales. Así el gancho nunca promete lo que las notas no traen."""
+    var = tema.get("variante") or {}
+    if var.get("patron") and sum(1 for it in items if re.search(var["patron"], normal(it.get("titulo", "")))) >= 2:
+        return {**tema, **{k: v for k, v in var.items() if k != "patron"}}
+    return tema
 
 
 def guion(tema, items, dia):
@@ -611,7 +634,7 @@ def main():
     traducir = traductor_ia(os.environ.get("IA_LOCAL_URL", "").strip() or None)
     if tema is PRECIOS.TEMA_PRECIOS and len(precios) < 2:
         raise SystemExit("Sin datos de precios suficientes (PRECIOS_MX y config/precios_referencia.json).")
-    items = brotes if tema is TEMA_BROTES else precios if tema is PRECIOS.TEMA_PRECIOS else elegir_titulares(noticiero, tema["seccion"], cfg.get("titulares", 3), ligero=tema.get("ligero", False), traducir=traducir)
+    items = brotes if tema is TEMA_BROTES else precios if tema is PRECIOS.TEMA_PRECIOS else elegir_de(tema, noticiero, cfg.get("titulares", 3), traducir)
     reel_brotes = cfg.get("reels_por_dia", 1) >= 3 and any(b["alerta"] for b in brotes)  # hoy ya hay reel propio de brotes
     if tema["seccion"] == "salud" and tema is not TEMA_BROTES and not reel_brotes and len(items) < cfg.get("titulares", 3):
         items += brotes[:cfg.get("titulares", 3) - len(items)]  # día de Salud con pocas notas: se completa con la vigilancia
@@ -624,7 +647,7 @@ def main():
         for t in cfg["temas"][i + 1:] + cfg["temas"][:i]:
             if t["seccion"] in otros:
                 continue
-            items = elegir_titulares(noticiero, t["seccion"], cfg.get("titulares", 3), ligero=t.get("ligero", False), traducir=traducir)
+            items = elegir_de(t, noticiero, cfg.get("titulares", 3), traducir)
             if len(items) >= 2:
                 tema = t
                 break
@@ -633,6 +656,7 @@ def main():
     if tema is not TEMA_BROTES and tema is not PRECIOS.TEMA_PRECIOS:
         items = contextualizador(os.environ.get("IA_LOCAL_URL", "").strip() or None)(items)
     items = con_consejos(items, tema["seccion"])
+    tema = tema_para(tema, items)
     g = guion(tema, items, args.fecha)
     tope = cfg.get("duracion_max_s", 58) * 1.25  # la voz se acelera hasta 1.3×; si aún no cabe, se quita el contexto de las últimas notas
     for it in reversed(items):
