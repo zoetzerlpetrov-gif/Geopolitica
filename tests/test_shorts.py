@@ -2,7 +2,7 @@
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(RAIZ, "tools", "shorts"))
@@ -262,12 +262,13 @@ def test_reel_de_precios_con_datos_oficiales():
     items = PR.items_precios(PRECIOS_PRUEBA, ref, date(2026, 12, 9))
     assert [i["titulo"] for i in items[:2]] == ["Jitomate bola: 111 pesos el kilo al mayoreo", "Papa alpha: 28 pesos el kilo al mayoreo"]
     assert "sube 68 % en lo que va de diciembre" in items[0]["detalle"] and items[0]["medio"] == "SNIIM"
-    # Canasta del INEGI (octubre) frente al salario mínimo vigente en diciembre de 2026: 4 × 4,985.47 / (315.04 × 30.4).
+    # Canasta del INEGI (noviembre) frente al salario mínimo vigente en diciembre de 2026: 4 × 5,044.55 / (315.04 × 30.4).
     assert items[2]["titulo"] == "Una familia de 4 necesita 2.1 salarios mínimos para lo básico"
-    assert "19,942 pesos" in items[2]["detalle"]
+    assert "20,178 pesos" in items[2]["detalle"]
     # Desde enero rige el salario 2027; con la canasta vieja (más de 80 días) el cierre es la gasolina.
     assert PR.salario_vigente(ref, date(2027, 1, 2))["diario"] == 348.12
-    viejo = PR.items_precios(PRECIOS_PRUEBA, ref, date(2027, 1, 20))
+    # La canasta del archivo real se actualiza cada mes: «vieja» se calcula desde su periodo y no con una fecha fija.
+    viejo = PR.items_precios(PRECIOS_PRUEBA, ref, max(date(2027, 1, 20), date.fromisoformat(ref["canasta"]["periodo"] + "-01") + timedelta(days=PR.CANASTA_DIAS_MAX + 45)))
     assert viejo[-1]["titulo"] == "Gasolina regular: 23.69 pesos el litro en promedio"
     assert PR.items_precios({}, {}, date(2026, 12, 9)) == []
 
