@@ -66,14 +66,26 @@
   },
   {
    "seccion": "conspiracion",
-   "nombre": "Misterios y teorías",
-   "gancho": "Ovnis y misterios: ¿qué hay de cierto?",
+   "nombre": "Teorías y verificaciones",
+   "gancho": "Bulos y teorías: ¿qué hay de cierto?",
    "hashtags": [
-    "misterios",
-    "ovnis",
-    "verificacion"
+    "verificacion",
+    "desinformacion",
+    "teorias"
    ],
-   "icono": "🛸"
+   "icono": "🔎",
+   "requiere": "^no, |que sabemos|conspira|teoria|bulo|hoax|falso|falsa|fake|enga[nñ]o|desinforma|disinform|misinform|verifica|fact.?check|\\bmitos?\\b|rumor|viral|chemtrail|tierra plana|illuminati|qanon|ovni|\\bufos?\\b|\\buap\\b|extraterrestre|\\balien(?:s|igenas?)?\\b|paranormal|misterio|enigma|avistamiento|area 51",
+   "variante": {
+    "patron": "ovni|\\bufos?\\b|\\buap\\b|extraterrestre|\\balien(?:s|igenas?)?\\b|paranormal|misterio|enigma|avistamiento|area 51|fenomeno anomalo",
+    "nombre": "Misterios y teorías",
+    "gancho": "Ovnis y misterios: ¿qué hay de cierto?",
+    "hashtags": [
+     "misterios",
+     "ovnis",
+     "verificacion"
+    ],
+    "icono": "🛸"
+   }
   },
   {
    "seccion": "belleza_moda",

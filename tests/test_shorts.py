@@ -411,3 +411,34 @@ def test_portada_con_dato_grande():
     # Ni años sueltos, ni nombres con número, ni cifras de víctimas en grande.
     assert dato_portada([{"titulo": "Inflación de 2026 en México", "medio": "D"}, {"titulo": "COVID-19 repunta", "medio": "E"},
                          {"titulo": "Sismo deja 300 muertos", "medio": "F"}]) is None
+
+
+def _conspiracion(*titulos):
+    return {"notas": [{"t": t, "m": f"medio{i}", "u": f"https://ejemplo{i}.com/n", "f": f"2026-12-11T10:0{i}:00Z", "s": ["conspiracion"]}
+                      for i, t in enumerate(titulos)]}
+
+
+AHORA_CONSP = datetime(2026, 12, 11, 12, 0, tzinfo=timezone.utc)
+TEMA_CONSP = next(t for t in json.load(open(os.path.join(RAIZ, "config", "shorts.json")))["temas"] if t["seccion"] == "conspiracion")
+
+
+def test_teorias_descarta_titulares_que_no_hablan_del_tema():
+    """11-dic-2026: «Las alertas tempranas salvan vidas…» salió en el reel de ovnis porque la sección se arma con el texto completo."""
+    n = _conspiracion("Las alertas tempranas salvan vidas, pero la preparación es clave",
+                      "Es falso que el cañón de Cotahuasi sea el más profundo del mundo",
+                      "No, este video no muestra un muro fronterizo en Ceuta")
+    titulos = [i["titulo"] for i in S.elegir_de(TEMA_CONSP, n, 3, ahora=AHORA_CONSP)]
+    assert "Las alertas tempranas salvan vidas, pero la preparación es clave" not in titulos and len(titulos) == 2
+
+
+def test_gancho_de_ovnis_solo_con_notas_de_ovnis():
+    sin = _conspiracion("Es falso que el cañón de Cotahuasi sea el más profundo del mundo", "No, este video no muestra un muro en Ceuta",
+                        "Minnesota busca frenar la desinformación sobre las vacunas")
+    items = S.elegir_de(TEMA_CONSP, sin, 3, ahora=AHORA_CONSP)
+    assert "Ovnis" not in S.tema_para(TEMA_CONSP, items)["gancho"]
+    con = _conspiracion("Es falso que el cañón de Cotahuasi sea el más profundo del mundo", "El Pentágono publica nuevos videos de ovnis",
+                        "Avistamiento de luces en Jalisco: qué se sabe", "Minnesota busca frenar la desinformación sobre las vacunas")
+    items = S.elegir_de(TEMA_CONSP, con, 3, ahora=AHORA_CONSP)
+    assert [i["titulo"] for i in items][:2] == ["Avistamiento de luces en Jalisco: qué se sabe", "El Pentágono publica nuevos videos de ovnis"]
+    t = S.tema_para(TEMA_CONSP, items)
+    assert t["gancho"].startswith("Ovnis") and t["icono"] == "🛸" and "patron" not in t
