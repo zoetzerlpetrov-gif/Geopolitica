@@ -100,3 +100,27 @@ def test_gdacs_todos_los_tipos_y_respaldo_solo_tc():
     urls.clear()
     K.paso_gdacs(cache2, dentro, lambda u: urls.append(u) or {"features": []})
     assert "eventlist=TC&" in urls[0]
+
+
+def test_gdacs_sin_contenido_cuenta_como_nivel_sin_eventos(monkeypatch):
+    """GDACS responde 204 vacío si no hay alertas rojas: antes se atoraba en «red» y nunca pedía naranja ni verde."""
+    import io
+    import ciclones as K
+
+    class Resp(io.BytesIO):
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+    monkeypatch.setattr(K.urllib.request, "urlopen", lambda req, timeout=60: Resp(b""))
+    assert K.get_json("https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?alertlevel=red") == {"features": []}
+    dentro = datetime(2026, 12, 11, 4, 20, tzinfo=timezone.utc)
+    cache, est = K.paso_gdacs({}, dentro, K.get_json)
+    assert cache["niveles"] == ["red"] and est.startswith("ok")
+    assert K.siguiente_peticion(cache, "2026-12-11") == ("lista", "orange")
+    # El respaldo «solo TC» no se queda para siempre: al día siguiente se vuelve a pedir la lista con todos los tipos.
+    cache["solo_tc"] = True
+    urls = []
+    K.paso_gdacs(cache, datetime(2026, 12, 12, 4, 20, tzinfo=timezone.utc), lambda u: urls.append(u) or {"features": []})
+    assert "eventlist=EQ;TC;FL;VO;DR;WF" in urls[0]

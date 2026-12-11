@@ -43,7 +43,11 @@ CUENCAS = {"NA": "Atlántico norte", "EP": "Pacífico oriental", "WP": "Pacífic
 def get_json(url, timeout=60):
     req = urllib.request.Request(url, headers={"User-Agent": F.UA, "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read())
+        cuerpo = r.read()
+    # GDACS responde 204 sin contenido cuando un nivel no tiene eventos (p. ej. ninguna alerta roja). Antes eso fallaba al leer
+    # el JSON, el nivel rojo nunca quedaba hecho y no se pedían el naranja ni el verde: del 14-nov al 11-dic-2026 la capa de
+    # ciclones salió vacía con BERTRAND y KAANI activos, y las alertas de todos los tipos se quedaron en el 13-nov.
+    return json.loads(cuerpo) if cuerpo.strip() else {"features": []}
 
 
 def categoria_kt(kt):
@@ -199,7 +203,8 @@ def paso_gdacs(cache, ahora, pedir_json):
         return cache, f"fuera de la ventana de GDACS (04:00–06:45 UTC); se usan los datos del {cache.get('fecha') or '—'}"
     sig = siguiente_peticion(cache, hoy)
     if cache.get("fecha") != hoy:
-        cache = {"fecha": hoy, "niveles": [], "eventos": [], "geom": {}, "todos": [], "solo_tc": cache.get("solo_tc", False)}
+        # Cada día se vuelve a intentar la lista con todos los tipos; «solo_tc» solo dura el día en que GDACS la rechazó.
+        cache = {"fecha": hoy, "niveles": [], "eventos": [], "geom": {}, "todos": [], "solo_tc": False}
     if not sig:
         return cache, f"ok ({len(cache['eventos'])} ciclones, completo)"
     try:
