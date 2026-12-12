@@ -1,0 +1,358 @@
+{
+ "generado_utc": "2026-12-12T15:40:44Z",
+ "aviso": "",
+ "canal": {
+  "suscriptores": 3,
+  "vistas": 1849,
+  "videos": 48,
+  "titulo": "Brújula Diaria"
+ },
+ "videos": [
+  {
+   "id": "rBt4ek9ffjc",
+   "titulo": "Brújula Diaria · Sábado 12 de diciembre de 2026 · México y el mundo",
+   "fecha": "2026-12-12",
+   "privacidad": "private",
+   "vistas": 0,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "h5Q9jdvkvH0",
+   "titulo": "🏠 Vivienda: lo que conviene saber hoy | Bienes raíces hoy #Shorts",
+   "fecha": "2026-12-12",
+   "privacidad": "private",
+   "vistas": 0,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "gDgpDW7zEuo",
+   "titulo": "⛅ ¿Paraguas o bloqueador? El clima que viene | Clima hoy #Shorts",
+   "fecha": "2026-12-12",
+   "privacidad": "private",
+   "vistas": 0,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "ebJsrY1o4rA",
+   "titulo": "🔎 Bulos y teorías: ¿qué hay de cierto? | Teorías y verificaciones hoy #Shorts",
+   "fecha": "2026-12-12",
+   "privacidad": "public",
+   "vistas": 18,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "fT1KmY1WATk",
+   "titulo": "Brújula Diaria · Viernes 11 de diciembre de 2026 · México y el mundo #sheinbaum #mexico #ultimahora ",
+   "fecha": "2026-12-11",
+   "privacidad": "public",
+   "vistas": 3,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "fOZqrn2NG6w",
+   "titulo": "🏠 Vivienda: lo que conviene saber hoy | Bienes raíces hoy #Shorts #infonavit",
+   "fecha": "2026-12-11",
+   "privacidad": "public",
+   "vistas": 4,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "e0lcXYZs1hs",
+   "titulo": "🏛️ Lo que tienes que saber de política hoy | Política en México hoy #Shorts #sheinbaum #politics",
+   "fecha": "2026-12-10",
+   "privacidad": "public",
+   "vistas": 61,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "5fGS0CfUfT4",
+   "titulo": "🩺 Tips de salud que sí sirven | Salud hoy #Shorts #urgente #salud #noticias #news",
+   "fecha": "2026-12-10",
+   "privacidad": "public",
+   "vistas": 17,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "WWnwoTZ51Wg",
+   "titulo": "Brújula Diaria · Jueves 10 de diciembre de 2026 · México y el mundo #noticias #sheinbaum #mexico #mx",
+   "fecha": "2026-12-10",
+   "privacidad": "public",
+   "vistas": 3,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "buBzPVirfzs",
+   "titulo": "Edición especial · Miércoles 9 de diciembre de 2026 · Historia de los programas sociales en México",
+   "fecha": "2026-12-09",
+   "privacidad": "public",
+   "vistas": 4,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "qNIPxPjKJdo",
+   "titulo": "🌎 Buenas noticias para el planeta | Planeta y futuro hoy #Shorts #noticias #hoy #mundo",
+   "fecha": "2026-12-09",
+   "privacidad": "public",
+   "vistas": 5,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "CPjuMp1qdaM",
+   "titulo": "🦠 Brotes que hay que tener en la mira | Vigilancia de brotes hoy #Shorts #virus #pandemia #urgente",
+   "fecha": "2026-12-09",
+   "privacidad": "public",
+   "vistas": 3,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "gB7SqW1CukU",
+   "titulo": "🛒 Lo que está subiendo de precio | Precios hoy #Shorts #canastabasica #inflation #inflación #mexico",
+   "fecha": "2026-12-09",
+   "privacidad": "public",
+   "vistas": 14,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "5JtsW8qgJnU",
+   "titulo": "🛡️ Que no te estafen: 3 alertas de hoy | Estafas y ciberseguridad hoy #Shorts #urgente #estafas",
+   "fecha": "2026-12-09",
+   "privacidad": "public",
+   "vistas": 10,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "QmQodbVEqY4",
+   "titulo": "🤖 Tecnología que vas a querer probar | Tecnología hoy #Shorts #tecnologia #navidad",
+   "fecha": "2026-12-09",
+   "privacidad": "public",
+   "vistas": 5,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "8w18GnVsD3c",
+   "titulo": "Brújula Diaria · Miércoles 9 de diciembre de 2026 · México y el mundo #noticias #mexico #sheinbaum ",
+   "fecha": "2026-12-09",
+   "privacidad": "public",
+   "vistas": 1,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "s8u4ER3cTQQ",
+   "titulo": "🛡️ Que no te estafen: 3 alertas de hoy | Estafas y ciberseguridad hoy #Shorts #urgente #estafas",
+   "fecha": "2026-12-08",
+   "privacidad": "public",
+   "vistas": 39,
+   "me_gusta": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "upzCGCkC4a8",
+   "titulo": "🛒 Sube el salario mínimo… ¿te alcanza? | Precios y bolsillo hoy #shorts #salariominimo #salary",
+   "fecha": "2026-12-08",
+   "privacidad": "public",
+   "vistas": 47,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "jGi3ORaqIfU",
+   "titulo": "Brújula Diaria · Martes 8 de diciembre de 2026 · México y el mundo",
+   "fecha": "2026-12-08",
+   "privacidad": "public",
+   "vistas": 8,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "AxBEOfWnsVA",
+   "titulo": "🦠 Brotes que hay que tener en la mira | Vigilancia de brotes hoy #Shorts #virus #bacteria #news",
+   "fecha": "2026-12-08",
+   "privacidad": "public",
+   "vistas": 2,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "CoxFhp6FyXs",
+   "titulo": "Brújula Diaria · Lunes 7 de diciembre de 2026 · México y el mundo #mexico #sheinbaum #noticias #news",
+   "fecha": "2026-12-07",
+   "privacidad": "public",
+   "vistas": 10,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "zckAS_LLQmg",
+   "titulo": "🍽️ ¿Antojo de viajar? Esto te va a encantar | Gastronomía y viajes hoy #Shorts #viajes #gastronomia",
+   "fecha": "2026-12-06",
+   "privacidad": "public",
+   "vistas": 71,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "swtFqlXfvdY",
+   "titulo": "Brújula Diaria · Domingo 6 de diciembre de 2026 · México y el mundo",
+   "fecha": "2026-12-06",
+   "privacidad": "public",
+   "vistas": 7,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "SP3r1vMpfAQ",
+   "titulo": "Brújula Diaria · Sábado 5 de diciembre de 2026 · México y el mundo #sheinbaum #mexico #nwo #news ",
+   "fecha": "2026-12-05",
+   "privacidad": "public",
+   "vistas": 3,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "RriaDJkXQ3o",
+   "titulo": "🦠 Brotes que hay que tener en la mira | Vigilancia de brotes hoy #Shorts #virus #news #noticias",
+   "fecha": "2026-12-05",
+   "privacidad": "public",
+   "vistas": 75,
+   "me_gusta": 0,
+   "comentarios": 0
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-11-25",
+   "suscriptores": 1,
+   "vistas": 27,
+   "videos": 8,
+   "publicos": 8
+  },
+  {
+   "fecha": "2026-11-26",
+   "suscriptores": 1,
+   "vistas": 30,
+   "videos": 8,
+   "publicos": 8
+  },
+  {
+   "fecha": "2026-11-27",
+   "suscriptores": 1,
+   "vistas": 32,
+   "videos": 8,
+   "publicos": 8
+  },
+  {
+   "fecha": "2026-11-28",
+   "suscriptores": 1,
+   "vistas": 70,
+   "videos": 11,
+   "publicos": 11
+  },
+  {
+   "fecha": "2026-11-29",
+   "suscriptores": 1,
+   "vistas": 108,
+   "videos": 12,
+   "publicos": 12
+  },
+  {
+   "fecha": "2026-11-30",
+   "suscriptores": 1,
+   "vistas": 185,
+   "videos": 14,
+   "publicos": 14
+  },
+  {
+   "fecha": "2026-12-01",
+   "suscriptores": 1,
+   "vistas": 312,
+   "videos": 17,
+   "publicos": 17
+  },
+  {
+   "fecha": "2026-12-02",
+   "suscriptores": 1,
+   "vistas": 377,
+   "videos": 22,
+   "publicos": 22
+  },
+  {
+   "fecha": "2026-12-04",
+   "suscriptores": 2,
+   "vistas": 1088,
+   "videos": 24,
+   "publicos": 23
+  },
+  {
+   "fecha": "2026-12-05",
+   "suscriptores": 2,
+   "vistas": 1206,
+   "videos": 26,
+   "publicos": 23
+  },
+  {
+   "fecha": "2026-12-06",
+   "suscriptores": 2,
+   "vistas": 1489,
+   "videos": 28,
+   "publicos": 23
+  },
+  {
+   "fecha": "2026-12-07",
+   "suscriptores": 2,
+   "vistas": 1505,
+   "videos": 30,
+   "publicos": 24
+  },
+  {
+   "fecha": "2026-12-08",
+   "suscriptores": 2,
+   "vistas": 1590,
+   "videos": 32,
+   "publicos": 25
+  },
+  {
+   "fecha": "2026-12-09",
+   "suscriptores": 2,
+   "vistas": 1670,
+   "videos": 35,
+   "publicos": 23
+  },
+  {
+   "fecha": "2026-12-10",
+   "suscriptores": 3,
+   "vistas": 1724,
+   "videos": 42,
+   "publicos": 24
+  },
+  {
+   "fecha": "2026-12-11",
+   "suscriptores": 3,
+   "vistas": 1781,
+   "videos": 47,
+   "publicos": 24
+  },
+  {
+   "fecha": "2026-12-12",
+   "suscriptores": 3,
+   "vistas": 1849,
+   "videos": 48,
+   "publicos": 22
+  }
+ ]
+}
