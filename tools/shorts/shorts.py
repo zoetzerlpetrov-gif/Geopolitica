@@ -308,7 +308,8 @@ def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False
     traductor, los de otro idioma se omiten. `requiere` (regex): el titular debe nombrar el tema, porque la sección
     se arma con el texto completo de la nota y un titular sin relación confunde (11-dic-2026: «alertas tempranas» en el
     reel de teorías y verificaciones). `excluye` (regex): titulares que nombran el tema pero son de otra cosa (12-dic-2026:
-    el club de futbol Huracán en el reel de clima). `preferir` (regex): esos titulares van primero aunque haya otros más recientes."""
+    el club de futbol Huracán en el reel de clima; se revisa también el enlace y el medio, porque el titular «Matías Biscay al
+    mando de Galíndez y Caicedo en Huracán» no dice que es futbol). `preferir` (regex): esos titulares van primero aunque haya otros más recientes."""
     ahora = ahora or datetime.now(timezone.utc)
     limite = (ahora - timedelta(hours=horas)).isoformat()
     notas = [x for x in (noticiero or {}).get("notas", []) if seccion in (x.get("s") or []) and x.get("u", "").startswith("https://")]
@@ -340,7 +341,7 @@ def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False
             return
         if requiere and not re.search(requiere, normal(tit)):
             return
-        if excluye and re.search(excluye, normal(tit)):
+        if excluye and re.search(excluye, normal(f"{tit} {x.get('u', '')} {x.get('m', '')}")):  # el enlace delata la sección: /deportes/, futbolizados.com
             return
         titulos.add(clave); medios.add(x.get("m")); vistas.append((pal, nombres(tit)))
         out.append({"titulo": tit[:180], "medio": str(x.get("m", "")).strip()[:60], "url": x["u"], "fecha": str(x.get("f", ""))[:10],
