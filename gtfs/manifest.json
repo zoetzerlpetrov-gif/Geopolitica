@@ -1,0 +1,42 @@
+{
+  "format": "dominus-gtfs-manifest-v1",
+  "generatedAt": "2026-12-12T09:28:31.669910Z",
+  "feeds": [
+    {
+      "id": "ktmb",
+      "name": "KTMB · trenes de Malasia",
+      "url": "https://api.data.gov.my/gtfs-static/ktmb",
+      "license": "CC BY 4.0 · data.gov.my / operador",
+      "file": "ktmb.zip",
+      "bytes": 46679,
+      "sha256": "858572749e8392b1ccaa84143dd071841c0b767e57d3b6a1f1bdbdf13fb099dd",
+      "collectedAt": "2026-12-12T09:28:31.669910Z",
+      "attemptedAt": "2026-12-12T09:28:31.669910Z",
+      "status": "ok"
+    },
+    {
+      "id": "mybas-johor",
+      "name": "BAS.MY · autobuses de Johor Bahru",
+      "url": "https://api.data.gov.my/gtfs-static/mybas-johor",
+      "license": "CC BY 4.0 · data.gov.my / operador",
+      "file": "mybas-johor.zip",
+      "bytes": 4872005,
+      "sha256": "c2783f5f644b39b4f5d74d2da94d15b2a54d8cca37fac6e5ccaea9b82ec6ecf4",
+      "collectedAt": "2026-12-12T09:28:31.669910Z",
+      "attemptedAt": "2026-12-12T09:28:31.669910Z",
+      "status": "ok"
+    },
+    {
+      "id": "mybas-kangar",
+      "name": "BAS.MY · autobuses de Kangar",
+      "url": "https://api.data.gov.my/gtfs-static/mybas-kangar",
+      "license": "CC BY 4.0 · data.gov.my / operador",
+      "file": "mybas-kangar.zip",
+      "bytes": 71601,
+      "sha256": "68d002474d0cd96d176e8a2b29e884bbba3c458f68d3a958305b99551580da0a",
+      "collectedAt": "2026-12-12T09:28:31.669910Z",
+      "attemptedAt": "2026-12-12T09:28:31.669910Z",
+      "status": "ok"
+    }
+  ]
+}
