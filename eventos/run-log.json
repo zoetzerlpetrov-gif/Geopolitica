@@ -1,0 +1,436 @@
+{
+ "generado_utc": "2026-12-12T19:18:51Z",
+ "modo": "produccion",
+ "cron": "17 * * * *",
+ "intervalo_minutos": 60,
+ "proxima_ejecucion_utc": "2026-12-12T20:17:00Z",
+ "eventos_total": 3500,
+ "eventos_nuevos": 37,
+ "candidatos": 970,
+ "descartados": {
+  "fuera_de_ventana": 177,
+  "fuera_de_tema": 20,
+  "sin_clasificar": 320,
+  "red_social_sin_pais": 1,
+  "imagenes_portada": 33
+ },
+ "historial_borrados": 0,
+ "calidad": {
+  "eventos": 3500,
+  "sin_pais": 173,
+  "confianza_baja": 269,
+  "verificados": 27,
+  "con_varias_fuentes": 581,
+  "impacto_mexico": 1085,
+  "confianza_media": 0.63,
+  "por_area": {
+   "seguridad": 1860,
+   "instituciones": 419,
+   "geoeconomia": 333,
+   "tecnologia": 229,
+   "identidad": 211,
+   "energia": 102,
+   "clima": 89,
+   "geografia": 77,
+   "regional": 56,
+   "riesgo": 55,
+   "demografia": 41,
+   "infraestructura": 16,
+   "salud_nrbq": 12
+  },
+  "por_tipo_fuente": {
+   "noticia": 1686,
+   "base_datos": 1775,
+   "analisis": 0,
+   "red_social": 39
+  }
+ },
+ "ejemplos_sin_clasificar": [
+  {
+   "titulo": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Belgium's prime minister resigns after failed budget negotiations",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Senate passes funding bill to avert US government shutdown",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Napoleon sword sells for €3.16m but must remain permanently in France",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "resumen_ia": {
+  "proveedor": "local",
+  "modelo": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "resumidos": 1,
+  "rechazados": 5,
+  "motivos": {
+   "copia": 5
+  },
+  "errores": [],
+  "pendientes": 0
+ },
+ "fuentes": [
+  {
+   "id": "gdelt",
+   "nombre": "GDELT 2.0",
+   "estado": "ok",
+   "eventos": 54,
+   "segundos": 0.6,
+   "error": null
+  },
+  {
+   "id": "bbc",
+   "nombre": "BBC World",
+   "estado": "ok",
+   "eventos": 29,
+   "segundos": 0.4,
+   "error": null
+  },
+  {
+   "id": "dw",
+   "nombre": "DW Español",
+   "estado": "ok",
+   "eventos": 26,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "france24",
+   "nombre": "France 24 Español",
+   "estado": "ok",
+   "eventos": 24,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "elpais",
+   "nombre": "El País Internacional",
+   "estado": "error",
+   "eventos": 0,
+   "segundos": 0.1,
+   "error": "PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+  },
+  {
+   "id": "aljazeera",
+   "nombre": "Al Jazeera",
+   "estado": "ok",
+   "eventos": 25,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "crisisgroup",
+   "nombre": "International Crisis Group",
+   "estado": "error",
+   "eventos": 0,
+   "segundos": 0.1,
+   "error": "PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+  },
+  {
+   "id": "cidob_bluesky",
+   "nombre": "CIDOB (Bluesky)",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 0.5,
+   "error": null
+  },
+  {
+   "id": "mastodon_geopolitics",
+   "nombre": "Mastodon #geopolitics",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 1.0,
+   "error": null
+  },
+  {
+   "id": "onu_noticias",
+   "nombre": "Noticias ONU",
+   "estado": "ok",
+   "eventos": 30,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "jornada_politica",
+   "nombre": "La Jornada · Política",
+   "estado": "ok",
+   "eventos": 25,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "jornada_economia",
+   "nombre": "La Jornada · Economía",
+   "estado": "ok",
+   "eventos": 8,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "jornada_estados",
+   "nombre": "La Jornada · Estados",
+   "estado": "ok",
+   "eventos": 9,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "infobae_mx",
+   "nombre": "Infobae México",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "eleconomista",
+   "nombre": "El Economista",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "elfinanciero",
+   "nombre": "El Financiero",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "expansion",
+   "nombre": "Expansión",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "expansion_politica",
+   "nombre": "Expansión Política",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.9,
+   "error": null
+  },
+  {
+   "id": "elsoldemexico",
+   "nombre": "El Sol de México",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.5,
+   "error": null
+  },
+  {
+   "id": "zeta",
+   "nombre": "Zeta Tijuana",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "piedepagina",
+   "nombre": "Pie de Página",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 2.4,
+   "error": null
+  },
+  {
+   "id": "mvs",
+   "nombre": "MVS Noticias",
+   "estado": "ok",
+   "eventos": 80,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "latinus",
+   "nombre": "Latinus",
+   "estado": "ok",
+   "eventos": 80,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "informador",
+   "nombre": "El Informador",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "bbc_mundo",
+   "nombre": "BBC Mundo",
+   "estado": "ok",
+   "eventos": 35,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "eltiempo_mundo",
+   "nombre": "El Tiempo · Mundo (Colombia)",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "oms",
+   "nombre": "OMS · Noticias",
+   "estado": "ok",
+   "eventos": 25,
+   "segundos": 0.5,
+   "error": null
+  },
+  {
+   "id": "nasa",
+   "nombre": "NASA · Noticias",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "climatehome",
+   "nombre": "Climate Home News",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 3.0,
+   "error": null
+  },
+  {
+   "id": "bleepingcomputer",
+   "nombre": "BleepingComputer",
+   "estado": "ok",
+   "eventos": 15,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "techcrunch",
+   "nombre": "TechCrunch",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "oilprice",
+   "nombre": "OilPrice",
+   "estado": "ok",
+   "eventos": 15,
+   "segundos": 0.6,
+   "error": null
+  },
+  {
+   "id": "defensenews",
+   "nombre": "Defense News",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "oms",
+   "nombre": "OMS · brotes de enfermedades",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "ifrc",
+   "nombre": "Cruz Roja · emergencias (IFRC GO)",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 1.5,
+   "error": null
+  }
+ ],
+ "errores": [
+  "elpais: PermissionError: el robots.txt del sitio no permite leer este feed: se omite",
+  "crisisgroup: PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+ ],
+ "reportes": {
+  "mexico": {
+   "fecha": "2026-12-12",
+   "total": 264,
+   "pdf": true,
+   "ia": false
+  },
+  "global": {
+   "fecha": "2026-12-12",
+   "total": 1095,
+   "pdf": true,
+   "ia": false
+  }
+ }
+}

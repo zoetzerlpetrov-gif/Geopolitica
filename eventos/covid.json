@@ -1,0 +1,513 @@
+{
+ "generado_utc": "2026-12-12T19:27:20Z",
+ "oficial_utc": "2026-12-12T17:28:55Z",
+ "nivel": "atención",
+ "motivos": [
+  "La OMS agregó PJ.2.1 a sus variantes bajo monitoreo (VUM) el 2026-11-19.",
+  "En EUA, PJ.2.1 pasó de 8.5 % a 19.6 % de los casos secuenciados (CDC)."
+ ],
+ "oms": {
+  "voc": [],
+  "voi": [
+   {
+    "linaje": "JN.1",
+    "clado": "24A",
+    "designada": "2023-12-18",
+    "url": "https://www.who.int/docs/default-source/coronaviruse/18122023_jn.1_ire_clean.pdf?sfvrsn=6103754a_3"
+   }
+  ],
+  "vum": [
+   {
+    "linaje": "PQ.16.1.1",
+    "clado": "25B",
+    "designada": "2026-07-27",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/21072026_pq1611_ire.pdf?sfvrsn=5d73f0b_4"
+   },
+   {
+    "linaje": "NB.1.8.1",
+    "clado": "25B",
+    "designada": "2025-05-23",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/23052025_nb.1.8.1_ire.pdf?sfvrsn=7b14df58_5"
+   },
+   {
+    "linaje": "XFG",
+    "clado": "25C",
+    "designada": "2025-06-25",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/25062025_xfg_ire.pdf?sfvrsn=260a9981_4"
+   },
+   {
+    "linaje": "BA.3.2",
+    "clado": "25I",
+    "designada": "2025-12-05",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/05122025_ba.3.2_ire.pdf?sfvrsn=a29c3612_4"
+   },
+   {
+    "linaje": "PJ.2.1",
+    "clado": "",
+    "designada": "2026-11-19",
+    "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
+   }
+  ],
+  "al_dia": {
+   "voi": "2 December 2024",
+   "vum": "19 November 2026"
+  }
+ },
+ "oms_url": "https://www.who.int/activities/tracking-SARS-CoV-2-variants",
+ "cdc": {
+  "periodo": "2026-10-24",
+  "anterior": "2026-09-26",
+  "linajes": [
+   {
+    "linaje": "SW.2",
+    "pct": 20.8,
+    "antes": 25.8,
+    "cambio": -5.0,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "PJ.2.1",
+    "pct": 19.6,
+    "antes": 8.5,
+    "cambio": 11.1,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "SB.1.1",
+    "pct": 8.3,
+    "antes": 5.6,
+    "cambio": 2.7,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "RV.1",
+    "pct": 7.5,
+    "antes": 8.4,
+    "cambio": -0.9,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "RW.1.1",
+    "pct": 6.2,
+    "antes": 6.6,
+    "cambio": -0.4,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "TA.1",
+    "pct": 5.8,
+    "antes": 3.3,
+    "cambio": 2.5,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "BA.3.2",
+    "pct": 4.9,
+    "antes": 5.0,
+    "cambio": -0.1,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "XFG.1.1",
+    "pct": 3.3,
+    "antes": 9.2,
+    "cambio": -5.9,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "NB.1.8.1",
+    "pct": 3.2,
+    "antes": 1.7,
+    "cambio": 1.5,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "XFZ",
+    "pct": 3.2,
+    "antes": 3.3,
+    "cambio": -0.1,
+    "nuevo": false,
+    "estatus_oms": null
+   }
+  ],
+  "url": "https://covid.cdc.gov/covid-data-tracker/#variant-proportions"
+ },
+ "variantes_en_noticias": [
+  {
+   "linaje": "PJ.2.1",
+   "notas": 2,
+   "estatus_oms": "VUM"
+  }
+ ],
+ "noticias": [
+  {
+   "original": "New COVID-19 variant detected in Saskatchewan - DiscoverEstevan.com - Local news, Weather, Sports, Free Classifieds and Business Listings for the Estevan, Saskatchewan",
+   "url": "https://discoverestevan.com/articles/new-covid-19-variant-detected-in-saskatchewan",
+   "medio": "discoverestevan.com",
+   "fecha": "2026-12-12T12:15:00Z",
+   "lugar": "Alert",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Se detecta nueva variante del COVID-19 en Saskatchewan",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Türkiye sees rise in COVID-19 cases as new variant spreads",
+   "url": "https://www.hurriyetdailynews.com/turkiye-sees-rise-in-covid-19-cases-as-new-variant-spreads-230450",
+   "medio": "hurriyetdailynews.com",
+   "fecha": "2026-12-12T09:00:00Z",
+   "lugar": "Turquía",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Turquía registra aumento de casos de COVID-19 mientras se extiende una nueva variante",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Missouri sees rise in illness as new COVID strain emerges | Health",
+   "url": "https://www.komu.com/news/health/respiratory-illness-rising-in-missouri-as-new-covid-19-variant-emerges/article_f071978b-a454-46dc-8356-59c9ea37eb51.html",
+   "medio": "komu.com",
+   "fecha": "2026-12-12T06:15:00Z",
+   "lugar": "Missouri, United States",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Misisui registra aumento de enfermedades con el surgimiento de una nueva variante del coronavirus | Salud",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Covid, aumentano i casi di variante Perijove: «Prudenza e mascherine». Come prevenire il contagio durante le feste natalizie",
+   "url": "https://www.leggo.it/covid/11_dicembre_2026_covid_2026_variante_perijove_sintomi_contagio_vaccino_mascherine-9945434.html",
+   "medio": "leggo.it",
+   "fecha": "2026-12-11T18:00:00Z",
+   "lugar": "Latina",
+   "variante": true,
+   "idioma": "it",
+   "titulo": "Covid: aumentan los casos de la variante Perijove; \"Prudencia y mascarillas\". Cómo prevenir la contagio durante las fiestas navideñas",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Influenza, in aumento le infezioni respiratorie. Cresce in Italia Perijove, la nuova variante Covid • Vivere San Benedetto",
+   "url": "https://www.viveresanbenedetto.it/altrigiornali/14/228919-2026",
+   "medio": "viveresanbenedetto.it",
+   "fecha": "2026-12-11T12:00:00Z",
+   "lugar": "Latina",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Influenza en aumento, casos de infecciones respiratorias; en Italia sube Perijove, la nueva variante de Covid • Vivere San Benedetto",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Covid in aumento in Italia: Bassetti, ricoveri gravi e variante Pj.2.1",
+   "url": "https://www.ilfattoquotidiano.it/2026/12/11/il-covid-non-e-mai-sparito-e-oggi-torna-piu-prepotente-di-prima-vedo-pazienti-che-fanno-il-casco-alti-flussi-maschere-dossigeno-siamo-tornati-indietro-di-4-anni-lallarme-di-bassett/8599517/",
+   "medio": "ilfattoquotidiano.it",
+   "fecha": "2026-12-11T12:00:00Z",
+   "lugar": "Latina",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "El coronavirus aumenta en Italia: Bassetti alerta sobre casos graves y la variante Pj.2.1",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Influenza in aumento le infezioni respiratorie Cresce in Italia Perijove la nuova variante Covid",
+   "url": "https://www.zazoom.it/2026-12-11/influenza-in-aumento-le-infezioni-respiratorie-cresce-in-italia-perijove-la-nuova-variante-covid/20042892/",
+   "medio": "zazoom.it",
+   "fecha": "2026-12-11T11:45:00Z",
+   "lugar": "Latina",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "La influenza y las infecciones respiratorias aumentan en Italia; se confirma la nueva variante del Covid",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Flu epidemic spreads across France as new Covid variant is monitored",
+   "url": "https://www.connexionfrance.com/health/flu-cases-rise-as-new-covid-variant-is-detected-in-france/834847",
+   "medio": "connexionfrance.com",
+   "fecha": "2026-12-11T10:15:00Z",
+   "lugar": "Francia",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Episodio de gripe se extiende por Francia mientras se monitorea una nueva variante del Covid",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Qual o cenário da Covid-19 no Ceará com nova variante e aumento de casos no País? - Ceará",
+   "url": "https://diariodonordeste.verdesmares.com.br/ceara/qual-o-cenario-da-covid-19-no-ceara-com-nova-variante-e-aumento-de-casos-no-pais-1.3810890",
+   "medio": "verdesmares.com.br",
+   "fecha": "2026-12-10T21:45:00Z",
+   "lugar": "Fiocruz, Estado Do Rio, Brazil",
+   "variante": true,
+   "idioma": "pt",
+   "titulo": "El escenario de la Covid-19 en Ceará con nueva variante y aumento de casos en el país",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "New Covid-19 subvariant Perijove detected in Malaysia",
+   "url": "https://www.asiaone.com:443/malaysia/covid-19-perijove-malaysia",
+   "medio": "asiaone.com",
+   "fecha": "2026-12-10T18:00:00Z",
+   "lugar": "Malasia",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Se detecta la subvariante del coronavirus Perijove en Malasia",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Influenza 2026 e variante Covid canadese, contagi in aumento in Italia: quando arriva il picco",
+   "url": "https://tg24.sky.it/salute-e-benessere/2026/12/10/influenza-2026-variante-covid-canadese-contagi-italia",
+   "medio": "tg24.sky.it",
+   "fecha": "2026-12-10T12:00:00Z",
+   "lugar": "Latina",
+   "variante": true,
+   "idioma": "it",
+   "titulo": "Influenza 2026 y variante de Covid canadiense: casos en aumento en Italia, ¿cuándo llegará el pico?",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Brits urged to follow pandemic-era 'soapy water' rule as new Covid strain spreads",
+   "url": "https://www.dailystar.co.uk/news/latest-news/brits-urged-follow-pandemic-era-37962270",
+   "medio": "dailystar.co.uk",
+   "fecha": "2026-12-10T08:30:00Z",
+   "lugar": "Brits",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Los británicos se urge a seguir la regla del \"agua con jabón\" de la pandemia mientras se extiende una nueva variante del coronavirus",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Perijove Covid-19 subvariant detected in Malaysia",
+   "url": "https://www.straitstimes.com/asia/se-asia/new-covid-19-subvariant-perijove-detected-in-malaysia-health-ministry-says-risk-is-low",
+   "medio": "straitstimes.com",
+   "fecha": "2026-12-10T05:30:00Z",
+   "lugar": "Malasia",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Variante de Covid-19 Perijove detectada en Malasia",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "New Covid-19 subvariant Perijove detected in Malaysia, Health Ministry says risk is low",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/10/new-covid-19-subvariant-perijove-detected-in-malaysia-health-ministry-says-risk-is-low",
+   "medio": "thestar.com.my",
+   "fecha": "2026-12-10T03:15:00Z",
+   "lugar": "Malasia",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Se detecta la subvariante del coronavirus Perijove en Malasia, el ministerio de Salud indica que el riesgo es bajo",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Brits urged to follow 'soapy water' rule as new covid variant spreading before Christmas",
+   "url": "https://www.aol.co.uk/articles/brits-urged-soapy-water-rule-162100000.html",
+   "medio": "aol.co.uk",
+   "fecha": "2026-12-09T17:00:00Z",
+   "lugar": "Brits",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Los británicos se urge a seguir la regla del \"agua con jabón\" mientras se extiende una nueva variante del covid antes de Navidad",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Brits urged to follow 'soapy water' rule as new covid variant spreads",
+   "url": "https://www.express.co.uk/life-style/health/2272924/covid-soapy-water-rule",
+   "medio": "express.co.uk",
+   "fecha": "2026-12-09T16:45:00Z",
+   "lugar": "Brits",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Los británicos se urge a seguir la regla del \"agua con jabón\" mientras se extiende una nueva variante del covid",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "New COVID-19 Variant Detected in Costa Rica: What Is Known About the Risk?",
+   "url": "https://qcostarica.com/new-covid-19-variant-detected-in-costa-rica-what-is-known-about-the-risk/",
+   "medio": "qcostarica.com",
+   "fecha": "2026-12-09T15:45:00Z",
+   "lugar": "Costa Rica",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Se detecta una variante del COVID-19 en Costa Rica: ¿qué se sabe sobre el riesgo?",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Perijove COVID Variant: Where It Spread, Symptoms, India",
+   "url": "https://www.outlookindia.com/national/what-is-perijove-covid-variant-pj21-where-it-has-spread-symptoms-vaccine-who-risk-india-status-explained",
+   "medio": "outlookindia.com",
+   "fecha": "2026-12-09T03:00:00Z",
+   "lugar": "India",
+   "variante": true,
+   "idioma": "otro",
+   "titulo": "Variante Perijove de COVID: Dónde se extendió, síntomas y situación en India",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "COVID cases are on the rise in Texas with new variant",
+   "url": "https://www.hppr.org/hppr-news/2026-12-08/covid-cases-are-on-the-rise-in-texas-with-new-variant",
+   "medio": "hppr.org",
+   "fecha": "2026-12-09T01:45:00Z",
+   "lugar": "Milwaukee",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Los casos de COVID aumentan en Texas con una nueva variante",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Map shows where Covid cases are exploding amid spread of 'Canadian' variant as sufferers are hit with 'extreme headaches' and 'razorblade throat'",
+   "url": "https://www.dailymail.com/health/article-16354225/covid-cases-canadian-variant-map.html",
+   "medio": "dailymail.com",
+   "fecha": "2026-12-08T22:00:00Z",
+   "lugar": "Alert",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Mapa muestra donde los casos de covid están aumentando de forma explosiva por la variante \"canadiense\", con pacientes afectados por \"dolor de cabeza extremo\" y \"garganta como tijera",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "New Zealand enters tenth Covid-19 wave as fast-spreading PJ.2.1 variant takes over, with a peak expected around Christmas",
+   "url": "https://newswire.co.nz/2026/12/new-zealand-tenth-covid-19-wave-pj-2-1-variant-christmas-peak/",
+   "medio": "newswire.co.nz",
+   "fecha": "2026-12-08T19:15:00Z",
+   "lugar": "Otago, Otago, New Zealand",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Nueva Zelanda entra en su undécima ola de covid-19 mientras el variante PJ.2.1 se expande rápidamente, con un pico esperado alrededor de Navidad",
+   "traducido": true,
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 19.6 % de los casos secuenciados (CDC, periodo al 2026-10-24). Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "New 12-symptom 'Perijove' COVID variant as cases detected in Ireland",
+   "url": "https://www.irishmirror.ie/news/irish-news/new-12-symptom-perijove-covid-37956605",
+   "medio": "irishmirror.ie",
+   "fecha": "2026-12-08T16:30:00Z",
+   "lugar": "Galway",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Nueva variante de COVID con 12 síntomas 'Perijove' se detecta en Irlanda",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "'Perijove' COVID Variant Spreads Across 30 US States as WHO Issues Monitoring Alert Amid Winter Surge Concerns",
+   "url": "https://www.ibtimes.co.uk/perijove-covid-variant-detected-30-us-states-1837449",
+   "medio": "ibtimes.co.uk",
+   "fecha": "2026-12-08T15:00:00Z",
+   "lugar": "Alert",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "La variante 'Perijove' de COVID se extiende por 30 estados de EE. UU. y la OMS emite alerta de monitoreo por las preocupaciones por el aumento en invierno",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "NIH says no case of Covid-19 variant detected in Pakistan",
+   "url": "https://dailytimes.com.pk/1592866/nih-says-no-case-of-covid-19-variant-detected-in-pakistan/",
+   "medio": "dailytimes.com.pk",
+   "fecha": "2026-12-07T23:45:00Z",
+   "lugar": "Pakistán",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "El NIH indica que no se ha detectado caso de variante de Covid-19 en Pakistán",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Highly Mutated \"Perijove\" COVID-19 Variant Detected in Florida Ahead of Holiday Travel",
+   "url": "https://thebeatflorida.iheart.com/content/2026-12-07-highly-mutated-perijove-covid-19-variant-detected-in-florida-ahead-of-holiday-travel/",
+   "medio": "iheart.com",
+   "fecha": "2026-12-07T17:15:00Z",
+   "lugar": "Florida, United States",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Se detecta variante mutada \"Perijove\" del coronavirus en Florida antes del viaje de fin de año",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "No case of new Covid-19 variant 'Perijove' detected in Pakistan so far: NIH - Pakistan",
+   "url": "https://www.dawn.com/news/2049639/no-case-of-new-covid-19-variant-perijove-detected-in-pakistan-so-far-nih",
+   "medio": "dawn.com",
+   "fecha": "2026-12-07T13:45:00Z",
+   "lugar": "Pakistán",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "No detectado hasta la fecha caso de nueva variante del coronavirus 'Perijove' en Pakistán: NIH-Pakistán",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Indonesia detects no cases of PJ.2.1 COVID-19 variant: Ministry",
+   "url": "https://en.antaranews.com/news/448175/indonesia-detects-no-cases-of-pj21-covid-19-variant-ministry",
+   "medio": "antaranews.com",
+   "fecha": "2026-12-07T13:30:00Z",
+   "lugar": "Indonesia",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Indonesia no detecta casos de la variante COVID-19 PJ.2.1: el ministerio",
+   "traducido": true,
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 19.6 % de los casos secuenciados (CDC, periodo al 2026-10-24)."
+  },
+  {
+   "original": "New Covid variant not detected in Pakistan, says NIH",
+   "url": "https://www.geo.tv/latest/694121-new-covid-variant-not-detected-in-pakistan-says-nih",
+   "medio": "geo.tv",
+   "fecha": "2026-12-07T10:15:00Z",
+   "lugar": "Pakistán",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Variante del coronavirus no detectada en Pakistán, dice el NIH",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "NIH confirms no case of new COVID variant in Pakistan",
+   "url": "https://dunyanews.tv/en/Pakistan/986950-nih-confirms-no-case-of-new-covid-variant-in-pakistan",
+   "medio": "dunyanews.tv",
+   "fecha": "2026-12-07T10:00:00Z",
+   "lugar": "Pakistán",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "NIH descarta casos de nueva variante del COVID en Pakistán",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "New Covid-19 variant spreads rapidly across United States, raising fears of arrival in Pakistan",
+   "url": "https://dailytimes.com.pk/1592472/new-covid-19-variant-spreads-rapidly-across-united-states-raising-fears-of-arrival-in-pakistan/",
+   "medio": "dailytimes.com.pk",
+   "fecha": "2026-12-07T09:30:00Z",
+   "lugar": "Milwaukee",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Nueva variante del coronavirus se propaga rápidamente por Estados Unidos, generando temores de que llegue a Pakistán",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  }
+ ]
+}
