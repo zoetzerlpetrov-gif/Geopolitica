@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-12T07:16:57Z",
- "agregadas_hoy": 3,
+ "generado_utc": "2026-12-12T17:20:25Z",
+ "agregadas_hoy": 0,
  "resumen": {
   "en_curso": 81,
   "federal": 78,
@@ -24,8 +24,8 @@
   "por_tema": {
    "otros": 27,
    "energia": 9,
-   "medio_ambiente": 7,
    "trabajo": 7,
+   "medio_ambiente": 7,
    "salud": 6,
    "telecom_internet": 5,
    "transporte": 5,
@@ -33,16 +33,16 @@
    "seguridad_justicia": 4,
    "migracion": 4,
    "mujeres_igualdad": 4,
+   "cultura_deporte": 3,
    "animales": 3,
    "empresas": 3,
    "agua": 3,
+   "impuestos_dinero": 2,
    "educacion": 2,
-   "cultura_deporte": 2,
    "familia_civil": 2,
    "bancos_pagos": 1,
    "politica_electoral": 1,
-   "ninez": 1,
-   "impuestos_dinero": 1
+   "ninez": 1
   },
   "desmentidas": 2
  },
@@ -178,6 +178,89 @@
  },
  "senales": [
   {
+   "id": "AG:216c5d3feb05",
+   "detectado": "2026-11-26",
+   "actualizado": "2026-12-12",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_congreso",
+   "etapa_nombre": "Aprobada por el Congreso; falta publicar en el DOF",
+   "probabilidad": 0.93,
+   "horizonte_meses": "0–1",
+   "titulo": "Senado avala nueva ley del IMSS-Bienestar; la turnan al Ejecutivo para su publicación",
+   "url": "https://www.eleconomista.com.mx/politica/senado-avala-nueva-ley-imss-bienestar-turnan-ejecutivo-publicacion-20261208-848026.html",
+   "medio": "El Economista",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "farmaceutico",
+    "seguros"
+   ],
+   "temas": [
+    "cultura_deporte",
+    "impuestos_dinero",
+    "salud",
+    "telecom_internet",
+    "trabajo"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados aprueban en lo general modificaciones a reforma de seguros de gastos médicos",
+     "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-modificaciones-en-reforma-de-seguros-de-gastos-medicos-mayores-33535829",
+     "m": "El Sol de México",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Aprueba Senado de la República reforma a la Ley federal sobre Monumentos y Zonas Arqueológicos – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/aprueba-senado-de-la-republica-reforma-a-la-ley-federal-sobre-monumentos-y-zonas-arqueologicos/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Senado aprueba en lo particular reforma de seguros médicos: pacientes pagarán diferencias por urgencias fuera de red",
+     "u": "https://www.infobae.com/mexico/2026/12/10/senado-aprueba-en-lo-particular-reforma-de-seguros-medicos-pacientes-pagaran-diferencias-por-urgencias-fuera-de-red/",
+     "m": "Infobae México",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Senado aprueba reforma a seguros médicos con cambios de Morena; regresa a Diputados",
+     "u": "https://www.razon.com.mx/mexico/2026/12/09/senado-aprueba-reforma-a-seguros-medicos-con-cambios-de-morena-regresa-a-diputados/",
+     "m": "razon.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "La Capital | Senado Avala Reforma A Seguros Medicos Pero Con Cambios",
+     "u": "https://www.lacapital.com.mx/noticia/116506-Senado_avala_reforma_a_seguros_medicos_pero_con_cambios",
+     "m": "lacapital.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Senado avala reforma a seguros de gastos médicos mayores – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/senado-avala-reforma-a-seguros-de-gastos-medicos-mayores/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Senado aprueba reforma a seguros de gastos médicos con cúmulo de cambios",
+     "u": "https://mvsnoticias.com/nacional/2026/12/9/senado-aprueba-reforma-a-seguros-de-gastos-medicos-con-cumulo-de-cambios-756389.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Senado aprueba reforma a seguros de gastos médicos mayores: ¿qué cambia y cómo te beneficia?",
+     "u": "https://www.ejecentral.com.mx/nuestro-eje/senado-aprueba-reforma-a-seguros-de-gastos-medicos-mayores-que-cambia-y-como-te-beneficia",
+     "m": "ejecentral.com.mx",
+     "f": "2026-12-10"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2026-12"
+   ]
+  },
+  {
    "id": "AG:96e53dd47419",
    "detectado": "2026-12-12",
    "actualizado": "2026-12-12",
@@ -244,87 +327,6 @@
    "ventana": [
     "2027-01",
     "2027-01"
-   ]
-  },
-  {
-   "id": "AG:216c5d3feb05",
-   "detectado": "2026-11-26",
-   "actualizado": "2026-12-11",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "aprobada_congreso",
-   "etapa_nombre": "Aprobada por el Congreso; falta publicar en el DOF",
-   "probabilidad": 0.93,
-   "horizonte_meses": "0–1",
-   "titulo": "Senado avala nueva ley del IMSS-Bienestar; la turnan al Ejecutivo para su publicación",
-   "url": "https://www.eleconomista.com.mx/politica/senado-avala-nueva-ley-imss-bienestar-turnan-ejecutivo-publicacion-20261208-848026.html",
-   "medio": "El Economista",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [
-    "farmaceutico",
-    "seguros"
-   ],
-   "temas": [
-    "salud",
-    "telecom_internet",
-    "trabajo"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Diputados aprueban en lo general modificaciones a reforma de seguros de gastos médicos",
-     "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-modificaciones-en-reforma-de-seguros-de-gastos-medicos-mayores-33535829",
-     "m": "El Sol de México",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Senado aprueba en lo particular reforma de seguros médicos: pacientes pagarán diferencias por urgencias fuera de red",
-     "u": "https://www.infobae.com/mexico/2026/12/10/senado-aprueba-en-lo-particular-reforma-de-seguros-medicos-pacientes-pagaran-diferencias-por-urgencias-fuera-de-red/",
-     "m": "Infobae México",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Senado aprueba reforma a seguros médicos con cambios de Morena; regresa a Diputados",
-     "u": "https://www.razon.com.mx/mexico/2026/12/09/senado-aprueba-reforma-a-seguros-medicos-con-cambios-de-morena-regresa-a-diputados/",
-     "m": "razon.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "La Capital | Senado Avala Reforma A Seguros Medicos Pero Con Cambios",
-     "u": "https://www.lacapital.com.mx/noticia/116506-Senado_avala_reforma_a_seguros_medicos_pero_con_cambios",
-     "m": "lacapital.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Senado avala reforma a seguros de gastos médicos mayores – Periódico Zócalo",
-     "u": "https://www.zocalo.com.mx/senado-avala-reforma-a-seguros-de-gastos-medicos-mayores/",
-     "m": "zocalo.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Senado aprueba reforma a seguros de gastos médicos con cúmulo de cambios",
-     "u": "https://mvsnoticias.com/nacional/2026/12/9/senado-aprueba-reforma-a-seguros-de-gastos-medicos-con-cumulo-de-cambios-756389.html",
-     "m": "MVS Noticias",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Senado aprueba reforma a seguros de gastos médicos mayores: ¿qué cambia y cómo te beneficia?",
-     "u": "https://www.ejecentral.com.mx/nuestro-eje/senado-aprueba-reforma-a-seguros-de-gastos-medicos-mayores-que-cambia-y-como-te-beneficia",
-     "m": "ejecentral.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Senado avala en lo general reforma sobre seguros médicos; decreta receso ante rechazo a cambios de Morena - Entre Líneas",
-     "u": "https://entrelineas.com.mx/senado-avala-en-lo-general-reforma-sobre-seguros-medicos-decreta-receso-ante-rechazo-a-cambios-de-morena/",
-     "m": "entrelineas.com.mx",
-     "f": "2026-12-10"
-    }
-   ],
-   "confirmacion": "varios medios",
-   "ventana": [
-    "2026-12",
-    "2026-12"
    ]
   },
   {
