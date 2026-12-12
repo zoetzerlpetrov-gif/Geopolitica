@@ -117,7 +117,10 @@ _IDIOMAS = {
      r"[ãõ]|ção\b|ções\b|(?<!\w)é(?!\w)|ário\b|ários\b|ória\b|ório\b|ência\b|ância\b|ígio\b"),
     "en": ({"the", "of", "and", "to", "in", "for", "on", "with", "is", "are", "at", "by", "from", "how", "after", "new", "says", "his", "her",
             "has", "have", "was", "will", "be", "an", "its", "their", "who", "what", "why", "over", "into", "up", "out", "so", "pays",
-            "amid", "back", "gets", "years", "risks"}, r"\b\w+'s\b|[‘’]"),
+            "amid", "back", "gets", "years", "risks", "as", "that", "this", "not", "but", "more", "than", "been", "were", "takes",
+            "grips", "toll", "nations", "south", "north", "island", "drought"},
+     # «El Nino» suma una palabra al español («el»): sin más palabras del inglés, el empate lo ganaba el español (12-dic-2026).
+     r"\b\w+'s\b|[‘’]"),
     "it": ({"il", "gli", "della", "di", "che", "per", "non", "nella", "sono", "alla", "come", "dei", "delle", "nel", "sul",
             "questo", "anche", "sopra", "volte", "dopo", "ancora", "oggi", "nessun", "nessuno", "nessuna", "meglio", "più",
             "perché", "molto", "sempre", "degli", "dalla", "anni", "ecco"},

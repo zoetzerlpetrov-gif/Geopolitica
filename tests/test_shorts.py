@@ -205,7 +205,9 @@ def test_estafas_que_prometen_consejos_los_dan():
 def test_idioma_casos_reales_dificiles_y_misma_historia():
     for t, esperado in [("PF cumpre 64 mandados contra esquema de fraude em criptoativos", "pt"), ("COP31: por que é hora de trocar metas por ação", "pt"),
                         ("Ex-presidente do DAE e dois servidores são alvos de buscas por suspeita de fraude", "pt"),
-                        ("El Niño Is Spoiling the Party for Natural Gas Bulls", "en"), ("Comida para llevar", "es"), ("Contra el fraude digital", "es"),
+                        ("El Niño Is Spoiling the Party for Natural Gas Bulls", "en"),
+                        ("Severe drought grips Tonga as El Nino takes toll on South Pacific island nations", "en"),  # reel de clima, 12-dic-2026
+                        ("Las inundaciones provocadas por El Niño afectan a miles de ecuatorianos", "es"), ("Comida para llevar", "es"), ("Contra el fraude digital", "es"),
                         ("Bolsa Mexicana cierra noviembre con avance del 3.11 %", "es"), ("Peña Nieto reaparece", "es"),
                         ("Cyber Monday, attenzione al phishing: attività criminali 13 volte sopra la media", "it")]:
         assert S.idioma(t) == esperado, t
