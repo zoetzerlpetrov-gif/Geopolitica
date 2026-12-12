@@ -445,3 +445,16 @@ def test_gancho_de_ovnis_solo_con_notas_de_ovnis():
     assert [i["titulo"] for i in items][:2] == ["Avistamiento de luces en Jalisco: qué se sabe", "El Pentágono publica nuevos videos de ovnis"]
     t = S.tema_para(TEMA_CONSP, items)
     assert t["gancho"].startswith("Ovnis") and t["icono"] == "🛸" and "patron" not in t
+
+
+def test_clima_descarta_al_club_huracan_y_el_clima_de_negocios():
+    # 12-dic-2026: el reel de clima leyó «Matías Biscay asume como director técnico de Huracán».
+    tema = [t for t in S.config()["temas"] if t["seccion"] == "clima"][0]
+    nota = lambda t, u: {"t": t, "m": u, "u": f"https://{u}", "f": AHORA.isoformat(), "s": ["clima"]}  # noqa: E731
+    noticiero = {"notas": [nota("Matías Biscay asume como director técnico de Huracán", "a"),
+                           nota("Mejora el clima de negocios en México según la Coparmex", "b"),
+                           nota("Frente frío 11 se desplaza de México y temperaturas suben ligeramente", "c"),
+                           nota("Las inundaciones provocadas por El Niño afectan a miles de ecuatorianos", "d"),
+                           nota("Pronóstico: lluvias fuertes en Chiapas y Oaxaca este fin de semana", "e")]}
+    items = S.elegir_de(tema, noticiero, 3, ahora=AHORA)
+    assert [i["url"] for i in items] == ["https://c", "https://d", "https://e"]

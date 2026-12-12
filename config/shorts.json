@@ -120,7 +120,9 @@
     "pronostico",
     "mexico"
    ],
-   "icono": "⛅"
+   "icono": "⛅",
+   "requiere": "\\b(clima|lluvias?|llueve|tormentas?|frente frio|temperaturas?|calor|frio|heladas?|nevadas?|granizo|huracan(es)?|ciclon(es)?|tifon|onda tropical|inundaci\\w+|sequias?|el nino|la nina|pronostico|meteorolog\\w*|smn|conagua|vientos?|niebla|weather|storms?|hurricanes?|typhoons?|cyclones?|floods?|flooding|droughts?|heat ?waves?|rain|snow|tornados?)\\b",
+   "excluye": "\\b(club|director tecnico|dt|futbol|liga|gol(es)?|torneo|campeonato|jugador(es)?|fichaje|partido|estadio|entrenador|clima (politico|de negocios|laboral|de inversion|social|empresarial)|climate fund)\\b"
   },
   {
    "seccion": "ciberseguridad",
