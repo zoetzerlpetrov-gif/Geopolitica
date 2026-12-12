@@ -302,12 +302,13 @@ def sin_medio(titulo, medio):
 
 
 def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False, traducir=None, max_traducciones=6,
-                     requiere=None, preferir=None):
+                     requiere=None, preferir=None, excluye=None):
     """Titulares recientes de la sección, de medios distintos y sin repetir título (y sin notas trágicas si el tema es
     ligero). Primero los que ya están en español; solo si faltan se traducen otros con `traducir` (IA local). Sin
     traductor, los de otro idioma se omiten. `requiere` (regex): el titular debe nombrar el tema, porque la sección
     se arma con el texto completo de la nota y un titular sin relación confunde (11-dic-2026: «alertas tempranas» en el
-    reel de teorías y verificaciones). `preferir` (regex): esos titulares van primero aunque haya otros más recientes."""
+    reel de teorías y verificaciones). `excluye` (regex): titulares que nombran el tema pero son de otra cosa (12-dic-2026:
+    el club de futbol Huracán en el reel de clima). `preferir` (regex): esos titulares van primero aunque haya otros más recientes."""
     ahora = ahora or datetime.now(timezone.utc)
     limite = (ahora - timedelta(hours=horas)).isoformat()
     notas = [x for x in (noticiero or {}).get("notas", []) if seccion in (x.get("s") or []) and x.get("u", "").startswith("https://")]
@@ -338,6 +339,8 @@ def elegir_titulares(noticiero, seccion, n=3, horas=72, ahora=None, ligero=False
         if not tit or clave in titulos or (x.get("m") in medios and len(notas) > n * 2) or VIOLENTO.search(tit) or (ligero and TRAGICO.search(tit)):
             return
         if requiere and not re.search(requiere, normal(tit)):
+            return
+        if excluye and re.search(excluye, normal(tit)):
             return
         titulos.add(clave); medios.add(x.get("m")); vistas.append((pal, nombres(tit)))
         out.append({"titulo": tit[:180], "medio": str(x.get("m", "")).strip()[:60], "url": x["u"], "fecha": str(x.get("f", ""))[:10],
@@ -423,10 +426,10 @@ MAX_TEXTO_CON_MAPA = 170  # caracteres de titular + detalle; con más, el mapa n
 
 
 def elegir_de(tema, noticiero, n, traducir=None, ahora=None):
-    """Titulares del tema con sus filtros de config/shorts.json («requiere» y la «variante» preferida)."""
+    """Titulares del tema con sus filtros de config/shorts.json («requiere», «excluye» y la «variante» preferida)."""
     var = tema.get("variante") or {}
     return elegir_titulares(noticiero, tema["seccion"], n, ahora=ahora, ligero=tema.get("ligero", False), traducir=traducir,
-                            requiere=tema.get("requiere"), preferir=var.get("patron"))
+                            requiere=tema.get("requiere"), preferir=var.get("patron"), excluye=tema.get("excluye"))
 
 
 def tema_para(tema, items):
