@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-11T18:39:40Z",
- "agregadas_hoy": 2,
+ "generado_utc": "2026-12-12T07:16:57Z",
+ "agregadas_hoy": 3,
  "resumen": {
-  "en_curso": 78,
-  "federal": 76,
-  "estatal": 2,
+  "en_curso": 81,
+  "federal": 78,
+  "estatal": 3,
   "publicadas": 2,
   "alta_probabilidad": 37,
   "por_sector": {
-   "sin sector": 54,
+   "sin sector": 57,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -22,11 +22,11 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 26,
+   "otros": 27,
    "energia": 9,
-   "trabajo": 6,
+   "medio_ambiente": 7,
+   "trabajo": 7,
    "salud": 6,
-   "medio_ambiente": 6,
    "telecom_internet": 5,
    "transporte": 5,
    "vivienda": 4,
@@ -178,6 +178,40 @@
  },
  "senales": [
   {
+   "id": "AG:96e53dd47419",
+   "detectado": "2026-12-12",
+   "actualizado": "2026-12-12",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Alicia Bárcena destaca avances de la nueva ley ambiental",
+   "url": "https://mvsnoticias.com/entrevistas/2026/12/11/alicia-barcena-destaca-avances-de-la-nueva-ley-ambiental-756677.html",
+   "medio": "MVS Noticias",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "medio_ambiente"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Alicia Bárcena destaca avances de la nueva ley ambiental",
+     "u": "https://mvsnoticias.com/entrevistas/2026/12/11/alicia-barcena-destaca-avances-de-la-nueva-ley-ambiental-756677.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-12"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
    "id": "AG:4bfa1ceae7e0",
    "detectado": "2026-12-11",
    "actualizado": "2026-12-11",
@@ -239,6 +273,30 @@
    "estado": "en curso",
    "notas": [
     {
+     "t": "Diputados aprueban en lo general modificaciones a reforma de seguros de gastos médicos",
+     "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-modificaciones-en-reforma-de-seguros-de-gastos-medicos-mayores-33535829",
+     "m": "El Sol de México",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Senado aprueba en lo particular reforma de seguros médicos: pacientes pagarán diferencias por urgencias fuera de red",
+     "u": "https://www.infobae.com/mexico/2026/12/10/senado-aprueba-en-lo-particular-reforma-de-seguros-medicos-pacientes-pagaran-diferencias-por-urgencias-fuera-de-red/",
+     "m": "Infobae México",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Senado aprueba reforma a seguros médicos con cambios de Morena; regresa a Diputados",
+     "u": "https://www.razon.com.mx/mexico/2026/12/09/senado-aprueba-reforma-a-seguros-medicos-con-cambios-de-morena-regresa-a-diputados/",
+     "m": "razon.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "La Capital | Senado Avala Reforma A Seguros Medicos Pero Con Cambios",
+     "u": "https://www.lacapital.com.mx/noticia/116506-Senado_avala_reforma_a_seguros_medicos_pero_con_cambios",
+     "m": "lacapital.com.mx",
+     "f": "2026-12-10"
+    },
+    {
      "t": "Senado avala reforma a seguros de gastos médicos mayores – Periódico Zócalo",
      "u": "https://www.zocalo.com.mx/senado-avala-reforma-a-seguros-de-gastos-medicos-mayores/",
      "m": "zocalo.com.mx",
@@ -261,30 +319,6 @@
      "u": "https://entrelineas.com.mx/senado-avala-en-lo-general-reforma-sobre-seguros-medicos-decreta-receso-ante-rechazo-a-cambios-de-morena/",
      "m": "entrelineas.com.mx",
      "f": "2026-12-10"
-    },
-    {
-     "t": "Senado aprueba en lo general reforma a seguros médicos con cambios que favorecen a aseguradoras",
-     "u": "https://www.razon.com.mx/mexico/2026/12/09/senado-aprueba-reforma-a-seguros-medicos-con-cambios-que-favorecen-a-aseguradoras/",
-     "m": "razon.com.mx",
-     "f": "2026-12-09"
-    },
-    {
-     "t": "Senado aprueba por unanimidad reforma a seguros de gastos médicos con 120 votos a favor",
-     "u": "https://www.infobae.com/mexico/2026/12/09/senado-aprueba-por-unanimidad-reforma-a-seguros-de-gastos-medicos-con-120-votos-a-favor/",
-     "m": "Infobae México",
-     "f": "2026-12-09"
-    },
-    {
-     "t": "Senado aprueba en lo general reforma para regular seguros de gastos médicos",
-     "u": "https://mvsnoticias.com/nacional/2026/12/9/senado-aprueba-en-lo-general-reforma-para-regular-seguros-de-gastos-medicos-756342.html",
-     "m": "MVS Noticias",
-     "f": "2026-12-09"
-    },
-    {
-     "t": "Senado aprueba de forma unánime, en lo general, la reforma a seguros",
-     "u": "https://www.eleconomista.com.mx/sectorfinanciero/senado-aprueba-forma-unanime-general-reforma-seguros-20261209-848183.html",
-     "m": "El Economista",
-     "f": "2026-12-09"
     }
    ],
    "confirmacion": "varios medios",
@@ -405,6 +439,132 @@
    ]
   },
   {
+   "id": "AG:98fabb80547a",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-11",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Concretan reforma a aseguradoras; Diputados avalan cambios del Senado y la envían al Ejecutivo – Periódico Zócalo",
+   "url": "https://www.zocalo.com.mx/concretan-reforma-a-aseguradoras-diputados-avalan-cambios-del-senado-y-la-envian-al-ejecutivo/",
+   "medio": "zocalo.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "seguros"
+   ],
+   "temas": [
+    "medio_ambiente"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Ambientalistas alertan que nueva ley ambiental debilita la protección de los ecosistemas – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/ambientalistas-alertan-que-nueva-ley-ambiental-debilita-la-proteccion-de-los-ecosistemas/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Aprueba Senado de la República reforma a la Ley federal sobre Monumentos y Zonas Arqueológicos – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/aprueba-senado-de-la-republica-reforma-a-la-ley-federal-sobre-monumentos-y-zonas-arqueologicos/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Concretan reforma a aseguradoras; Diputados avalan cambios del Senado y la envían al Ejecutivo – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/concretan-reforma-a-aseguradoras-diputados-avalan-cambios-del-senado-y-la-envian-al-ejecutivo/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Nueva ley ambiental: qué cambiará en México y por qué organizaciones alertan de retrocesos",
+     "u": "https://politica.expansion.mx/mexico/2026/12/11/nueva-ley-ambiental-mexico-sustitucion-lgeepa-retrocesos",
+     "m": "Expansión Política",
+     "f": "2026-12-11"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
+   "id": "AG:489649249b40",
+   "detectado": "2026-12-03",
+   "actualizado": "2026-12-11",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "dictamen",
+   "etapa_nombre": "Dictamen en comisiones",
+   "probabilidad": 0.6,
+   "horizonte_meses": "1–4",
+   "titulo": "Aprueban en comisiones reforma de Rentas Justas: gobierno de CDMX deberá ampliar la vivienda asequible",
+   "url": "https://oem.com.mx/elsoldemexico/metropoli/aprueban-en-comisiones-reforma-de-rentas-justas-gobierno-de-cdmx-debera-ampliar-la-vivienda-asequible-33556187",
+   "medio": "El Sol de México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Ley de Rentas Justas en CDMX recibe más de 658 mil firmas ciudadanas en apoyo a la iniciativa",
+     "u": "https://www.infobae.com/mexico/2026/12/03/ley-de-rentas-justas-en-cdmx-recibe-mas-de-658-mil-firmas-ciudadanas-en-apoyo-a-la-iniciativa/",
+     "m": "Infobae México",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Aprueban en comisiones reforma de Rentas Justas: gobierno de CDMX deberá ampliar la vivienda asequible",
+     "u": "https://oem.com.mx/elsoldemexico/metropoli/aprueban-en-comisiones-reforma-de-rentas-justas-gobierno-de-cdmx-debera-ampliar-la-vivienda-asequible-33556187",
+     "m": "El Sol de México",
+     "f": "2026-12-11"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-04"
+   ]
+  },
+  {
+   "id": "AG:b39ac9727290",
+   "detectado": "2026-12-11",
+   "actualizado": "2026-12-11",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "estatal",
+   "etapa": "dictamen",
+   "etapa_nombre": "Dictamen en comisiones",
+   "probabilidad": 0.6,
+   "horizonte_meses": "1–4",
+   "titulo": "Aprueban en comisiones del Congreso de Tabasco reforma a la Ley del ISSET; eliminan edad mínima de 64 años – Novedades de Tabasco",
+   "url": "https://novedadesdetabasco.com.mx/2026/12/11/aprueban-en-comisiones-del-congreso-de-tabasco-reforma-a-la-ley-del-isset-eliminan-edad-minima-de-64-anos/",
+   "medio": "novedadesdetabasco.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aprueban en comisiones del Congreso de Tabasco reforma a la Ley del ISSET; eliminan edad mínima de 64 años – Novedades de Tabasco",
+     "u": "https://novedadesdetabasco.com.mx/2026/12/11/aprueban-en-comisiones-del-congreso-de-tabasco-reforma-a-la-ley-del-isset-eliminan-edad-minima-de-64-anos/",
+     "m": "novedadesdetabasco.com.mx",
+     "f": "2026-12-11"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-04"
+   ]
+  },
+  {
    "id": "AG:f220ea1d83cf",
    "detectado": "2026-12-11",
    "actualizado": "2026-12-11",
@@ -437,6 +597,40 @@
     }
    ],
    "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:ead3a3ad9301",
+   "detectado": "2026-12-11",
+   "actualizado": "2026-12-11",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Ajusta Uach jornadas de veladores conforme a nueva ley",
+   "url": "https://laopcion.com.mx/local/ajusta-uach-jornadas-de-veladores-conforme-a-nueva-ley-20261211-535130.html",
+   "medio": "laopcion.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "trabajo"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Ajusta Uach jornadas de veladores conforme a nueva ley",
+     "u": "https://laopcion.com.mx/local/ajusta-uach-jornadas-de-veladores-conforme-a-nueva-ley-20261211-535130.html",
+     "m": "laopcion.com.mx",
+     "f": "2026-12-11"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
    "ventana": [
     "2027-01",
     "2027-09"
@@ -679,54 +873,6 @@
      "t": "Diputados aprueban nueva ley ambiental y sustituyen legislación vigente desde 1988",
      "u": "https://www.razon.com.mx/mexico/2026/12/09/diputados-aprueban-nueva-ley-ambiental-y-sustituyen-legislacion-vigente-desde-1988/",
      "m": "razon.com.mx",
-     "f": "2026-12-10"
-    }
-   ],
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-03"
-   ]
-  },
-  {
-   "id": "AG:98fabb80547a",
-   "detectado": "2026-12-10",
-   "actualizado": "2026-12-10",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "aprobada_camara",
-   "etapa_nombre": "Aprobada en una cámara (minuta)",
-   "probabilidad": 0.8,
-   "horizonte_meses": "1–3",
-   "titulo": "Concretan reforma a aseguradoras; Diputados avalan cambios del Senado y la envían al Ejecutivo – Periódico Zócalo",
-   "url": "https://www.zocalo.com.mx/concretan-reforma-a-aseguradoras-diputados-avalan-cambios-del-senado-y-la-envian-al-ejecutivo/",
-   "medio": "zocalo.com.mx",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [
-    "seguros"
-   ],
-   "temas": [
-    "medio_ambiente"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Ambientalistas alertan que nueva ley ambiental debilita la protección de los ecosistemas – Periódico Zócalo",
-     "u": "https://www.zocalo.com.mx/ambientalistas-alertan-que-nueva-ley-ambiental-debilita-la-proteccion-de-los-ecosistemas/",
-     "m": "zocalo.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Aprueba Senado de la República reforma a la Ley federal sobre Monumentos y Zonas Arqueológicos – Periódico Zócalo",
-     "u": "https://www.zocalo.com.mx/aprueba-senado-de-la-republica-reforma-a-la-ley-federal-sobre-monumentos-y-zonas-arqueologicos/",
-     "m": "zocalo.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Concretan reforma a aseguradoras; Diputados avalan cambios del Senado y la envían al Ejecutivo – Periódico Zócalo",
-     "u": "https://www.zocalo.com.mx/concretan-reforma-a-aseguradoras-diputados-avalan-cambios-del-senado-y-la-envian-al-ejecutivo/",
-     "m": "zocalo.com.mx",
      "f": "2026-12-10"
     }
    ],
@@ -2021,40 +2167,6 @@
    "ventana": [
     "2027-01",
     "2027-08"
-   ]
-  },
-  {
-   "id": "AG:489649249b40",
-   "detectado": "2026-12-03",
-   "actualizado": "2026-12-03",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "iniciativa",
-   "etapa_nombre": "Iniciativa presentada",
-   "probabilidad": 0.15,
-   "horizonte_meses": "3–18",
-   "titulo": "Ley de Rentas Justas en CDMX recibe más de 658 mil firmas ciudadanas en apoyo a la iniciativa",
-   "url": "https://www.infobae.com/mexico/2026/12/03/ley-de-rentas-justas-en-cdmx-recibe-mas-de-658-mil-firmas-ciudadanas-en-apoyo-a-la-iniciativa/",
-   "medio": "Infobae México",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "vivienda"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Ley de Rentas Justas en CDMX recibe más de 658 mil firmas ciudadanas en apoyo a la iniciativa",
-     "u": "https://www.infobae.com/mexico/2026/12/03/ley-de-rentas-justas-en-cdmx-recibe-mas-de-658-mil-firmas-ciudadanas-en-apoyo-a-la-iniciativa/",
-     "m": "Infobae México",
-     "f": "2026-12-03"
-    }
-   ],
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-03",
-    "2028-05"
    ]
   },
   {
