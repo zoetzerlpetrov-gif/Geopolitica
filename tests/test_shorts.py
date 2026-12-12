@@ -453,6 +453,10 @@ def test_clima_descarta_al_club_huracan_y_el_clima_de_negocios():
     nota = lambda t, u: {"t": t, "m": u, "u": f"https://{u}", "f": AHORA.isoformat(), "s": ["clima"]}  # noqa: E731
     noticiero = {"notas": [nota("Matías Biscay asume como director técnico de Huracán", "a"),
                            nota("Mejora el clima de negocios en México según la Coparmex", "b"),
+                           {**nota("Nuevo rumbo: Matías Biscay al mando de Galíndez y Caicedo en Huracán", "futbolizados.com"),
+                            "u": "https://futbolizados.com/108532/nuevo-rumbo-matias-biscay-al-mando-de-galindez-y-caicedo-en-huracan/"},
+                           {**nota("Biscay asumió su primer desafío en Huracán", "eldia.com"),
+                            "u": "https://www.eldia.com/deportes/biscay-asumio-su-primer-desafio-en-huracan-deportes_1797057477"},
                            nota("Frente frío 11 se desplaza de México y temperaturas suben ligeramente", "c"),
                            nota("Las inundaciones provocadas por El Niño afectan a miles de ecuatorianos", "d"),
                            nota("Pronóstico: lluvias fuertes en Chiapas y Oaxaca este fin de semana", "e")]}
