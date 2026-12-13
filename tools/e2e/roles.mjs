@@ -78,6 +78,9 @@ async function tocarObjeto(page, capasToque, fuente) {
     }
     return { sin: true };
   }, capasToque).catch(() => null);
+  // El contador del menú se llena antes de que el mapa dibuje los puntos: espera hasta 8 s a que haya alguno dibujado.
+  await page.waitForFunction((ls) => { const m = globalThis.__e2e?.map; if (!m) return true; const c = ls.filter((l) => m.getLayer(l));
+    return c.length > 0 && m.queryRenderedFeatures({ layers: c }).length > 0; }, capasToque, { timeout: 8000, polling: 250 }).catch(() => {});
   let punto = await buscar(), camara = null;
   if (punto?.sin && fuente) {
     camara = await page.evaluate(async (src) => {
