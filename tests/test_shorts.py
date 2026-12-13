@@ -1,6 +1,7 @@
 """Shorts temáticos de YouTube (tools/shorts): paletas legibles, tema rotativo, filtros de titulares y subida privada."""
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 
@@ -462,3 +463,24 @@ def test_clima_descarta_al_club_huracan_y_el_clima_de_negocios():
                            nota("Pronóstico: lluvias fuertes en Chiapas y Oaxaca este fin de semana", "e")]}
     items = S.elegir_de(tema, noticiero, 3, ahora=AHORA)
     assert [i["url"] for i in items] == ["https://c", "https://d", "https://e"]
+
+
+def test_temas_ligeros_y_ciber_descartan_notas_de_otro_tema():
+    # 13-dic-2026: «Gastronomía y viajes» leyó el escándalo de jugadores del Chelsea y un robo a un restaurante; «Clima» el
+    # título de River Plate («sequía de títulos»); tecnología, cultura y ciberseguridad tenían notas de otros temas.
+    temas = {t["seccion"]: t for t in S.config()["temas"]}
+    pasa = lambda sec, t: bool(re.search(temas[sec]["requiere"], S.normal(t))) and not re.search(temas[sec].get("excluye") or "$^", S.normal(t))  # noqa: E731
+    casos = [("gastronomia_viajes", "'Bad boys': jugadores del Chelsea que metieron mujeres a un hotel simulan que son esposados al festejar un gol", False),
+             ("gastronomia_viajes", "Cae banda tras robar 120 mil pesos a restaurante de Cumbres en Monterrey", False),
+             ("gastronomia_viajes", "Lenia Batres solicita que se haga pública la información sobre sus viajes y viáticos", False),
+             ("gastronomia_viajes", "Presenta Sheinbaum plan de turismo comunitario sin intermediarios", True),
+             ("clima", "River Plate se proclama campeón en Argentina y pone fin a su sequía de títulos", False),
+             ("clima", "Hasta cuándo seguirán las lluvias en Buenos Aires, según el Servicio Meteorológico Nacional", True),
+             ("tecnologia", "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?", False),
+             ("tecnologia", "Banxico advierte de un nuevo riesgo para los bancos: que miles de IA retiren el dinero", True),
+             ("cultura", "Norma de la Cruz evita explicar doble nacionalidad y fotografía en festejo de López Obrador", False),
+             ("cultura", "Lleva Lotería Nacional Museo de la Suerte a Tehuacán, Puebla", True),
+             ("ciberseguridad", "Detenidos 5 miembros de organización especializada en robos con fuerza, hurtos y estafa, uno en Toledo", False),
+             ("ciberseguridad", "Casos de robos y estafas a través de la banca digital suben en 129%", True)]
+    for sec, titulo, esperado in casos:
+        assert pasa(sec, titulo) == esperado, (sec, titulo)
