@@ -99,9 +99,12 @@ async function tocarObjeto(page, capasToque, fuente) {
   // El contador del menú se llena antes de que el mapa dibuje los puntos: espera hasta 8 s a que haya alguno dibujado.
   await page.waitForFunction((ls) => { const m = globalThis.__e2e?.map; if (!m) return true; const c = ls.filter((l) => m.getLayer(l));
     return c.length > 0 && m.queryRenderedFeatures({ layers: c }).length > 0; }, capasToque, { timeout: 8000, polling: 250 }).catch(() => {});
-  let punto = await buscar(), camara = null;
+  // La vista de antes se guarda siempre: al tocar un objeto la app acerca el mapa (p. ej. un sismo, a zoom 11) y al cerrar
+  // la ficha no siempre regresa; sin esto las capas siguientes se probaban desde esa vista cerrada (13-dic-2026).
+  const camara = await page.evaluate(() => { const m = globalThis.__e2e?.map; return m ? { center: m.getCenter().toArray(), zoom: m.getZoom(), pitch: m.getPitch(), bearing: m.getBearing() } : null; }).catch(() => null);
+  let punto = await buscar();
   if (punto?.sin && fuente) {
-    camara = await page.evaluate(async (src) => {
+    const acerco = await page.evaluate(async (src) => {
       const m = globalThis.__e2e.map;
       if (!m.getSource(src)) return null;
       const fs = m.querySourceFeatures(src);
@@ -111,16 +114,21 @@ async function tocarObjeto(page, capasToque, fuente) {
         const hojas = await m.getSource(src).getClusterLeaves(grupo.properties.cluster_id, 1, 0).catch(() => []);
         coord = hojas[0]?.geometry?.coordinates;
       }
-      if (!coord) return null;
-      const antes = { center: m.getCenter(), zoom: m.getZoom(), pitch: m.getPitch(), bearing: m.getBearing() };
+      if (!coord) return false;
       m.jumpTo({ center: coord, zoom: 11, pitch: 0 });
       await new Promise((ok) => { m.once("idle", ok); setTimeout(ok, 6000); });
-      return antes;
-    }, fuente).catch(() => null);
-    if (camara) punto = await buscar();
+      return true;
+    }, fuente).catch(() => false);
+    if (acerco) punto = await buscar();
   }
   // Sin devolver nada: jumpTo regresa el mapa completo y Playwright lo copiaba a la prueba (2 a 4 GB por toque, 13-dic-2026).
-  const volver = () => camara && page.evaluate((c) => { globalThis.__e2e.map.jumpTo(c); }, camara).catch(() => {});
+  // Al cerrar la ficha la app regresa con una animación de 1 s: se espera a que termine antes de poner la cámara de antes.
+  const volver = () => camara && page.evaluate(async (c) => {
+    const m = globalThis.__e2e.map;
+    await new Promise((ok) => setTimeout(ok, 1200));
+    m.stop(); m.jumpTo(c);
+    await new Promise((ok) => { m.once("idle", ok); setTimeout(ok, 5000); });
+  }, camara).catch(() => {});
   if (!punto) { await volver(); return null; }
   if (punto.sin) { await volver(); return "sin objeto visible"; }
   await page.evaluate(() => { const f = document.getElementById("ficha"); if (f) { f.hidden = true; const t = document.getElementById("ficha-titulo"); if (t) t.textContent = ""; } });
