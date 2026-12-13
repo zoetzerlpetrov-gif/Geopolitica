@@ -119,7 +119,8 @@ async function tocarObjeto(page, capasToque, fuente) {
     }, fuente).catch(() => null);
     if (camara) punto = await buscar();
   }
-  const volver = () => camara && page.evaluate((c) => globalThis.__e2e.map.jumpTo(c), camara).catch(() => {});
+  // Sin devolver nada: jumpTo regresa el mapa completo y Playwright lo copiaba a la prueba (2 a 4 GB por toque, 13-dic-2026).
+  const volver = () => camara && page.evaluate((c) => { globalThis.__e2e.map.jumpTo(c); }, camara).catch(() => {});
   if (!punto) { await volver(); return null; }
   if (punto.sin) { await volver(); return "sin objeto visible"; }
   await page.evaluate(() => { const f = document.getElementById("ficha"); if (f) { f.hidden = true; const t = document.getElementById("ficha-titulo"); if (t) t.textContent = ""; } });
