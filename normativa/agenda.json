@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-12T17:20:25Z",
+ "generado_utc": "2026-12-13T05:47:04Z",
  "agregadas_hoy": 0,
  "resumen": {
   "en_curso": 81,
@@ -206,6 +206,18 @@
    "estado": "en curso",
    "notas": [
     {
+     "t": "Diputados avalan la reforma de gastos médicos, pero anuncian que realizarán \"adecuaciones\" en febrero",
+     "u": "https://politica.expansion.mx/congreso/2026/12/10/diputados-avalan-la-reforma-de-gastos-medicos",
+     "m": "Expansión Política",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Diputados aprueban modificaciones a reforma de seguros de gastos médicos; pasa al Ejecutivo para su promulgación",
+     "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-modificaciones-a-reforma-de-seguros-de-gastos-medicos-pasa-el-ejecutivo-para-su-promulgacion-33535829",
+     "m": "El Sol de México",
+     "f": "2026-12-10"
+    },
+    {
      "t": "Diputados aprueban en lo general modificaciones a reforma de seguros de gastos médicos",
      "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-modificaciones-en-reforma-de-seguros-de-gastos-medicos-mayores-33535829",
      "m": "El Sol de México",
@@ -239,18 +251,6 @@
      "t": "Senado avala reforma a seguros de gastos médicos mayores – Periódico Zócalo",
      "u": "https://www.zocalo.com.mx/senado-avala-reforma-a-seguros-de-gastos-medicos-mayores/",
      "m": "zocalo.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Senado aprueba reforma a seguros de gastos médicos con cúmulo de cambios",
-     "u": "https://mvsnoticias.com/nacional/2026/12/9/senado-aprueba-reforma-a-seguros-de-gastos-medicos-con-cumulo-de-cambios-756389.html",
-     "m": "MVS Noticias",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Senado aprueba reforma a seguros de gastos médicos mayores: ¿qué cambia y cómo te beneficia?",
-     "u": "https://www.ejecentral.com.mx/nuestro-eje/senado-aprueba-reforma-a-seguros-de-gastos-medicos-mayores-que-cambia-y-como-te-beneficia",
-     "m": "ejecentral.com.mx",
      "f": "2026-12-10"
     }
    ],
