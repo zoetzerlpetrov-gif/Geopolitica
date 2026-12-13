@@ -120,7 +120,13 @@ async function tocarObjeto(page, capasToque, fuente) {
     if (camara) punto = await buscar();
   }
   // Sin devolver nada: jumpTo regresa el mapa completo y Playwright lo copiaba a la prueba (2 a 4 GB por toque, 13-dic-2026).
-  const volver = () => camara && page.evaluate((c) => { globalThis.__e2e.map.jumpTo(c); }, camara).catch(() => {});
+  // Al cerrar la ficha la app regresa con una animación de 1 s: se espera a que termine antes de poner la cámara de antes.
+  const volver = () => camara && page.evaluate(async (c) => {
+    const m = globalThis.__e2e.map;
+    await new Promise((ok) => setTimeout(ok, 1200));
+    m.stop(); m.jumpTo(c);
+    await new Promise((ok) => { m.once("idle", ok); setTimeout(ok, 5000); });
+  }, camara).catch(() => {});
   if (!punto) { await volver(); return null; }
   if (punto.sin) { await volver(); return "sin objeto visible"; }
   await page.evaluate(() => { const f = document.getElementById("ficha"); if (f) { f.hidden = true; const t = document.getElementById("ficha-titulo"); if (t) t.textContent = ""; } });
