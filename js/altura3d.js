@@ -75,7 +75,9 @@ export class Altura3D {
     const m = this.map, out = [], vistos = new Set();
     const leer = (src, fn) => { if (!m.getSource(src)) return; for (const f of m.querySourceFeatures(src)) { if (!this.visible(src, f.properties)) continue; const o = fn(f); if (o && !vistos.has(o.id) && out.length < this.max) { vistos.add(o.id); out.push(o); } } };
     leer("mov-aeronaves", (f) => {
-      let fila; try { fila = JSON.parse(f.properties.f); } catch { return null; }
+      // MapLibre 6 entrega el arreglo tal cual; MapLibre 5 lo entregaba como texto JSON.
+      let fila = f.properties.f; if (typeof fila === "string") { try { fila = JSON.parse(fila); } catch { return null; } }
+      if (!Array.isArray(fila)) return null;
       const [lon, lat] = f.geometry.coordinates;
       return { id: `a${f.properties.id}`, tipo: "avion", lon, lat, alt: fila[4], color: "#E0A100" };
     });

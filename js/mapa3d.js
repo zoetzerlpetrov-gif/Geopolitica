@@ -6,6 +6,36 @@
 import * as THREE from "../vendor/three/three.module.min.js";
 import { RoomEnvironment } from "../vendor/three/RoomEnvironment.js";
 
+const RADIO_TIERRA = 6371008.8;  // el mismo que usa MapLibre
+/**
+ * Matriz del modelo en el punto (la misma cuenta que `transform.getMatrixForModel` de MapLibre 5). MapLibre 6 ya no
+ * expone `map.transform` (26-nov-2026): sin esto, la vista 3D de un avión o barco fallaba en cada cuadro.
+ */
+export function matrizModelo(map, lngLat, altitud = 0, datos = null) {
+  const tr = map.transform;
+  if (typeof tr?.getMatrixForModel === "function") return tr.getMatrixForModel(lngLat, altitud);
+  const [lng, lat] = Array.isArray(lngLat) ? lngLat : [lngLat.lng, lngLat.lat];
+  const m = new THREE.Matrix4();
+  // Con zoom alto el globo se dibuja plano: cuenta lo que MapLibre está dibujando (projectionTransition 1 = globo).
+  const globo = datos && typeof datos.projectionTransition === "number" ? datos.projectionTransition > 0.5 : map.getProjection?.()?.type === "globe";
+  if (globo) {
+    const e = 1 / RADIO_TIERRA;
+    m.makeRotationY((lng / 180) * Math.PI)
+      .multiply(new THREE.Matrix4().makeRotationX((-lat / 180) * Math.PI))
+      .multiply(new THREE.Matrix4().makeTranslation(0, 0, 1 + altitud / RADIO_TIERRA))
+      .multiply(new THREE.Matrix4().makeRotationX(Math.PI / 2))
+      .multiply(new THREE.Matrix4().makeScale(e, e, e));
+  } else {
+    const mc = globalThis.maplibregl.MercatorCoordinate.fromLngLat({ lng, lat }, altitud);
+    const e = mc.meterInMercatorCoordinateUnits();
+    m.makeTranslation(mc.x, mc.y, mc.z)
+      .multiply(new THREE.Matrix4().makeRotationZ(Math.PI))
+      .multiply(new THREE.Matrix4().makeRotationX(Math.PI / 2))
+      .multiply(new THREE.Matrix4().makeScale(-e, e, e));
+  }
+  return m.toArray();
+}
+
 const MOVIMIENTO_REDUCIDO = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 const azar = (a, b) => a + Math.random() * (b - a);
 
@@ -1092,7 +1122,7 @@ class CapaModelo {
     s.animar?.(this.t, dt);
     let metros = s.metros || 1;
     if (s.pantalla) metros = Math.max(1, (s.pantalla.px * metrosPorPixel(this.lngLat[1], this.map.getZoom())) / s.pantalla.unidades);
-    const mm = this.map.transform.getMatrixForModel(this.lngLat, this.altitud);
+    const mm = matrizModelo(this.map, this.lngLat, this.altitud, args.defaultProjectionData);
     const mvp = new THREE.Matrix4().fromArray(args.defaultProjectionData.mainMatrix).multiply(new THREE.Matrix4().fromArray(mm).scale(new THREE.Vector3(metros, metros, metros)));
     this.camara.projectionMatrix.copy(mvp);
     this.camara.projectionMatrixInverse.copy(mvp).invert();

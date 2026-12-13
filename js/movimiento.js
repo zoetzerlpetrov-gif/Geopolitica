@@ -385,6 +385,17 @@ function avionesSinteticos(n) {
 }
 
 /** Fila compacta + nombres de campo → objeto (las instantáneas viejas traen menos campos). */
+/**
+ * Fila de un objeto tocado en el mapa. MapLibre 5 entregaba los arreglos de las propiedades como texto JSON y MapLibre 6
+ * (desde el 26-nov-2026) los entrega como arreglo: con `JSON.parse` directo la ficha de aviones y buques dejó de abrirse.
+ */
+export function filaDeProps(props) {
+  const f = props?.f;
+  if (Array.isArray(f)) return f;
+  if (typeof f === "string") { try { const x = JSON.parse(f); return Array.isArray(x) ? x : null; } catch { return null; } }
+  return null;
+}
+
 export function vueloDeFila(f, campos) {
   const v = {};
   campos.forEach((c, i) => { v[c] = f[i]; });
@@ -407,7 +418,7 @@ export function htmlFichaMovil({ tipo, props, generado }, catalogo) {
       <dt>Fuente</dt><dd><a href="https://celestrak.org/satcat/search.php?CATNR=${encodeURIComponent(norad)}" target="_blank" rel="noopener noreferrer">CelesTrak</a></dd></dl>
       <p class="meta">Posición calculada en tu navegador a partir de elementos orbitales públicos; puede desviarse varios km.</p>`;
   }
-  const f = JSON.parse(props.f);
+  const f = filaDeProps(props) || [];
   if (tipo === "aeronaves") {
     const [hex, cs, , , alt, rumbo, vel, st, pais] = f;
     return `<h3 id="ficha-titulo">${htmlBandera(paisDeHex(hex))}${esc(cs || hex)}</h3>
