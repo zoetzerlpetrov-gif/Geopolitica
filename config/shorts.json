@@ -15,7 +15,9 @@
     "turismo"
    ],
    "icono": "🍽️",
-   "ligero": true
+   "ligero": true,
+   "requiere": "\\b(gastronom\\w*|restaurantes?|comida|platillos?|cocina|chefs?|recetas?|tacos?|mole|cafe|vinos?|cerveza|mezcal|tequila|postres?|panader\\w*|viaj\\w*|turis\\w*|vuelos?|aerolineas?|aeropuertos?|hoteles?|hospedaje|destinos?|playas?|vacaciones|pueblos? magicos?|museos?|cruceros?|parques? nacionales?|food|travel\\w*|touris\\w*|airlines?|flights?|hotels?|cuisine|recipes?|beach(es)?)\\b",
+   "excluye": "\\b(robo|robar|roban|robaron|asalt\\w*|banda|detenid\\w*|asesin\\w*|balacera|extorsi\\w*|secuestr\\w*|homicidio|futbol\\w*|deportes?|sports?|gol(es)?|jugador(es)?|liga|club|torneo|campeonato|campeon(a|es)?|titulos?|penal(es|tis)?|copa|supercopa|partido|estadio|entrenador|fichaje|director tecnico|viaticos|ministr[ao]s?|diputad\\w*|senador\\w*|funcionari\\w*|lenia batres)\\b"
   },
   {
    "seccion": "espectaculos",
@@ -39,7 +41,8 @@
     "innovacion"
    ],
    "icono": "🤖",
-   "ligero": true
+   "ligero": true,
+   "requiere": "\\b(tecnolog\\w*|ia|inteligencia artificial|ai|chatgpt|openai|gemini|google|apple|microsoft|meta|amazon|nvidia|samsung|tesla|spacex|celular(es)?|smartphones?|iphone|android|apps?|aplicaci\\w+|software|internet|redes sociales|robots?|robotica|chips?|semiconductor\\w*|computadoras?|startups?|5g|satelit\\w*|ciber\\w*|digital(es)?|algoritmo\\w*|videojuegos?|tech|technology|artificial intelligence)\\b"
   },
   {
    "seccion": "cultura",
@@ -51,7 +54,9 @@
     "arte"
    ],
    "icono": "🎭",
-   "ligero": true
+   "ligero": true,
+   "requiere": "\\b(cultur\\w*|museos?|arte|artistas?|exposici\\w+|libros?|literatura|escritor\\w*|novelas?|poes\\w*|poetas?|teatro|danza|ballet|musica|musicos?|conciertos?|orquesta|opera|cine|peliculas?|festival\\w*|patrimonio|arqueolog\\w*|tradici\\w+|feria del libro|pintur\\w*|fotograf\\w*|zona arqueologica)\\b",
+   "excluye": "\\b(lopez obrador|amlo|sheinbaum|morena|diputad\\w*|senador\\w*|nacionalidad|candidat\\w*|eleccion\\w*|precampan\\w*)\\b"
   },
   {
    "seccion": "salud",
@@ -122,7 +127,7 @@
    ],
    "icono": "⛅",
    "requiere": "\\b(clima|lluvias?|llueve|tormentas?|frente frio|temperaturas?|calor|frio|heladas?|nevadas?|granizo|huracan(es)?|ciclon(es)?|tifon|onda tropical|inundaci\\w+|sequias?|el nino|la nina|pronostico|meteorolog\\w*|smn|conagua|vientos?|niebla|weather|storms?|hurricanes?|typhoons?|cyclones?|floods?|flooding|droughts?|heat ?waves?|rain|snow|tornados?)\\b",
-   "excluye": "\\b(club|director tecnico|dt|futbol\\w*|deportes?|sports?|espn|ole|tyc|liga|gol(es)?|torneo|campeonato|jugador(es)?|fichaje|partido|estadio|entrenador|clima (politico|de negocios|laboral|de inversion|social|empresarial)|climate fund)\\b"
+   "excluye": "\\b(futbol\\w*|deportes?|sports?|gol(es)?|jugador(es)?|liga|club|torneo|campeonato|campeon(a|es)?|titulos?|penal(es|tis)?|copa|supercopa|partido|estadio|entrenador|fichaje|director tecnico|espn|ole|tyc|river plate|boca juniors|clima (politico|de negocios|laboral|de inversion|social|empresarial)|climate fund)\\b"
   },
   {
    "seccion": "ciberseguridad",
@@ -133,7 +138,8 @@
     "estafas",
     "prevencion"
    ],
-   "icono": "🛡️"
+   "icono": "🛡️",
+   "requiere": "\\b(ciber\\w*|hacke\\w*|hackers?|malware|ransomware|phishing|smishing|vishing|virus informatico|filtraci\\w+|datos personales|contrasenas?|estafas? (digital\\w*|telefonic\\w*|en linea|virtual\\w*)|fraudes? (digital\\w*|en linea|cibernetic\\w*|bancari\\w*|telefonic\\w*)|banca (digital|en linea|movil)|suplant\\w*|whatsapp|sms|correos? electronicos?|enlaces?|apps?|aplicaci\\w+|internet|en linea|online|deepfakes?|inteligencia artificial|ia|cuentas? bancarias?|tarjetas?|clonaci\\w+|spoofing|cyber\\w*|data breach|scam\\w*|hack\\w*)\\b"
   },
   {
    "seccion": "agenda2030",
