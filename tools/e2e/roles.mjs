@@ -40,12 +40,23 @@ function paginasDe(rol) {
 }
 
 /** Errores de la página: JavaScript, consola y datos propios con HTTP ≥ 400 o sin respuesta. */
+// 13-dic-2026: un error repetido en cada cuadro del mapa llenó 4 GB de memoria y la prueba se cayó sin informe.
+// Cada mensaje se guarda una sola vez con cuántas veces se repitió, y como máximo MAX_ERRORES distintos.
+const MAX_ERRORES = 400;
 function vigilar(page, errores) {
   const propio = (u) => u.startsWith(BASE);
-  page.on("pageerror", (e) => errores.push({ tipo: "js", msg: String(e.message || e).slice(0, 300) }));
-  page.on("console", (m) => { if (m.type() === "error" && !/favicon|ERR_BLOCKED_BY_CLIENT/.test(m.text())) errores.push({ tipo: "consola", msg: m.text().slice(0, 300) }); });
-  page.on("response", (r) => { if (propio(r.url()) && r.status() >= 400 && r.status() !== 304) errores.push({ tipo: "datos", msg: `HTTP ${r.status()} ${r.url().slice(BASE.length)}` }); });
-  page.on("requestfailed", (r) => { if (propio(r.url()) && !/aborted|ERR_ABORTED/.test(r.failure()?.errorText || "")) errores.push({ tipo: "red", msg: `${r.failure()?.errorText} ${r.url().slice(BASE.length)}` }); });
+  const vistos = new Map();
+  const anotar = (tipo, msg) => {
+    const k = `${tipo}|${msg}`, e = vistos.get(k);
+    if (e) { e.veces = (e.veces || 1) + 1; return; }
+    if (vistos.size >= MAX_ERRORES) return;
+    const nuevo = { tipo, msg };
+    vistos.set(k, nuevo); errores.push(nuevo);
+  };
+  page.on("pageerror", (e) => anotar("js", String(e.message || e).slice(0, 300)));
+  page.on("console", (m) => { if (m.type() === "error" && !/favicon|ERR_BLOCKED_BY_CLIENT/.test(m.text())) anotar("consola", m.text().slice(0, 300)); });
+  page.on("response", (r) => { if (propio(r.url()) && r.status() >= 400 && r.status() !== 304) anotar("datos", `HTTP ${r.status()} ${r.url().slice(BASE.length).replace(/([?&])t=\d+/, "$1t=…")}`); });
+  page.on("requestfailed", (r) => { if (propio(r.url()) && !/aborted|ERR_ABORTED/.test(r.failure()?.errorText || "")) anotar("red", `${r.failure()?.errorText} ${r.url().slice(BASE.length)}`); });
 }
 
 /** Marca/desmarca una casilla aunque esté dentro de un <details> cerrado (sin depender de que sea visible). */
@@ -303,7 +314,7 @@ function markdown(resultados, inicio) {
   for (const r of resultados) {
     const s = resumen(r);
     l.push(``, `## ${r.rol}`);
-    if (s.js.length) l.push(``, `Errores de JavaScript:`, ...[...new Set(s.js.map((e) => e.msg))].map((m) => `- ${m}`));
+    if (s.js.length) l.push(``, `Errores de JavaScript:`, ...s.js.map((e) => `- ${e.msg}${e.veces > 1 ? ` (×${e.veces})` : ""}`));
     if (s.vacias.length) l.push(``, `Capas vacías o sin datos:`, ...s.vacias.map((c) => `- ${c.nombre} → ${c.resultado}`));
     if (s.sinFicha.length) l.push(``, `Objetos tocados cuya ficha no se abrió:`, ...s.sinFicha.map((x) => `- ${x.n}`));
     if (s.pegadas.length) l.push(``, `Imágenes que no se quitaron:`, ...s.pegadas.map((i) => `- ${i.id}`));
