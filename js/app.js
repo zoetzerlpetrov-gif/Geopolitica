@@ -9,7 +9,7 @@ import { iniciarRefresco } from "./refresh.js";
 import { iniciarCacheAplicacion, mantenerSeleccion } from "./actualizacion-app.js";
 import { GestorCapas, familiasDibujables, htmlFichaEntidad, etiquetaEstado, PRESUPUESTO_CAPAS } from "./capas.js?v=146";
 import * as seg from "./seguimiento.js";
-import { Movimiento, htmlFichaMovil, vueloDeFila, proyectar, SUB } from "./movimiento.js";
+import { Movimiento, htmlFichaMovil, vueloDeFila, filaDeProps, proyectar, SUB } from "./movimiento.js";
 import { Imagenes, IMAGENES, ayerUTC, haceDias } from "./imagenes.js";
 import { LineaTiempo } from "./linea-tiempo.js";
 import * as cuaderno from "./cuaderno.js";
@@ -618,7 +618,7 @@ async function abrirObjetoMovil(o, catalogo) {
   if (o.tipo === "satelites") return abrirSatelite(o, catalogo);
   if (o.tipo !== "aeronaves" || !o.campos) { trayectoria?.limpiar(); abrirFichaHtml(htmlFichaMovil(o, catalogo)); return; }
   const V = await import("./vuelos.js");
-  const v = vueloDeFila(JSON.parse(o.props.f), o.campos);
+  const v = vueloDeFila(filaDeProps(o.props) || [], o.campos);
   if (o.coords) [v.lon, v.lat] = o.coords; // posición proyectada que se ve en el mapa
   vueloAbierto = v;
   const cat = catalogo.categorias.find((c) => c.id === "aeronaves");
@@ -650,7 +650,7 @@ function encuadrar(caja, maxZoom) {
 
 async function abrirBuque(o, catalogo) {
   const [B, V] = await Promise.all([import("./buques.js"), import("./vuelos.js")]);
-  const b = vueloDeFila(JSON.parse(o.props.f), o.campos);
+  const b = vueloDeFila(filaDeProps(o.props) || [], o.campos);
   if (o.coords) [b.lon, b.lat] = o.coords;
   const cat = catalogo.categorias.find((c) => c.id === "buques");
   const comunes = { subtipoNombre: SUB(cat, b.subtipo), edadMin: o.generado ? Math.round((Date.now() - new Date(o.generado).getTime()) / 60000) : null };

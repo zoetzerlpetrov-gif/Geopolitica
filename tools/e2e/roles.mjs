@@ -57,6 +57,36 @@ const alternar = (page, selector, valor) => page.evaluate(([s, v]) => {
   return true;
 }, [selector, valor]);
 
+/**
+ * Toca en el mapa un objeto de la capa (zona de toque `capaToque`) y revisa que se abra su ficha (13-dic-2026: con MapLibre 6
+ * la ficha de aviones y buques dejó de abrirse y ninguna prueba tocaba objetos). Solo puntos fuera de los paneles.
+ * Devuelve «abre», «no abre», «sin objeto visible» o null si el sitio no expone el mapa.
+ */
+async function tocarObjeto(page, capasToque) {
+  const punto = await page.evaluate((ls) => {
+    const m = globalThis.__e2e?.map;
+    if (!m) return null;
+    const capas = ls.filter((l) => m.getLayer(l));
+    if (!capas.length) return { sin: true };
+    const c = m.getCanvas().getBoundingClientRect();
+    for (const f of m.queryRenderedFeatures({ layers: capas })) {
+      if (f.properties?.cluster || f.geometry?.type !== "Point") continue;
+      const q = m.project(f.geometry.coordinates), x = q.x + c.left, y = q.y + c.top;
+      if (x < c.left + 5 || y < c.top + 5 || x > c.right - 5 || y > c.bottom - 5) continue;
+      if (document.elementFromPoint(x, y) === m.getCanvas()) return { x, y };
+    }
+    return { sin: true };
+  }, capasToque).catch(() => null);
+  if (!punto) return null;
+  if (punto.sin) return "sin objeto visible";
+  await page.evaluate(() => { const f = document.getElementById("ficha"); if (f) { f.hidden = true; const t = document.getElementById("ficha-titulo"); if (t) t.textContent = ""; } });
+  await page.mouse.click(punto.x, punto.y);
+  const abre = await page.waitForFunction(() => { const f = document.getElementById("ficha"); return f && !f.hidden && (f.textContent || "").trim().length > 20; }, null, { timeout: 8000 })
+    .then(() => true).catch(() => false);
+  await page.evaluate(() => document.getElementById("ficha-cerrar")?.click()).catch(() => {});
+  return abre ? "abre" : "no abre";
+}
+
 /** Capas del mapa cuyo id empieza con alguno de los prefijos. */
 const capasMapa = (page, prefijos) => page.evaluate((p) => {
   const m = globalThis.__e2e?.map;
@@ -167,10 +197,12 @@ async function probarRol(navegador, rol) {
     if (!(await alternar(page, `[data-riesgo="${id}"]`, true))) { r.capas.push({ id, nombre, resultado: "deshabilitada" }); continue; }
     const marca = await page.waitForFunction((i) => { const t = document.getElementById(`rg-n-${i}`)?.textContent || ""; return t && t !== "cargando…" ? t : null; },
       id, { timeout: ESPERA_CAPA_MS }).then((h) => h.jsonValue()).catch(() => "sin respuesta en " + ESPERA_CAPA_MS / 1000 + " s");
+    // Solo Admin (tiene todas las capas): tocar un objeto y ver que abre su ficha.
+    const ficha = rol === "admin" ? await tocarObjeto(page, [`rg-${id}-toque`]) : null;
     await alternar(page, `[data-riesgo="${id}"]`, false);
     await page.waitForTimeout(150);
     const restos = await capasMapa(page, [`rg-${id}`, `riesgo-${id}`, `${id}-`]);
-    r.capas.push({ id, nombre, resultado: marca, ...(restos?.length ? { quedaron: restos } : {}), ...(r.errores.length > antes ? { errores: r.errores.slice(antes).map((e) => e.msg) } : {}) });
+    r.capas.push({ id, nombre, resultado: marca, ...(ficha ? { ficha } : {}), ...(restos?.length ? { quedaron: restos } : {}), ...(r.errores.length > antes ? { errores: r.errores.slice(antes).map((e) => e.msg) } : {}) });
   }
 
   // Imágenes satelitales: deben aparecer y desaparecer.
@@ -197,8 +229,9 @@ async function probarRol(navegador, rol) {
     const antes = r.errores.length;
     await alternar(page, `[data-mov="${id}"]`, true);
     await page.waitForTimeout(6000);
+    const ficha = await tocarObjeto(page, [`mov-${id}-toque`]);
     await alternar(page, `[data-mov="${id}"]`, false);
-    r.movimiento.push({ id, resultado: r.errores.length > antes ? "con errores" : "ok", ...(r.errores.length > antes ? { errores: r.errores.slice(antes).map((e) => e.msg) } : {}) });
+    r.movimiento.push({ id, resultado: r.errores.length > antes ? "con errores" : "ok", ...(ficha ? { ficha } : {}), ...(r.errores.length > antes ? { errores: r.errores.slice(antes).map((e) => e.msg) } : {}) });
   }
   await page.close();
 
@@ -227,21 +260,26 @@ function resumen(r) {
   const js = r.errores.filter((e) => e.tipo === "js" || e.tipo === "arranque");
   const parpadeo = (r.parpadeo_candados || 0) > 0 ? 1 : 0;
   const fallidas = (r.comprobaciones || []).filter((c) => !c.ok);
-  return { vacias, pegadas, sinImagen, paginasMal, js, parpadeo, fallidas, grave: js.length + pegadas.length + paginasMal.length + r.solo_admin_visible.length + parpadeo + fallidas.length };
+  // Objetos tocados cuya ficha no se abrió (capas y «en movimiento»).
+  const sinFicha = [...r.capas.map((c) => ({ ...c, n: c.nombre })), ...(r.movimiento || []).map((m) => ({ ...m, n: m.id }))].filter((x) => x.ficha === "no abre");
+  return { vacias, pegadas, sinImagen, paginasMal, js, parpadeo, fallidas, sinFicha,
+    grave: js.length + pegadas.length + paginasMal.length + r.solo_admin_visible.length + parpadeo + fallidas.length + sinFicha.length };
 }
 
 function markdown(resultados, inicio) {
   const l = [`# Pruebas integrales por rol`, ``, `Sitio: ${BASE} · inicio ${inicio} · fin ${new Date().toISOString()}`, ``];
-  l.push(`| Rol | Arranque | Capas probadas | Vacías o sin datos | Imágenes (pegadas / sin imagen) | Páginas con error | Errores JS | Solo admin visible |`, `|---|---|---|---|---|---|---|---|`);
+  l.push(`| Rol | Arranque | Capas probadas | Vacías o sin datos | Imágenes (pegadas / sin imagen) | Páginas con error | Errores JS | Solo admin visible | Fichas que no abren (tocadas) |`, `|---|---|---|---|---|---|---|---|---|`);
   for (const r of resultados) {
     const s = resumen(r);
-    l.push(`| ${r.rol} | ${r.arranque_s} s | ${r.capas.length} | ${s.vacias.length} | ${s.pegadas.length} / ${s.sinImagen.length} | ${s.paginasMal.length} | ${s.js.length} | ${r.solo_admin_visible.length} |`);
+    const tocadas = [...r.capas, ...(r.movimiento || [])].filter((x) => x.ficha === "abre" || x.ficha === "no abre").length;
+    l.push(`| ${r.rol} | ${r.arranque_s} s | ${r.capas.length} | ${s.vacias.length} | ${s.pegadas.length} / ${s.sinImagen.length} | ${s.paginasMal.length} | ${s.js.length} | ${r.solo_admin_visible.length} | ${s.sinFicha.length} (${tocadas}) |`);
   }
   for (const r of resultados) {
     const s = resumen(r);
     l.push(``, `## ${r.rol}`);
     if (s.js.length) l.push(``, `Errores de JavaScript:`, ...[...new Set(s.js.map((e) => e.msg))].map((m) => `- ${m}`));
     if (s.vacias.length) l.push(``, `Capas vacías o sin datos:`, ...s.vacias.map((c) => `- ${c.nombre} → ${c.resultado}`));
+    if (s.sinFicha.length) l.push(``, `Objetos tocados cuya ficha no se abrió:`, ...s.sinFicha.map((x) => `- ${x.n}`));
     if (s.pegadas.length) l.push(``, `Imágenes que no se quitaron:`, ...s.pegadas.map((i) => `- ${i.id}`));
     if (s.sinImagen.length) l.push(``, `Imágenes que no aparecieron en 30 s:`, ...s.sinImagen.map((i) => `- ${i.id}`));
     if (s.paginasMal.length) l.push(``, `Páginas con error:`, ...s.paginasMal.map((p) => `- ${p.pagina} (HTTP ${p.http}) ${p.errores.slice(0, 2).join(" · ")}`));

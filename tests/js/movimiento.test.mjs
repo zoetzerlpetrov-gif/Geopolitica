@@ -1,7 +1,7 @@
 // Pruebas de la lógica de capas en movimiento (sin navegador).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { proyectar, recortar, MAX_OBJETOS } from "../../js/movimiento.js";
+import { proyectar, recortar, MAX_OBJETOS, filaDeProps, vueloDeFila } from "../../js/movimiento.js";
 
 test("proyectar: 800 km/h hacia el norte durante 1 h avanza ~7.2° de latitud", () => {
   const [lon, lat] = proyectar(-99, 19, 0, 800, 3600);
@@ -76,4 +76,14 @@ test("productos diarios: se elige el día más completo de los últimos 3 (no el
   const iguales = async () => ({ ok: true, tipo: "image/png", bytes: 30000 });
   assert.equal(await mejorDia(IMAGENES.no2_tropomi, iguales, new Date("2026-10-17T16:00:00Z")), "2026-10-16");  // a igual tamaño, el más reciente
   assert.equal(await mejorDia(IMAGENES.no2_tropomi, async () => ({ ok: false }), new Date("2026-10-17T16:00:00Z")), "2026-10-16");
+});
+
+test("filaDeProps: MapLibre 6 entrega el arreglo y MapLibre 5 el texto JSON (13-dic-2026: la ficha de aviones y buques no abría)", () => {
+  const fila = ["4b1805", "SWR1234", -99.1, 19.4, 10000, 90, 800, "comercial"];
+  assert.deepEqual(filaDeProps({ f: fila }), fila);
+  assert.deepEqual(filaDeProps({ f: JSON.stringify(fila) }), fila);
+  assert.equal(filaDeProps({ f: "sint708,TE" }), null);  // lo que hacía fallar JSON.parse con un arreglo
+  assert.equal(filaDeProps({}), null);
+  const campos = ["hex", "indicativo", "lon", "lat", "alt_m", "rumbo", "vel_kmh", "subtipo"];
+  assert.equal(vueloDeFila(filaDeProps({ f: fila }), campos).indicativo, "SWR1234");
 });
