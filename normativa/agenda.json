@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-13T05:47:04Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-13T16:38:09Z",
+ "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 81,
-  "federal": 78,
+  "en_curso": 82,
+  "federal": 79,
   "estatal": 3,
   "publicadas": 2,
   "alta_probabilidad": 37,
   "por_sector": {
-   "sin sector": 57,
+   "sin sector": 58,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -22,7 +22,7 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 27,
+   "otros": 28,
    "energia": 9,
    "trabajo": 7,
    "medio_ambiente": 7,
@@ -178,6 +178,38 @@
  },
  "senales": [
   {
+   "id": "AG:1783457c8323",
+   "detectado": "2026-12-13",
+   "actualizado": "2026-12-13",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Protestan en Japón contra nueva ley que le prohíbe a la princesa Aiko convertirse en emperatriz",
+   "url": "https://latinus.us/mundo/2026/12/13/protestan-en-japon-contra-nueva-ley-que-le-prohibe-a-la-princesa-aiko-convertirse-en-emperatriz-185162.html",
+   "medio": "Latinus",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Protestan en Japón contra nueva ley que le prohíbe a la princesa Aiko convertirse en emperatriz",
+     "u": "https://latinus.us/mundo/2026/12/13/protestan-en-japon-contra-nueva-ley-que-le-prohibe-a-la-princesa-aiko-convertirse-en-emperatriz-185162.html",
+     "m": "Latinus",
+     "f": "2026-12-13"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
    "id": "AG:216c5d3feb05",
    "detectado": "2026-11-26",
    "actualizado": "2026-12-12",
@@ -206,51 +238,51 @@
    "estado": "en curso",
    "notas": [
     {
+     "t": "Diputados aprueban reforma a seguros de gastos médicos – Publimetro México",
+     "u": "https://www.publimetro.com.mx/nacional/2026/12/11/diputados-aprueban-reforma-seguros-gastos-medicos/",
+     "m": "publimetro.com.mx",
+     "f": "2026-12-11"
+    },
+    {
+     "t": "Diputados aprueban en lo general reforma a seguros de gastos médicos mayores",
+     "u": "https://cincoradio.com.mx/diputados-aprueban-en-lo-general-reforma-a-seguros-de-gastos-m-dicos-mayores-cr-9e0affe134e0d0e970540b7e78970c2a/",
+     "m": "cincoradio.com.mx",
+     "f": "2026-12-11"
+    },
+    {
+     "t": "Diputados aprueban reforma de seguros de gastos médicos",
+     "u": "https://www.sinembargo.mx/4918476/diputados-aprueban-reforma-en-materia-de-seguros-de-gastos-medicos-pasa-al-ejecutivo/",
+     "m": "sinembargo.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Cámara de Diputados aprueba reforma seguros médicos mayoritarios",
+     "u": "https://pulsoslp.com.mx/nacional/camara-de-diputados-aprueba-reforma-seguros-medicos-mayoritarios/2116717",
+     "m": "pulsoslp.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Diputados aprueban cambios a reforma de seguros médicos",
+     "u": "https://tribuna.com.mx/politica-y-economia/2026/12/10/camara-de-diputados-aprueba-modificaciones-a-la-reforma-de-seguros-de-gastos-medicos-mayores_733114/",
+     "m": "tribuna.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Concretan reforma a aseguradoras; Diputados avalan cambios del Senado y la envían al Ejecutivo – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/concretan-reforma-a-aseguradoras-diputados-avalan-cambios-del-senado-y-la-envian-al-ejecutivo/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Diputados aprueban sin cambios reforma a seguros de gastos médicos mayores",
+     "u": "https://mvsnoticias.com/nacional/2026/12/10/diputados-aprueban-sin-cambios-reforma-a-seguros-de-gastos-medicos-mayores-756465.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-10"
+    },
+    {
      "t": "Diputados avalan la reforma de gastos médicos, pero anuncian que realizarán \"adecuaciones\" en febrero",
      "u": "https://politica.expansion.mx/congreso/2026/12/10/diputados-avalan-la-reforma-de-gastos-medicos",
      "m": "Expansión Política",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Diputados aprueban modificaciones a reforma de seguros de gastos médicos; pasa al Ejecutivo para su promulgación",
-     "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-modificaciones-a-reforma-de-seguros-de-gastos-medicos-pasa-el-ejecutivo-para-su-promulgacion-33535829",
-     "m": "El Sol de México",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Diputados aprueban en lo general modificaciones a reforma de seguros de gastos médicos",
-     "u": "https://oem.com.mx/elsoldemexico/mexico/diputados-aprueban-modificaciones-en-reforma-de-seguros-de-gastos-medicos-mayores-33535829",
-     "m": "El Sol de México",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Aprueba Senado de la República reforma a la Ley federal sobre Monumentos y Zonas Arqueológicos – Periódico Zócalo",
-     "u": "https://www.zocalo.com.mx/aprueba-senado-de-la-republica-reforma-a-la-ley-federal-sobre-monumentos-y-zonas-arqueologicos/",
-     "m": "zocalo.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Senado aprueba en lo particular reforma de seguros médicos: pacientes pagarán diferencias por urgencias fuera de red",
-     "u": "https://www.infobae.com/mexico/2026/12/10/senado-aprueba-en-lo-particular-reforma-de-seguros-medicos-pacientes-pagaran-diferencias-por-urgencias-fuera-de-red/",
-     "m": "Infobae México",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Senado aprueba reforma a seguros médicos con cambios de Morena; regresa a Diputados",
-     "u": "https://www.razon.com.mx/mexico/2026/12/09/senado-aprueba-reforma-a-seguros-medicos-con-cambios-de-morena-regresa-a-diputados/",
-     "m": "razon.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "La Capital | Senado Avala Reforma A Seguros Medicos Pero Con Cambios",
-     "u": "https://www.lacapital.com.mx/noticia/116506-Senado_avala_reforma_a_seguros_medicos_pero_con_cambios",
-     "m": "lacapital.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Senado avala reforma a seguros de gastos médicos mayores – Periódico Zócalo",
-     "u": "https://www.zocalo.com.mx/senado-avala-reforma-a-seguros-de-gastos-medicos-mayores/",
-     "m": "zocalo.com.mx",
      "f": "2026-12-10"
     }
    ],
