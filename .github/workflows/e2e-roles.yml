@@ -84,6 +84,8 @@ jobs:
         env:
           BASE: http://127.0.0.1:8000
           PLAYWRIGHT_MODULE: /tmp/pw/node_modules/playwright
+          # 13-dic-2026: la prueba se quedó sin memoria con 4 GB; con más margen termina y su bitácora dice qué crece.
+          NODE_OPTIONS: --max-old-space-size=7168
           ROLES: ${{ inputs.roles || github.event.inputs.roles }}
         run: |
           [[ "$ROLES" =~ ^[a-z\ ]*$ ]] || { echo "Roles inválidos"; exit 1; }

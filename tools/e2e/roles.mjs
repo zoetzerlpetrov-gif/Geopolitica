@@ -43,6 +43,9 @@ function paginasDe(rol) {
 // 13-dic-2026: un error repetido en cada cuadro del mapa llenó 4 GB de memoria y la prueba se cayó sin informe.
 // Cada mensaje se guarda una sola vez con cuántas veces se repitió, y como máximo MAX_ERRORES distintos.
 const MAX_ERRORES = 400;
+const CUENTA = { consola: 0, solicitudes: 0, errores: 0 };
+/** Una línea por paso con la memoria de la prueba (13-dic-2026: se quedaba sin memoria sin decir dónde). */
+const bitacora = (paso) => console.log(`   ${paso} · memoria ${Math.round(process.memoryUsage().heapUsed / 1e6)} MB · consola ${CUENTA.consola} · solicitudes ${CUENTA.solicitudes} · errores JS ${CUENTA.errores}`);
 function vigilar(page, errores) {
   const propio = (u) => u.startsWith(BASE);
   const vistos = new Map();
@@ -53,6 +56,10 @@ function vigilar(page, errores) {
     const nuevo = { tipo, msg };
     vistos.set(k, nuevo); errores.push(nuevo);
   };
+  // Conteo de eventos de la página: si la memoria de la prueba crece, el registro por capa dice qué evento se dispara.
+  page.on("console", () => { CUENTA.consola++; });
+  page.on("request", () => { CUENTA.solicitudes++; });
+  page.on("pageerror", () => { CUENTA.errores++; });
   page.on("pageerror", (e) => anotar("js", String(e.message || e).slice(0, 300)));
   page.on("console", (m) => { if (m.type() === "error" && !/favicon|ERR_BLOCKED_BY_CLIENT/.test(m.text())) anotar("consola", m.text().slice(0, 300)); });
   page.on("response", (r) => { if (propio(r.url()) && r.status() >= 400 && r.status() !== 304) anotar("datos", `HTTP ${r.status()} ${r.url().slice(BASE.length).replace(/([?&])t=\d+/, "$1t=…")}`); });
@@ -239,6 +246,7 @@ async function probarRol(navegador, rol) {
     await alternar(page, `[data-riesgo="${id}"]`, false);
     await page.waitForTimeout(150);
     const restos = await capasMapa(page, [`rg-${id}`, `riesgo-${id}`, `${id}-`]);
+    bitacora(`capa ${id}: ${marca}${ficha ? ` · ficha ${ficha}` : ""}`);
     r.capas.push({ id, nombre, resultado: marca, ...(ficha ? { ficha } : {}), ...(restos?.length ? { quedaron: restos } : {}), ...(r.errores.length > antes ? { errores: r.errores.slice(antes).map((e) => e.msg) } : {}) });
   }
 
@@ -268,6 +276,7 @@ async function probarRol(navegador, rol) {
     await page.waitForTimeout(6000);
     const ficha = await tocarObjeto(page, [`mov-${id}-toque`], `mov-${id}`);
     await alternar(page, `[data-mov="${id}"]`, false);
+    bitacora(`movimiento ${id}${ficha ? `: ficha ${ficha}` : ""}`);
     r.movimiento.push({ id, resultado: r.errores.length > antes ? "con errores" : "ok", ...(ficha ? { ficha } : {}), ...(r.errores.length > antes ? { errores: r.errores.slice(antes).map((e) => e.msg) } : {}) });
   }
   await page.close();
