@@ -62,8 +62,9 @@ const alternar = (page, selector, valor) => page.evaluate(([s, v]) => {
  * la ficha de aviones y buques dejó de abrirse y ninguna prueba tocaba objetos). Solo puntos fuera de los paneles.
  * Devuelve «abre», «no abre», «sin objeto visible» o null si el sitio no expone el mapa.
  */
-async function tocarObjeto(page, capasToque) {
-  const punto = await page.evaluate((ls) => {
+async function tocarObjeto(page, capasToque, fuente) {
+  // Primero lo que ya se ve; si no (puntos agrupados o bajo los paneles), acerca el mapa a un objeto de la fuente.
+  const buscar = () => page.evaluate((ls) => {
     const m = globalThis.__e2e?.map;
     if (!m) return null;
     const capas = ls.filter((l) => m.getLayer(l));
@@ -77,13 +78,35 @@ async function tocarObjeto(page, capasToque) {
     }
     return { sin: true };
   }, capasToque).catch(() => null);
-  if (!punto) return null;
-  if (punto.sin) return "sin objeto visible";
+  let punto = await buscar(), camara = null;
+  if (punto?.sin && fuente) {
+    camara = await page.evaluate(async (src) => {
+      const m = globalThis.__e2e.map;
+      if (!m.getSource(src)) return null;
+      const fs = m.querySourceFeatures(src);
+      let coord = fs.find((f) => !f.properties?.cluster && f.geometry?.type === "Point")?.geometry.coordinates;
+      const grupo = !coord && fs.find((f) => f.properties?.cluster);
+      if (grupo) {
+        const hojas = await m.getSource(src).getClusterLeaves(grupo.properties.cluster_id, 1, 0).catch(() => []);
+        coord = hojas[0]?.geometry?.coordinates;
+      }
+      if (!coord) return null;
+      const antes = { center: m.getCenter(), zoom: m.getZoom(), pitch: m.getPitch(), bearing: m.getBearing() };
+      m.jumpTo({ center: coord, zoom: 11, pitch: 0 });
+      await new Promise((ok) => { m.once("idle", ok); setTimeout(ok, 6000); });
+      return antes;
+    }, fuente).catch(() => null);
+    if (camara) punto = await buscar();
+  }
+  const volver = () => camara && page.evaluate((c) => globalThis.__e2e.map.jumpTo(c), camara).catch(() => {});
+  if (!punto) { await volver(); return null; }
+  if (punto.sin) { await volver(); return "sin objeto visible"; }
   await page.evaluate(() => { const f = document.getElementById("ficha"); if (f) { f.hidden = true; const t = document.getElementById("ficha-titulo"); if (t) t.textContent = ""; } });
   await page.mouse.click(punto.x, punto.y);
   const abre = await page.waitForFunction(() => { const f = document.getElementById("ficha"); return f && !f.hidden && (f.textContent || "").trim().length > 20; }, null, { timeout: 8000 })
     .then(() => true).catch(() => false);
   await page.evaluate(() => document.getElementById("ficha-cerrar")?.click()).catch(() => {});
+  await volver();
   return abre ? "abre" : "no abre";
 }
 
@@ -198,7 +221,7 @@ async function probarRol(navegador, rol) {
     const marca = await page.waitForFunction((i) => { const t = document.getElementById(`rg-n-${i}`)?.textContent || ""; return t && t !== "cargando…" ? t : null; },
       id, { timeout: ESPERA_CAPA_MS }).then((h) => h.jsonValue()).catch(() => "sin respuesta en " + ESPERA_CAPA_MS / 1000 + " s");
     // Solo Admin (tiene todas las capas): tocar un objeto y ver que abre su ficha.
-    const ficha = rol === "admin" ? await tocarObjeto(page, [`rg-${id}-toque`]) : null;
+    const ficha = rol === "admin" ? await tocarObjeto(page, [`rg-${id}-toque`], `rg-${id}`) : null;
     await alternar(page, `[data-riesgo="${id}"]`, false);
     await page.waitForTimeout(150);
     const restos = await capasMapa(page, [`rg-${id}`, `riesgo-${id}`, `${id}-`]);
@@ -229,7 +252,7 @@ async function probarRol(navegador, rol) {
     const antes = r.errores.length;
     await alternar(page, `[data-mov="${id}"]`, true);
     await page.waitForTimeout(6000);
-    const ficha = await tocarObjeto(page, [`mov-${id}-toque`]);
+    const ficha = await tocarObjeto(page, [`mov-${id}-toque`], `mov-${id}`);
     await alternar(page, `[data-mov="${id}"]`, false);
     r.movimiento.push({ id, resultado: r.errores.length > antes ? "con errores" : "ok", ...(ficha ? { ficha } : {}), ...(r.errores.length > antes ? { errores: r.errores.slice(antes).map((e) => e.msg) } : {}) });
   }
