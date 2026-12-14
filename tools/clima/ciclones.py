@@ -196,6 +196,35 @@ def siguiente_peticion(cache, hoy):
     return None
 
 
+def combinar(cache):
+    """Eventos, geometrías y alertas del día; si el día no tiene aún los tres niveles, se completan con los del día anterior."""
+    eventos, geom, todos = list(cache.get("eventos", [])), dict(cache.get("geom", {})), list(cache.get("todos", []))
+    previo = cache.get("previo") or {}
+    if previo and set(cache.get("niveles", [])) != set(NIVELES):
+        ids = {str(e["eventid"]) for e in eventos}
+        eventos += [e for e in previo.get("eventos", []) if str(e["eventid"]) not in ids]
+        geom = {**previo.get("geom", {}), **geom}
+        vistos = {str(x["properties"]["eventid"]) + x["properties"]["eventtype"] for x in todos}
+        todos += [x for x in previo.get("todos", []) if str(x["properties"]["eventid"]) + x["properties"]["eventtype"] not in vistos]
+    return {"eventos": eventos, "geom": geom, "todos": todos}
+
+
+def _fecha(txt):
+    try:
+        t = datetime.fromisoformat(str(txt).replace("Z", "+00:00"))
+        return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+    except ValueError:
+        return None
+
+
+def recortar_previo(datos, ahora):
+    """Del día anterior solo se guarda lo que aún puede mostrarse (no crece si varios días seguidos quedan incompletos)."""
+    eventos = [e for e in datos["eventos"] if (_fecha(e.get("fin")) or ahora) > ahora - timedelta(days=VIGENTE_DIAS)]
+    ids = {str(e["eventid"]) for e in eventos}
+    todos = [x for x in datos["todos"] if (_fecha(x["properties"].get("todate") or x["properties"].get("fromdate")) or ahora) > ahora - timedelta(days=TODOS_DIAS)]
+    return {"eventos": eventos, "geom": {k: v for k, v in datos["geom"].items() if k in ids}, "todos": todos}
+
+
 def paso_gdacs(cache, ahora, pedir_json):
     """Hace a lo más UNA petición a GDACS (si está en su ventana) y devuelve (cache, estado)."""
     hoy = ahora.strftime("%Y-%m-%d")
@@ -204,7 +233,10 @@ def paso_gdacs(cache, ahora, pedir_json):
     sig = siguiente_peticion(cache, hoy)
     if cache.get("fecha") != hoy:
         # Cada día se vuelve a intentar la lista con todos los tipos; «solo_tc» solo dura el día en que GDACS la rechazó.
-        cache = {"fecha": hoy, "niveles": [], "eventos": [], "geom": {}, "todos": [], "solo_tc": False}
+        # Lo del día anterior se guarda en «previo» hasta que el día nuevo tenga los tres niveles (14-dic-2026: un
+        # «timed out» y un 503 dejaron sin pedir el nivel verde y la capa se quedó vacía con dos ciclones activos).
+        previo = recortar_previo(combinar(cache), ahora) if cache.get("fecha") else {"eventos": [], "geom": {}, "todos": []}
+        cache = {"fecha": hoy, "niveles": [], "eventos": [], "geom": {}, "todos": [], "solo_tc": False, "previo": previo}
     if not sig:
         return cache, f"ok ({len(cache['eventos'])} ciclones, completo)"
     try:
@@ -248,10 +280,11 @@ def main():
     gen = previo.get("generado_utc", "")
     reciente = gen and ahora - datetime.strptime(gen, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) < timedelta(hours=CADA_H)
     feats, nombres = [], set()
-    for ev in cache.get("eventos", []):
+    datos = combinar(cache)
+    for ev in datos["eventos"]:
         if ahora - datetime.fromisoformat(ev["fin"].replace("Z", "+00:00")).replace(tzinfo=timezone.utc) > timedelta(days=VIGENTE_DIAS):
             continue
-        feats += features_gdacs(ev, cache.get("geom", {}).get(str(ev["eventid"])))
+        feats += features_gdacs(ev, datos["geom"].get(str(ev["eventid"])))
         nombres.add(ev["nombre"].lower())
     # IBTrACS (NOAA): cada 3 h como máximo; si los datos son recientes se reusan sus ciclones.
     if reciente:
@@ -276,7 +309,7 @@ def main():
     json.dump({"type": "FeatureCollection", "generado_utc": (ahora if not reciente else datetime.strptime(gen, "%Y-%m-%dT%H:%M:%SZ")).strftime("%Y-%m-%dT%H:%M:%SZ"),
                "fuentes": estado, "features": feats}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     # Alertas de GDACS de todos los tipos (solo se reescribe si hay eventos: fuera de la ventana se conservan los del día).
-    todos = cache.get("todos", [])
+    todos = datos["todos"]
     if todos:
         json.dump({"type": "FeatureCollection", "generado_utc": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), "fecha_gdacs": cache.get("fecha"),
                    "fuente": "GDACS (ONU y Comisión Europea)", "features": todos}, open(OUT_TODOS, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

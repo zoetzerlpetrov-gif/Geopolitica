@@ -124,3 +124,36 @@ def test_gdacs_sin_contenido_cuenta_como_nivel_sin_eventos(monkeypatch):
     urls = []
     K.paso_gdacs(cache, datetime(2026, 12, 12, 4, 20, tzinfo=timezone.utc), lambda u: urls.append(u) or {"features": []})
     assert "eventlist=EQ;TC;FL;VO;DR;WF" in urls[0]
+
+
+def test_dia_nuevo_incompleto_conserva_los_ciclones_del_dia_anterior():
+    # 14-dic-2026: un «timed out» y un 503 dejaron sin pedir el nivel verde; la capa se vació con Bertrand y Yani activos.
+    import ciclones as K
+    ayer = datetime(2026, 12, 13, 5, 0, tzinfo=timezone.utc)
+    hoy = datetime(2026, 12, 14, 5, 0, tzinfo=timezone.utc)
+    bertrand = {"properties": {"eventtype": "TC", "eventid": 7, "episodeid": 3, "eventname": "BERTRAND-27", "alertlevel": "Green",
+                               "todate": "2026-12-13T18:00:00"}, "geometry": {"type": "Point", "coordinates": [60, -15]}}
+    viejo = {"properties": {"eventtype": "TC", "eventid": 8, "episodeid": 1, "eventname": "XAVIER-26", "alertlevel": "Green",
+                            "todate": "2026-11-23T00:00:00"}, "geometry": {"type": "Point", "coordinates": [150, -20]}}
+
+    def ayer_pide(url):
+        if "geteventlist" in url and "alertlevel=green" in url:
+            return {"features": [bertrand, viejo]}
+        if "geteventlist" in url:
+            return {"features": []}
+        return {"features": [{"geometry": {"type": "LineString", "coordinates": [[60, -15], [58, -18]]}}]}
+
+    cache = {}
+    for _ in range(4):
+        cache, _ = K.paso_gdacs(cache, ayer, ayer_pide)
+    assert [e["nombre"] for e in cache["eventos"]] == ["BERTRAND-27"] and "7" in cache["geom"]
+
+    def falla(url):
+        raise TimeoutError("The read operation timed out")
+
+    cache, est = K.paso_gdacs(cache, hoy, falla)
+    assert est.startswith("error") and cache["fecha"] == "2026-12-14" and cache["niveles"] == []
+    datos = K.combinar(cache)
+    assert [e["nombre"] for e in datos["eventos"]] == ["BERTRAND-27"] and "7" in datos["geom"]  # sigue a la vista
+    cache["niveles"] = list(K.NIVELES)  # el día nuevo ya completo: solo cuenta lo de hoy
+    assert K.combinar(cache)["eventos"] == []
