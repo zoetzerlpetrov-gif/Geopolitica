@@ -1,7 +1,7 @@
 {
  "jurisdiccion": "CHN",
  "nombre": "China",
- "revisado": "2026-11",
+ "revisado": "2026-12",
  "nota": "Mapa ley por ley de lo que debe cumplir una empresa en China continental (no incluye Hong Kong, Macao ni Taiwán). Para empresas extranjeras pesan sobre todo la Lista Negativa, el control de cambios (SAFE) y las reglas de datos (PIPL). Revisado en noviembre de 2026 con fuentes públicas; «verificar» indica que la fecha o el detalle no se confirmó en la fuente oficial. Resumen propio, no es asesoría legal.",
  "fuentes_oficiales": [
   [
@@ -522,6 +522,38 @@
      "preguntas": [
       "¿El proyecto tiene la aprobación EIA?",
       "¿El permiso de descarga está vigente y se reportan los monitoreos?"
+     ]
+    },
+    {
+     "id": "cn_aguas",
+     "nombre": "Ley de Aguas de la República Popular China (revisión aprobada en noviembre de 2026, vigente desde el 22-mar-2027)",
+     "sigla": "Water Law",
+     "tipo": "ley nacional",
+     "autoridad": "Ministerio de Recursos Hídricos y gobiernos locales (permisos de extracción)",
+     "url": "https://flk.npc.gov.cn/",
+     "ultima_reforma": "2026-11 (vigente 2027-03-22; verificar fecha exacta en flk.npc.gov.cn)",
+     "aplica": "Empresas que extraen agua superficial o subterránea, usan mucha agua en sus procesos o construyen en ríos y lagos.",
+     "obligaciones": [
+      "Permiso de extracción de agua y pago de la cuota o impuesto por recursos hídricos donde aplique.",
+      "Medidas de ahorro de agua; la revisión pone el énfasis en la conservación (verificar las metas concretas en el texto oficial).",
+      "Nuevo capítulo sobre gestión de ríos y lagos: obras y actividades en cauces sujetas a las reglas del capítulo (verificar alcance)."
+     ],
+     "tramites": [
+      {
+       "que": "Permiso de extracción de agua y su renovación",
+       "plazo": "Antes de extraer; renovar según el permiso",
+       "ante": "Autoridad local de recursos hídricos"
+      }
+     ],
+     "sanciones": "Multas y suspensión de la extracción (verificar montos en el texto revisado).",
+     "evidencia": [
+      "Permiso de extracción vigente",
+      "Registros de consumo de agua",
+      "Plan de ahorro de agua"
+     ],
+     "preguntas": [
+      "¿La operación tiene permiso de extracción vigente y mide su consumo?",
+      "¿Hay obras o actividades en ríos o lagos que entren en el nuevo capítulo de gestión de cauces?"
      ]
     }
    ]
