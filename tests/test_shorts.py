@@ -481,6 +481,11 @@ def test_temas_ligeros_y_ciber_descartan_notas_de_otro_tema():
              ("cultura", "Norma de la Cruz evita explicar doble nacionalidad y fotografía en festejo de López Obrador", False),
              ("cultura", "Lleva Lotería Nacional Museo de la Suerte a Tehuacán, Puebla", True),
              ("ciberseguridad", "Detenidos 5 miembros de organización especializada en robos con fuerza, hurtos y estafa, uno en Toledo", False),
-             ("ciberseguridad", "Casos de robos y estafas a través de la banca digital suben en 129%", True)]
+             ("ciberseguridad", "Casos de robos y estafas a través de la banca digital suben en 129%", True),
+             # 14-dic-2026: «Espectáculos» leyó un premio de turismo del vino y una contratación en una empresa.
+             ("espectaculos", "Baja California gana premio de turismo del vino en FIBEGA Awards 2026", False),
+             ("espectaculos", "Breakaway contrata a Piper Heitzler como jefa de ingresos", False),
+             ("espectaculos", "Zero A.D.: el nacimiento de Cristo abre taquilla con 14 millones", True),
+             ("espectaculos", "Cierra Caifanes su gira con dos noches sold out en Monterrey", True)]
     for sec, titulo, esperado in casos:
         assert pasa(sec, titulo) == esperado, (sec, titulo)

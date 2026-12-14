@@ -29,7 +29,8 @@
     "musica"
    ],
    "icono": "🎬",
-   "ligero": true
+   "ligero": true,
+   "requiere": "\\b(cine|peliculas?|filmes?|taquilla|estrenos?|estrena\\w*|series?|netflix|disney|hbo|streaming|actor(es)?|actriz|actrices|cantantes?|conciertos?|albums?|albumes|discos?|canciones?|giras?|grammy|oscar|emmy|globos? de oro|famos[oa]s?|celebridad\\w*|telenovelas?|reality|festival\\w*|television|programa de tv|musical|rapero|reggaeton\\w*|banda|grupo musical|k-?pop|influencers?|youtubers?|boletos|sold out|escenario)\\b"
   },
   {
    "seccion": "tecnologia",
