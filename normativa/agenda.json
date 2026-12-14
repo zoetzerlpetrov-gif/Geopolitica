@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-14T05:22:29Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-14T17:59:18Z",
+ "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 82,
-  "federal": 79,
+  "en_curso": 83,
+  "federal": 80,
   "estatal": 3,
   "publicadas": 2,
   "alta_probabilidad": 38,
   "por_sector": {
-   "sin sector": 58,
+   "sin sector": 59,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -27,9 +27,9 @@
    "trabajo": 7,
    "medio_ambiente": 7,
    "salud": 6,
+   "vivienda": 5,
    "telecom_internet": 5,
    "transporte": 5,
-   "vivienda": 4,
    "seguridad_justicia": 4,
    "migracion": 4,
    "mujeres_igualdad": 4,
@@ -256,6 +256,40 @@
    "ventana": [
     "2026-12",
     "2027-08"
+   ]
+  },
+  {
+   "id": "AG:405a92a664a0",
+   "detectado": "2026-12-14",
+   "actualizado": "2026-12-14",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Aprueban nueva ley de rentas en CDMX",
+   "url": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
+   "medio": "am.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aprueban nueva ley de rentas en CDMX",
+     "u": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
+     "m": "am.com.mx",
+     "f": "2026-12-14"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
    ]
   },
   {
