@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-14T17:59:18Z",
- "agregadas_hoy": 1,
+ "generado_utc": "2026-12-15T11:44:33Z",
+ "agregadas_hoy": 0,
  "resumen": {
   "en_curso": 83,
   "federal": 80,
@@ -24,14 +24,14 @@
   "por_tema": {
    "otros": 28,
    "energia": 9,
-   "trabajo": 7,
    "medio_ambiente": 7,
+   "trabajo": 7,
+   "telecom_internet": 6,
    "salud": 6,
+   "migracion": 5,
    "vivienda": 5,
-   "telecom_internet": 5,
    "transporte": 5,
    "seguridad_justicia": 4,
-   "migracion": 4,
    "mujeres_igualdad": 4,
    "cultura_deporte": 3,
    "animales": 3,
@@ -178,6 +178,133 @@
  },
  "senales": [
   {
+   "id": "AG:489649249b40",
+   "detectado": "2026-12-03",
+   "actualizado": "2026-12-15",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "por_entrar_en_vigor",
+   "etapa_nombre": "Ya aprobada o publicada; entra en vigor más adelante",
+   "probabilidad": 0.97,
+   "horizonte_meses": "según la fecha",
+   "titulo": "Ley de Rentas Justas no aplicará a contratos existentes; entrará en vigor hasta 2027",
+   "url": "https://oem.com.mx/elsoldemexico/metropoli/ley-de-rentas-justas-no-aplicara-a-contratos-existentes-entrara-en-vigor-hasta-2027-33587030",
+   "medio": "El Sol de México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "migracion",
+    "telecom_internet",
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Ley de Rentas Justas en CDMX recibe más de 658 mil firmas ciudadanas en apoyo a la iniciativa",
+     "u": "https://www.infobae.com/mexico/2026/12/03/ley-de-rentas-justas-en-cdmx-recibe-mas-de-658-mil-firmas-ciudadanas-en-apoyo-a-la-iniciativa/",
+     "m": "Infobae México",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Aprueban en comisiones reforma de Rentas Justas: gobierno de CDMX deberá ampliar la vivienda asequible",
+     "u": "https://oem.com.mx/elsoldemexico/metropoli/aprueban-en-comisiones-reforma-de-rentas-justas-gobierno-de-cdmx-debera-ampliar-la-vivienda-asequible-33556187",
+     "m": "El Sol de México",
+     "f": "2026-12-11"
+    },
+    {
+     "t": "Ley de Rentas Justas no aplicará a contratos existentes; entrará en vigor hasta 2027",
+     "u": "https://oem.com.mx/elsoldemexico/metropoli/ley-de-rentas-justas-no-aplicara-a-contratos-existentes-entrara-en-vigor-hasta-2027-33587030",
+     "m": "El Sol de México",
+     "f": "2026-12-13"
+    },
+    {
+     "t": "Advierte Coparmex riesgos por Ley de Rentas Justas y pide revisar dictamen - Entre Líneas",
+     "u": "https://entrelineas.com.mx/advierte-coparmex-riesgos-por-ley-de-rentas-justas-y-pide-revisar-dictamen/",
+     "m": "entrelineas.com.mx",
+     "f": "2026-12-15"
+    },
+    {
+     "t": "Nueva ley de rentas justas reducirá cantidad de viviendas disponibles en CDMX: Coparmex",
+     "u": "https://oem.com.mx/elsoldemexico/finanzas/nueva-ley-de-rentas-justas-reducira-cantidad-de-viviendas-disponibles-en-cdmx-coparmex-33602422",
+     "m": "El Sol de México",
+     "f": "2026-12-14"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-01"
+   ],
+   "vigor_desde": "2027-01"
+  },
+  {
+   "id": "AG:98fabb80547a",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-15",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Concretan reforma a aseguradoras; Diputados avalan cambios del Senado y la envían al Ejecutivo – Periódico Zócalo",
+   "url": "https://www.zocalo.com.mx/concretan-reforma-a-aseguradoras-diputados-avalan-cambios-del-senado-y-la-envian-al-ejecutivo/",
+   "medio": "zocalo.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "seguros"
+   ],
+   "temas": [
+    "medio_ambiente"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Ambientalistas alertan que nueva ley ambiental debilita la protección de los ecosistemas – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/ambientalistas-alertan-que-nueva-ley-ambiental-debilita-la-proteccion-de-los-ecosistemas/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Aprueba Senado de la República reforma a la Ley federal sobre Monumentos y Zonas Arqueológicos – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/aprueba-senado-de-la-republica-reforma-a-la-ley-federal-sobre-monumentos-y-zonas-arqueologicos/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Concretan reforma a aseguradoras; Diputados avalan cambios del Senado y la envían al Ejecutivo – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/concretan-reforma-a-aseguradoras-diputados-avalan-cambios-del-senado-y-la-envian-al-ejecutivo/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Nueva ley ambiental: qué cambiará en México y por qué organizaciones alertan de retrocesos",
+     "u": "https://politica.expansion.mx/mexico/2026/12/11/nueva-ley-ambiental-mexico-sustitucion-lgeepa-retrocesos",
+     "m": "Expansión Política",
+     "f": "2026-12-11"
+    },
+    {
+     "t": "Reforma a la Ley de Monumentos amplía protección, pero genera dudas sobre su aplicación",
+     "u": "https://www.razon.com.mx:443/cultura/2026/12/15/reforma-a-la-ley-de-monumentos-amplia-proteccion-pero-genera-dudas-sobre-su-aplicacion/",
+     "m": "razon.com.mx",
+     "f": "2026-12-15"
+    },
+    {
+     "t": "Detalla Carlos Canturosas los alcances de la nueva Ley General de Protección Ecológica y Justicia Ambiental",
+     "u": "https://horacero.com.mx/tamaulipas/carlos-canturosas-nueva-ley",
+     "m": "horacero.com.mx",
+     "f": "2026-12-15"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
    "id": "AG:4bfa1ceae7e0",
    "detectado": "2026-12-11",
    "actualizado": "2026-12-14",
@@ -291,53 +418,6 @@
     "2027-01",
     "2027-09"
    ]
-  },
-  {
-   "id": "AG:489649249b40",
-   "detectado": "2026-12-03",
-   "actualizado": "2026-12-13",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "por_entrar_en_vigor",
-   "etapa_nombre": "Ya aprobada o publicada; entra en vigor más adelante",
-   "probabilidad": 0.97,
-   "horizonte_meses": "según la fecha",
-   "titulo": "Ley de Rentas Justas no aplicará a contratos existentes; entrará en vigor hasta 2027",
-   "url": "https://oem.com.mx/elsoldemexico/metropoli/ley-de-rentas-justas-no-aplicara-a-contratos-existentes-entrara-en-vigor-hasta-2027-33587030",
-   "medio": "El Sol de México",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "vivienda"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Ley de Rentas Justas en CDMX recibe más de 658 mil firmas ciudadanas en apoyo a la iniciativa",
-     "u": "https://www.infobae.com/mexico/2026/12/03/ley-de-rentas-justas-en-cdmx-recibe-mas-de-658-mil-firmas-ciudadanas-en-apoyo-a-la-iniciativa/",
-     "m": "Infobae México",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Aprueban en comisiones reforma de Rentas Justas: gobierno de CDMX deberá ampliar la vivienda asequible",
-     "u": "https://oem.com.mx/elsoldemexico/metropoli/aprueban-en-comisiones-reforma-de-rentas-justas-gobierno-de-cdmx-debera-ampliar-la-vivienda-asequible-33556187",
-     "m": "El Sol de México",
-     "f": "2026-12-11"
-    },
-    {
-     "t": "Ley de Rentas Justas no aplicará a contratos existentes; entrará en vigor hasta 2027",
-     "u": "https://oem.com.mx/elsoldemexico/metropoli/ley-de-rentas-justas-no-aplicara-a-contratos-existentes-entrara-en-vigor-hasta-2027-33587030",
-     "m": "El Sol de México",
-     "f": "2026-12-13"
-    }
-   ],
-   "confirmacion": "varios medios",
-   "ventana": [
-    "2027-01",
-    "2027-01"
-   ],
-   "vigor_desde": "2027-01"
   },
   {
    "id": "AG:1783457c8323",
@@ -594,60 +674,6 @@
     }
    ],
    "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-03"
-   ]
-  },
-  {
-   "id": "AG:98fabb80547a",
-   "detectado": "2026-12-10",
-   "actualizado": "2026-12-11",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "aprobada_camara",
-   "etapa_nombre": "Aprobada en una cámara (minuta)",
-   "probabilidad": 0.8,
-   "horizonte_meses": "1–3",
-   "titulo": "Concretan reforma a aseguradoras; Diputados avalan cambios del Senado y la envían al Ejecutivo – Periódico Zócalo",
-   "url": "https://www.zocalo.com.mx/concretan-reforma-a-aseguradoras-diputados-avalan-cambios-del-senado-y-la-envian-al-ejecutivo/",
-   "medio": "zocalo.com.mx",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [
-    "seguros"
-   ],
-   "temas": [
-    "medio_ambiente"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Ambientalistas alertan que nueva ley ambiental debilita la protección de los ecosistemas – Periódico Zócalo",
-     "u": "https://www.zocalo.com.mx/ambientalistas-alertan-que-nueva-ley-ambiental-debilita-la-proteccion-de-los-ecosistemas/",
-     "m": "zocalo.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Aprueba Senado de la República reforma a la Ley federal sobre Monumentos y Zonas Arqueológicos – Periódico Zócalo",
-     "u": "https://www.zocalo.com.mx/aprueba-senado-de-la-republica-reforma-a-la-ley-federal-sobre-monumentos-y-zonas-arqueologicos/",
-     "m": "zocalo.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Concretan reforma a aseguradoras; Diputados avalan cambios del Senado y la envían al Ejecutivo – Periódico Zócalo",
-     "u": "https://www.zocalo.com.mx/concretan-reforma-a-aseguradoras-diputados-avalan-cambios-del-senado-y-la-envian-al-ejecutivo/",
-     "m": "zocalo.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Nueva ley ambiental: qué cambiará en México y por qué organizaciones alertan de retrocesos",
-     "u": "https://politica.expansion.mx/mexico/2026/12/11/nueva-ley-ambiental-mexico-sustitucion-lgeepa-retrocesos",
-     "m": "Expansión Política",
-     "f": "2026-12-11"
-    }
-   ],
-   "confirmacion": "varios medios",
    "ventana": [
     "2027-01",
     "2027-03"
