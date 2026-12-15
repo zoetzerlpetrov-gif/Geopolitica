@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-15T11:44:33Z",
+ "generado_utc": "2026-12-15T22:06:27Z",
  "agregadas_hoy": 0,
  "resumen": {
   "en_curso": 83,
@@ -26,9 +26,9 @@
    "energia": 9,
    "medio_ambiente": 7,
    "trabajo": 7,
+   "migracion": 6,
    "telecom_internet": 6,
    "salud": 6,
-   "migracion": 5,
    "vivienda": 5,
    "transporte": 5,
    "seguridad_justicia": 4,
@@ -229,6 +229,12 @@
      "u": "https://oem.com.mx/elsoldemexico/finanzas/nueva-ley-de-rentas-justas-reducira-cantidad-de-viviendas-disponibles-en-cdmx-coparmex-33602422",
      "m": "El Sol de México",
      "f": "2026-12-14"
+    },
+    {
+     "t": "Explicador: ¿Cómo se regularán las rentas de vivienda en la CDMX con la nueva ley?",
+     "u": "https://www.eleconomista.com.mx/explicadores/ley-rentas-cdmx-explicada-20261215-849116.html",
+     "m": "El Economista",
+     "f": "2026-12-15"
     }
    ],
    "confirmacion": "varios medios",
@@ -257,7 +263,8 @@
     "seguros"
    ],
    "temas": [
-    "medio_ambiente"
+    "medio_ambiente",
+    "migracion"
    ],
    "estado": "en curso",
    "notas": [
@@ -295,6 +302,18 @@
      "t": "Detalla Carlos Canturosas los alcances de la nueva Ley General de Protección Ecológica y Justicia Ambiental",
      "u": "https://horacero.com.mx/tamaulipas/carlos-canturosas-nueva-ley",
      "m": "horacero.com.mx",
+     "f": "2026-12-15"
+    },
+    {
+     "t": "Colectivos ambientalistas exigen intervención de Sheinbaum para revisar nueva ley ambiental: denuncian retroceso y aprobación acelerada",
+     "u": "https://www.infobae.com/mexico/2026/12/15/colectivos-ambientalistas-exigen-intervencion-de-sheinbaum-para-revisar-nueva-ley-ambiental-denuncian-retroceso-y-aprobacion-acelerada/",
+     "m": "Infobae México",
+     "f": "2026-12-15"
+    },
+    {
+     "t": "Reforma a la Ley de Monumentos amplía protección, pero genera dudas sobre su aplicación",
+     "u": "https://www.razon.com.mx/cultura/2026/12/15/reforma-a-la-ley-de-monumentos-amplia-proteccion-pero-genera-dudas-sobre-su-aplicacion/",
+     "m": "razon.com.mx",
      "f": "2026-12-15"
     }
    ],
