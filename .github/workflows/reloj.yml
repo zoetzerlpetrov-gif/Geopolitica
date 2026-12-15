@@ -60,7 +60,13 @@ jobs:
           sleep 60  # margen para que una corrida programada aparezca en la API
           desde=$(date -u -d "-${ventana} minutes" +%Y-%m-%dT%H:%M:%SZ)
           n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/${wf}/runs?branch=main&created=%3E${desde}&per_page=1" --jq '.total_count' || echo 0)
-          if [ "$n" = "0" ]; then echo "Lanzando $wf"; gh workflow run "$wf" --ref main; else echo "$wf ya corrió en los últimos ${ventana} min: no se duplica"; fi
+          # Una corrida de datos vivos dura ~45 min y el grupo de concurrencia deja solo una en espera: si ya hay una esperando,
+          # lanzar otra la cancela (15-dic-2026: 29 canceladas y 29 exitosas en 24 h). Se lanza solo si nadie espera turno.
+          espera_turno=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/${wf}/runs?branch=main&per_page=10" \
+            --jq '[.workflow_runs[] | select(.status == "queued" or .status == "pending" or .status == "waiting")] | length' || echo 0)
+          if [ "$n" != "0" ]; then echo "$wf ya corrió en los últimos ${ventana} min: no se duplica"
+          elif [ "$espera_turno" != "0" ]; then echo "$wf ya tiene una corrida esperando turno: no se lanza otra (la cancelaría)"
+          else echo "Lanzando $wf"; gh workflow run "$wf" --ref main; fi
           # Vigía de seguridad (cron cada 10 min): GitHub solo lo disparó ~2 veces al día (4 corridas del 8 al 10 dic
           # de 2026), así que el aviso de sitio caído o alterado llegaba con hasta 12 h de retraso. En cada tic, si no
           # corrió en los últimos 9 min, se lanza.
