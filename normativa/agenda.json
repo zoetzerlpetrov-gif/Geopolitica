@@ -1,20 +1,21 @@
 {
- "generado_utc": "2026-12-15T22:06:27Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-16T07:11:33Z",
+ "agregadas_hoy": 3,
  "resumen": {
-  "en_curso": 83,
-  "federal": 80,
+  "en_curso": 86,
+  "federal": 83,
   "estatal": 3,
   "publicadas": 2,
   "alta_probabilidad": 38,
   "por_sector": {
-   "sin sector": 59,
+   "sin sector": 61,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
    "energia_electrica": 5,
    "automotriz": 3,
    "comercio_minorista": 2,
+   "pesca_acuicultura": 1,
    "farmaceutico": 1,
    "construccion": 1,
    "aeronautico": 1,
@@ -22,7 +23,7 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 28,
+   "otros": 30,
    "energia": 9,
    "medio_ambiente": 7,
    "trabajo": 7,
@@ -31,26 +32,26 @@
    "salud": 6,
    "vivienda": 5,
    "transporte": 5,
+   "animales": 4,
    "seguridad_justicia": 4,
    "mujeres_igualdad": 4,
    "cultura_deporte": 3,
-   "animales": 3,
    "empresas": 3,
    "agua": 3,
+   "politica_electoral": 2,
    "impuestos_dinero": 2,
    "educacion": 2,
    "familia_civil": 2,
    "bancos_pagos": 1,
-   "politica_electoral": 1,
    "ninez": 1
   },
   "desmentidas": 2
  },
  "gdelt_historico": false,
  "proximo_periodo": {
-  "inicio": "2026-09-01",
-  "fin": "2026-12-15",
-  "en_curso": true
+  "inicio": "2027-02-01",
+  "fin": "2027-04-30",
+  "en_curso": false
  },
  "temas": {
   "familia_civil": "Familia, matrimonio, divorcio y herencias",
@@ -177,6 +178,79 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:49fe5cbb4530",
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Del rescate de animales a la recuperación de especies en riesgo con nueva reforma a la Ley General de Vida Silvestre: Partido Verde",
+   "url": "https://www.excelsior.com.mx/nacional/rescate-animales-recuperacion-especies-riesgo-con-nueva-reforma-ley-general-vida-silvestre-partido-verde",
+   "medio": "excelsior.com.mx",
+   "leyes": [
+    "Especies en riesgo y comercio internacional: NOM-059-SEMARNAT-2010, Ley General de Vida Silvestre, CITES y medidas del Alto Golfo de California (vaquita marina y totoaba)"
+   ],
+   "leyes_ids": [
+    "MEX:especies_protegidas"
+   ],
+   "sectores": [
+    "pesca_acuicultura"
+   ],
+   "temas": [
+    "animales",
+    "politica_electoral"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Del rescate de animales a la recuperación de especies en riesgo con nueva reforma a la Ley General de Vida Silvestre: Partido Verde",
+     "u": "https://www.excelsior.com.mx/nacional/rescate-animales-recuperacion-especies-riesgo-con-nueva-reforma-ley-general-vida-silvestre-partido-verde",
+     "m": "excelsior.com.mx",
+     "f": "2026-12-16"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:201c145eae13",
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "iniciativa",
+   "etapa_nombre": "Iniciativa presentada",
+   "probabilidad": 0.15,
+   "horizonte_meses": "3–18",
+   "titulo": "DAN ENTRADA A INICIATIVA CIUDADANA: Retoma Congreso proyecto para elaborar ley de protección a periodistas",
+   "url": "https://noticaribe.com.mx/2026/12/15/dan-entrada-a-iniciativa-ciudadana-retoma-congreso-proyecto-para-elaborar-ley-de-proteccion-a-periodistas/",
+   "medio": "noticaribe.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "DAN ENTRADA A INICIATIVA CIUDADANA: Retoma Congreso proyecto para elaborar ley de protección a periodistas",
+     "u": "https://noticaribe.com.mx/2026/12/15/dan-entrada-a-iniciativa-ciudadana-retoma-congreso-proyecto-para-elaborar-ley-de-proteccion-a-periodistas/",
+     "m": "noticaribe.com.mx",
+     "f": "2026-12-16"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-03",
+    "2028-06"
+   ]
+  },
   {
    "id": "AG:489649249b40",
    "detectado": "2026-12-03",
@@ -321,6 +395,38 @@
    "ventana": [
     "2027-01",
     "2027-03"
+   ]
+  },
+  {
+   "id": "AG:0561fdab2243",
+   "detectado": "2026-12-15",
+   "actualizado": "2026-12-15",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "iniciativa",
+   "etapa_nombre": "Iniciativa presentada",
+   "probabilidad": 0.15,
+   "horizonte_meses": "3–18",
+   "titulo": "Presenta Reyna Báez Iniciativa para reconocer en la Constitución local, el derecho humano al cuidado",
+   "url": "https://sintesis.mx/2026/12/15/presenta-reyna-baez-iniciativa-para-reconocer-en-la-constitucion-local-el-derecho-humano-al-cuidado/",
+   "medio": "sintesis.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Presenta Reyna Báez Iniciativa para reconocer en la Constitución local, el derecho humano al cuidado",
+     "u": "https://sintesis.mx/2026/12/15/presenta-reyna-baez-iniciativa-para-reconocer-en-la-constitucion-local-el-derecho-humano-al-cuidado/",
+     "m": "sintesis.mx",
+     "f": "2026-12-15"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-03",
+    "2028-06"
    ]
   },
   {
