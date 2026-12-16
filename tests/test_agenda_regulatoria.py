@@ -141,3 +141,24 @@ def test_gdelt_tolera_limite_y_convierte_titulares():
     assert err is None and notas[0]["f"] == "2026-11-19" and notas[0]["s"] == ["gdelt_mx"]
     notas, err = A.desde_gdelt(lambda u: b"Please limit requests to one every 5 seconds", "3months", dormir=lambda s: None)
     assert notas == [] and "limitó" in err
+
+
+def test_ley_de_otro_pais_no_entra_a_la_agenda_de_mexico(tmp_path):
+    # 16-dic-2026: la Brújula Diaria puso una ley de Japón en «Lo que viene: próximas reformas en México».
+    japon = {"t": "Protestan en Japón contra nueva ley que le prohíbe a la princesa Aiko convertirse en emperatriz", "u": "https://latinus.us/1",
+             "m": "Latinus", "f": "2026-11-19T10:00:00Z", "s": ["oficial_mx"]}
+    chile = {"t": "Diputados aprueban reforma sobre cultivo de chile y maíz", "u": "https://g.mx/7", "m": "g.mx", "f": "2026-11-19T10:00:00Z",
+             "s": ["politica_mx"]}
+    sal, viv = _vivos(tmp_path, [japon, chile], {})
+    d = A.construir(sal, viv, AHORA)
+    assert [s["titulo"][:25] for s in d["senales"]] == ["Diputados aprueban reform"]
+    assert A.de_otro_pais("Nueva ley en Chile prohíbe celulares en escuelas")
+    assert not A.de_otro_pais("Sheinbaum envía iniciativa por aranceles de Estados Unidos")
+    # Una señal de otro país guardada antes del filtro queda «descartada» (no se borra) y ya no sale en el video.
+    previa = A.senal("2026-11-19", "Monitor de noticias (titular)", "anunciada", japon["t"], japon["u"], "Latinus", *M.cargar_catalogo()[:1],
+                     M.indice(*M.cargar_catalogo()))
+    (tmp_path / "normativa" / "agenda.json").write_text(json.dumps({"senales": [previa] + d["senales"]}), encoding="utf-8")
+    d2 = A.construir(sal, viv, AHORA)
+    jp = [s for s in d2["senales"] if "Japón" in s["titulo"]]
+    assert jp and jp[0]["estado"] == "descartada"
+    assert G.notas_agenda(d2, "2026-11-20") and all("Japón" not in n["titulo"] for n in G.notas_agenda(d2, "2026-11-20"))
