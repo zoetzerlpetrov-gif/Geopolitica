@@ -57,7 +57,7 @@
    "icono": "🎭",
    "ligero": true,
    "requiere": "\\b(cultur\\w*|museos?|arte|artistas?|exposici\\w+|libros?|literatura|escritor\\w*|novelas?|poes\\w*|poetas?|teatro|danza|ballet|musica|musicos?|conciertos?|orquesta|opera|cine|peliculas?|festival\\w*|patrimonio|arqueolog\\w*|tradici\\w+|feria del libro|pintur\\w*|fotograf\\w*|zona arqueologica)\\b",
-   "excluye": "\\b(lopez obrador|amlo|sheinbaum|morena|diputad\\w*|senador\\w*|nacionalidad|candidat\\w*|eleccion\\w*|precampan\\w*)\\b"
+   "excluye": "\\b(lopez obrador|amlo|sheinbaum|morena|diputad\\w*|senador\\w*|nacionalidad|candidat\\w*|eleccion\\w*|precampan\\w*|trump|xi jinping|erdogan|putin|g-?20|g-?7|cumbre|presidente|primer ministro|canciller|foto oficial)\\b"
   },
   {
    "seccion": "salud",

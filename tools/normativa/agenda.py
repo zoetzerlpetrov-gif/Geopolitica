@@ -229,6 +229,37 @@ def es_de_mexico(n):
             or "méxico" in str(n.get("t") or "").lower())
 
 
+def _paises_otros():
+    try:
+        with open(os.path.join(M.ROOT, "config", "paises.json"), encoding="utf-8") as f:
+            nombres = [n for c, n in json.load(f)["paises"] if c != "MEX"]
+    except (OSError, ValueError, KeyError):
+        nombres = []
+    # Nombres que en México significan otra cosa: Granada (ciudad de España), Santa Lucía (aeropuerto), Chad, Georgia.
+    # «chile» (el chile, la planta) solo cuenta como país con mayúscula: se revisa aparte en el titular original.
+    ambiguos = {"granada", "santa lucia", "chad", "georgia", "chile"}
+    return [M.norm(n) for n in nombres if M.norm(n) not in ambiguos]
+
+
+# 16-dic-2026: «Protestan en Japón contra nueva ley que le prohíbe a la princesa Aiko convertirse en emperatriz» entró a
+# «Lo que viene: próximas reformas en México» de la Brújula Diaria. Un titular que nombra otro país (o su gentilicio) y nada
+# de México no es una reforma mexicana, aunque el monitor lo haya clasificado en una sección de México por el texto de la nota.
+_GENTILICIOS = (r"japones[a]?|estadounidenses?|norteamericanos?|chin[oa]s?|rus[oa]s?|argentin[oa]s?|colombian[oa]s?|chilen[oa]s?|"
+                r"peruan[oa]s?|brasilen[oa]s?|canadienses?|britanic[oa]s?|frances(a|es)?|aleman(a|es)?|italian[oa]s?|ucranian[oa]s?|"
+                r"israelies?|iranies?|venezolan[oa]s?|cuban[oa]s?|guatemaltec[oa]s?|surcorean[oa]s?|norcorean[oa]s?|australian[oa]s?|europe[oa]s?")
+OTRO_PAIS = re.compile(r"\b(" + "|".join(re.escape(n) for n in _paises_otros()) + r"|eeuu|ee\.? ?uu\.?|union europea|"
+                       + _GENTILICIOS + r")\b")
+MARCA_MX = re.compile(r"mexic|sheinbaum|lopez obrador|\bamlo\b|\bdof\b|diario oficial de la federacion|camara de diputados|congreso de la union|"
+                      r"san lazaro|\bscjn\b|suprema corte de justicia de la nacion|\bimss\b|issste|infonavit|\bsat\b|\bmorena\b|pemex|\bcfe\b|cdmx|"
+                      + M.norm(ESTADOS_MX))
+
+
+def de_otro_pais(titulo):
+    """True si el titular habla de otro país y no menciona nada de México (no es una reforma mexicana)."""
+    t = M.norm(titulo)
+    return bool(OTRO_PAIS.search(t) or re.search(r"\bChile\b", str(titulo or ""))) and not MARCA_MX.search(t)
+
+
 def es_verificacion(n):
     return bool(VERIFICADOR.search(str(n.get("tipo") or "")) or "conspiracion" in (n.get("s") or []) or DESMIENTE.search(n.get("t") or ""))
 
@@ -238,7 +269,7 @@ def desde_noticias(noticiero, cats, idx, ahora=None):
     for n in (noticiero or {}).get("notas", []):
         t = n.get("t") or ""
         verif = es_verificacion(n)
-        if not LEGISLATIVO.search(t) or NO_LEGISLATIVO.search(t) or (not es_de_mexico(n) and not verif):
+        if not LEGISLATIVO.search(t) or NO_LEGISLATIVO.search(t) or (not es_de_mexico(n) and not verif) or de_otro_pais(t):
             continue
         fecha = str(n.get("f") or "")[:10] or ahora.strftime("%Y-%m-%d")
         if verif:
@@ -341,6 +372,10 @@ def construir(salida, vivos, ahora=None, gdelt=None):
     leer = lambda p: json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
     anterior = leer(os.path.join(salida, "agenda.json")) or {}
     previa = anterior.get("senales", [])
+    for v in previa:
+        # Señales de otro país guardadas antes del filtro: se marcan, no se borran (la página y el video solo muestran «en curso»).
+        if v.get("estado") == "en curso" and str(v.get("fuente", "")).startswith("Monitor") and de_otro_pais(v.get("titulo", "")):
+            v["estado"], v["motivo"] = "descartada", "ley o reforma de otro país"
     estado_gdelt = "no consultado"
     notas_gdelt = []
     if gdelt:

@@ -480,6 +480,8 @@ def test_temas_ligeros_y_ciber_descartan_notas_de_otro_tema():
              ("tecnologia", "Banxico advierte de un nuevo riesgo para los bancos: que miles de IA retiren el dinero", True),
              ("cultura", "Norma de la Cruz evita explicar doble nacionalidad y fotografía en festejo de López Obrador", False),
              ("cultura", "Lleva Lotería Nacional Museo de la Suerte a Tehuacán, Puebla", True),
+             ("cultura", "Trump posa con Xi Jinping y Erdogan en la fotografía oficial del G20", False),  # reel del 16-dic-2026
+             ("cultura", "México será invitado de honor en la Feria del Libro de Guatemala 2027", True),
              ("ciberseguridad", "Detenidos 5 miembros de organización especializada en robos con fuerza, hurtos y estafa, uno en Toledo", False),
              ("ciberseguridad", "Casos de robos y estafas a través de la banca digital suben en 129%", True),
              # 14-dic-2026: «Espectáculos» leyó un premio de turismo del vino y una contratación en una empresa.
