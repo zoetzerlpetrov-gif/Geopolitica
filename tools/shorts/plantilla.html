@@ -71,7 +71,8 @@
 <body>
 <div class="lienzo" id="lienzo"></div>
 <script>
-  const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  // También comillas: esc() se usa dentro de atributos (d="…" de los trazos del mapa); CodeQL, 16-dic-2026.
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const CRUZ = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 1h6v8h8v6h-8v8H9v-8H1V9h8z"/></svg>';
   let dur = 5, animados = [], emoji = null, total = 3;
   /** Resalta las dos primeras palabras con peso del gancho (marcador de color). */
