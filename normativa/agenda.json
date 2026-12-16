@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-16T07:11:33Z",
- "agregadas_hoy": 3,
+ "generado_utc": "2026-12-16T13:44:17Z",
+ "agregadas_hoy": 0,
  "resumen": {
   "en_curso": 86,
   "federal": 83,
@@ -179,6 +179,79 @@
  },
  "senales": [
   {
+   "id": "AG:489649249b40",
+   "detectado": "2026-12-03",
+   "actualizado": "2026-12-16",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "por_entrar_en_vigor",
+   "etapa_nombre": "Ya aprobada o publicada; entra en vigor más adelante",
+   "probabilidad": 0.97,
+   "horizonte_meses": "según la fecha",
+   "titulo": "Ley de Rentas Justas no aplicará a contratos existentes; entrará en vigor hasta 2027",
+   "url": "https://oem.com.mx/elsoldemexico/metropoli/ley-de-rentas-justas-no-aplicara-a-contratos-existentes-entrara-en-vigor-hasta-2027-33587030",
+   "medio": "El Sol de México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "migracion",
+    "telecom_internet",
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Ley de Rentas Justas en CDMX recibe más de 658 mil firmas ciudadanas en apoyo a la iniciativa",
+     "u": "https://www.infobae.com/mexico/2026/12/03/ley-de-rentas-justas-en-cdmx-recibe-mas-de-658-mil-firmas-ciudadanas-en-apoyo-a-la-iniciativa/",
+     "m": "Infobae México",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Aprueban en comisiones reforma de Rentas Justas: gobierno de CDMX deberá ampliar la vivienda asequible",
+     "u": "https://oem.com.mx/elsoldemexico/metropoli/aprueban-en-comisiones-reforma-de-rentas-justas-gobierno-de-cdmx-debera-ampliar-la-vivienda-asequible-33556187",
+     "m": "El Sol de México",
+     "f": "2026-12-11"
+    },
+    {
+     "t": "Ley de Rentas Justas no aplicará a contratos existentes; entrará en vigor hasta 2027",
+     "u": "https://oem.com.mx/elsoldemexico/metropoli/ley-de-rentas-justas-no-aplicara-a-contratos-existentes-entrara-en-vigor-hasta-2027-33587030",
+     "m": "El Sol de México",
+     "f": "2026-12-13"
+    },
+    {
+     "t": "Advierte Coparmex riesgos por Ley de Rentas Justas y pide revisar dictamen - Entre Líneas",
+     "u": "https://entrelineas.com.mx/advierte-coparmex-riesgos-por-ley-de-rentas-justas-y-pide-revisar-dictamen/",
+     "m": "entrelineas.com.mx",
+     "f": "2026-12-15"
+    },
+    {
+     "t": "Nueva ley de rentas justas reducirá cantidad de viviendas disponibles en CDMX: Coparmex",
+     "u": "https://oem.com.mx/elsoldemexico/finanzas/nueva-ley-de-rentas-justas-reducira-cantidad-de-viviendas-disponibles-en-cdmx-coparmex-33602422",
+     "m": "El Sol de México",
+     "f": "2026-12-14"
+    },
+    {
+     "t": "Explicador: ¿Cómo se regularán las rentas de vivienda en la CDMX con la nueva ley?",
+     "u": "https://www.eleconomista.com.mx/explicadores/ley-rentas-cdmx-explicada-20261215-849116.html",
+     "m": "El Economista",
+     "f": "2026-12-15"
+    },
+    {
+     "t": "La Nueva ley de Rentas es un golpazo para crear viviendas nuevas",
+     "u": "https://www.razon.com.mx/opinion/2026/12/16/la-nueva-ley-de-rentas-es-un-golpazo-para-crear-viviendas-nuevas/",
+     "m": "razon.com.mx",
+     "f": "2026-12-16"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-01"
+   ],
+   "vigor_desde": "2027-01"
+  },
+  {
    "id": "AG:49fe5cbb4530",
    "detectado": "2026-12-16",
    "actualizado": "2026-12-16",
@@ -250,73 +323,6 @@
     "2027-03",
     "2028-06"
    ]
-  },
-  {
-   "id": "AG:489649249b40",
-   "detectado": "2026-12-03",
-   "actualizado": "2026-12-15",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "por_entrar_en_vigor",
-   "etapa_nombre": "Ya aprobada o publicada; entra en vigor más adelante",
-   "probabilidad": 0.97,
-   "horizonte_meses": "según la fecha",
-   "titulo": "Ley de Rentas Justas no aplicará a contratos existentes; entrará en vigor hasta 2027",
-   "url": "https://oem.com.mx/elsoldemexico/metropoli/ley-de-rentas-justas-no-aplicara-a-contratos-existentes-entrara-en-vigor-hasta-2027-33587030",
-   "medio": "El Sol de México",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "migracion",
-    "telecom_internet",
-    "vivienda"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Ley de Rentas Justas en CDMX recibe más de 658 mil firmas ciudadanas en apoyo a la iniciativa",
-     "u": "https://www.infobae.com/mexico/2026/12/03/ley-de-rentas-justas-en-cdmx-recibe-mas-de-658-mil-firmas-ciudadanas-en-apoyo-a-la-iniciativa/",
-     "m": "Infobae México",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Aprueban en comisiones reforma de Rentas Justas: gobierno de CDMX deberá ampliar la vivienda asequible",
-     "u": "https://oem.com.mx/elsoldemexico/metropoli/aprueban-en-comisiones-reforma-de-rentas-justas-gobierno-de-cdmx-debera-ampliar-la-vivienda-asequible-33556187",
-     "m": "El Sol de México",
-     "f": "2026-12-11"
-    },
-    {
-     "t": "Ley de Rentas Justas no aplicará a contratos existentes; entrará en vigor hasta 2027",
-     "u": "https://oem.com.mx/elsoldemexico/metropoli/ley-de-rentas-justas-no-aplicara-a-contratos-existentes-entrara-en-vigor-hasta-2027-33587030",
-     "m": "El Sol de México",
-     "f": "2026-12-13"
-    },
-    {
-     "t": "Advierte Coparmex riesgos por Ley de Rentas Justas y pide revisar dictamen - Entre Líneas",
-     "u": "https://entrelineas.com.mx/advierte-coparmex-riesgos-por-ley-de-rentas-justas-y-pide-revisar-dictamen/",
-     "m": "entrelineas.com.mx",
-     "f": "2026-12-15"
-    },
-    {
-     "t": "Nueva ley de rentas justas reducirá cantidad de viviendas disponibles en CDMX: Coparmex",
-     "u": "https://oem.com.mx/elsoldemexico/finanzas/nueva-ley-de-rentas-justas-reducira-cantidad-de-viviendas-disponibles-en-cdmx-coparmex-33602422",
-     "m": "El Sol de México",
-     "f": "2026-12-14"
-    },
-    {
-     "t": "Explicador: ¿Cómo se regularán las rentas de vivienda en la CDMX con la nueva ley?",
-     "u": "https://www.eleconomista.com.mx/explicadores/ley-rentas-cdmx-explicada-20261215-849116.html",
-     "m": "El Economista",
-     "f": "2026-12-15"
-    }
-   ],
-   "confirmacion": "varios medios",
-   "ventana": [
-    "2027-01",
-    "2027-01"
-   ],
-   "vigor_desde": "2027-01"
   },
   {
    "id": "AG:98fabb80547a",
