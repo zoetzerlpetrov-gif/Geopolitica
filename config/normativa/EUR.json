@@ -1753,7 +1753,8 @@
             "Jerarquía de residuos y gestión mediante gestores autorizados.",
             "Responsabilidad ampliada del productor de envases: registro en cada Estado.",
             "PPWR: requisitos de reciclabilidad, contenido reciclado, minimización, etiquetado armonizado y restricciones de PFAS en envases alimentarios (desde 12-08-2026).",
-            "Declaración de conformidad de envases."
+            "Declaración de conformidad de envases.",
+            "Plástico reciclado: solo deja de ser residuo si cumple los criterios de «fin de la condición de residuo» del Reglamento de Ejecución (UE) 2026/2737 (calidad del material, controles y declaración de conformidad del reciclador; verificar requisitos y fecha de aplicación en EUR-Lex)."
           ],
           "tramites": [
             {
@@ -1770,7 +1771,8 @@
           ],
           "preguntas": [
             "¿La empresa está registrada como productor de envases en cada país donde vende?",
-            "¿Se evaluaron los requisitos PPWR de agosto de 2026?"
+            "¿Se evaluaron los requisitos PPWR de agosto de 2026?",
+            "Si la empresa recicla o compra plástico reciclado, ¿el material cumple los criterios de fin de la condición de residuo del Reglamento 2026/2737?"
           ]
         },
         {
