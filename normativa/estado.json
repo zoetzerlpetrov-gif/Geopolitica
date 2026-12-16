@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-16T13:42:21Z",
+ "generado_utc": "2026-12-16T22:20:28Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
@@ -45,7 +45,7 @@
    "fuente": "Portal oficial de publicación de actos jurídicos",
    "ok": true,
    "estado": "ok",
-   "nuevas": 17,
+   "nuevas": 19,
    "error": "",
    "hasta": "2026-12-16"
   },
@@ -88,9 +88,9 @@
  "desactualizadas": [],
  "por_pais": {
   "RUS": {
-   "total": 163,
+   "total": 165,
    "alto": 26,
-   "ultimos_30d": 151
+   "ultimos_30d": 153
   },
   "MEX": {
    "total": 593,
@@ -113,5 +113,5 @@
    "ultimos_30d": 3
   }
  },
- "agregadas_hoy": 22
+ "agregadas_hoy": 2
 }

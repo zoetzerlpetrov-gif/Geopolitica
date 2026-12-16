@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-16T13:44:17Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-16T22:22:05Z",
+ "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 86,
-  "federal": 83,
-  "estatal": 3,
+  "en_curso": 85,
+  "federal": 81,
+  "estatal": 4,
   "publicadas": 2,
   "alta_probabilidad": 38,
   "por_sector": {
-   "sin sector": 61,
+   "sin sector": 60,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -23,14 +23,14 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 30,
+   "otros": 28,
    "energia": 9,
-   "medio_ambiente": 7,
+   "medio_ambiente": 8,
    "trabajo": 7,
    "migracion": 6,
    "telecom_internet": 6,
+   "vivienda": 6,
    "salud": 6,
-   "vivienda": 5,
    "transporte": 5,
    "animales": 4,
    "seguridad_justicia": 4,
@@ -195,24 +195,13 @@
    "leyes_ids": [],
    "sectores": [],
    "temas": [
+    "medio_ambiente",
     "migracion",
     "telecom_internet",
     "vivienda"
    ],
    "estado": "en curso",
    "notas": [
-    {
-     "t": "Ley de Rentas Justas en CDMX recibe más de 658 mil firmas ciudadanas en apoyo a la iniciativa",
-     "u": "https://www.infobae.com/mexico/2026/12/03/ley-de-rentas-justas-en-cdmx-recibe-mas-de-658-mil-firmas-ciudadanas-en-apoyo-a-la-iniciativa/",
-     "m": "Infobae México",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Aprueban en comisiones reforma de Rentas Justas: gobierno de CDMX deberá ampliar la vivienda asequible",
-     "u": "https://oem.com.mx/elsoldemexico/metropoli/aprueban-en-comisiones-reforma-de-rentas-justas-gobierno-de-cdmx-debera-ampliar-la-vivienda-asequible-33556187",
-     "m": "El Sol de México",
-     "f": "2026-12-11"
-    },
     {
      "t": "Ley de Rentas Justas no aplicará a contratos existentes; entrará en vigor hasta 2027",
      "u": "https://oem.com.mx/elsoldemexico/metropoli/ley-de-rentas-justas-no-aplicara-a-contratos-existentes-entrara-en-vigor-hasta-2027-33587030",
@@ -242,6 +231,24 @@
      "u": "https://www.razon.com.mx/opinion/2026/12/16/la-nueva-ley-de-rentas-es-un-golpazo-para-crear-viviendas-nuevas/",
      "m": "razon.com.mx",
      "f": "2026-12-16"
+    },
+    {
+     "t": "Nueva Ley de Rentas Justas de la CDMX: por qué está desatando polémica y qué cambia para propietarios e inquilinos",
+     "u": "https://www.infobae.com/mexico/2026/12/16/que-es-la-nueva-ley-de-rentas-justas-de-la-cdmx-por-que-esta-desatando-polemica-y-que-cambia-para-propietarios-e-inquilinos/",
+     "m": "Infobae México",
+     "f": "2026-12-16"
+    },
+    {
+     "t": "Aprueban Ley de Rentas Justas en CDMX: Sheinbaum respalda iniciativa de Brugada en medio de protestas",
+     "u": "https://www.infobae.com/mexico/2026/12/16/aprueban-ley-de-rentas-justas-en-cdmx-sheinbaum-respalda-iniciativa-de-brugada-en-medio-de-protestas/",
+     "m": "Infobae México",
+     "f": "2026-12-16"
+    },
+    {
+     "t": "Colectivos ambientalistas exigen intervención de Sheinbaum para revisar nueva ley ambiental: denuncian retroceso y aprobación acelerada",
+     "u": "https://www.infobae.com/mexico/2026/12/15/colectivos-ambientalistas-exigen-intervencion-de-sheinbaum-para-revisar-nueva-ley-ambiental-denuncian-retroceso-y-aprobacion-acelerada/",
+     "m": "Infobae México",
+     "f": "2026-12-15"
     }
    ],
    "confirmacion": "varios medios",
@@ -283,6 +290,80 @@
      "t": "Del rescate de animales a la recuperación de especies en riesgo con nueva reforma a la Ley General de Vida Silvestre: Partido Verde",
      "u": "https://www.excelsior.com.mx/nacional/rescate-animales-recuperacion-especies-riesgo-con-nueva-reforma-ley-general-vida-silvestre-partido-verde",
      "m": "excelsior.com.mx",
+     "f": "2026-12-16"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:405a92a664a0",
+   "detectado": "2026-12-14",
+   "actualizado": "2026-12-16",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Aprueban nueva ley de rentas en CDMX",
+   "url": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
+   "medio": "am.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aprueban nueva ley de rentas en CDMX",
+     "u": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
+     "m": "am.com.mx",
+     "f": "2026-12-14"
+    },
+    {
+     "t": "Nueva Ley de Rentas en CDMX: ¿qué es y qué cambia para inquilinos y propietarios?",
+     "u": "https://www.yucatan.com.mx/mexico/2026/12/16/cdmx-aprueba-ley-de-rentas-justas-que-es-y-que-cambiara-para-inquilinos-y-propietarios.html",
+     "m": "yucatan.com.mx",
+     "f": "2026-12-16"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:8eac87f31a0b",
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "estatal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Congreso de la Ciudad de México aprueba nueva Ley de Rentas Justas",
+   "url": "https://www.meganoticias.mx/cdmx/noticia/congreso-de-la-ciudad-de-m%C3%A9xico-aprueba-nueva-ley-de-rentas-justas/798627",
+   "medio": "meganoticias.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Congreso de la Ciudad de México aprueba nueva Ley de Rentas Justas",
+     "u": "https://www.meganoticias.mx/cdmx/noticia/congreso-de-la-ciudad-de-m%C3%A9xico-aprueba-nueva-ley-de-rentas-justas/798627",
+     "m": "meganoticias.mx",
      "f": "2026-12-16"
     }
    ],
@@ -517,40 +598,6 @@
    ]
   },
   {
-   "id": "AG:405a92a664a0",
-   "detectado": "2026-12-14",
-   "actualizado": "2026-12-14",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "anunciada",
-   "etapa_nombre": "Ley o reforma nueva en discusión pública",
-   "probabilidad": 0.45,
-   "horizonte_meses": "1–9",
-   "titulo": "Aprueban nueva ley de rentas en CDMX",
-   "url": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
-   "medio": "am.com.mx",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "vivienda"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Aprueban nueva ley de rentas en CDMX",
-     "u": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
-     "m": "am.com.mx",
-     "f": "2026-12-14"
-    }
-   ],
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-09"
-   ]
-  },
-  {
    "id": "AG:1783457c8323",
    "detectado": "2026-12-13",
    "actualizado": "2026-12-13",
@@ -567,7 +614,7 @@
    "leyes_ids": [],
    "sectores": [],
    "temas": [],
-   "estado": "en curso",
+   "estado": "descartada",
    "notas": [
     {
      "t": "Protestan en Japón contra nueva ley que le prohíbe a la princesa Aiko convertirse en emperatriz",
@@ -577,10 +624,8 @@
     }
    ],
    "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-09"
-   ]
+   "ventana": null,
+   "motivo": "ley o reforma de otro país"
   },
   {
    "id": "AG:216c5d3feb05",
@@ -2646,7 +2691,7 @@
    "leyes_ids": [],
    "sectores": [],
    "temas": [],
-   "estado": "en curso",
+   "estado": "descartada",
    "notas": [
     {
      "t": "Israel solicitará pena de muerte contra palestino acusado de asesinar a colono; sería el primer caso bajo nueva ley",
@@ -2662,10 +2707,8 @@
     }
    ],
    "confirmacion": "varios medios",
-   "ventana": [
-    "2026-12",
-    "2027-08"
-   ]
+   "ventana": null,
+   "motivo": "ley o reforma de otro país"
   },
   {
    "id": "AG:cb19766af86c",
