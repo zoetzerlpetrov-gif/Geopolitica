@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-17T08:51:34Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-17T19:21:53Z",
+ "agregadas_hoy": 2,
  "resumen": {
-  "en_curso": 85,
-  "federal": 81,
+  "en_curso": 87,
+  "federal": 83,
   "estatal": 4,
   "publicadas": 2,
   "alta_probabilidad": 38,
   "por_sector": {
-   "sin sector": 60,
+   "sin sector": 62,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -23,21 +23,21 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 28,
+   "otros": 29,
    "energia": 9,
    "medio_ambiente": 8,
+   "vivienda": 7,
    "trabajo": 7,
    "migracion": 6,
    "telecom_internet": 6,
-   "vivienda": 6,
    "salud": 6,
    "transporte": 5,
+   "agua": 4,
+   "empresas": 4,
    "animales": 4,
    "seguridad_justicia": 4,
    "mujeres_igualdad": 4,
    "cultura_deporte": 3,
-   "empresas": 3,
-   "agua": 3,
    "politica_electoral": 2,
    "impuestos_dinero": 2,
    "educacion": 2,
@@ -181,7 +181,7 @@
   {
    "id": "AG:489649249b40",
    "detectado": "2026-12-03",
-   "actualizado": "2026-12-16",
+   "actualizado": "2026-12-17",
    "fuente": "Monitor de noticias (titular)",
    "ambito": "federal",
    "etapa": "por_entrar_en_vigor",
@@ -195,6 +195,8 @@
    "leyes_ids": [],
    "sectores": [],
    "temas": [
+    "agua",
+    "empresas",
     "medio_ambiente",
     "migracion",
     "telecom_internet",
@@ -202,30 +204,6 @@
    ],
    "estado": "en curso",
    "notas": [
-    {
-     "t": "Ley de Rentas Justas no aplicará a contratos existentes; entrará en vigor hasta 2027",
-     "u": "https://oem.com.mx/elsoldemexico/metropoli/ley-de-rentas-justas-no-aplicara-a-contratos-existentes-entrara-en-vigor-hasta-2027-33587030",
-     "m": "El Sol de México",
-     "f": "2026-12-13"
-    },
-    {
-     "t": "Advierte Coparmex riesgos por Ley de Rentas Justas y pide revisar dictamen - Entre Líneas",
-     "u": "https://entrelineas.com.mx/advierte-coparmex-riesgos-por-ley-de-rentas-justas-y-pide-revisar-dictamen/",
-     "m": "entrelineas.com.mx",
-     "f": "2026-12-15"
-    },
-    {
-     "t": "Nueva ley de rentas justas reducirá cantidad de viviendas disponibles en CDMX: Coparmex",
-     "u": "https://oem.com.mx/elsoldemexico/finanzas/nueva-ley-de-rentas-justas-reducira-cantidad-de-viviendas-disponibles-en-cdmx-coparmex-33602422",
-     "m": "El Sol de México",
-     "f": "2026-12-14"
-    },
-    {
-     "t": "Explicador: ¿Cómo se regularán las rentas de vivienda en la CDMX con la nueva ley?",
-     "u": "https://www.eleconomista.com.mx/explicadores/ley-rentas-cdmx-explicada-20261215-849116.html",
-     "m": "El Economista",
-     "f": "2026-12-15"
-    },
     {
      "t": "La Nueva ley de Rentas es un golpazo para crear viviendas nuevas",
      "u": "https://www.razon.com.mx/opinion/2026/12/16/la-nueva-ley-de-rentas-es-un-golpazo-para-crear-viviendas-nuevas/",
@@ -249,6 +227,30 @@
      "u": "https://www.infobae.com/mexico/2026/12/15/colectivos-ambientalistas-exigen-intervencion-de-sheinbaum-para-revisar-nueva-ley-ambiental-denuncian-retroceso-y-aprobacion-acelerada/",
      "m": "Infobae México",
      "f": "2026-12-15"
+    },
+    {
+     "t": "Clara Brugada impulsa con empresarios nueva ley para invertir en vivienda tras aprobación de Ley de Rentas Justas",
+     "u": "https://www.infobae.com/mexico/2026/12/17/clara-brugada-impulsa-con-empresarios-y-bancos-nueva-ley-para-invertir-en-vivienda-tras-aprobacion-de-ley-de-rentas-justas/",
+     "m": "Infobae México",
+     "f": "2026-12-17"
+    },
+    {
+     "t": "CDMX busca más vivienda: Brugada y empresarios preparan nueva ley para atraer inversión",
+     "u": "https://www.elfinanciero.com.mx/economia/2026/12/17/cdmx-busca-mas-vivienda-brugada-y-empresarios-preparan-nueva-ley-para-atraer-inversion/",
+     "m": "El Financiero",
+     "f": "2026-12-17"
+    },
+    {
+     "t": "Advierte Coparmex riesgos por Ley de Rentas Justas y pide revisar dictamen - Entre Líneas",
+     "u": "https://entrelineas.com.mx/advierte-coparmex-riesgos-por-ley-de-rentas-justas-y-pide-revisar-dictamen/",
+     "m": "entrelineas.com.mx",
+     "f": "2026-12-15"
+    },
+    {
+     "t": "Nueva ley de rentas justas reducirá cantidad de viviendas disponibles en CDMX: Coparmex",
+     "u": "https://oem.com.mx/elsoldemexico/finanzas/nueva-ley-de-rentas-justas-reducira-cantidad-de-viviendas-disponibles-en-cdmx-coparmex-33602422",
+     "m": "El Sol de México",
+     "f": "2026-12-14"
     }
    ],
    "confirmacion": "varios medios",
@@ -257,6 +259,72 @@
     "2027-01"
    ],
    "vigor_desde": "2027-01"
+  },
+  {
+   "id": "AG:24d91ffacb8a",
+   "detectado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Va CDMX por nueva ley para impulsar inversión en vivienda",
+   "url": "https://mvsnoticias.com/nacional/cdmx/2026/12/17/va-cdmx-por-nueva-ley-para-impulsar-inversion-en-vivienda-757200.html",
+   "medio": "MVS Noticias",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Va CDMX por nueva ley para impulsar inversión en vivienda",
+     "u": "https://mvsnoticias.com/nacional/cdmx/2026/12/17/va-cdmx-por-nueva-ley-para-impulsar-inversion-en-vivienda-757200.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-17"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:6e7052b8ab68",
+   "detectado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Nueva ley amplía acceso a archivos de Jeffrey Epstein",
+   "url": "https://www.razon.com.mx:443/mundo/2026/12/17/nueva-ley-amplia-acceso-a-archivos-de-jeffrey-epstein/",
+   "medio": "razon.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Nueva ley amplía acceso a archivos de Jeffrey Epstein",
+     "u": "https://www.razon.com.mx:443/mundo/2026/12/17/nueva-ley-amplia-acceso-a-archivos-de-jeffrey-epstein/",
+     "m": "razon.com.mx",
+     "f": "2026-12-17"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
   },
   {
    "id": "AG:49fe5cbb4530",
