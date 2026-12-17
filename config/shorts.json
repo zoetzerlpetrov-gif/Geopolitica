@@ -162,7 +162,19 @@
     "mexico",
     "noticias"
    ],
-   "icono": "🏛️"
+   "icono": "🏛️",
+   "excluye": "\\b(mananera|conferencia matutina|(claudia )?sheinbaum (destaca|presume|inaugura|anuncia|informa|da avances|celebra|entrega|encabeza|visita|recorre|supervisa|agradece|felicita)|la presidenta (destaca|presume|inaugura|anuncia|informa|celebra|entrega|encabeza|visita|recorre))\\b",
+   "variante": {
+    "patron": "corrup|nepotis|soborn|moches|desvio|empresas? fantasma|peculado|enriquecimiento|trafico de influencias|lavado de dinero|\\basf\\b|\\bfgr\\b|\\buif\\b|investigan?|senalad|acusa|denuncia",
+    "nombre": "Corrupción y señalamientos",
+    "gancho": "Corrupción y señalamientos: lo que se investiga hoy",
+    "icono": "🔍",
+    "hashtags": [
+     "corrupcion",
+     "politica",
+     "mexico"
+    ]
+   }
   },
   {
    "seccion": "cripto",
