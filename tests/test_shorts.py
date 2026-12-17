@@ -491,3 +491,15 @@ def test_temas_ligeros_y_ciber_descartan_notas_de_otro_tema():
              ("espectaculos", "Cierra Caifanes su gira con dos noches sold out en Monterrey", True)]
     for sec, titulo, esperado in casos:
         assert pasa(sec, titulo) == esperado, (sec, titulo)
+
+
+def test_politica_sin_agenda_de_la_presidenta_y_corrupcion_primero():
+    # 17-dic-2026 (pedido de la persona): el reel de política leyó dos notas de la mañanera sobre trenes.
+    tema = [t for t in S.config()["temas"] if t["seccion"] == "politica_mx"][0]
+    nota = lambda t, u: {"t": t, "m": u, "u": f"https://{u}", "f": AHORA.isoformat(), "s": ["politica_mx"]}  # noqa: E731
+    noticiero = {"notas": [nota("Claudia Sheinbaum da avances en ferrovías en su programa mañanera", "a"),
+                           nota("Sheinbaum destaca avance en trenes, prevé dejar 2,500 km de vías en su sexenio", "b"),
+                           nota("El PRI elige candidato a la gubernatura de Sinaloa", "c"),
+                           nota("Gobernadores de Nuevo León señalados por desvío de recursos", "d")]}
+    items = S.elegir_de(tema, noticiero, 3, ahora=AHORA)
+    assert [i["url"] for i in items] == ["https://d", "https://c"]
