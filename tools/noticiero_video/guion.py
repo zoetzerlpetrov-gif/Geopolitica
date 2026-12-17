@@ -306,7 +306,7 @@ def _ultimo(ind, id_):
 
 
 # Orden del noticiero y nombre corto de cada sección del Noticiero (data/vivos/noticiero.json).
-ORDEN = ["politica_mx", "politica_mx_critica", "oficial_mx", "geopolitica", "economia", "indicadores", "forex", "bonos", "oro", "metales", "energia",
+ORDEN = ["politica_mx_critica", "politica_mx", "oficial_mx", "geopolitica", "economia", "indicadores", "forex", "bonos", "oro", "metales", "energia",
          "crisis_energetica", "empresas", "sectores", "nearshoring", "inmobiliario", "cripto", "blockchain", "cbdc",
          "ciberseguridad", "tecnologia", "organismos", "salud", "nutricion", "agenda2030", "clima", "eventos_impacto", "cultura",
          "espectaculos", "gastronomia_viajes", "belleza_moda", "familia", "infantil", "conspiracion"]
@@ -335,7 +335,7 @@ TEMA = {
 }
 # Rendición de cuentas: además de las notas más repetidas de Política en México, una sobre lo que se le señala al gobierno.
 CRITICA = re.compile(r"corrup|soborn|moches|desv[ií]o|empresas? fantasma|factureras?|lavado de dinero|huachicol|nepotismo|"
-                     r"conflicto de inter|malversa|peculado|enriquecimiento il|auditor[ií]a superior|\bASF\b|irregularidad|"
+                     r"conflicto de inter|nepotis|tr[aá]fico de influencias|(hij[oa]s?|sobrin[oa]s?|espos[oa]|herman[oa]s?|familiares?) (de|del) (la |el )?(gobernador|alcalde|senador|diputad|funcionari|secretari|presidente municipal)|malversa|peculado|enriquecimiento il|auditor[ií]a superior|\bASF\b|irregularidad|"
                      r"vinculad[oa] a proceso|orden de aprehensi|sobrecosto|opacidad|adjudicaci[oó]n directa|fraude|colusi[oó]n|"
                      r"narcopol|esc[aá]ndalo|inhabilit|(acusan|investigan|denuncian|señalan|critican|cuestionan) a|"
                      # nombramientos sin trayectoria (p. ej. una recién egresada de 23 años al frente de una subsecretaría)
@@ -362,9 +362,12 @@ def noticia_familiar_positiva(titulo):
                 and not FAMILIA_POLITICA.search(titulo))
 
 
-POR_SECCION = {"politica_mx": 2, "oficial_mx": 2, "geopolitica": 2}  # las demás: solo la nota más relevante
+# 17-dic-2026 (pedido de la persona): más corrupción y nepotismo (hasta 3 señalamientos, primero en el video y en la miniatura),
+# menos notas centradas en la agenda de la presidenta.
+POR_SECCION = {"politica_mx_critica": 3, "politica_mx": 2, "oficial_mx": 2, "geopolitica": 2}  # las demás: solo la nota más relevante
 VACIOS = re.compile(r"no (tropical )?cyclones|no hay ciclones|sin (avisos|actividad)", re.I)
-ES = re.compile(r"\b(el|la|los|las|de|del|que|en|por|para|con|una?|se|su|sus|al)\b", re.I)
+# «y», «sobre», «tras»…: 17-dic-2026, «Investigaciones sobre gobernador de NL tienen sustento legal y técnico: ASF» solo contaba «de».
+ES = re.compile(r"\b(el|la|los|las|de|del|que|en|por|para|con|una?|se|su|sus|al|y|sobre|tras|ante|entre|ya|m[aá]s|como|es)\b", re.I)
 
 
 def en_espanol(t):
@@ -415,10 +418,28 @@ def _medio_video(medio, url, dominios, nombre):
     return False
 
 
+# Secciones de finanzas y economía: las únicas donde el video usa El Financiero (pedido de la persona, 17-dic-2026).
+SECCIONES_ECONOMIA = {"economia", "indicadores", "forex", "bonos", "oro", "metales", "energia", "crisis_energetica", "empresas", "sectores",
+                      "nearshoring", "inmobiliario", "cripto", "blockchain", "cbdc", "mercados"}
+
+
 def fuente_video_permitida(medio, url, seccion):
-    """Regla exclusiva del video: La Jornada únicamente en Cultura."""
-    return seccion == "cultura" or not _medio_video(
-        medio, url, ("jornada.com.mx", "jornada.unam.mx", "lajornada.com.mx"), r"(?:la\s+)?jornada(?:\s*[·(–—-].*)?")
+    """Reglas exclusivas del video: La Jornada únicamente en Cultura; El Financiero únicamente en finanzas y economía."""
+    if _medio_video(medio, url, ("jornada.com.mx", "jornada.unam.mx", "lajornada.com.mx"), r"(?:la\s+)?jornada(?:\s*[·(–—-].*)?"):
+        return seccion == "cultura"
+    if _medio_video(medio, url, ("elfinanciero.com.mx",), r"(?:el\s+)?financiero(?:\s*[·(–—-].*)?"):
+        return seccion in SECCIONES_ECONOMIA
+    return True
+
+
+# Notas de la sección internacional de Latinus y MVS: también son candidatas a Geopolítica (17-dic-2026: el clasificador
+# por palabras las mandaba a tecnología, organismos o economía y casi nunca a Geopolítica).
+GEO_AMPLIO = re.compile(r"guerra|ataque|bombarde|misil|ej[eé]rcito|tropas|militar|sanci[oó]n|arancel|diplom|cancill|embajad|\bonu\b|otan|"
+                        r"cumbre|g-?20|g-?7|frontera|migra|china|rusia|ucrania|israel|gaza|ir[aá]n|venezuela|cuba|corea|siria|taiw[aá]n|"
+                        r"acuerdo (comercial|de paz)|alto el fuego|elecci[oó]n|golpe de estado|crisis|secretario general", re.I)
+INTERNACIONAL_PREFERIDA = re.compile(r"^https?://(www\.)?(latinus\.us/(mundo|eu|latam)|mvsnoticias\.com/(mundo|internacional))/", re.I)
+# Nota de agenda de la presidenta sin señalamiento: baja en Política (no debe ser la portada de cada día).
+AGENDA_PRESIDENCIAL = re.compile(r"sheinbaum|\bla presidenta\b|\bla mandataria\b", re.I)
 
 
 def _preferida_politica(nota, seccion):
@@ -461,11 +482,19 @@ def candidatos_seccion(noti, ahora_iso=None, horas=36, maximo=6, usadas=frozense
         elif sec == "infantil":
             def es(n):
                 return "infantil" in (n.get("s") or []) and INFANTIL.search(n["t"])  # tortugas o planetas sin niños: fuera
+        elif sec == "geopolitica":
+            def es(n):
+                return ("geopolitica" in (n.get("s") or []) or (bool(INTERNACIONAL_PREFERIDA.search(n.get("u") or "")) and bool(GEO_AMPLIO.search(n["t"])))) and not (
+                    "ciberseguridad" in (n.get("s") or []) and perfil_estafa(n["t"]))
         else:
             def es(n, sec=sec):
                 return sec in (n.get("s") or []) and not ("ciberseguridad" in (n.get("s") or []) and perfil_estafa(n["t"]))
         aviso = (lambda i: bool(AVISO_CIUDADANO.search(notas[i]["t"]))) if sec == "oficial_mx" else (lambda i: False)
-        idx = sorted((i for i, n in enumerate(notas) if es(n)), key=lambda i: (aviso(i), _preferida_politica(notas[i], sec), eco[i], notas[i].get("f") or ""), reverse=True)
+        # En Política: primero los señalamientos (corrupción, nepotismo…) y al final la agenda de la presidenta sin señalamiento.
+        critica = (lambda i: bool(CRITICA.search(notas[i]["t"]))) if sec == "politica_mx" else (lambda i: False)
+        agenda_p = (lambda i: bool(AGENDA_PRESIDENCIAL.search(notas[i]["t"])) and not CRITICA.search(notas[i]["t"])) if sec == "politica_mx" else (lambda i: False)
+        idx = sorted((i for i, n in enumerate(notas) if es(n)),
+                     key=lambda i: (not agenda_p(i), aviso(i), critica(i), _preferida_politica(notas[i], sec), eco[i], notas[i].get("f") or ""), reverse=True)
         lista, vistos = [], set()
         for i in idx:
             if notas[i].get("u") in vistos or any(_parecidas(cl[i], x["_c"], pr[i], x["_p"]) for x in lista):
