@@ -1892,13 +1892,13 @@
           "tipo": "reglamento UE",
           "autoridad": "ECHA; Autoridades nacionales competentes de cada Estado miembro",
           "url": "https://eur-lex.europa.eu/eli/reg/2006/1907/oj",
-          "ultima_reforma": "2026-11-25 (Reglamento (UE) 2026/2593, anexo XVII: creosota y sustancias relacionadas) · antes 2026-11-16 (Reglamento (UE) 2026/2530, anexo XVII: plomo en la munición)",
+          "ultima_reforma": "2026-12-16 (Reglamento (UE) 2026/2754, anexo XVII: sustancias carcinógenas, mutágenas o tóxicas para la reproducción, CMR) · antes 2026-11-25 (Reglamento (UE) 2026/2593, anexo XVII: creosota y sustancias relacionadas)",
           "aplica": "Fabricantes e importadores de sustancias >= 1 t/año; usuarios intermedios; proveedores de artículos con SVHC > 0,1 %.",
           "obligaciones": [
             "Registrar sustancias >= 1 t/año ante la ECHA (art. 6).",
             "Fichas de datos de seguridad (art. 31).",
             "Comunicar SVHC en artículos y notificar a la base SCIP (art. 33; Directiva marco de residuos art. 9).",
-            "Cumplir restricciones del anexo XVII (p. ej., microplásticos 2023/2055; plomo en aparejos de pesca, Reglamento (UE) 2026/2501 y su corrección de errores; plomo en la munición, Reglamento (UE) 2026/2530: verificar plazos de aplicación) y autorizaciones del anexo XIV.",
+            "Cumplir restricciones del anexo XVII (p. ej., microplásticos 2023/2055; plomo en aparejos de pesca, Reglamento (UE) 2026/2501 y su corrección de errores; plomo en la munición, Reglamento (UE) 2026/2530; sustancias CMR que no pueden venderse al público en general, Reglamento (UE) 2026/2754: verificar qué sustancias se agregan y desde cuándo) y autorizaciones del anexo XIV.",
             "Clasificar, etiquetar y envasar mezclas según CLP; nuevas reglas de etiquetado aplicables por fases (verificar plazos tras 2024/2865 y el omnibus químico de 2025)."
           ],
           "tramites": [

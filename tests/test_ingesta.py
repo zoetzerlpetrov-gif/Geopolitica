@@ -422,3 +422,13 @@ def test_priorizar_limita_gdelt_sin_desplazar_notas():
     out = R.priorizar(gd + notas, 8, max_gdelt=3)
     assert sum(e["fuente"].startswith("GDELT") for e in out) == 3
     assert sum(not e["fuente"].startswith("GDELT") for e in out) == 5
+
+
+def test_titular_demasiado_corto_se_descarta_sin_tumbar_la_ingesta():
+    # 17-dic-2026: «G-20» (4 caracteres) no pasaba el esquema y la ingesta fallaba cada hora sin publicar nada.
+    cands = _candidatos()
+    corto = {**F.parsear_rss(RSS, FEED)[0], "titulo": "G-20", "url": "https://example.org/g20"}
+    eventos, desc = _procesar(cands + [corto])
+    assert all(e["url"] != "https://example.org/g20" for e in eventos)
+    assert desc.get("titulo_corto") == 1
+    assert validar(_data(eventos), TAX) == []
