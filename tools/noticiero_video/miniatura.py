@@ -56,10 +56,15 @@ def datos(g):
     notas = [e for e in g.get("escenas", []) if e.get("tipo") == "nota" and e.get("titulo_original")]
     if not notas:
         return None
-    a = notas[0]
+    # Portada: la primera nota que no sea agenda de la presidenta sin señalamiento (17-dic-2026: la miniatura repetía a
+    # Sheinbaum casi a diario porque Política va primero en el video).
+    agenda = re.compile(r"sheinbaum|\bla presidenta\b|\bla mandataria\b", re.I)
+    critica = re.compile(r"corrup|nepotis|soborn|desv[ií]o|moches|fraude|peculado|lavado de dinero|tr[aá]fico de influencias|investiga", re.I)
+    a = next((n for n in notas if not agenda.search(n["titulo_original"]) or critica.search(n["titulo_original"])), notas[0])
     f = str(g.get("fecha", ""))[:10]
     fecha = f"{int(f[8:10])} {MESES[int(f[5:7]) - 1]}" if re.fullmatch(r"\d{4}-\d{2}-\d{2}", f) else ""
-    otra = next((n for n in notas[1:] if n.get("seccion") != a.get("seccion")), notas[1] if len(notas) > 1 else None)
+    resto = [n for n in notas if n is not a]
+    otra = next((n for n in resto if n.get("seccion") != a.get("seccion")), resto[0] if resto else None)
     return {"seccion": str(a.get("encabezado", "")).upper(), "titular": limpiar(a["titulo_original"], a.get("medio", "")),
             "ademas": limpiar(otra["titulo_original"], otra.get("medio", ""), 90) if otra else "",
             "fecha": fecha, "mas": max(0, len(notas) - (2 if otra else 1))}
