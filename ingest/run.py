@@ -41,6 +41,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 CRON = "17 * * * *"
 JACCARD_MIN = 0.6
 DEDUP_HORAS = 36
+TITULO_MIN = 10          # caracteres: un titular más corto («G-20») no informa y el esquema pide al menos 5
 HIST_MAX_DIA = 2000      # registros compactos por día en el historial
 BONO_SUGERIDA = 2.0      # puntos que suma el área sugerida por la fuente
 
@@ -432,6 +433,11 @@ def procesar(candidatos, anteriores, cfg, t, gaz, paises, clasificador, taxonomy
             continue
         if f > t + timedelta(minutes=10):  # relojes mal configurados en algunos feeds
             c["fecha_utc"] = iso(t)
+        if not c.get("anonimo") and not c.get("gdelt") and len(re.sub(r"\s+", " ", c.get("titulo") or "").strip()) < TITULO_MIN:
+            # 17-dic-2026: un titular «G-20» (4 caracteres) no pasaba el esquema (mínimo 5) y tumbaba toda la ingesta
+            # cada hora. Un titular así no informa: se descarta y se cuenta.
+            descartados["titulo_corto"] = descartados.get("titulo_corto", 0) + 1
+            continue
         if not c["fuente"].startswith("GDELT") and fuera_de_tema(c["titulo"], c["texto_clasificar"]):
             descartados["fuera_de_tema"] += 1
             continue
