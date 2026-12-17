@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-16T22:20:28Z",
+ "generado_utc": "2026-12-17T08:47:50Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
@@ -15,7 +15,7 @@
    "estado": "ok",
    "nuevas": 1,
    "error": "",
-   "hasta": "2026-12-16"
+   "hasta": "2026-12-17"
   },
   "CAN": {
    "fuente": "Canada Gazette, Parte II",
@@ -23,15 +23,15 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-16"
+   "hasta": "2026-12-17"
   },
   "EUR": {
    "fuente": "Oficina de Publicaciones de la UE (Cellar)",
    "ok": true,
    "estado": "ok",
-   "nuevas": 10,
+   "nuevas": 16,
    "error": "",
-   "hasta": "2026-12-16"
+   "hasta": "2026-12-17"
   },
   "JPN": {
    "fuente": "e-Gov, API de leyes v2",
@@ -39,15 +39,15 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-16"
+   "hasta": "2026-12-17"
   },
   "RUS": {
    "fuente": "Portal oficial de publicación de actos jurídicos",
    "ok": true,
    "estado": "ok",
-   "nuevas": 19,
+   "nuevas": 17,
    "error": "",
-   "hasta": "2026-12-16"
+   "hasta": "2026-12-17"
   },
   "ARG": {
    "fuente": "Boletín Oficial, primera sección",
@@ -55,7 +55,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-16"
+   "hasta": "2026-12-17"
   }
  },
  "sin_fuente": {
@@ -77,18 +77,18 @@
   "MDO": "Sanciones: revisión semanal manual en OFAC, el mapa de sanciones de la UE y la ONU."
  },
  "ultima_fecha": {
-  "USA": "2026-12-16",
-  "CAN": "2026-12-16",
-  "EUR": "2026-12-16",
-  "JPN": "2026-12-16",
-  "RUS": "2026-12-16",
+  "USA": "2026-12-17",
+  "CAN": "2026-12-17",
+  "EUR": "2026-12-17",
+  "JPN": "2026-12-17",
+  "RUS": "2026-12-17",
   "MEX": "2026-12-16",
-  "ARG": "2026-12-16"
+  "ARG": "2026-12-17"
  },
  "desactualizadas": [],
  "por_pais": {
   "RUS": {
-   "total": 165,
+   "total": 166,
    "alto": 26,
    "ultimos_30d": 153
   },
@@ -98,9 +98,9 @@
    "ultimos_30d": 42
   },
   "EUR": {
-   "total": 88,
-   "alto": 12,
-   "ultimos_30d": 37
+   "total": 94,
+   "alto": 13,
+   "ultimos_30d": 40
   },
   "USA": {
    "total": 57,
@@ -113,5 +113,5 @@
    "ultimos_30d": 3
   }
  },
- "agregadas_hoy": 2
+ "agregadas_hoy": 7
 }
