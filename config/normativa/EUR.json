@@ -2853,13 +2853,13 @@
           "tipo": "reglamento UE",
           "autoridad": "Autoridades nacionales competentes de cada Estado miembro; Comisión Europea",
           "url": "https://eur-lex.europa.eu/eli/reg/2024/1787/oj",
-          "ultima_reforma": "2024-06-13",
+          "ultima_reforma": "2026-12-16 (Reglamento (UE) 2026/2825: aplaza obligaciones de importadores y productores) · antes 2024-06-13",
           "aplica": "Operadores de petróleo, gas y carbón en la UE, e importadores de petróleo, gas y carbón.",
           "obligaciones": [
             "Medición, notificación y verificación (MRV) de emisiones de metano.",
             "Detección y reparación de fugas (LDAR) con plazos.",
             "Prohibición de venteo y quema rutinaria.",
-            "Importadores: comunicar información MRV de los productores (desde 2025) y equivalencia MRV desde 2027."
+            "Importadores: comunicar información MRV de los productores (desde 2025). La equivalencia MRV de los contratos (antes desde 2027) y el reporte de intensidad de metano se aplazan por el Reglamento (UE) 2026/2825; la prensa reporta dos años más (intensidad desde el 5-ago-2030): verificar las fechas en EUR-Lex."
           ],
           "tramites": [
             {
