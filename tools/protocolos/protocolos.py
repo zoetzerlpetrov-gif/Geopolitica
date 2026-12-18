@@ -73,7 +73,7 @@ def registro(cfg, nom):
             "resumen": r.get("resumen", ""), "url": r.get("url", ""), "fuente": r.get("fuente", ""),
             # Aviso fijo en el mapa (js/alerta_cisne.js): solo casos excepcionales, desde «fecha» hasta «desactivado».
             "cisne_negro": bool(r.get("cisne_negro")), "desactivado": r.get("desactivado") or "", "emisor": r.get("emisor", ""),
-            "afectacion": r.get("afectacion", "")}))
+            "afectacion": r.get("afectacion", ""), **({"grupo": r["grupo"]} if r.get("grupo") else {})}))
     return out
 
 
