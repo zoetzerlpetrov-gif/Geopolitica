@@ -569,3 +569,14 @@ def test_solo_miniatura_usa_la_imagen_del_directorio(monkeypatch, tmp_path):
     monkeypatch.setattr(S, "poner_miniatura", lambda acceso, vid, archivo: vistos.append((acceso, vid, archivo)) or True)
     assert S.solo_miniatura("WWnwoTZ51Wg", str(tmp_path)) is True
     assert vistos == [("acceso", "WWnwoTZ51Wg", os.path.join(str(tmp_path), "miniatura.png"))]
+
+
+def test_lo_que_viene_una_sola_nota_por_ley():
+    # 18-dic-2026: dos notas de la misma Ley de Rentas de la CDMX en «Lo que viene».
+    s = lambda t, p, u: {"estado": "en curso", "titulo": t, "probabilidad": p, "actualizado": "2026-12-18", "url": u,  # noqa: E731
+                         "etapa_nombre": "Aprobada", "horizonte_meses": "1–3"}
+    agenda = {"senales": [s("Ley de Rentas Justas no aplicará a contratos existentes; entrará en vigor hasta 2027", 0.9, "https://a.mx/1"),
+                          s("Aprueban nueva ley de rentas en CDMX", 0.8, "https://b.mx/2"),
+                          s("Senado aprueba reforma a la Ley de Aguas Nacionales", 0.7, "https://c.mx/3")]}
+    titulos = [n["titulo"][:20] for n in G.notas_agenda(agenda, "2026-12-18")]
+    assert len(titulos) == 2 and not any(t.startswith("Aprueban nueva ley") for t in titulos)
