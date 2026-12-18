@@ -430,7 +430,164 @@
    "emisor": "México",
    "afectacion": "Hogares de México: mochila de emergencia (preventiva, sin alerta).",
    "desactivado": null
+  },
+  {
+   "id": "mx_banxico_ia_corridas",
+   "nombre": "Riesgo de retiros masivos hechos por agentes de IA (Banxico, México)",
+   "organismo": "Banco de México",
+   "paises": [
+    "MEX"
+   ],
+   "lat": 19.434,
+   "lon": -99.141,
+   "ambitos": [
+    "finanzas",
+    "ciber"
+   ],
+   "fecha": "2026-12-09",
+   "estado": "advertencia de riesgo",
+   "nivel": 2,
+   "resumen": "En su Reporte de Estabilidad Financiera de diciembre de 2026, Banxico advierte que si los agentes de IA pasan de comparar productos a ejecutar operaciones por sus usuarios, podrían acelerar retiros de depósitos y presionar la liquidez de algunos bancos; también menciona ataques que manipulan a esos agentes. Es un escenario de riesgo, no una corrida en curso ni una orden de guardar efectivo.",
+   "fuente": "Xataka México, con el Reporte de Estabilidad Financiera de Banxico",
+   "url": "https://www.xataka.com.mx/banca-digital/banxico-advierte-nuevo-riesgo-para-bancos-que-miles-ia-retiren-dinero-sus-clientes-al-tiempo",
+   "verificado": "2026-12-18",
+   "cisne_negro": true,
+   "grupo": "dinero",
+   "emisor": "México (Banco de México)",
+   "afectacion": "Bancos y ahorradores en México: riesgo de liquidez si agentes de IA retiran depósitos al mismo tiempo.",
+   "desactivado": null
+  },
+  {
+   "id": "uk_segunda_cuenta",
+   "nombre": "Tener una segunda cuenta bancaria ante ciberataques con IA (Reino Unido)",
+   "organismo": "Ministro de IA del Reino Unido",
+   "paises": [
+    "GBR"
+   ],
+   "lat": 51.503,
+   "lon": -0.128,
+   "ambitos": [
+    "finanzas",
+    "ciber"
+   ],
+   "fecha": "2026-12-02",
+   "estado": "recomendación personal de un ministro",
+   "nivel": 2,
+   "resumen": "Tras un ciberataque al Departamento de Trabajo y Pensiones que el gobierno atribuye a herramientas de IA, el ministro de IA, Kanishka Narayan, dijo en la BBC que tiene dos cuentas en grupos bancarios distintos y que la gente podría hacer lo mismo. Downing Street aclaró que es su opinión personal, no una política oficial.",
+   "fuente": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-02/ai-minister-suggests-precaution-people-can-take-amid-threat-of-cyber-attacks",
+   "verificado": "2026-12-18",
+   "cisne_negro": true,
+   "grupo": "dinero",
+   "emisor": "Reino Unido",
+   "afectacion": "Hogares del Reino Unido: una segunda cuenta en otro grupo bancario por si una falla o un ataque deja sin servicio al banco principal.",
+   "desactivado": null
+  },
+  {
+   "id": "nl_dnb_efectivo",
+   "nombre": "Efectivo en casa para 72 horas (Banco Central de los Países Bajos)",
+   "organismo": "De Nederlandsche Bank (DNB)",
+   "paises": [
+    "NLD"
+   ],
+   "lat": 52.363,
+   "lon": 4.89,
+   "ambitos": [
+    "finanzas",
+    "ciber"
+   ],
+   "fecha": "2024-12-13",
+   "estado": "vigente",
+   "nivel": 2,
+   "resumen": "El banco central neerlandés recomienda tener en casa unos 70 euros por adulto y 30 por niño, en billetes pequeños, para cubrir 72 horas si un ciberataque o una falla deja sin pagos electrónicos.",
+   "fuente": "The Irish Times",
+   "url": "https://www.irishtimes.com/business/economy/2024/12/13/keep-cash-at-home-due-to-cyberattack-risks-dutch-central-bank-warns",
+   "verificado": "2026-12-18",
+   "cisne_negro": true,
+   "grupo": "dinero",
+   "emisor": "Países Bajos",
+   "afectacion": "Hogares de los Países Bajos: efectivo para 72 horas sin pagos electrónicos.",
+   "desactivado": null
+  },
+  {
+   "id": "at_oenb_efectivo",
+   "nombre": "Efectivo para emergencias: hasta 100 euros por persona (Banco Nacional de Austria)",
+   "organismo": "Oesterreichische Nationalbank (OeNB)",
+   "paises": [
+    "AUT"
+   ],
+   "lat": 48.214,
+   "lon": 16.355,
+   "ambitos": [
+    "finanzas",
+    "ciber"
+   ],
+   "fecha": "2023-08-01",
+   "estado": "vigente",
+   "nivel": 2,
+   "resumen": "El banco central de Austria recomienda guardar efectivo equivalente a unas dos semanas de compras de comida, o hasta 100 euros por integrante del hogar, para apagones grandes o caídas informáticas. Es una recomendación, no una obligación; los ahorros mayores deben seguir en el banco.",
+   "fuente": "OeNB (sitio oficial)",
+   "url": "https://oenb.at/en/the-euro/cash-management.html",
+   "verificado": "2026-12-18",
+   "cisne_negro": true,
+   "grupo": "dinero",
+   "emisor": "Austria",
+   "afectacion": "Hogares de Austria: efectivo para pagar si fallan la electricidad o los sistemas de pago.",
+   "desactivado": null
+  },
+  {
+   "id": "se_riksbank_efectivo",
+   "nombre": "Al menos 1,000 coronas en efectivo por adulto (Riksbank, Suecia)",
+   "organismo": "Sveriges Riksbank",
+   "paises": [
+    "SWE"
+   ],
+   "lat": 59.333,
+   "lon": 18.069,
+   "ambitos": [
+    "finanzas",
+    "ciber"
+   ],
+   "fecha": "2024-03-14",
+   "estado": "vigente",
+   "nivel": 2,
+   "resumen": "El banco central de Suecia, uno de los países con menos uso de efectivo, aconseja a los hogares guardar al menos 1,000 coronas por adulto en efectivo para poder pagar si fallan los pagos digitales por una crisis o un ataque (fecha de la recomendación: verificar).",
+   "fuente": "The Nation (Tailandia)",
+   "url": "https://www.nationthailand.com/news/world/40063557",
+   "verificado": "2026-12-18",
+   "cisne_negro": true,
+   "grupo": "dinero",
+   "emisor": "Suecia",
+   "afectacion": "Hogares de Suecia: efectivo de respaldo si fallan los pagos digitales.",
+   "desactivado": null
+  },
+  {
+   "id": "fmi_ia_ciber",
+   "nombre": "La IA amplifica los ciberataques contra el sistema financiero (FMI)",
+   "organismo": "Fondo Monetario Internacional",
+   "paises": [
+    "USA"
+   ],
+   "lat": 38.899,
+   "lon": -77.044,
+   "ambitos": [
+    "finanzas",
+    "ciber"
+   ],
+   "fecha": "2026-05-07",
+   "estado": "advertencia de riesgo",
+   "nivel": 1,
+   "resumen": "El FMI advierte que los modelos avanzados de IA hacen más rápidos y masivos los ciberataques existentes contra bancos y sistemas de pago, y que eso eleva el riesgo para la estabilidad financiera. Es un análisis, no un llamado a la población.",
+   "fuente": "FMI (blog oficial)",
+   "url": "https://www.imf.org/en/blogs/articles/2026/05/07/financial-stability-risks-mount-as-artificial-intelligence-fuels-cyberattacks",
+   "verificado": "2026-12-18",
+   "cisne_negro": false,
+   "grupo": "dinero",
+   "emisor": "FMI",
+   "afectacion": "Sistema financiero mundial.",
+   "desactivado": null
   }
  ],
- "_nota_cisne_negro": "«cisne_negro»: true solo para casos excepcionales emitidos por un gobierno u organismo oficial (p. ej. FORTRESS America, el llamado del Reino Unido a guardar reservas). Esos aparecen como aviso fijo en el mapa, debajo del buscador, desde «fecha» hasta que se llene «desactivado» con la fecha en que el emisor lo retire. «afectacion» es una frase propia: a quién y a qué afecta."
+ "_nota_cisne_negro": "«cisne_negro»: true solo para casos excepcionales emitidos por un gobierno u organismo oficial (p. ej. FORTRESS America, el llamado del Reino Unido a guardar reservas). Esos aparecen como aviso fijo en el mapa, debajo del buscador, desde «fecha» hasta que se llene «desactivado» con la fecha en que el emisor lo retire. «afectacion» es una frase propia: a quién y a qué afecta.",
+ "_nota_grupo_dinero": "«grupo»: \"dinero\" agrupa en el aviso rojo los llamados sobre efectivo, cuentas de respaldo y riesgos de IA o ciberataques al sistema financiero (sección «Dinero, bancos y ataques digitales»). Una advertencia de riesgo se marca así en «estado», no como orden de guardar efectivo."
 }

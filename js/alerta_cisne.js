@@ -98,9 +98,11 @@ export function alertasAltas(fc) {
 }
 
 const LS_SECCIONES = "geo_cisne_secciones";
-const GRUPOS = [["registro", "🏛️ Llamados oficiales excepcionales"], ["nivel_nacional", "🛡️ Niveles nacionales de amenaza"], ["boletin", "🛡️ Niveles nacionales de amenaza"],
+// «grupo: dinero» (config/protocolos.json): efectivo, cuentas de respaldo y riesgos de IA o ciberataques al sistema financiero.
+const GRUPOS = [["registro", "🏛️ Llamados oficiales excepcionales"], ["registro_dinero", "💳 Dinero, bancos y ataques digitales (IA)"], ["nivel_nacional", "🛡️ Niveles nacionales de amenaza"], ["boletin", "🛡️ Niveles nacionales de amenaza"],
   ["desastre", "🌪️ Desastres en alerta roja (GDACS)"], ["viaje", "⛔ No viajar a todo el país"]];
-const grupoDe = (t) => (GRUPOS.find(([k]) => k === t) || [null, "Otras alertas"])[1];
+const claveDe = (p) => (p.tipo === "registro" && p.grupo === "dinero" ? "registro_dinero" : p.tipo);
+const grupoDe = (p) => (GRUPOS.find(([k]) => k === claveDe(p)) || [null, "Otras alertas"])[1];
 
 const tarjeta = (p, i, clase = "ac-ir") => `<li data-busca="${esc(`${p.titulo} ${p.paises || ""} ${p.emisor || ""}`.toLowerCase())}">
   <button type="button" class="${clase}" data-i="${i}" title="Ver en el mapa"><b>${esc(p.titulo)}</b></button>
@@ -119,10 +121,10 @@ export function htmlAlertas(feats, altas = [], estado = {}) {
   const paises = new Set([...feats, ...altas].map((f) => f.properties.iso3).filter(Boolean)).size;
   const secciones = [];
   for (const [clave, titulo] of GRUPOS.filter((g, i, a) => a.findIndex((x) => x[1] === g[1]) === i)) {
-    const items = feats.map((f, i) => [f, i]).filter(([f]) => grupoDe(f.properties.tipo) === titulo);
+    const items = feats.map((f, i) => [f, i]).filter(([f]) => grupoDe(f.properties) === titulo);
     if (items.length) secciones.push(seccion(clave, titulo, items.length, items.map(([f, i]) => tarjeta(f.properties, i)).join(""), estado));
   }
-  const otros = feats.map((f, i) => [f, i]).filter(([f]) => grupoDe(f.properties.tipo) === "Otras alertas");
+  const otros = feats.map((f, i) => [f, i]).filter(([f]) => grupoDe(f.properties) === "Otras alertas");
   if (otros.length) secciones.push(seccion("otras", "Otras alertas", otros.length, otros.map(([f, i]) => tarjeta(f.properties, i)).join(""), estado));
   if (altas.length) secciones.push(seccion("altas", "⚠️ Riesgo alto: reconsiderar el viaje", `${altas.length} países`, altas.map((f, i) => tarjeta(f.properties, i, "ac-ir2")).join(""), estado, false));
   const varias = secciones.length > 1;
