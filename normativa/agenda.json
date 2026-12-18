@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-17T19:21:53Z",
- "agregadas_hoy": 2,
+ "generado_utc": "2026-12-18T08:44:35Z",
+ "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 87,
-  "federal": 83,
+  "en_curso": 88,
+  "federal": 84,
   "estatal": 4,
   "publicadas": 2,
   "alta_probabilidad": 38,
   "por_sector": {
-   "sin sector": 62,
+   "sin sector": 63,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -26,10 +26,10 @@
    "otros": 29,
    "energia": 9,
    "medio_ambiente": 8,
+   "telecom_internet": 7,
    "vivienda": 7,
    "trabajo": 7,
    "migracion": 6,
-   "telecom_internet": 6,
    "salud": 6,
    "transporte": 5,
    "agua": 4,
@@ -179,6 +179,102 @@
  },
  "senales": [
   {
+   "id": "AG:6e7052b8ab68",
+   "detectado": "2026-12-17",
+   "actualizado": "2026-12-18",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Nueva ley amplía acceso a archivos de Jeffrey Epstein",
+   "url": "https://www.razon.com.mx:443/mundo/2026/12/17/nueva-ley-amplia-acceso-a-archivos-de-jeffrey-epstein/",
+   "medio": "razon.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "telecom_internet"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Nueva ley amplía acceso a archivos de Jeffrey Epstein",
+     "u": "https://www.razon.com.mx:443/mundo/2026/12/17/nueva-ley-amplia-acceso-a-archivos-de-jeffrey-epstein/",
+     "m": "razon.com.mx",
+     "f": "2026-12-17"
+    },
+    {
+     "t": "Congreso de EU convierte en ley iniciativa para divulgar archivos de Jeffrey Epstein tras anular veto de Trump - Entre Líneas",
+     "u": "https://entrelineas.com.mx/congreso-de-eu-convierte-en-ley-iniciativa-para-divulgar-archivos-de-jeffrey-epstein-tras-anular-veto-de-trump/",
+     "m": "entrelineas.com.mx",
+     "f": "2026-12-18"
+    },
+    {
+     "t": "Tumba Congreso de EU veto de Trump: pasan nueva Ley de Jeffrey Epstein",
+     "u": "https://mvsnoticias.com/mundo/2026/12/17/tumba-congreso-de-eu-veto-de-trump-pasan-nueva-ley-de-jeffrey-epstein-757276.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-17"
+    },
+    {
+     "t": "Congreso de EU anula el veto de Trump a nueva ley sobre el caso Epstein",
+     "u": "https://www.eleconomista.com.mx/internacionales/congreso-eu-anula-veto-trump-nueva-ley-sobre-caso-epstein-20261217-849572.html",
+     "m": "El Economista",
+     "f": "2026-12-17"
+    },
+    {
+     "t": "Congreso de EU desafía el veto de Trump a nueva ley sobre el caso Epstein",
+     "u": "https://oem.com.mx/elsoldemexico/mundo/congreso-de-eu-desafia-el-veto-de-trump-a-nueva-ley-sobre-el-caso-epstein-33642011",
+     "m": "El Sol de México",
+     "f": "2026-12-17"
+    },
+    {
+     "t": "Cámara de Representantes de EU desafía el veto de Trump a nueva ley sobre el caso Epstein",
+     "u": "https://oem.com.mx/elsoldemexico/mundo/camara-de-representantes-de-eu-desafia-el-veto-de-trump-a-nueva-ley-sobre-el-caso-epstein-33642011",
+     "m": "El Sol de México",
+     "f": "2026-12-17"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:54ff53c08e3a",
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "iniciativa",
+   "etapa_nombre": "Iniciativa presentada",
+   "probabilidad": 0.15,
+   "horizonte_meses": "3–18",
+   "titulo": "Madre buscadora entrega iniciativa contra desapariciones y reclutamiento forzado: ‘Que la ley nos ayude’",
+   "url": "https://www.elfinanciero.com.mx/nacional/2026/12/17/brenda-valenzuela-madre-buscadora-entrega-al-senado-iniciativa-contra-desapariciones-y-reclutamiento-forzado/",
+   "medio": "El Financiero",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Madre buscadora entrega iniciativa contra desapariciones y reclutamiento forzado: ‘Que la ley nos ayude’",
+     "u": "https://www.elfinanciero.com.mx/nacional/2026/12/17/brenda-valenzuela-madre-buscadora-entrega-al-senado-iniciativa-contra-desapariciones-y-reclutamiento-forzado/",
+     "m": "El Financiero",
+     "f": "2026-12-18"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-03",
+    "2028-06"
+   ]
+  },
+  {
    "id": "AG:489649249b40",
    "detectado": "2026-12-03",
    "actualizado": "2026-12-17",
@@ -204,24 +300,6 @@
    ],
    "estado": "en curso",
    "notas": [
-    {
-     "t": "La Nueva ley de Rentas es un golpazo para crear viviendas nuevas",
-     "u": "https://www.razon.com.mx/opinion/2026/12/16/la-nueva-ley-de-rentas-es-un-golpazo-para-crear-viviendas-nuevas/",
-     "m": "razon.com.mx",
-     "f": "2026-12-16"
-    },
-    {
-     "t": "Nueva Ley de Rentas Justas de la CDMX: por qué está desatando polémica y qué cambia para propietarios e inquilinos",
-     "u": "https://www.infobae.com/mexico/2026/12/16/que-es-la-nueva-ley-de-rentas-justas-de-la-cdmx-por-que-esta-desatando-polemica-y-que-cambia-para-propietarios-e-inquilinos/",
-     "m": "Infobae México",
-     "f": "2026-12-16"
-    },
-    {
-     "t": "Aprueban Ley de Rentas Justas en CDMX: Sheinbaum respalda iniciativa de Brugada en medio de protestas",
-     "u": "https://www.infobae.com/mexico/2026/12/16/aprueban-ley-de-rentas-justas-en-cdmx-sheinbaum-respalda-iniciativa-de-brugada-en-medio-de-protestas/",
-     "m": "Infobae México",
-     "f": "2026-12-16"
-    },
     {
      "t": "Colectivos ambientalistas exigen intervención de Sheinbaum para revisar nueva ley ambiental: denuncian retroceso y aprobación acelerada",
      "u": "https://www.infobae.com/mexico/2026/12/15/colectivos-ambientalistas-exigen-intervencion-de-sheinbaum-para-revisar-nueva-ley-ambiental-denuncian-retroceso-y-aprobacion-acelerada/",
@@ -251,6 +329,24 @@
      "u": "https://oem.com.mx/elsoldemexico/finanzas/nueva-ley-de-rentas-justas-reducira-cantidad-de-viviendas-disponibles-en-cdmx-coparmex-33602422",
      "m": "El Sol de México",
      "f": "2026-12-14"
+    },
+    {
+     "t": "CDMX y CCE impulsarán nueva Ley de Fomento a la Inversión en Vivienda en 2027 – Publimetro México",
+     "u": "https://www.publimetro.com.mx/noticias/2026/12/17/cdmx-y-empresarios-impulsaran-nueva-ley-para-fomentar-la-inversion-en-vivienda/",
+     "m": "publimetro.com.mx",
+     "f": "2026-12-17"
+    },
+    {
+     "t": "La Nueva ley de Rentas es un golpazo para crear viviendas nuevas",
+     "u": "https://www.razon.com.mx/opinion/2026/12/16/la-nueva-ley-de-rentas-es-un-golpazo-para-crear-viviendas-nuevas/",
+     "m": "razon.com.mx",
+     "f": "2026-12-16"
+    },
+    {
+     "t": "Explicador: ¿Cómo se regularán las rentas de vivienda en la CDMX con la nueva ley?",
+     "u": "https://www.eleconomista.com.mx/explicadores/ley-rentas-cdmx-explicada-20261215-849116.html",
+     "m": "El Economista",
+     "f": "2026-12-15"
     }
    ],
    "confirmacion": "varios medios",
@@ -285,38 +381,6 @@
      "t": "Va CDMX por nueva ley para impulsar inversión en vivienda",
      "u": "https://mvsnoticias.com/nacional/cdmx/2026/12/17/va-cdmx-por-nueva-ley-para-impulsar-inversion-en-vivienda-757200.html",
      "m": "MVS Noticias",
-     "f": "2026-12-17"
-    }
-   ],
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-09"
-   ]
-  },
-  {
-   "id": "AG:6e7052b8ab68",
-   "detectado": "2026-12-17",
-   "actualizado": "2026-12-17",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "anunciada",
-   "etapa_nombre": "Ley o reforma nueva en discusión pública",
-   "probabilidad": 0.45,
-   "horizonte_meses": "1–9",
-   "titulo": "Nueva ley amplía acceso a archivos de Jeffrey Epstein",
-   "url": "https://www.razon.com.mx:443/mundo/2026/12/17/nueva-ley-amplia-acceso-a-archivos-de-jeffrey-epstein/",
-   "medio": "razon.com.mx",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Nueva ley amplía acceso a archivos de Jeffrey Epstein",
-     "u": "https://www.razon.com.mx:443/mundo/2026/12/17/nueva-ley-amplia-acceso-a-archivos-de-jeffrey-epstein/",
-     "m": "razon.com.mx",
      "f": "2026-12-17"
     }
    ],
