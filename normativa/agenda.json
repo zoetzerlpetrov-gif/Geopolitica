@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-18T08:44:35Z",
+ "generado_utc": "2026-12-18T19:16:10Z",
  "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 88,
-  "federal": 84,
+  "en_curso": 89,
+  "federal": 85,
   "estatal": 4,
   "publicadas": 2,
-  "alta_probabilidad": 38,
+  "alta_probabilidad": 39,
   "por_sector": {
-   "sin sector": 63,
+   "sin sector": 64,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -23,7 +23,7 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 29,
+   "otros": 30,
    "energia": 9,
    "medio_ambiente": 8,
    "telecom_internet": 7,
@@ -179,6 +179,38 @@
  },
  "senales": [
   {
+   "id": "AG:cfcc67172cab",
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Muchas propuestas, pocas leyes; diputados aprueban 78 de mil 785 iniciativas",
+   "url": "https://oem.com.mx/elsoldemexico/mexico/muchas-iniciativas-pocas-leyes-diputados-aprueban-78-de-mil-785-iniciativas-33627792",
+   "medio": "El Sol de México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Muchas propuestas, pocas leyes; diputados aprueban 78 de mil 785 iniciativas",
+     "u": "https://oem.com.mx/elsoldemexico/mexico/muchas-iniciativas-pocas-leyes-diputados-aprueban-78-de-mil-785-iniciativas-33627792",
+     "m": "El Sol de México",
+     "f": "2026-12-18"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
    "id": "AG:6e7052b8ab68",
    "detectado": "2026-12-17",
    "actualizado": "2026-12-18",
@@ -301,18 +333,6 @@
    "estado": "en curso",
    "notas": [
     {
-     "t": "Colectivos ambientalistas exigen intervención de Sheinbaum para revisar nueva ley ambiental: denuncian retroceso y aprobación acelerada",
-     "u": "https://www.infobae.com/mexico/2026/12/15/colectivos-ambientalistas-exigen-intervencion-de-sheinbaum-para-revisar-nueva-ley-ambiental-denuncian-retroceso-y-aprobacion-acelerada/",
-     "m": "Infobae México",
-     "f": "2026-12-15"
-    },
-    {
-     "t": "Clara Brugada impulsa con empresarios nueva ley para invertir en vivienda tras aprobación de Ley de Rentas Justas",
-     "u": "https://www.infobae.com/mexico/2026/12/17/clara-brugada-impulsa-con-empresarios-y-bancos-nueva-ley-para-invertir-en-vivienda-tras-aprobacion-de-ley-de-rentas-justas/",
-     "m": "Infobae México",
-     "f": "2026-12-17"
-    },
-    {
      "t": "CDMX busca más vivienda: Brugada y empresarios preparan nueva ley para atraer inversión",
      "u": "https://www.elfinanciero.com.mx/economia/2026/12/17/cdmx-busca-mas-vivienda-brugada-y-empresarios-preparan-nueva-ley-para-atraer-inversion/",
      "m": "El Financiero",
@@ -347,6 +367,18 @@
      "u": "https://www.eleconomista.com.mx/explicadores/ley-rentas-cdmx-explicada-20261215-849116.html",
      "m": "El Economista",
      "f": "2026-12-15"
+    },
+    {
+     "t": "Nueva Ley de Rentas Justas de la CDMX: por qué está desatando polémica y qué cambia para propietarios e inquilinos",
+     "u": "https://www.infobae.com/mexico/2026/12/16/que-es-la-nueva-ley-de-rentas-justas-de-la-cdmx-por-que-esta-desatando-polemica-y-que-cambia-para-propietarios-e-inquilinos/",
+     "m": "Infobae México",
+     "f": "2026-12-16"
+    },
+    {
+     "t": "Aprueban Ley de Rentas Justas en CDMX: Sheinbaum respalda iniciativa de Brugada en medio de protestas",
+     "u": "https://www.infobae.com/mexico/2026/12/16/aprueban-ley-de-rentas-justas-en-cdmx-sheinbaum-respalda-iniciativa-de-brugada-en-medio-de-protestas/",
+     "m": "Infobae México",
+     "f": "2026-12-16"
     }
    ],
    "confirmacion": "varios medios",
