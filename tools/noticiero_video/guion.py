@@ -804,6 +804,14 @@ def notas_dof(bitacora, fecha, dias=3, maximo=3, usadas=frozenset()):
     return out
 
 
+LEY_NOMBRE = re.compile(r"\bley (?:general |federal |nacional |organica )?(?:de|del|para|sobre|contra)(?: la| los| las| el)? (\w{4,})")
+
+
+def sin_acentos(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", str(t or "")) if unicodedata.category(c) != "Mn")
+
+
 def notas_agenda(agenda, fecha, dias=3, maximo=2, usadas=frozenset()):
     """«Lo que viene»: hasta `maximo` señales de la agenda regulatoria (data/normativa/agenda.json) en curso, nuevas o que
     avanzaron de etapa en los últimos `dias`, primero las de mayor probabilidad. El texto dice la etapa y que la probabilidad
@@ -817,8 +825,16 @@ def notas_agenda(agenda, fecha, dias=3, maximo=2, usadas=frozenset()):
     sen = [x for x in (agenda or {}).get("senales", []) if x.get("estado") == "en curso" and x.get("titulo")
            and lim <= str(x.get("actualizado") or x.get("detectado") or "") <= fecha and clave_url(x.get("url")) not in urls_usadas]
     sen.sort(key=lambda x: (-(x.get("probabilidad") or 0), str(x.get("actualizado") or "")), reverse=False)
-    out = []
-    for x in sen[:maximo]:
+    out, leyes = [], set()
+    for x in sen:
+        if len(out) >= maximo:
+            break
+        # Una sola nota por ley (18-dic-2026: «Ley de Rentas Justas…» y «Aprueban nueva ley de rentas en CDMX» salieron juntas).
+        ley = LEY_NOMBRE.search(sin_acentos(x["titulo"]).lower())
+        if ley and ley.group(1) in leyes:
+            continue
+        if ley:
+            leyes.add(ley.group(1))
         titulo = x["titulo"].strip()
         if len(titulo) > 200:
             titulo = titulo[:200].rsplit(" ", 1)[0] + "…"
