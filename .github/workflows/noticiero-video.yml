@@ -72,7 +72,8 @@ jobs:
     needs: revisar
     if: ${{ needs.revisar.outputs.ya != '1' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # 19-dic-2026: el video tardó 58 min (44 escenas) y el tope de 60 lo canceló al armarlo; 90 deja margen.
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
