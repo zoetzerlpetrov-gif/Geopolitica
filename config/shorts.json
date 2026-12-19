@@ -108,14 +108,24 @@
   {
    "seccion": "infantil",
    "nombre": "Para niñas y niños",
-   "gancho": "Planes geniales para la familia",
+   "gancho": "Noticias curiosas para niñas y niños",
    "hashtags": [
-    "familia",
     "niños",
-    "planes"
+    "ciencia",
+    "curiosidades"
    ],
    "icono": "🎈",
-   "ligero": true
+   "ligero": true,
+   "variante": {
+    "patron": "planes?|actividad(es)?|talleres?|vacaciones|festival(es)?|feria|museos?|parques?|zoologico|acuario|campamentos?|obra de teatro|cine|pelicula|concierto|exposicion|posadas?|pastorela|reyes magos|navidad|fin de semana|gratis|en familia|para la familia",
+    "nombre": "Planes en familia",
+    "gancho": "Planes geniales para la familia",
+    "hashtags": [
+     "familia",
+     "niños",
+     "planes"
+    ]
+   }
   },
   {
    "seccion": "clima",
