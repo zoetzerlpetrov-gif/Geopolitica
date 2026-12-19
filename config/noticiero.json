@@ -735,7 +735,7 @@
   {
    "id": "infantil",
    "titulo": "Niñas y niños: eventos, películas, teatro, museos y parques",
-   "palabras": "infantil|para ni[nñ]os|for kids|children'?s|familia(r)?\\b|family-friendly|parque de diversiones|theme park|disney|pixar|museo del ni[nñ]o|papalote|zool[oó]gico|zoo\\b|vacaciones de (verano|invierno)|d[ií]a del ni[nñ]o",
+   "palabras": "infantil|para ni[nñ]os|for kids|children'?s|familia(r)?\\b|family-friendly|parque de diversiones|theme park|disney|pixar|museo del ni[nñ]o|papalote|zool[oó]gico|zoo\\b|vacaciones de (verano|invierno)|d[ií]a del ni[nñ]o|planes? (para|con) (ni[nñ]|la familia|toda la familia)|planes? (para el|de) fin de semana|qu[eé] hacer (este|el) fin de semana|qu[eé] hacer (con|en familia)|actividades (para|con) (ni[nñ]|la familia)|talleres? (infantil|para ni[nñ])|festival infantil|funci[oó]n infantil|en familia\\b|para toda la familia|pastorelas?|reyes magos|rosca de reyes|parques? (de diversiones|acu[aá]ticos?)|acuario|pista de hielo",
    "feeds": [
     {
      "nombre": "BBC Newsround",
@@ -751,6 +751,36 @@
      "nombre": "NASA Ciencia (español)",
      "url": "https://ciencia.nasa.gov/feed/",
      "tipo": "Agencia espacial de EUA (fuente oficial)"
+    },
+    {
+     "nombre": "Infobae México",
+     "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/mexico/",
+     "tipo": "Agenda de fin de semana y planes en CDMX (solo títulos de planes en familia)",
+     "filtrar": true
+    },
+    {
+     "nombre": "México Desconocido",
+     "url": "https://www.mexicodesconocido.com.mx/feed",
+     "tipo": "Revista de viajes y paseos por México (solo planes en familia)",
+     "filtrar": true
+    },
+    {
+     "nombre": "Travesías",
+     "url": "https://www.travesiasdigital.com/feed/",
+     "tipo": "Revista de viajes y cultura (solo planes en familia)",
+     "filtrar": true
+    },
+    {
+     "nombre": "Sopitas",
+     "url": "https://www.sopitas.com/feed/",
+     "tipo": "Medio digital mexicano (solo planes en familia)",
+     "filtrar": true
+    },
+    {
+     "nombre": "INAH (boletines)",
+     "url": "https://www.inah.gob.mx/boletines?format=feed&type=rss",
+     "tipo": "Instituto Nacional de Antropología e Historia: museos y actividades (fuente oficial; solo planes en familia)",
+     "filtrar": true
     }
    ]
   },

@@ -116,8 +116,9 @@
    ],
    "icono": "🎈",
    "ligero": true,
+   "excluye": "\\b(operativos?|profeco|pele\\w*|batalla campal|rina|golpes|detenid\\w*|denuncia\\w*|multas?|clausur\\w*)\\b",
    "variante": {
-    "patron": "planes?|actividad(es)?|talleres?|vacaciones|festival(es)?|feria|museos?|parques?|zoologico|acuario|campamentos?|obra de teatro|cine|pelicula|concierto|exposicion|posadas?|pastorela|reyes magos|navidad|fin de semana|gratis|en familia|para la familia",
+    "patron": "planes?|actividad(es)?|talleres?|vacaciones|festival(es)?|feria|museos?|parques?|zoologico|acuario|campamentos?|obra de teatro|cine|pelicula|concierto|exposicion|posadas?|pastorela|reyes magos|navidad|fin de semana|que hacer|pista de hielo|gratis|en familia|para la familia",
     "nombre": "Planes en familia",
     "gancho": "Planes geniales para la familia",
     "hashtags": [
