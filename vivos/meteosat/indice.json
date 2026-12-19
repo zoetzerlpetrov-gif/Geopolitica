@@ -1,0 +1,70 @@
+{
+ "generado_utc": "2026-12-19T13:43:16Z",
+ "fuente": "© EUMETSAT (EUMETView WMS)",
+ "limites": [
+  -80.0,
+  -75.0,
+  150.0,
+  75.0
+ ],
+ "productos": {
+  "ir": [
+   {
+    "t": "2026-12-19T10:30:00Z",
+    "archivo": "ir_202612191030.webp",
+    "bytes": 171936
+   },
+   {
+    "t": "2026-12-19T11:00:00Z",
+    "archivo": "ir_202612191100.webp",
+    "bytes": 173576
+   },
+   {
+    "t": "2026-12-19T11:30:00Z",
+    "archivo": "ir_202612191130.webp",
+    "bytes": 174332
+   },
+   {
+    "t": "2026-12-19T12:00:00Z",
+    "archivo": "ir_202612191200.webp",
+    "bytes": 175028
+   },
+   {
+    "t": "2026-12-19T12:30:00Z",
+    "archivo": "ir_202612191230.webp",
+    "bytes": 175326
+   },
+   {
+    "t": "2026-12-19T13:00:00Z",
+    "archivo": "ir_202612191300.webp",
+    "bytes": 175204
+   }
+  ],
+  "color": [
+   {
+    "t": "2026-12-19T10:30:00Z",
+    "archivo": "color_202612191030.webp",
+    "bytes": 269922
+   },
+   {
+    "t": "2026-12-19T11:30:00Z",
+    "archivo": "color_202612191130.webp",
+    "bytes": 269130
+   },
+   {
+    "t": "2026-12-19T12:00:00Z",
+    "archivo": "color_202612191200.webp",
+    "bytes": 274122
+   },
+   {
+    "t": "2026-12-19T12:30:00Z",
+    "archivo": "color_202612191230.webp",
+    "bytes": 276280
+   }
+  ]
+ },
+ "errores": {
+  "color 2026-12-19T13:00:00Z": "error: IncompleteRead(3366147 bytes read, 3036970 more expected)",
+  "color 2026-12-19T11:00:00Z": "pendiente (siguiente corrida)"
+ }
+}
