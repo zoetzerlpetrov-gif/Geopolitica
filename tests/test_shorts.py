@@ -517,3 +517,15 @@ def test_vivienda_descarta_notas_policiacas_de_colonias_infonavit():
                            nota("Suben las rentas en Monterrey y Guadalajara", "e")]}
     items = S.elegir_de(tema, noticiero, 3, ahora=AHORA)
     assert [i["url"] for i in items] == ["https://c", "https://d", "https://e"]
+
+
+def test_infantil_solo_promete_planes_si_las_notas_son_planes():
+    # 19-dic-2026: el reel decía «Planes geniales para la familia» con notas de ciencia (NASA, matemáticas, BBC Newsround).
+    tema = [t for t in S.config()["temas"] if t["seccion"] == "infantil"][0]
+    ciencia = [{"titulo": "Roman de la NASA revela confeti cósmico en un cúmulo de galaxias"},
+               {"titulo": "El mayor misterio de las matemáticas parece resuelto con ayuda de la IA"},
+               {"titulo": "BBC Newsround ofrece versión en lengua de señas"}]
+    assert "Planes" not in S.tema_para(tema, ciencia)["gancho"]
+    planes = [{"titulo": "Talleres gratis de vacaciones en el Museo de Historia Natural"},
+              {"titulo": "Festival navideño en el parque para niñas y niños"}, ciencia[0]]
+    assert S.tema_para(tema, planes)["gancho"] == "Planes geniales para la familia"
