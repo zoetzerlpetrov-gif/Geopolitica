@@ -196,7 +196,8 @@
     "vivienda",
     "inversion"
    ],
-   "icono": "🏠"
+   "icono": "🏠",
+   "excluye": "\\b(desaparecid\\w*|fiscalia|buscan?[ -]a|ficha de busqueda|localizad\\w*|feminicidio|homicidio|asesin\\w*|balacera|ejecutad\\w*|cadaver|sin vida|robo|robar|roban|asalt\\w*|detenid\\w*|secuestr\\w*|extorsi\\w*|incendio|derrumbe)\\b"
   }
  ]
 }
