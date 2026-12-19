@@ -1,0 +1,1032 @@
+{
+ "fecha_utc": "2026-12-19T13:01:20Z",
+ "repositorio": "zoetzerlpetrov-gif/Geopolitica",
+ "sitio": "https://dominusosint.com/",
+ "estado_global": "ok",
+ "workflows": [
+  {
+   "id": "vivos",
+   "nombre": "Datos en movimiento",
+   "workflow": "vivos.yml",
+   "cada": "20 min",
+   "afecta": "Aviones, barcos, satélites, riesgos y clima, noticiero, protocolos y el aviso rojo «cisne negro»",
+   "max_horas": 1,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-19T12:54:44Z",
+   "horas_sin_exito": 0.1,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 24,
+    "falla": 0,
+    "cancelada": 16,
+    "en_curso": 2
+   },
+   "duracion_media_min": 57.2,
+   "ultima_corrida": {
+    "estado": "pending",
+    "inicio_utc": "2026-12-19T13:01:02Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50490471759"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Actualizar",
+     "min": 14.1
+    },
+    {
+     "paso": "Meteosat (EUMETSAT) para los bucles de nubes y color real en Europa, África y Asia (cada c",
+     "min": 4.2
+    },
+    {
+     "paso": "Empresas y su organigrama público (Wikidata, cada 7 días, máximo 5 min; si falla se conser",
+     "min": 3.9
+    },
+    {
+     "paso": "Terrorismo, narcotráfico y crimen organizado; robos en carreteras, bloqueos y protestas (G",
+     "min": 3.0
+    },
+    {
+     "paso": "Avisos meteorológicos de Europa (MeteoAlarm, cada corrida; si falla se conservan los anter",
+     "min": 2.3
+    }
+   ]
+  },
+  {
+   "id": "reloj",
+   "nombre": "Reloj (respaldo del cron)",
+   "workflow": "reloj.yml",
+   "cada": "20 min",
+   "afecta": "Lanza «Datos en movimiento» y la ingesta cuando el cron de GitHub no se dispara",
+   "max_horas": 1,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-19T13:01:09Z",
+   "horas_sin_exito": 0.0,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 57,
+    "falla": 0,
+    "cancelada": 2,
+    "en_curso": 1
+   },
+   "duracion_media_min": 16.1,
+   "ultima_corrida": {
+    "estado": "in_progress",
+    "inicio_utc": "2026-12-19T13:01:07Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50490480674"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Esperar al siguiente horario y lanzar el workflow que toca (si no corrió ya)",
+     "min": 19.9
+    },
+    {
+     "paso": "Si lo lanzó el horario y la cadena sigue viva, no hacer nada",
+     "min": 0.0
+    },
+    {
+     "paso": "Programar el siguiente tic, con reintentos (un error pasajero de la API no debe cortar la ",
+     "min": 0.0
+    }
+   ]
+  },
+  {
+   "id": "vigia",
+   "nombre": "Vigía de seguridad",
+   "workflow": "vigia.yml",
+   "cada": "10-20 min (el reloj lo lanza si el cron de GitHub no se dispara)",
+   "afecta": "Disponibilidad e integridad de dominusosint.com, Pages y el Worker de admin; modo de protección de Cloudflare ante un ataque",
+   "max_horas": 1,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-19T13:01:21Z",
+   "horas_sin_exito": -0.0,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 60,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 0.3,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-19T13:01:04Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50490475101"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+     "min": 0.0
+    },
+    {
+     "paso": "Estado anterior (rama datos-vigia)",
+     "min": 0.0
+    },
+    {
+     "paso": "Revisar y, si hace falta, proteger",
+     "min": 0.0
+    },
+    {
+     "paso": "Publicar el estado en la rama datos-vigia",
+     "min": 0.0
+    }
+   ]
+  },
+  {
+   "id": "ingesta",
+   "nombre": "Ingesta de eventos",
+   "workflow": "ingest.yml",
+   "cada": "1 h",
+   "afecta": "Eventos y noticias del mapa, historial de 90 días y reportes diarios",
+   "max_horas": 3,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-19T12:33:01Z",
+   "horas_sin_exito": 0.5,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 25,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 14.1,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-19T12:18:04Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50486401847"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Ingerir, clasificar y validar",
+     "min": 9.9
+    },
+    {
+     "paso": "Publicar en Cloudflare Pages",
+     "min": 0.8
+    },
+    {
+     "paso": "Pruebas de JavaScript (cuenta regresiva, estilo, capas, escape de HTML)",
+     "min": 0.6
+    },
+    {
+     "paso": "Caché del modelo abierto y de llama.cpp",
+     "min": 0.3
+    },
+    {
+     "paso": "COVID-19 (variantes de la OMS y los CDC, noticias traducidas al español con la IA local)",
+     "min": 0.3
+    }
+   ]
+  },
+  {
+   "id": "capas",
+   "nombre": "Construir capas (PMTiles)",
+   "workflow": "capas.yml",
+   "cada": "4 h (GitHub la lanza cada 10-14 h)",
+   "afecta": "Capas fijas: infraestructura, cables, organizaciones, historia por país",
+   "max_horas": 16,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-19T05:28:34Z",
+   "horas_sin_exito": 7.5,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 3,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 3.4,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-19T05:25:37Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50448759570"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Pruebas de JavaScript (cuenta regresiva, estilo, capas, escape de HTML)",
+     "min": 0.6
+    },
+    {
+     "paso": "Publicar en Cloudflare Pages",
+     "min": 0.6
+    },
+    {
+     "paso": "Pruebas de Python (contratos, clasificador, dimensiones, privacidad)",
+     "min": 0.4
+    },
+    {
+     "paso": "Armar el sitio (solo archivos públicos)",
+     "min": 0.3
+    },
+    {
+     "paso": "Instalar dependencias de prueba",
+     "min": 0.2
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "nombre": "Economía",
+   "workflow": "economia.yml",
+   "cada": "1 día",
+   "afecta": "Sección Economía (indicadores de México, EUA y UE, índices curiosos)",
+   "max_horas": 30,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-18T18:08:52Z",
+   "horas_sin_exito": 18.9,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 1,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 15.9,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-18T17:52:04Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50354087986"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Precios en México (SNIIM, CRE, INPC; si falla se conservan los anteriores)",
+     "min": 6.5
+    },
+    {
+     "paso": "Actualizar indicadores",
+     "min": 5.5
+    },
+    {
+     "paso": "Publicar en Cloudflare Pages",
+     "min": 0.7
+    },
+    {
+     "paso": "Pruebas de JavaScript (cuenta regresiva, estilo, capas, escape de HTML)",
+     "min": 0.6
+    },
+    {
+     "paso": "Pruebas de Python (contratos, clasificador, dimensiones, privacidad)",
+     "min": 0.4
+    }
+   ]
+  },
+  {
+   "id": "camaras",
+   "nombre": "Cámaras del mundo",
+   "workflow": "camaras.yml",
+   "cada": "1 día",
+   "afecta": "Lista de cámaras públicas",
+   "max_horas": 30,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-18T15:07:43Z",
+   "horas_sin_exito": 21.9,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 1,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 6.7,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-18T15:01:08Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50321593955"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Actualizar únicamente cámaras",
+     "min": 3.1
+    },
+    {
+     "paso": "Pruebas de JavaScript (cuenta regresiva, estilo, capas, escape de HTML)",
+     "min": 0.6
+    },
+    {
+     "paso": "Publicar en Cloudflare Pages",
+     "min": 0.6
+    },
+    {
+     "paso": "Publicar datos conservando todas las demás capas",
+     "min": 0.4
+    },
+    {
+     "paso": "Pruebas de Python (contratos, clasificador, dimensiones, privacidad)",
+     "min": 0.4
+    }
+   ]
+  },
+  {
+   "id": "fuentes",
+   "nombre": "Salud de fuentes gratuitas",
+   "workflow": "fase23-fuentes.yml",
+   "cada": "1 día",
+   "afecta": "Monitor de fuentes de la plataforma (Fases 2-3)",
+   "max_horas": 30,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-19T10:16:50Z",
+   "horas_sin_exito": 2.7,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 1,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 3.3,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-19T10:13:24Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50474947244"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Publicar en Cloudflare Pages",
+     "min": 0.7
+    },
+    {
+     "paso": "Pruebas de JavaScript (cuenta regresiva, estilo, capas, escape de HTML)",
+     "min": 0.6
+    },
+    {
+     "paso": "Pruebas de Python (contratos, clasificador, dimensiones, privacidad)",
+     "min": 0.4
+    },
+    {
+     "paso": "Consultar fuentes sin claves ni expedientes",
+     "min": 0.2
+    },
+    {
+     "paso": "Instalar dependencias de prueba",
+     "min": 0.2
+    }
+   ]
+  },
+  {
+   "id": "entidades",
+   "nombre": "Entidades (Wikidata)",
+   "workflow": "entidades.yml",
+   "cada": "7 días",
+   "afecta": "Catálogo de organizaciones y empresas",
+   "max_horas": 194,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-14T23:06:57Z",
+   "horas_sin_exito": 109.9,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 0,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 1.8,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-14T23:06:00Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/49415761758"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Extraer de Wikidata",
+     "min": 0.5
+    },
+    {
+     "paso": "Run pip install -r requirements-dev.txt",
+     "min": 0.2
+    },
+    {
+     "paso": "Commitear data/entidades",
+     "min": 0.1
+    },
+    {
+     "paso": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+     "min": 0.0
+    },
+    {
+     "paso": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+     "min": 0.0
+    }
+   ]
+  },
+  {
+   "id": "autoauditoria",
+   "nombre": "Autoauditoría semanal",
+   "workflow": "autoauditoria.yml",
+   "cada": "7 días",
+   "afecta": "Evaluación contra ISO 27001, OWASP y demás marcos",
+   "max_horas": 194,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-15T11:37:15Z",
+   "horas_sin_exito": 97.4,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 0,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 3.1,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-15T11:33:17Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/49530414889"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Evaluar",
+     "min": 0.8
+    },
+    {
+     "paso": "Publicar en Cloudflare Pages",
+     "min": 0.8
+    },
+    {
+     "paso": "Pruebas de JavaScript (cuenta regresiva, estilo, capas, escape de HTML)",
+     "min": 0.6
+    },
+    {
+     "paso": "Armar el sitio (solo archivos públicos)",
+     "min": 0.4
+    },
+    {
+     "paso": "Pruebas de Python (contratos, clasificador, dimensiones, privacidad)",
+     "min": 0.3
+    }
+   ]
+  },
+  {
+   "id": "normativa",
+   "nombre": "Monitor normativo (diarios oficiales)",
+   "workflow": "normativa.yml",
+   "cada": "12 h",
+   "afecta": "Bitácora normativa, avisos de cambios en el catálogo de normativa y en auditorías, riesgo regulatorio en la simulación de escenarios",
+   "max_horas": 30,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-19T08:35:48Z",
+   "horas_sin_exito": 4.4,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 2,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 5.9,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-19T08:29:30Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50465452304"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Revisar diarios oficiales",
+     "min": 2.8
+    },
+    {
+     "paso": "Pruebas de JavaScript (cuenta regresiva, estilo, capas, escape de HTML)",
+     "min": 0.6
+    },
+    {
+     "paso": "Publicar en Cloudflare Pages",
+     "min": 0.6
+    },
+    {
+     "paso": "Agenda regulatoria (próximas reformas, con historial)",
+     "min": 0.4
+    },
+    {
+     "paso": "Pruebas de Python (contratos, clasificador, dimensiones, privacidad)",
+     "min": 0.3
+    }
+   ]
+  },
+  {
+   "id": "noticiero_video",
+   "nombre": "Brújula Diaria (noticiero en video)",
+   "workflow": "noticiero-video.yml",
+   "cada": "24 h",
+   "afecta": "Video diario de Brújula Diaria en YouTube (privado, solo administración)",
+   "max_horas": 30,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-18T18:07:26Z",
+   "horas_sin_exito": 18.9,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 2,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 23.5,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-18T18:07:12Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50356864179"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "¿Ya hay Brújula Diaria de hoy?",
+     "min": 0.1
+    }
+   ]
+  },
+  {
+   "id": "comentarios_youtube",
+   "nombre": "Comentarios de YouTube (respuestas propuestas)",
+   "workflow": "comentarios-youtube.yml",
+   "cada": "24 h",
+   "afecta": "Respuestas propuestas a comentarios de Brújula Diaria (comentarios.html, solo administración)",
+   "max_horas": 30,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-19T05:48:22Z",
+   "horas_sin_exito": 7.2,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 1,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 8.0,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-19T05:44:52Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50450496157"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Caché del modelo abierto y de llama.cpp (el mismo de la ingesta)",
+     "min": 0.7
+    },
+    {
+     "paso": "Publicar en Cloudflare Pages",
+     "min": 0.6
+    },
+    {
+     "paso": "Pruebas de JavaScript (cuenta regresiva, estilo, capas, escape de HTML)",
+     "min": 0.5
+    },
+    {
+     "paso": "Armar el sitio (solo archivos públicos)",
+     "min": 0.4
+    },
+    {
+     "paso": "Pruebas de Python (contratos, clasificador, dimensiones, privacidad)",
+     "min": 0.2
+    }
+   ]
+  },
+  {
+   "id": "estados_financieros",
+   "nombre": "Estados financieros (SEC EDGAR)",
+   "workflow": "estados-financieros.yml",
+   "cada": "7 días",
+   "afecta": "Análisis financiero de empresas del Portafolio (finanzas.html, solo administración)",
+   "max_horas": 194,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-13T01:41:06Z",
+   "horas_sin_exito": 155.3,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 0,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 17.8,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-13T01:15:53Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/49050141774"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Emisoras mexicanas y FIBRAs (reportes CNBV publicados por BIVA)",
+     "min": 7.9
+    },
+    {
+     "paso": "Estados financieros desde SEC EDGAR",
+     "min": 7.7
+    },
+    {
+     "paso": "Empresas europeas (informes ESEF vía filings.xbrl.org)",
+     "min": 3.1
+    },
+    {
+     "paso": "Criptomonedas (datos abiertos de las redes en DefiLlama)",
+     "min": 0.6
+    },
+    {
+     "paso": "Publicar en Cloudflare Pages",
+     "min": 0.6
+    }
+   ]
+  },
+  {
+   "id": "e2e_roles",
+   "nombre": "Pruebas integrales por rol (navegador real)",
+   "workflow": "e2e-roles.yml",
+   "cada": "12 h",
+   "afecta": "Revisión automática de capas, imágenes, menús y páginas para admin y cada plan (informe en la corrida de GitHub)",
+   "max_horas": 15,
+   "estado": "ok",
+   "ultimo_exito_utc": "2026-12-19T03:23:40Z",
+   "horas_sin_exito": 9.6,
+   "fallas_seguidas": 0,
+   "corridas_24h": {
+    "exito": 2,
+    "falla": 0,
+    "cancelada": 0,
+    "en_curso": 0
+   },
+   "duracion_media_min": 50.3,
+   "ultima_corrida": {
+    "estado": "success",
+    "inicio_utc": "2026-12-19T02:37:35Z",
+    "url": "https://github.com/zoetzerlpetrov-gif/Geopolitica/actions/runs/50432735894"
+   },
+   "detalle": "Al día.",
+   "pasos_fallidos": [],
+   "pasos_lentos": [
+    {
+     "paso": "Recorrer el sitio por rol",
+     "min": 34.5
+    },
+    {
+     "paso": "Contraste de textos en tema claro y oscuro (informativo)",
+     "min": 7.0
+    },
+    {
+     "paso": "Datos por plan desde el bucket privado (solo para la copia local)",
+     "min": 2.5
+    },
+    {
+     "paso": "Pruebas unitarias (para el tablero)",
+     "min": 1.0
+    },
+    {
+     "paso": "Token del tablero de pruebas (secreto del Worker de esta corrida)",
+     "min": 0.4
+    }
+   ]
+  }
+ ],
+ "datos": [
+  {
+   "id": "d_vivos",
+   "nombre": "Datos en movimiento publicados",
+   "archivo": "data/vivos/estado.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:30:49Z",
+   "horas": 0.5,
+   "max_horas": 1.5,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_eventos",
+   "nombre": "Eventos publicados (ingesta)",
+   "archivo": "data/run-log.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:19:04Z",
+   "horas": 0.7,
+   "max_horas": 3,
+   "errores": [
+    "El País Internacional: PermissionError: el robots.txt del sitio no permite leer este feed: se omite",
+    "International Crisis Group: PermissionError: el robots.txt del sitio no permite leer este feed: se omite",
+    "Climate Home News: PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+   ],
+   "detalle": "Al día. 3 fuente(s) con error (se conservan sus datos anteriores)."
+  },
+  {
+   "id": "d_noticiero",
+   "nombre": "Noticiero DOMINUS",
+   "archivo": "data/vivos/noticiero.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:40:58Z",
+   "horas": 0.3,
+   "max_horas": 1.5,
+   "errores": [
+    "20261219124500.gkg.csv.zip: HTTP Error 404: Not Found",
+    "20261219123000.gkg.csv.zip: HTTP Error 404: Not Found",
+    "20261219123000.translation.gkg.csv.zip: HTTP Error 404: Not Found",
+    "20261219121500.translation.gkg.csv.zip: HTTP Error 404: Not Found",
+    "20261219120000.translation.gkg.csv.zip: HTTP Error 404: Not Found",
+    "El Buen Tono · BBVA y fraudes: The read operation timed out",
+    "Food & Wine en Español: el robots.txt del sitio no permite leer este feed: se omite",
+    "Snopes: HTTP Error 502: Bad Gateway"
+   ],
+   "detalle": "Al día. 8 fuente(s) con error (se conservan sus datos anteriores)."
+  },
+  {
+   "id": "d_protocolos",
+   "nombre": "Protocolos y alertas «cisne negro»",
+   "archivo": "data/vivos/protocolos.geojson",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T11:34:09Z",
+   "horas": 1.5,
+   "max_horas": 4,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_autoauditoria",
+   "nombre": "Resultado de la autoauditoría",
+   "archivo": "data/autoauditoria/ultimo.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-15T11:34:35Z",
+   "horas": 97.4,
+   "max_horas": 194,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_economia",
+   "nombre": "Indicadores económicos",
+   "archivo": "data/economia/indicadores.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-18T17:57:43Z",
+   "horas": 19.1,
+   "max_horas": 30,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_aire",
+   "nombre": "Calidad del aire (Sensor.Community)",
+   "archivo": "data/vivos/aire_ciudades.geojson",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:35:33Z",
+   "horas": 0.4,
+   "max_horas": 6,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_aire_simat",
+   "nombre": "Índice oficial de calidad del aire de la CDMX (SIMAT)",
+   "archivo": "data/vivos/aire_simat.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:35:38Z",
+   "horas": 0.4,
+   "max_horas": 4,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_humedad",
+   "nombre": "Humedad, punto de rocío y agua del aire (METAR)",
+   "archivo": "data/vivos/humedad_estaciones.geojson",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:35:38Z",
+   "horas": 0.4,
+   "max_horas": 3,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_monitor_mx",
+   "nombre": "Monitor México (Banxico)",
+   "archivo": "data/vivos/monitor_mx.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T04:14:51Z",
+   "horas": 8.8,
+   "max_horas": 50,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_contraste_mx",
+   "nombre": "Contraste de fuentes de México (ONU, Banxico, SESNSP)",
+   "archivo": "data/vivos/contraste_mx.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:40:59Z",
+   "horas": 0.3,
+   "max_horas": 50,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_pemex_cuba",
+   "nombre": "Petróleo de Pemex a Cuba (reportes a la SEC)",
+   "archivo": "data/vivos/pemex_cuba.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-17T02:11:42Z",
+   "horas": 58.8,
+   "max_horas": 360,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_entidades",
+   "nombre": "Monitor de entidades y razones sociales (DOF, SEC, GLEIF, 69-B)",
+   "archivo": "data/vivos/entidades.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-18T18:52:24Z",
+   "horas": 18.1,
+   "max_horas": 50,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_gei_cams",
+   "nombre": "CO₂, metano, CO y flujo de vegetación (CAMS)",
+   "archivo": "data/vivos/gei_cams.geojson",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T07:48:06Z",
+   "horas": 5.2,
+   "max_horas": 50,
+   "errores": [
+    "superficie 2026-12-19: 400 Client Error: Bad Request for url: https://ads.atmosphere.copernicus.eu/api/retrieve/v1/processes/cams-global-greenhouse-gas-forecast",
+    "columna 2026-12-19: 400 Client Error: Bad Request for url: https://ads.atmosphere.copernicus.eu/api/retrieve/v1/processes/cams-global-greenhouse-gas-forecasts/e",
+    "flujo 2026-12-19: 400 Client Error: Bad Request for url: https://ads.atmosphere.copernicus.eu/api/retrieve/v1/processes/cams-global-greenhouse-gas-forecasts/exe"
+   ],
+   "detalle": "Al día. 3 fuente(s) con error (se conservan sus datos anteriores)."
+  },
+  {
+   "id": "d_flujo_co2",
+   "nombre": "Flujo de CO₂ de la vegetación (CAMS, malla 2°)",
+   "archivo": "data/vivos/flujo_co2.geojson",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T07:48:06Z",
+   "horas": 5.2,
+   "max_horas": 50,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_co2",
+   "nombre": "Dióxido de carbono (NOAA)",
+   "archivo": "data/vivos/co2.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T04:13:11Z",
+   "horas": 8.8,
+   "max_horas": 50,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_anomalias",
+   "nombre": "Fenómenos anómalos",
+   "archivo": "data/vivos/anomalias.geojson",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:43:33Z",
+   "horas": 0.3,
+   "max_horas": 8,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_estafas",
+   "nombre": "Estafas y prevención",
+   "archivo": "data/vivos/estafas.geojson",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:44:10Z",
+   "horas": 0.3,
+   "max_horas": 4,
+   "errores": [
+    "El Buen Tono · BanCoppel: The read operation timed out",
+    "El Buen Tono · WhatsApp y fraudes: The read operation timed out"
+   ],
+   "detalle": "Al día. 2 fuente(s) con error (se conservan sus datos anteriores)."
+  },
+  {
+   "id": "d_ciberataques",
+   "nombre": "Ciberataques reportados por la prensa",
+   "archivo": "data/vivos/ciberataques.geojson",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:43:53Z",
+   "horas": 0.3,
+   "max_horas": 4,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_radiacion",
+   "nombre": "Radiación (sensores Safecast)",
+   "archivo": "data/vivos/radiacion.geojson",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:49:43Z",
+   "horas": 0.2,
+   "max_horas": 4,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_corporativo",
+   "nombre": "Mundo corporativo (noticias de empresas)",
+   "archivo": "data/vivos/corporativo.geojson",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:49:02Z",
+   "horas": 0.2,
+   "max_horas": 4,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_corp_empresas",
+   "nombre": "Empresas y organigramas (Wikidata)",
+   "archivo": "data/vivos/corporativo_empresas.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:44:46Z",
+   "horas": 0.3,
+   "max_horas": 200,
+   "errores": [
+    "alias: error: HTTPError; se conserva el anterior"
+   ],
+   "detalle": "Al día. 1 fuente(s) con error (se conservan sus datos anteriores)."
+  },
+  {
+   "id": "d_elecciones",
+   "nombre": "Elecciones (Wikidata)",
+   "archivo": "data/vivos/elecciones.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:49:48Z",
+   "horas": 0.2,
+   "max_horas": 10,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_corporativo_8k",
+   "nombre": "Cambios de directivos reportados a la SEC (8-K 5.02)",
+   "archivo": "data/vivos/corporativo_8k.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:49:02Z",
+   "horas": 0.2,
+   "max_horas": 30,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_cisnes",
+   "nombre": "Cisnes blancos y negros (señales)",
+   "archivo": "data/vivos/cisnes.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T12:50:06Z",
+   "horas": 0.2,
+   "max_horas": 3,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_satelites",
+   "nombre": "Satélites (TLE de SatNOGS)",
+   "archivo": "data/vivos/satelites.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T08:09:13Z",
+   "horas": 4.9,
+   "max_horas": 14,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_normativa",
+   "nombre": "Bitácora normativa (diarios oficiales)",
+   "archivo": "data/normativa/estado.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-19T08:29:43Z",
+   "horas": 4.5,
+   "max_horas": 30,
+   "errores": [],
+   "detalle": "Al día."
+  },
+  {
+   "id": "d_portafolio",
+   "nombre": "Portafolio (panel propio): reporte diario y noticias",
+   "archivo": "https://dominusosint.com/data/portafolio/daily_report.json",
+   "estado": "ok",
+   "generado_utc": "2026-12-18T16:05:10Z",
+   "horas": 20.9,
+   "max_horas": 30,
+   "errores": [],
+   "detalle": "Al día."
+  }
+ ]
+}
