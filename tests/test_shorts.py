@@ -503,3 +503,17 @@ def test_politica_sin_agenda_de_la_presidenta_y_corrupcion_primero():
                            nota("Gobernadores de Nuevo León señalados por desvío de recursos", "d")]}
     items = S.elegir_de(tema, noticiero, 3, ahora=AHORA)
     assert [i["url"] for i in items] == ["https://d", "https://c"]
+
+
+def test_vivienda_descarta_notas_policiacas_de_colonias_infonavit():
+    # 19-dic-2026: el reel de bienes raíces leyó «Fiscalía busca a mujer desaparecida en Infonavit Nacional» (una colonia).
+    tema = [t for t in S.config()["temas"] if t["seccion"] == "inmobiliario"][0]
+    nota = lambda t, u: {"t": t, "m": u, "u": f"https://{u}", "f": AHORA.isoformat(), "s": ["inmobiliario"]}  # noqa: E731
+    noticiero = {"notas": [nota("Fiscalía busca a mujer desaparecida en Infonavit Nacional", "a"),
+                           {**nota("Vecinos de la Infonavit piden más patrullas", "puentelibre.mx"),
+                            "u": "https://puentelibre.mx/local/buscan-a-joven-en-la-infonavit/"},
+                           nota("La firma de hipotecas cae un 20% en octubre", "c"),
+                           nota("Infonavit amplía créditos para vivienda nueva en 2027", "d"),
+                           nota("Suben las rentas en Monterrey y Guadalajara", "e")]}
+    items = S.elegir_de(tema, noticiero, 3, ahora=AHORA)
+    assert [i["url"] for i in items] == ["https://c", "https://d", "https://e"]
