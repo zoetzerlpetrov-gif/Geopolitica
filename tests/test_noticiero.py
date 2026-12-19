@@ -151,3 +151,15 @@ def test_indice_noticias_respeta_robots_y_rss_conserva_su_lector(monkeypatch):
         N.leer_feed(LATINUS_FEED)
     monkeypatch.setattr(N.F, 'rss', lambda fd: ['rss original'])
     assert N.leer_feed({'url': 'https://example.org/rss'}) == ['rss original']
+
+
+def test_infobae_aporta_planes_en_familia_a_infantil_19_dic():
+    # 19-dic-2026: la sección infantil solo traía ciencia y noticias para niños; los planes vienen de feeds generales filtrados.
+    cfg = json.load(open(os.path.join(os.path.dirname(__file__), "..", "config", "noticiero.json"), encoding="utf-8"))
+    reglas = N.reglas_de(cfg)
+    it = lambda t, i: {"titulo": t, "url": f"https://www.infobae.com/mexico/{i}", "fuente": "Infobae México", "tipo_fuente": "t",  # noqa: E731
+                       "fecha_utc": "2026-12-19T09:00:00Z"}
+    items = [it("Qué hacer este fin de semana en CDMX: posadas navideñas y pista de hielo", 1),
+             it("Clima CDMX hoy: se prevén lluvias", 2), it("El museo presenta una exposición de pintura en la ciudad", 3)]
+    notas = N.notas_de_feed(items, ["infantil"], reglas, filtrar=True)
+    assert [n["u"] for n in notas] == ["https://www.infobae.com/mexico/1"]
