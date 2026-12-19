@@ -1,0 +1,437 @@
+{
+ "generado_utc": "2026-12-19T14:12:27Z",
+ "modo": "produccion",
+ "cron": "17 * * * *",
+ "intervalo_minutos": 60,
+ "proxima_ejecucion_utc": "2026-12-19T14:17:00Z",
+ "eventos_total": 3500,
+ "eventos_nuevos": 70,
+ "candidatos": 1044,
+ "descartados": {
+  "fuera_de_ventana": 161,
+  "fuera_de_tema": 16,
+  "sin_clasificar": 333,
+  "red_social_sin_pais": 4,
+  "imagenes_portada": 43
+ },
+ "historial_borrados": 0,
+ "calidad": {
+  "eventos": 3500,
+  "sin_pais": 172,
+  "confianza_baja": 301,
+  "verificados": 37,
+  "con_varias_fuentes": 825,
+  "impacto_mexico": 1008,
+  "confianza_media": 0.63,
+  "por_area": {
+   "seguridad": 1811,
+   "instituciones": 496,
+   "geoeconomia": 336,
+   "tecnologia": 220,
+   "energia": 150,
+   "identidad": 118,
+   "geografia": 86,
+   "demografia": 83,
+   "clima": 67,
+   "regional": 65,
+   "riesgo": 42,
+   "salud_nrbq": 17,
+   "infraestructura": 9
+  },
+  "por_tipo_fuente": {
+   "noticia": 1642,
+   "base_datos": 1805,
+   "analisis": 1,
+   "red_social": 52
+  }
+ },
+ "ejemplos_sin_clasificar": [
+  {
+   "titulo": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Dune apologises for costume designer's comments after China premiere cancelled",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Two catchy songs, one familiar tune and a $10m dispute",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "A little boy's thank you letter takes this Indian film to Oscars",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Trump espera reunirse con el líder norcoreano Kim Jong-un en 2027",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/trump-espera-reunirse-con-el-líder-norcoreano-kim-jong-un-en-2027/a-80265861?maca=spa-rss-sp-all-1122-rdf"
+  },
+  {
+   "titulo": "Francia: Lecornu consigue aprobación de presupuesto para 2027",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/francia-lecornu-consigue-aprobación-de-presupuesto-para-2027/a-80265356?maca=spa-rss-sp-all-1122-rdf"
+  }
+ ],
+ "resumen_ia": {
+  "proveedor": "local",
+  "modelo": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "resumidos": 1,
+  "rechazados": 5,
+  "motivos": {
+   "copia": 5
+  },
+  "errores": [],
+  "pendientes": 0
+ },
+ "fuentes": [
+  {
+   "id": "gdelt",
+   "nombre": "GDELT 2.0",
+   "estado": "ok",
+   "eventos": 153,
+   "segundos": 1.0,
+   "error": null
+  },
+  {
+   "id": "bbc",
+   "nombre": "BBC World",
+   "estado": "ok",
+   "eventos": 22,
+   "segundos": 0.4,
+   "error": null
+  },
+  {
+   "id": "dw",
+   "nombre": "DW Español",
+   "estado": "ok",
+   "eventos": 27,
+   "segundos": 0.8,
+   "error": null
+  },
+  {
+   "id": "france24",
+   "nombre": "France 24 Español",
+   "estado": "ok",
+   "eventos": 24,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "elpais",
+   "nombre": "El País Internacional",
+   "estado": "error",
+   "eventos": 0,
+   "segundos": 0.1,
+   "error": "PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+  },
+  {
+   "id": "aljazeera",
+   "nombre": "Al Jazeera",
+   "estado": "ok",
+   "eventos": 25,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "crisisgroup",
+   "nombre": "International Crisis Group",
+   "estado": "error",
+   "eventos": 0,
+   "segundos": 0.1,
+   "error": "PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+  },
+  {
+   "id": "cidob_bluesky",
+   "nombre": "CIDOB (Bluesky)",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 0.5,
+   "error": null
+  },
+  {
+   "id": "mastodon_geopolitics",
+   "nombre": "Mastodon #geopolitics",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 0.9,
+   "error": null
+  },
+  {
+   "id": "onu_noticias",
+   "nombre": "Noticias ONU",
+   "estado": "ok",
+   "eventos": 30,
+   "segundos": 0.5,
+   "error": null
+  },
+  {
+   "id": "jornada_politica",
+   "nombre": "La Jornada · Política",
+   "estado": "ok",
+   "eventos": 28,
+   "segundos": 0.4,
+   "error": null
+  },
+  {
+   "id": "jornada_economia",
+   "nombre": "La Jornada · Economía",
+   "estado": "ok",
+   "eventos": 8,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "jornada_estados",
+   "nombre": "La Jornada · Estados",
+   "estado": "ok",
+   "eventos": 11,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "infobae_mx",
+   "nombre": "Infobae México",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.4,
+   "error": null
+  },
+  {
+   "id": "eleconomista",
+   "nombre": "El Economista",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "elfinanciero",
+   "nombre": "El Financiero",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "expansion",
+   "nombre": "Expansión",
+   "estado": "ok",
+   "eventos": 39,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "expansion_politica",
+   "nombre": "Expansión Política",
+   "estado": "ok",
+   "eventos": 38,
+   "segundos": 0.5,
+   "error": null
+  },
+  {
+   "id": "elsoldemexico",
+   "nombre": "El Sol de México",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.7,
+   "error": null
+  },
+  {
+   "id": "zeta",
+   "nombre": "Zeta Tijuana",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "piedepagina",
+   "nombre": "Pie de Página",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 2.0,
+   "error": null
+  },
+  {
+   "id": "mvs",
+   "nombre": "MVS Noticias",
+   "estado": "ok",
+   "eventos": 80,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "latinus",
+   "nombre": "Latinus",
+   "estado": "ok",
+   "eventos": 80,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "informador",
+   "nombre": "El Informador",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "bbc_mundo",
+   "nombre": "BBC Mundo",
+   "estado": "ok",
+   "eventos": 34,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "eltiempo_mundo",
+   "nombre": "El Tiempo · Mundo (Colombia)",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "oms",
+   "nombre": "OMS · Noticias",
+   "estado": "ok",
+   "eventos": 25,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "nasa",
+   "nombre": "NASA · Noticias",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "climatehome",
+   "nombre": "Climate Home News",
+   "estado": "error",
+   "eventos": 0,
+   "segundos": 0.5,
+   "error": "PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+  },
+  {
+   "id": "bleepingcomputer",
+   "nombre": "BleepingComputer",
+   "estado": "ok",
+   "eventos": 15,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "techcrunch",
+   "nombre": "TechCrunch",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "oilprice",
+   "nombre": "OilPrice",
+   "estado": "ok",
+   "eventos": 15,
+   "segundos": 0.6,
+   "error": null
+  },
+  {
+   "id": "defensenews",
+   "nombre": "Defense News",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.5,
+   "error": null
+  },
+  {
+   "id": "oms",
+   "nombre": "OMS · brotes de enfermedades",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.9,
+   "error": null
+  },
+  {
+   "id": "ifrc",
+   "nombre": "Cruz Roja · emergencias (IFRC GO)",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 2.0,
+   "error": null
+  }
+ ],
+ "errores": [
+  "elpais: PermissionError: el robots.txt del sitio no permite leer este feed: se omite",
+  "crisisgroup: PermissionError: el robots.txt del sitio no permite leer este feed: se omite",
+  "climatehome: PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+ ],
+ "reportes": {
+  "mexico": {
+   "fecha": "2026-12-19",
+   "total": 265,
+   "pdf": true,
+   "ia": false
+  },
+  "global": {
+   "fecha": "2026-12-19",
+   "total": 1118,
+   "pdf": true,
+   "ia": false
+  }
+ }
+}

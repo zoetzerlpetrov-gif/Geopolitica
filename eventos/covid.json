@@ -1,0 +1,502 @@
+{
+ "generado_utc": "2026-12-19T14:22:16Z",
+ "oficial_utc": "2026-12-19T14:22:16Z",
+ "nivel": "atención",
+ "motivos": [
+  "La OMS agregó PJ.2.1 a sus variantes bajo monitoreo (VUM) el 2026-11-19.",
+  "En EUA, PJ.2.1 pasó de 19.6 % a 42.5 % de los casos secuenciados (CDC)."
+ ],
+ "oms": {
+  "voc": [],
+  "voi": [
+   {
+    "linaje": "JN.1",
+    "clado": "24A",
+    "designada": "2023-12-18",
+    "url": "https://www.who.int/docs/default-source/coronaviruse/18122023_jn.1_ire_clean.pdf?sfvrsn=6103754a_3"
+   }
+  ],
+  "vum": [
+   {
+    "linaje": "PQ.16.1.1",
+    "clado": "25B",
+    "designada": "2026-07-27",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/21072026_pq1611_ire.pdf?sfvrsn=5d73f0b_4"
+   },
+   {
+    "linaje": "NB.1.8.1",
+    "clado": "25B",
+    "designada": "2025-05-23",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/23052025_nb.1.8.1_ire.pdf?sfvrsn=7b14df58_5"
+   },
+   {
+    "linaje": "XFG",
+    "clado": "25C",
+    "designada": "2025-06-25",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/25062025_xfg_ire.pdf?sfvrsn=260a9981_4"
+   },
+   {
+    "linaje": "BA.3.2",
+    "clado": "25I",
+    "designada": "2025-12-05",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/05122025_ba.3.2_ire.pdf?sfvrsn=a29c3612_4"
+   },
+   {
+    "linaje": "PJ.2.1",
+    "clado": "",
+    "designada": "2026-11-19",
+    "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
+   }
+  ],
+  "al_dia": {
+   "voi": "2 December 2024",
+   "vum": "19 November 2026"
+  }
+ },
+ "oms_url": "https://www.who.int/activities/tracking-SARS-CoV-2-variants",
+ "cdc": {
+  "periodo": "2026-11-21",
+  "anterior": "2026-10-24",
+  "linajes": [
+   {
+    "linaje": "PJ.2.1",
+    "pct": 42.5,
+    "antes": 19.6,
+    "cambio": 22.9,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "SW.2",
+    "pct": 9.9,
+    "antes": 19.2,
+    "cambio": -9.3,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "SB.1.1",
+    "pct": 9.9,
+    "antes": 8.3,
+    "cambio": 1.6,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "TA.1",
+    "pct": 7.6,
+    "antes": 5.8,
+    "cambio": 1.8,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "RV.1",
+    "pct": 6.5,
+    "antes": 7.3,
+    "cambio": -0.8,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "BA.3.2",
+    "pct": 5.8,
+    "antes": 4.4,
+    "cambio": 1.4,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "RW.1.1",
+    "pct": 3.8,
+    "antes": 5.3,
+    "cambio": -1.5,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "ST.1",
+    "pct": 2.8,
+    "antes": 1.9,
+    "cambio": 0.9,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "NB.1.8.1",
+    "pct": 2.1,
+    "antes": 3.2,
+    "cambio": -1.1,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "RF.5.4",
+    "pct": 1.6,
+    "antes": 3.1,
+    "cambio": -1.5,
+    "nuevo": false,
+    "estatus_oms": null
+   }
+  ],
+  "url": "https://covid.cdc.gov/covid-data-tracker/#variant-proportions"
+ },
+ "variantes_en_noticias": [
+  {
+   "linaje": "PJ.2.1",
+   "notas": 4,
+   "estatus_oms": "VUM"
+  }
+ ],
+ "noticias": [
+  {
+   "original": "Perijove 'Canadian Covid' variant spreading in UK after major evolutionary leap",
+   "url": "https://www.mirror.co.uk/news/health/perijove-canadian-covid-pj21-vaccine-37990642",
+   "medio": "mirror.co.uk",
+   "fecha": "2026-12-18T14:00:00Z",
+   "lugar": "Alert",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "La variante 'Canadian Covid' de Perijove se propaga en el Reino Unido tras un salto evolutivo importante",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://www.primerafuente.com.ar/noticias/134158/detectan-tucuman-primeros-cuatro-casos-nueva-subvariante-covid19",
+   "medio": "primerafuente.com.ar",
+   "fecha": "2026-12-17T23:00:00Z",
+   "lugar": "San Miguel de Tucumán",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Detectan en Tucumán los primeros cuatro casos de una nueva subvariante de COVID-19",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Flu epidemic across mainland France as Covid-19 variant spreads",
+   "url": "https://www.connexionfrance.com/health/flu-at-epidemic-stage-in-all-of-mainland-france-as-covid-threat-ongoing/836241",
+   "medio": "connexionfrance.com",
+   "fecha": "2026-12-17T13:15:00Z",
+   "lugar": "Francia",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Episodio de influenza por toda Francia continental mientras se extiende la variante del Covid-19",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://www.lv12.com.ar/tucuman/tucuman-registra-cuatro-casos-la-variante-covid-canadiense-n208161",
+   "medio": "lv12.com.ar",
+   "fecha": "2026-12-17T00:30:00Z",
+   "lugar": "San Miguel de Tucumán",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Tucumán registra cuatro casos de la variante Covid canadiense",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Beitbridge on high alert as SA records new Covid-19 variant",
+   "url": "https://newsday.co.zw/article/beitbridge-on-high-alert-as-sa-records-new-covid-19-variant",
+   "medio": "newsday.co.zw",
+   "fecha": "2026-12-16T17:00:00Z",
+   "lugar": "Beitbridge, Zimbabwe (General), Zimbabwe",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Beitbridge en alerta por nueva variante del coronavirus en Sudáfrica",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Australia warns of dramatic spike in Covid cases due to 'perijove' strain",
+   "url": "https://www.independent.co.uk/news/world/australasia/australia-covid-new-variant-cases-spike-vaccines-booster-b3103631.html",
+   "medio": "independent.co.uk",
+   "fecha": "2026-12-16T16:00:00Z",
+   "lugar": "Australia",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Australia advierte de un aumento dramático de casos de Covid por la variante 'perijove'",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Health department urges calm after new COVID-19 variant detected in South Africa",
+   "url": "https://mg.co.za/news/health/2026-12-16-health-department-urges-public-not-to-panic-over-new-covid-19-variant/",
+   "medio": "mg.co.za",
+   "fecha": "2026-12-16T12:30:00Z",
+   "lugar": "Sudáfrica",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "El departamento de salud exige calma tras detectar una nueva variante del COVID-19 en Sudáfrica",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Malawi: Covid Alarm - Malawi On Red Alert As New Variant Sweeps South Africa",
+   "url": "https://allafrica.com/stories/202612160164.html",
+   "medio": "allafrica.com",
+   "fecha": "2026-12-16T06:30:00Z",
+   "lugar": "Sudáfrica",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Malaui: Alerta por Covid - Malaui en estado de alarma por variante que se extiende en Sudáfrica",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Covid alarm: Malawi on red alert as new variant sweeps South Africa",
+   "url": "https://www.nyasatimes.com/covid-alarm-malawi-on-red-alert-as-new-variant-sweeps-south-africa/",
+   "medio": "nyasatimes.com",
+   "fecha": "2026-12-16T02:15:00Z",
+   "lugar": "Sudáfrica",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Alerta por Covid: Malawi en estado de alerta roja por nueva variante que afecta a Sudáfrica",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "South Africa Confirms 21 Cases of the PJ.2.1 \"Perijove\" COVID-19 Variant – Ghanamma.com",
+   "url": "https://www.ghanamma.com/2026/12/15/south-africa-confirms-21-cases-of-the-pj-2-1-perijove-covid-19-variant/",
+   "medio": "ghanamma.com",
+   "fecha": "2026-12-15T20:45:00Z",
+   "lugar": "Sudáfrica",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "África del Sur confirma 21 casos de la variante PJ.2.1 \"Perijove\" del coronavirus",
+   "traducido": true,
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 42.5 % de los casos secuenciados (CDC, periodo al 2026-11-21)."
+  },
+  {
+   "original": "South Africa Health Department Issues Alert on New COVID-19 Variant PJ.2.1",
+   "url": "https://thezimbabwemail.com/health/south-africa-health-department-alert-new-covid-19-variant-pj21-perijove/",
+   "medio": "thezimbabwemail.com",
+   "fecha": "2026-12-15T16:30:00Z",
+   "lugar": "Sudáfrica",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "El departamento de Salud de Sudáfrica emite alerta sobre una nueva variante del COVID-19, PJ.2.1",
+   "traducido": true,
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 42.5 % de los casos secuenciados (CDC, periodo al 2026-11-21)."
+  },
+  {
+   "original": "South Africa Detects 21 Infections of New Perijove (PJ.2.1) Coronavirus Subvariant",
+   "url": "https://kenya-today.com/report-south-africa-detects-21-infections-of-new-perijove-pj21-coronavirus-subvariant-43307/",
+   "medio": "kenya-today.com",
+   "fecha": "2026-12-15T15:15:00Z",
+   "lugar": "Sudáfrica",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "África del Sur detecta 21 casos de la subvariante del coronavirus Perijove (PJ.2.1)",
+   "traducido": true,
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 42.5 % de los casos secuenciados (CDC, periodo al 2026-11-21)."
+  },
+  {
+   "url": "https://www.ejecentral.com.mx/nuestro-eje/covid-19-perijove-pj-2-1-ya-hay-casos-en-mexico-sintomas",
+   "medio": "ejecentral.com.mx",
+   "fecha": "2026-12-15T00:15:00Z",
+   "lugar": "Puebla, Puebla, Mexico",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "COVID-19 'Perijove' PJ.2.1: ¿ya hay casos en México? Síntomas",
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 42.5 % de los casos secuenciados (CDC, periodo al 2026-11-21)."
+  },
+  {
+   "original": "New COVID-19 variant detected in Saskatchewan - SwiftCurrentOnline.com - Local news, Weather, Sports, Free Classifieds and Job Listings",
+   "url": "https://www.swiftcurrentonline.com/articles/new-covid-19-variant-detected-in-saskatchewan",
+   "medio": "swiftcurrentonline.com",
+   "fecha": "2026-12-13T12:30:00Z",
+   "lugar": "Alert",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Se detecta nueva variante del COVID-19 en Saskatchewan",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://www.mirror.co.uk/news/uk-news/canadian-covid-uk-case-surge-37994330",
+   "medio": "mirror.co.uk",
+   "fecha": "2026-12-19T11:45:00Z",
+   "lugar": "Alert",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Canadian Covid UK case surge: Symptoms to look out for",
+   "traducido": false,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Rimini. \"Il contagio da Covid è avvenuto al lavoro\": dopo 6 anni, l'Inail dovrà risarcire la vedova",
+   "url": "https://www.corriereromagna.it/rimini/rimini-il-contagio-da-covid-e-avvenuto-al-lavoro-dopo-6-anni-l-inail-dovra-risarcire-la-vedova-BA2376452",
+   "medio": "corriereromagna.it",
+   "fecha": "2026-12-19T10:15:00Z",
+   "lugar": "Rimini, Emilia-Romagna, Italy",
+   "variante": false,
+   "idioma": "it",
+   "titulo": "Rimini. \"El contagio por Covid ocurrió en el trabajo\": después de 6 años, el Inail deberá indemnizar a la viuda",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Sen. Johnson Says Biden Used 5 Private Email Aliases to Evade Federal Records Law, Alleges COVID Vaccine Safety Cover-Up – CLG News",
+   "url": "https://legitgov.org/sen-johnson-says-biden-used-5-private-email-aliases-to-evade-federal-records-law-alleges-covid-vaccine-safety-cover-up/",
+   "medio": "legitgov.org",
+   "fecha": "2026-12-19T09:30:00Z",
+   "lugar": "Feira de Santana",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Senador Johnson afirma que Biden utilizó 5 correos privados para evadir la ley de registros federales y acusa de un cover-up sobre la seguridad de las vacunas contra el COVID-19",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva. Trata de vacunas: en México, la Secretaría de Salud publica a quién y dónde se aplica la vacuna de temporada."
+  },
+  {
+   "original": "COVID-19 and flu infections reach high levels in Denmark ahead of Christmas",
+   "url": "https://cphpost.dk/2026-12-19/news/round-up/covid-19-and-flu-infections-reach-high-levels-in-denmark-ahead-of-christmas/",
+   "medio": "cphpost.dk",
+   "fecha": "2026-12-19T09:15:00Z",
+   "lugar": "Hovedstaden",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Infecciones por COVID-19 y gripe alcanzan niveles altos en Dinamarca antes de Navidad",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Fiocruz: casos de SRAG por covid-19 estão em alta em todo o país",
+   "url": "https://saude.ig.com.br/2026-12-18/fiocruz--casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais.html",
+   "medio": "ig.com.br",
+   "fecha": "2026-12-19T01:15:00Z",
+   "lugar": "Fiocruz, Estado Do Rio, Brazil",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Fiocruz: casos de SRAG por covid-19 aumentan en todo el país",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "url": "https://www.elconfidencial.com/salud/2026-12-18/china-coronavirus-mers-tres-casos-muerte-xinjiang_4488091/",
+   "medio": "elconfidencial.com",
+   "fecha": "2026-12-18T18:15:00Z",
+   "lugar": "China",
+   "variante": false,
+   "idioma": "es",
+   "titulo": "China confirma los primeros casos del coronavirus de Oriente Medio en 11 años y notifica una muerte",
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "COVID-19 cases rise by 34% in Sweden ahead of Christmas",
+   "url": "https://www.azernews.az/healthcare/269489.html",
+   "medio": "azernews.az",
+   "fecha": "2026-12-18T17:00:00Z",
+   "lugar": "Suecia",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Los casos de COVID-19 aumentan un 34% en Suecia antes de Navidad",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Oklahoma Flu Cases Reach 1,704 in One Week With 164 Hospitalized as COVID-19 Climbs in the East",
+   "url": "https://www.medicaldaily.com/oklahoma-flu-cases-hospitalizations-covid-rise-482528",
+   "medio": "medicaldaily.com",
+   "fecha": "2026-12-18T15:15:00Z",
+   "lugar": "Oklahoma, United States",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Los casos de gripe en Oklahoma alcanzan 1.704 en una semana y 164 personas son hospitalizadas mientras el COVID-19 aumenta en el Este",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "COVID, Flu, RSV And Measles Rising In Washington State",
+   "url": "https://newstalkkit.com/ixp/1135/p/covid-flu-rsv-measles-washington/",
+   "medio": "newstalkkit.com",
+   "fecha": "2026-12-18T05:15:00Z",
+   "lugar": "Washington, Washington, United States",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "COVID, gripe, RSV y sarampión en aumento en el estado de Washington",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Flu and Covid-19 in Erie County: See cases, hospitalizations",
+   "url": "https://buffalonews.com/news/local/business/health-care/article_685c62c9-74d5-4861-8b04-76e1a20e5f2d.html",
+   "medio": "buffalonews.com",
+   "fecha": "2026-12-18T02:00:00Z",
+   "lugar": "Detroit, Michigan, United States",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Flu y Covid-19 en el condado de Erie: ve casos y hospitalizaciones",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Riverside declares COVID outbreak at La Verendrye over but Riverside masking requirements remain – Fort Frances Times",
+   "url": "https://fftimes.com/news/local-news/riverside-declares-covid-outbreak-at-la-verendrye-over-but-riverside-masking-requirements-remain/",
+   "medio": "fftimes.com",
+   "fecha": "2026-12-18T00:00:00Z",
+   "lugar": "Rivera",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Riverside declara brote de COVID en La Verendrye, pero las exigencias de uso de mascarillas permanecen",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Family of man who got Covid at Cork nursing home and later died settle High Court action",
+   "url": "https://www.irishtimes.com/crime-law/courts/2026/12/17/family-of-man-who-got-covid-at-cork-nursing-home-and-later-died-settle-high-court-action/",
+   "medio": "irishtimes.com",
+   "fecha": "2026-12-17T23:30:00Z",
+   "lugar": "Cork",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Familia de un hombre que contraíó covid en un centro de atención en Cork y posteriormente falleció consigue acuerdo en acción judicial",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "url": "https://business24.ro/demografie/populatie-americana-crestere-lenta-pandemie-1678473",
+   "medio": "business24.ro",
+   "fecha": "2026-12-17T21:00:00Z",
+   "lugar": "Unity",
+   "variante": false,
+   "idioma": "es",
+   "titulo": "Populația Statelor Unite înregistrează cea mai lentă creștere de după pandemia de COVID-19",
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Namibia records about 10 Covid-19 cases",
+   "url": "https://www.namibian.com.na/namibia-records-about-10-covid-19-cases/",
+   "medio": "namibian.com.na",
+   "fecha": "2026-12-17T21:00:00Z",
+   "lugar": "Namibe",
+   "variante": false,
+   "idioma": "otro",
+   "titulo": "Namibia registra alrededor de 10 casos de Covid-19",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "NHS Lothian fined over Covid death of Scottish prisoner",
+   "url": "https://www.thenational.scot/news/26827319.nhs-lothian-fined-covid-death-scottish-prisoner/",
+   "medio": "thenational.scot",
+   "fecha": "2026-12-17T17:00:00Z",
+   "lugar": "Lothian, Midlothian, United Kingdom",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "NHS Lothian sancionada por muerte de preso escocés por Covid",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Family of Cork man who died in nursing home during covid settle High Court action",
+   "url": "https://www.irishexaminer.com/news/courtandcrime/arid-41951734.html",
+   "medio": "irishexaminer.com",
+   "fecha": "2026-12-17T16:30:00Z",
+   "lugar": "Cork",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Familia de un hombre de Cork que falleció en un centro de atención durante la pandemia consigue acuerdo en acción en el Tribunal Superior",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  }
+ ]
+}
