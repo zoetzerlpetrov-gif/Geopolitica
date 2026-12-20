@@ -2117,12 +2117,13 @@
           "tipo": "ley",
           "autoridad": "INDAUTOR; IMPI (infracciones en materia de comercio)",
           "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
-          "ultima_reforma": "2026-05-14 (última reforma de la ley según la Cámara de Diputados)",
-          "aplica": "Empresas que crean, usan o licencian obras (software, contenidos, diseños, bases de datos).",
+          "ultima_reforma": "2026-12-18 (decreto DOF 18-12-2026 sobre responsabilidad secundaria de proveedores de servicios de Internet; verificar: la Cámara de Diputados aún muestra la reforma del 2026-05-14)",
+          "aplica": "Empresas que crean, usan o licencian obras (software, contenidos, diseños, bases de datos) y proveedores de servicios de Internet o plataformas que alojan o transmiten contenido de terceros.",
           "obligaciones": [
             "Formalizar por escrito las transmisiones de derechos patrimoniales (art. 30) y los contratos de obra por encargo (art. 83).",
             "Asegurar licencias de software y contenidos de terceros.",
-            "Registrar obras y reservas de derechos relevantes ante INDAUTOR."
+            "Registrar obras y reservas de derechos relevantes ante INDAUTOR.",
+            "Proveedores de servicios de Internet y plataformas: revisar su procedimiento de avisos y retiro de contenido con los arts. 114 Octies y 114 Nonies reformados (DOF 18-12-2026); verificar alcance, plazos y transitorios en el texto oficial."
           ],
           "tramites": [
             {

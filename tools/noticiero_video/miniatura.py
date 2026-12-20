@@ -19,11 +19,22 @@ SEPARADORES = (" | ", " - ", " – ", " — ")
 # Palabras que no pueden quedar al final de un titular recortado.
 COLGANTES = {"a", "al", "con", "de", "del", "el", "en", "la", "las", "lo", "los", "o", "para", "por", "que", "se", "sin",
              "su", "sus", "tras", "un", "una", "y", "e", "ante", "entre", "sobre", "hacia", "desde", "contra"}
+# Notas «en vivo» que se actualizan todo el día (20-dic-2026: la miniatura del domingo decía «EN VIVO | … hoy sábado 19 de
+# diciembre: dictan prisión…»). Se quita la etiqueta y, si trae «: », se usa solo la noticia que va después.
+EN_VIVO = re.compile(r"^\s*(en vivo|minuto a minuto|[uú]ltima hora|al momento)\b\s*[|:\-–—]?\s*", re.I)
+
+
+def sin_en_vivo(t):
+    if not EN_VIVO.match(t):
+        return t
+    resto = EN_VIVO.sub("", t, count=1)
+    _, sep, noticia = resto.partition(": ")
+    return noticia[:1].upper() + noticia[1:] if sep and len(noticia) >= 20 else resto
 
 
 def limpiar(titulo, medio="", maximo=80):
     """Titular sin el nombre del medio al final y recortado en palabra completa."""
-    t = " ".join(str(titulo or "").split())
+    t = sin_en_vivo(" ".join(str(titulo or "").split()))
     if medio and t.lower().endswith(medio.lower()):
         t = t[: -len(medio)].rstrip(" |-–—")
     else:

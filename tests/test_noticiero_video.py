@@ -580,3 +580,16 @@ def test_lo_que_viene_una_sola_nota_por_ley():
                           s("Senado aprueba reforma a la Ley de Aguas Nacionales", 0.7, "https://c.mx/3")]}
     titulos = [n["titulo"][:20] for n in G.notas_agenda(agenda, "2026-12-18")]
     assert len(titulos) == 2 and not any(t.startswith("Aprueban nueva ley") for t in titulos)
+
+
+def test_miniatura_quita_etiqueta_en_vivo_y_fecha_del_dia_anterior():
+    """20-dic-2026: la miniatura del domingo decía «EN VIVO | … hoy sábado 19 de diciembre: dictan prisión…»."""
+    t = ("EN VIVO | Seguridad, crimen y narcotráfico en México hoy sábado 19 de diciembre: dictan prisión preventiva "
+         "a alcaldesa de Donato Guerra, Edomex, por peculado")
+    m = _miniatura()
+    r = m.limpiar(t, "")
+    assert r.startswith("Dictan prisión preventiva a alcaldesa de Donato Guerra")
+    assert "EN VIVO" not in r and "sábado 19" not in r
+    assert m.limpiar("Minuto a minuto: Sismo sacude Oaxaca y deja daños en tres municipios", "") == \
+        "Sismo sacude Oaxaca y deja daños en tres municipios"
+    assert m.limpiar("Envían vivos a los rehenes", "") == "Envían vivos a los rehenes"
