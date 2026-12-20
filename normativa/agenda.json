@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-20T08:43:54Z",
+ "generado_utc": "2026-12-20T18:50:50Z",
  "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 91,
-  "federal": 87,
+  "en_curso": 92,
+  "federal": 88,
   "estatal": 4,
   "publicadas": 2,
   "alta_probabilidad": 39,
   "por_sector": {
-   "sin sector": 66,
+   "sin sector": 67,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -25,10 +25,10 @@
   "por_tema": {
    "otros": 32,
    "energia": 9,
+   "trabajo": 8,
    "medio_ambiente": 8,
    "telecom_internet": 7,
    "vivienda": 7,
-   "trabajo": 7,
    "migracion": 6,
    "salud": 6,
    "agua": 5,
@@ -37,10 +37,10 @@
    "animales": 4,
    "seguridad_justicia": 4,
    "mujeres_igualdad": 4,
+   "educacion": 3,
    "cultura_deporte": 3,
    "politica_electoral": 2,
    "impuestos_dinero": 2,
-   "educacion": 2,
    "familia_civil": 2,
    "bancos_pagos": 1,
    "ninez": 1
@@ -178,6 +178,41 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:d63fc222cf36",
+   "detectado": "2026-12-20",
+   "actualizado": "2026-12-20",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "La Jornada: Creación de escuelas y nueva ley de cine, ejes rectores de la industria nacional en 2026",
+   "url": "https://www.jornada.com.mx/2026/12/20/espectaculos/a06n1esp",
+   "medio": "jornada.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "trabajo",
+    "educacion"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "La Jornada: Creación de escuelas y nueva ley de cine, ejes rectores de la industria nacional en 2026",
+     "u": "https://www.jornada.com.mx/2026/12/20/espectaculos/a06n1esp",
+     "m": "jornada.com.mx",
+     "f": "2026-12-20"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
   {
    "id": "AG:98fabb80547a",
    "detectado": "2026-12-10",

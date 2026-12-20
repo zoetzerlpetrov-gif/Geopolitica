@@ -1,11 +1,11 @@
 {
- "generado_utc": "2026-12-20T08:42:11Z",
+ "generado_utc": "2026-12-20T18:49:00Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
    "ok": true,
    "estado": "ok",
-   "nuevas": 8,
+   "nuevas": 6,
    "error": "",
    "hasta": "2026-12-19"
   },
@@ -13,7 +13,7 @@
    "fuente": "Federal Register (API oficial)",
    "ok": true,
    "estado": "ok",
-   "nuevas": 5,
+   "nuevas": 2,
    "error": "",
    "hasta": "2026-12-20"
   },
@@ -29,7 +29,7 @@
    "fuente": "Oficina de Publicaciones de la UE (Cellar)",
    "ok": true,
    "estado": "ok",
-   "nuevas": 5,
+   "nuevas": 1,
    "error": "",
    "hasta": "2026-12-20"
   },
