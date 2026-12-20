@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-19T18:51:11Z",
+ "generado_utc": "2026-12-20T08:43:54Z",
  "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 90,
-  "federal": 86,
+  "en_curso": 91,
+  "federal": 87,
   "estatal": 4,
   "publicadas": 2,
   "alta_probabilidad": 39,
   "por_sector": {
-   "sin sector": 65,
+   "sin sector": 66,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -23,7 +23,7 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 31,
+   "otros": 32,
    "energia": 9,
    "medio_ambiente": 8,
    "telecom_internet": 7,
@@ -257,6 +257,38 @@
    "ventana": [
     "2027-01",
     "2027-03"
+   ]
+  },
+  {
+   "id": "AG:8579fb12503e",
+   "detectado": "2026-12-19",
+   "actualizado": "2026-12-19",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "¿Peligran Cuevana, AnimeFLV y RojaDirecta con nueva ley?",
+   "url": "https://puentelibre.mx/tecnologia/cuevana-animeflv-rojadirecta-mexico-nueva-ley-pirateria-2027/",
+   "medio": "puentelibre.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "¿Peligran Cuevana, AnimeFLV y RojaDirecta con nueva ley?",
+     "u": "https://puentelibre.mx/tecnologia/cuevana-animeflv-rojadirecta-mexico-nueva-ley-pirateria-2027/",
+     "m": "puentelibre.mx",
+     "f": "2026-12-19"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
    ]
   },
   {
