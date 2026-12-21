@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-20T18:50:50Z",
+ "generado_utc": "2026-12-21T09:35:51Z",
  "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 92,
-  "federal": 88,
+  "en_curso": 93,
+  "federal": 89,
   "estatal": 4,
   "publicadas": 2,
   "alta_probabilidad": 39,
   "por_sector": {
-   "sin sector": 67,
+   "sin sector": 68,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -25,9 +25,9 @@
   "por_tema": {
    "otros": 32,
    "energia": 9,
+   "telecom_internet": 8,
    "trabajo": 8,
    "medio_ambiente": 8,
-   "telecom_internet": 7,
    "vivienda": 7,
    "migracion": 6,
    "salud": 6,
@@ -179,6 +179,40 @@
  },
  "senales": [
   {
+   "id": "AG:a74ed6624bd9",
+   "detectado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "iniciativa",
+   "etapa_nombre": "Iniciativa presentada",
+   "probabilidad": 0.15,
+   "horizonte_meses": "3–18",
+   "titulo": "Legisladores proponen Ley General de IA",
+   "url": "https://www.eleconomista.com.mx/politica/legisladores-proponen-ley-general-ia-20261220-849998.html",
+   "medio": "El Economista",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "telecom_internet"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Legisladores proponen Ley General de IA",
+     "u": "https://www.eleconomista.com.mx/politica/legisladores-proponen-ley-general-ia-20261220-849998.html",
+     "m": "El Economista",
+     "f": "2026-12-21"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-03",
+    "2028-06"
+   ]
+  },
+  {
    "id": "AG:d63fc222cf36",
    "detectado": "2026-12-20",
    "actualizado": "2026-12-20",
@@ -195,8 +229,8 @@
    "leyes_ids": [],
    "sectores": [],
    "temas": [
-    "trabajo",
-    "educacion"
+    "educacion",
+    "trabajo"
    ],
    "estado": "en curso",
    "notas": [
@@ -208,6 +242,58 @@
     }
    ],
    "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:405a92a664a0",
+   "detectado": "2026-12-14",
+   "actualizado": "2026-12-20",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Aprueban nueva ley de rentas en CDMX",
+   "url": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
+   "medio": "am.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aprueban nueva ley de rentas en CDMX",
+     "u": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
+     "m": "am.com.mx",
+     "f": "2026-12-14"
+    },
+    {
+     "t": "Nueva Ley de Rentas en CDMX: ¿qué es y qué cambia para inquilinos y propietarios?",
+     "u": "https://www.yucatan.com.mx/mexico/2026/12/16/cdmx-aprueba-ley-de-rentas-justas-que-es-y-que-cambiara-para-inquilinos-y-propietarios.html",
+     "m": "yucatan.com.mx",
+     "f": "2026-12-16"
+    },
+    {
+     "t": "¿La renta puede subir si cambia el inquilino? Esto establece la nueva Ley de Rentas en CDMX",
+     "u": "https://expansion.mx/finanzas-personales/2026/12/16/aumento-renta-cdmx-cambio-inquilino",
+     "m": "Expansión",
+     "f": "2026-12-16"
+    },
+    {
+     "t": "Nueva ley de rentas en CDMX podría desalentar la inversión inmobiliaria, advierte sector privado",
+     "u": "https://www.eleconomista.com.mx/empresas/nueva-ley-rentas-cdmx-desalentar-inversion-inmobiliaria-advierte-sector-privado-20261220-849936.html",
+     "m": "El Economista",
+     "f": "2026-12-20"
+    }
+   ],
+   "confirmacion": "varios medios",
    "ventana": [
     "2027-01",
     "2027-09"
@@ -638,52 +724,6 @@
     }
    ],
    "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-09"
-   ]
-  },
-  {
-   "id": "AG:405a92a664a0",
-   "detectado": "2026-12-14",
-   "actualizado": "2026-12-16",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "anunciada",
-   "etapa_nombre": "Ley o reforma nueva en discusión pública",
-   "probabilidad": 0.45,
-   "horizonte_meses": "1–9",
-   "titulo": "Aprueban nueva ley de rentas en CDMX",
-   "url": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
-   "medio": "am.com.mx",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "vivienda"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Aprueban nueva ley de rentas en CDMX",
-     "u": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
-     "m": "am.com.mx",
-     "f": "2026-12-14"
-    },
-    {
-     "t": "Nueva Ley de Rentas en CDMX: ¿qué es y qué cambia para inquilinos y propietarios?",
-     "u": "https://www.yucatan.com.mx/mexico/2026/12/16/cdmx-aprueba-ley-de-rentas-justas-que-es-y-que-cambiara-para-inquilinos-y-propietarios.html",
-     "m": "yucatan.com.mx",
-     "f": "2026-12-16"
-    },
-    {
-     "t": "¿La renta puede subir si cambia el inquilino? Esto establece la nueva Ley de Rentas en CDMX",
-     "u": "https://expansion.mx/finanzas-personales/2026/12/16/aumento-renta-cdmx-cambio-inquilino",
-     "m": "Expansión",
-     "f": "2026-12-16"
-    }
-   ],
-   "confirmacion": "varios medios",
    "ventana": [
     "2027-01",
     "2027-09"
