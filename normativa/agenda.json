@@ -1,21 +1,20 @@
 {
- "generado_utc": "2026-12-21T09:35:51Z",
+ "generado_utc": "2026-12-21T22:14:59Z",
  "agregadas_hoy": 1,
  "resumen": {
   "en_curso": 93,
   "federal": 89,
   "estatal": 4,
-  "publicadas": 2,
+  "publicadas": 3,
   "alta_probabilidad": 39,
   "por_sector": {
-   "sin sector": 68,
+   "sin sector": 69,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
    "energia_electrica": 5,
    "automotriz": 3,
    "comercio_minorista": 2,
-   "pesca_acuicultura": 1,
    "farmaceutico": 1,
    "construccion": 1,
    "aeronautico": 1,
@@ -23,7 +22,7 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 32,
+   "otros": 33,
    "energia": 9,
    "telecom_internet": 8,
    "trabajo": 8,
@@ -34,15 +33,15 @@
    "agua": 5,
    "empresas": 5,
    "transporte": 5,
-   "animales": 4,
    "seguridad_justicia": 4,
    "mujeres_igualdad": 4,
    "educacion": 3,
    "cultura_deporte": 3,
-   "politica_electoral": 2,
+   "animales": 3,
    "impuestos_dinero": 2,
    "familia_civil": 2,
    "bancos_pagos": 1,
+   "politica_electoral": 1,
    "ninez": 1
   },
   "desmentidas": 2
@@ -178,6 +177,38 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:a8d452dce678",
+   "detectado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "“La nueva ley fortalece la capacidad de sanción e inspección del gobierno”",
+   "url": "https://www.jornada.com.mx/2026/12/21/politica/014e1pol?partner=rss",
+   "medio": "La Jornada (política)",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "“La nueva ley fortalece la capacidad de sanción e inspección del gobierno”",
+     "u": "https://www.jornada.com.mx/2026/12/21/politica/014e1pol?partner=rss",
+     "m": "La Jornada (política)",
+     "f": "2026-12-21"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
   {
    "id": "AG:a74ed6624bd9",
    "detectado": "2026-12-21",
@@ -714,7 +745,7 @@
     "animales",
     "politica_electoral"
    ],
-   "estado": "en curso",
+   "estado": "publicada",
    "notas": [
     {
      "t": "Del rescate de animales a la recuperación de especies en riesgo con nueva reforma a la Ley General de Vida Silvestre: Partido Verde",
@@ -724,10 +755,8 @@
     }
    ],
    "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-09"
-   ]
+   "ventana": null,
+   "publicada_el": "2026-12-21"
   },
   {
    "id": "AG:8eac87f31a0b",
