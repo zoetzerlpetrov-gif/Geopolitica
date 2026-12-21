@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-14T23:06:20Z",
+ "generado_utc": "2026-12-21T13:24:05Z",
  "fuente": "Wikidata (CC0)",
  "registros": [
   {
@@ -455,7 +455,7 @@
    "nombre": "Corte Permanente de Arbitraje",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q1045198",
    "sede": {
@@ -545,7 +545,7 @@
    "nombre": "Hana Human Rights Organization",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q104693488",
    "sede": {
@@ -2469,7 +2469,7 @@
    "nombre": "Special Tribunal for the Crime of Aggression against Ukraine",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q114352162",
    "sede": {
@@ -2721,7 +2721,7 @@
    "nombre": "Route4Gas",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q114586917",
    "sede": {
@@ -3645,7 +3645,7 @@
    "nombre": "STX Fixed Income",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q114587076",
    "sede": {
@@ -3907,7 +3907,7 @@
    "nombre": "Ledgeredge B.V.",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q114587158",
    "sede": {
@@ -3939,7 +3939,7 @@
    "nombre": "GMG EUROPE B.V.",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q114587160",
    "sede": null,
@@ -4523,7 +4523,7 @@
    "nombre": "Fondo Mundial para la Naturaleza",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q117892",
    "sede": {
@@ -5181,7 +5181,7 @@
    "nombre": "Register of Damage Caused by the Aggression of the Russian Federation Against Ukraine",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q123016948",
    "sede": {
@@ -5271,7 +5271,7 @@
    "nombre": "Observation International",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q123693218",
    "sede": {
@@ -5687,7 +5687,7 @@
    "nombre": "Unión Europea de Taekwondo",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q12630377",
    "sede": {
@@ -5945,7 +5945,7 @@
    "nombre": "Global Center on Adaptation",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q127785462",
    "sede": {
@@ -6035,7 +6035,7 @@
    "nombre": "La Strada International Association",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q1295936",
    "sede": {
@@ -6413,7 +6413,7 @@
    "nombre": "Grupo de La Haya",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q131991046",
    "sede": {
@@ -6709,7 +6709,7 @@
    "nombre": "Federación Internacional de Asociaciones de Bibliotecarios y Bibliotecas",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q1334284",
    "sede": {
@@ -7561,7 +7561,7 @@
    "nombre": "European Pocket Billiard Federation",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q1376883",
    "sede": {
@@ -8381,7 +8381,7 @@
    "nombre": "Mando Europeo de Transporte Aéreo",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q141720",
    "sede": {
@@ -9385,7 +9385,7 @@
    "nombre": "Global Reporting Initiative",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q1531665",
    "sede": {
@@ -10155,7 +10155,7 @@
    "nombre": "Crime Stoppers International",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q16241305",
    "sede": {
@@ -10635,7 +10635,7 @@
    "nombre": "Asociación Internacional para la Evaluación del Rendimiento Educativo",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q1666342",
    "sede": {
@@ -10847,7 +10847,7 @@
    "nombre": "International Practical Shooting Confederation",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q1666824",
    "sede": {
@@ -11009,7 +11009,7 @@
    "nombre": "Mecanismo Residual Internacional de los Tribunales Penales",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q1667632",
    "sede": {
@@ -11441,7 +11441,7 @@
    "nombre": "Philips",
    "subtipo": "empresas",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q170416",
    "sede": null,
@@ -11665,7 +11665,7 @@
    "nombre": "Coastal & Marine Union (EUCC)",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q17072694",
    "sede": {
@@ -11823,7 +11823,7 @@
    "nombre": "Organización Mundial del Comercio Justo",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q1711776",
    "sede": {
@@ -12915,7 +12915,7 @@
    "nombre": "DutchCulture, centre for international cooperation",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q1852233",
    "sede": {
@@ -13759,7 +13759,7 @@
    "nombre": "Amigos de la Tierra",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q196232",
    "sede": {
@@ -14596,7 +14596,7 @@
    "nombre": "Flow Traders",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q21009903",
    "sede": {
@@ -14650,7 +14650,7 @@
    "nombre": "Fur Free Alliance",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q2106133",
    "sede": {
@@ -14844,7 +14844,7 @@
    "nombre": "Organización de Naciones y Pueblos No Representados",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q215613",
    "sede": {
@@ -15432,7 +15432,7 @@
    "nombre": "Federación europea de go",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q2328638",
    "sede": {
@@ -16066,7 +16066,7 @@
    "nombre": "International Korfball Federation",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q2475218",
    "sede": {
@@ -16154,7 +16154,7 @@
    "nombre": "Tribunal especial para Kosovo",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q24913501",
    "sede": {
@@ -17352,7 +17352,7 @@
    "nombre": "Euronext Growth",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q2718247",
    "sede": {
@@ -18022,7 +18022,7 @@
    "nombre": "Natwest Markets NV",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": "GBR",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q28963183",
    "sede": {
@@ -18252,7 +18252,7 @@
    "nombre": "Centro Europeo de Ciberdelincuencia",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q2945605",
    "sede": {
@@ -18446,7 +18446,7 @@
    "nombre": "Comité Europeo de Deportes Gaélicos",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q2985456",
    "sede": {
@@ -18698,13 +18698,13 @@
    "nombre": "Corporate Europe Observatory",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": "BEL",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q2997673",
    "sede": {
-    "lat": 52.3667,
-    "lon": 4.8833,
-    "ciudad": "Ámsterdam"
+    "lat": 50.8467,
+    "lon": 4.3517,
+    "ciudad": "Bruselas"
    },
    "indices": [],
    "personas": [],
@@ -19214,13 +19214,13 @@
    "nombre": "International Association of Ultrarunners",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "GBR",
+   "pais_iso3": "MCO",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q3081913",
    "sede": {
-    "lat": 51.5072,
-    "lon": -0.1275,
-    "ciudad": "Londres"
+    "lat": 43.731,
+    "lon": 7.4248,
+    "ciudad": "Ciudad de Mónaco"
    },
    "indices": [],
    "personas": [],
@@ -20806,7 +20806,7 @@
    "nombre": "Asociación Internacional de Estudiantes de Ciencias Políticas",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q3799577",
    "sede": {
@@ -20964,13 +20964,13 @@
    "nombre": "European Aquatics",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "LUX",
+   "pais_iso3": "CHE",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q383128",
    "sede": {
-    "lat": 49.77,
-    "lon": 6.13,
-    "ciudad": "Luxemburgo"
+    "lat": 46.382,
+    "lon": 6.2389,
+    "ciudad": "Nyon"
    },
    "indices": [],
    "personas": [],
@@ -21214,7 +21214,7 @@
    "nombre": "Universal Music Group",
    "subtipo": "empresas",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": "USA",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q38903",
    "sede": null,
@@ -21616,7 +21616,7 @@
    "nombre": "Conferencia de La Haya de Derecho Internacional Privado",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q4130823",
    "sede": {
@@ -22694,13 +22694,13 @@
    "nombre": "Unión Europea",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "FRA",
+   "pais_iso3": "BEL",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q458",
    "sede": {
-    "lat": 48.5733,
-    "lon": 7.7522,
-    "ciudad": "Estrasburgo"
+    "lat": 50.8467,
+    "lon": 4.3517,
+    "ciudad": "Bruselas"
    },
    "indices": [],
    "personas": [],
@@ -23014,7 +23014,7 @@
    "nombre": "Corte Penal Internacional",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q47488",
    "sede": {
@@ -23214,7 +23214,7 @@
    "nombre": "Bolsa de Ámsterdam",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q478720",
    "sede": {
@@ -23968,7 +23968,7 @@
    "sede": {
     "lat": 49.6212,
     "lon": 6.1411,
-    "ciudad": "Palacio del Tribunal de Justicia"
+    "ciudad": "Palacio del Tribunal de Justicia de la Unión Europea"
    },
    "indices": [],
    "personas": [],
@@ -24954,7 +24954,7 @@
    "nombre": "Climex",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q5380042",
    "sede": {
@@ -26848,7 +26848,7 @@
    "nombre": "Common Fund for Commodities",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q604488",
    "sede": {
@@ -26992,13 +26992,13 @@
    "nombre": "Asociación internacional de interpreters de conferencias",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "CHE",
+   "pais_iso3": "FRA",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q6048438",
    "sede": {
-    "lat": 46.2,
-    "lon": 6.15,
-    "ciudad": "Ginebra"
+    "lat": 48.8567,
+    "lon": 2.3522,
+    "ciudad": "París"
    },
    "indices": [],
    "personas": [],
@@ -27424,7 +27424,7 @@
    "nombre": "International Soil Reference and Information Centre",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q6053530",
    "sede": {
@@ -29676,7 +29676,7 @@
    "nombre": "Musicians Without Borders",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q6942609",
    "sede": {
@@ -30518,7 +30518,7 @@
    "nombre": "Res Artis",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q7314907",
    "sede": {
@@ -30704,7 +30704,7 @@
    "sede": {
     "lat": 49.6212,
     "lon": 6.1411,
-    "ciudad": "Palacio del Tribunal de Justicia"
+    "ciudad": "Palacio del Tribunal de Justicia de la Unión Europea"
    },
    "indices": [],
    "personas": [],
@@ -31120,7 +31120,7 @@
    "nombre": "Asociación Internacional de Fiscales",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q763371",
    "sede": {
@@ -31408,7 +31408,7 @@
    "nombre": "Corte Internacional de Justicia",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q7801",
    "sede": {
@@ -31444,7 +31444,7 @@
    "nombre": "Uber",
    "subtipo": "empresas",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": "USA",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q780442",
    "sede": null,
@@ -31836,13 +31836,13 @@
    "nombre": "Next Generation",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "ESP",
+   "pais_iso3": "GBR",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q79074597",
    "sede": {
-    "lat": 40.2,
-    "lon": -3.5,
-    "ciudad": "España"
+    "lat": 54.6,
+    "lon": -2.0,
+    "ciudad": "Reino Unido"
    },
    "indices": [],
    "personas": [],
@@ -32176,7 +32176,7 @@
    "nombre": "Greenpeace International",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q81307",
    "sede": {
@@ -32230,7 +32230,7 @@
    "nombre": "Ajax de Ámsterdam",
    "subtipo": "empresas",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q81888",
    "sede": null,
@@ -32532,8 +32532,8 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q8348482",
    "sede": {
-    "lat": -32.3176,
-    "lon": -58.078,
+    "lat": -32.3218,
+    "lon": -58.0892,
     "ciudad": "Paysandú"
    },
    "indices": [],
@@ -32600,7 +32600,7 @@
    "nombre": "Organización para la Prohibición de Armas Químicas",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q842490",
    "sede": {
@@ -33186,7 +33186,7 @@
    "nombre": "Nxchange",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q89211279",
    "sede": null,
@@ -33380,7 +33380,7 @@
    "nombre": "European Insitute of Public Administration",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q9256326",
    "sede": {
@@ -35696,7 +35696,7 @@
    "nombre": "Energy Trading Platform Amsterdam",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93356613",
    "sede": {
@@ -36034,7 +36034,7 @@
    "nombre": "CME Amsterdam B.V.",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93356801",
    "sede": null,
@@ -36940,7 +36940,7 @@
    "nombre": "MarketAxess Nl B.V.",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93357773",
    "sede": {
@@ -37048,7 +37048,7 @@
    "nombre": "Commerg",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93357797",
    "sede": {
@@ -37084,7 +37084,7 @@
    "nombre": "EBS MTF",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": "GBR",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93357803",
    "sede": {
@@ -37224,7 +37224,7 @@
    "nombre": "Ice Clear Netherlands B.V.",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93357857",
    "sede": {
@@ -37562,7 +37562,7 @@
    "nombre": "APX Power Nl",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93358255",
    "sede": {
@@ -37904,7 +37904,7 @@
    "nombre": "Cavendish Markets B.V.",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93358361",
    "sede": {
@@ -39464,7 +39464,7 @@
    "nombre": "Turquoise Europe",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93359835",
    "sede": {
@@ -40032,7 +40032,7 @@
    "nombre": "Iswap Euro MTF",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93360346",
    "sede": {
@@ -40064,7 +40064,7 @@
    "nombre": "Captin",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93360351",
    "sede": {
@@ -40154,7 +40154,7 @@
    "nombre": "Bloomberg Trading Facility B.V.",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93360757",
    "sede": {
@@ -40420,7 +40420,7 @@
    "nombre": "AFS - OTF",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93360844",
    "sede": {
@@ -40456,7 +40456,7 @@
    "nombre": "NPEX",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93360859",
    "sede": {
@@ -40474,7 +40474,7 @@
    "nombre": "CBOE Europe Equities - European Equities (NL)",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93360871",
    "sede": null,
@@ -40570,7 +40570,7 @@
    "nombre": "CBOE Europe Regulated Markets (NL)",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93360896",
    "sede": null,
@@ -40756,7 +40756,7 @@
    "nombre": "Tradeweb EU BV",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93361309",
    "sede": {
@@ -41672,7 +41672,7 @@
    "nombre": "AFS E-Venues B.V.",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93362152",
    "sede": {
@@ -42046,7 +42046,7 @@
    "nombre": "OHV OTF",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93362859",
    "sede": {
@@ -42532,7 +42532,7 @@
    "nombre": "EMS Exchange",
    "subtipo": "bolsas_valores",
    "sector": "finanzas",
-   "pais_iso3": "NLD",
+   "pais_iso3": null,
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q93363029",
    "sede": {
@@ -43051,7 +43051,7 @@
    "wikidata": "https://www.wikidata.org/wiki/Q994643",
    "sede": {
     "lat": 50.8467,
-    "lon": 4.3525,
+    "lon": 4.3517,
     "ciudad": "Bruselas"
    },
    "indices": [],
@@ -45252,8 +45252,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q28860866",
-    "Q154952"
+    "Q154952",
+    "Q28860866"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45618,8 +45618,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q27654948",
-    "Q63111184"
+    "Q63111184",
+    "Q27654948"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45869,8 +45869,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q123342092",
-    "Q57340"
+    "Q57340",
+    "Q123342092"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46321,8 +46321,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q441633",
-    "Q13036897"
+    "Q13036897",
+    "Q441633"
    ],
    "fuente": "wikidata",
    "url_fuente": null
