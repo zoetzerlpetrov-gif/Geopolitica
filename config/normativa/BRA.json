@@ -1,7 +1,7 @@
 {
  "jurisdiccion": "BRA",
  "nombre": "Brasil",
- "revisado": "2026-11",
+ "revisado": "2026-12",
  "nota": "Mapa ley por ley de lo que debe cumplir una empresa en Brasil. Para extranjeras pesan el procurador residente, el registro de la inversión en el Banco Central y la reforma tributaria del consumo (2026–2033). Revisado en noviembre de 2026 con fuentes públicas; «verificar» indica que la fecha o el detalle no se confirmó en la fuente oficial. Resumen propio, no es asesoría legal.",
  "fuentes_oficiales": [
   [
@@ -139,6 +139,35 @@
      "preguntas": [
       "¿Los sistemas de facturación ya destacan CBS e IBS en 2026?",
       "¿Hay plan de transición 2026–2033 con impacto en precios y contratos?"
+     ]
+    },
+    {
+     "id": "br_cide_digital",
+     "nombre": "Ley 15.588/2026: Cide-Digital y cambios en la tributación de empresas e inversiones",
+     "sigla": "Lei 15.588",
+     "tipo": "ley",
+     "autoridad": "Receita Federal",
+     "url": "https://www4.planalto.gov.br/legislacao/",
+     "ultima_reforma": "2026-12-15 (sancionada sin vetos; verificar texto, alícuotas y vigencia en Planalto)",
+     "aplica": "Grandes empresas de servicios digitales que facturan en Brasil y, según la ley, otras empresas e inversiones con cambios de tributación (verificar alcance).",
+     "obligaciones": [
+      "Verificar si la empresa cae en el supuesto de la Cide-Digital y desde qué fecha se cobra.",
+      "Revisar con el asesor fiscal los demás cambios de tributación de empresas e inversiones que trae la ley (verificar)."
+     ],
+     "tramites": [
+      {
+       "que": "Declaración y pago de la Cide-Digital",
+       "plazo": "verificar",
+       "ante": "Receita Federal"
+      }
+     ],
+     "sanciones": "Multas e intereses de la legislación tributaria federal (verificar).",
+     "evidencia": [
+      "Análisis de alcance de la Cide-Digital",
+      "Opinión del asesor fiscal"
+     ],
+     "preguntas": [
+      "¿Se evaluó si la empresa está sujeta a la Cide-Digital creada por la Ley 15.588/2026?"
      ]
     }
    ]
