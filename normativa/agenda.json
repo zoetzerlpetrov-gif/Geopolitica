@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-21T22:14:59Z",
+ "generado_utc": "2026-12-22T09:30:54Z",
  "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 93,
-  "federal": 89,
+  "en_curso": 94,
+  "federal": 90,
   "estatal": 4,
   "publicadas": 3,
-  "alta_probabilidad": 39,
+  "alta_probabilidad": 40,
   "por_sector": {
-   "sin sector": 69,
+   "sin sector": 70,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -24,10 +24,10 @@
   "por_tema": {
    "otros": 33,
    "energia": 9,
+   "vivienda": 8,
    "telecom_internet": 8,
    "trabajo": 8,
    "medio_ambiente": 8,
-   "vivienda": 7,
    "migracion": 6,
    "salud": 6,
    "agua": 5,
@@ -177,6 +177,41 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:1f57204471eb",
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "por_entrar_en_vigor",
+   "etapa_nombre": "Ya aprobada o publicada; entra en vigor más adelante",
+   "probabilidad": 0.97,
+   "horizonte_meses": "según la fecha",
+   "titulo": "El gobierno de la CDMX publica la Ley de Rentas, entrará en vigor en junio",
+   "url": "https://politica.expansion.mx/cdmx/2026/12/21/ley-rentas-justas-cdmx-tope-aumentos-reglas-vigor",
+   "medio": "Expansión Política",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "El gobierno de la CDMX publica la Ley de Rentas, entrará en vigor en junio",
+     "u": "https://politica.expansion.mx/cdmx/2026/12/21/ley-rentas-justas-cdmx-tope-aumentos-reglas-vigor",
+     "m": "Expansión Política",
+     "f": "2026-12-22"
+    }
+   ],
+   "vigor_desde": "2027-06",
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-06",
+    "2027-06"
+   ]
+  },
   {
    "id": "AG:a8d452dce678",
    "detectado": "2026-12-21",
