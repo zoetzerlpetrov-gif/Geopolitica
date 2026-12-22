@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-22T09:30:54Z",
+ "generado_utc": "2026-12-22T20:33:13Z",
  "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 94,
-  "federal": 90,
+  "en_curso": 95,
+  "federal": 91,
   "estatal": 4,
   "publicadas": 3,
   "alta_probabilidad": 40,
   "por_sector": {
-   "sin sector": 70,
+   "sin sector": 71,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -23,13 +23,13 @@
   },
   "por_tema": {
    "otros": 33,
+   "trabajo": 9,
    "energia": 9,
    "vivienda": 8,
-   "telecom_internet": 8,
-   "trabajo": 8,
    "medio_ambiente": 8,
+   "telecom_internet": 8,
+   "salud": 7,
    "migracion": 6,
-   "salud": 6,
    "agua": 5,
    "empresas": 5,
    "transporte": 5,
@@ -38,10 +38,10 @@
    "educacion": 3,
    "cultura_deporte": 3,
    "animales": 3,
+   "politica_electoral": 2,
    "impuestos_dinero": 2,
    "familia_civil": 2,
    "bancos_pagos": 1,
-   "politica_electoral": 1,
    "ninez": 1
   },
   "desmentidas": 2
@@ -210,6 +210,129 @@
    "ventana": [
     "2027-06",
     "2027-06"
+   ]
+  },
+  {
+   "id": "AG:0f70a9532def",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-22",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Adiós a la Profepa como la conocemos: México tendrá nueva ley ambiental con sanciones más duras",
+   "url": "https://www.infobae.com/mexico/2026/12/10/adios-a-la-profepa-como-la-conocemos-mexico-tendra-nueva-ley-ambiental-con-sanciones-mas-duras/",
+   "medio": "Infobae México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "medio_ambiente"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Adiós a la Profepa como la conocemos: México tendrá nueva ley ambiental con sanciones más duras",
+     "u": "https://www.infobae.com/mexico/2026/12/10/adios-a-la-profepa-como-la-conocemos-mexico-tendra-nueva-ley-ambiental-con-sanciones-mas-duras/",
+     "m": "Infobae México",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Nueva ley ambiental fortalece sanciones",
+     "u": "https://laverdad.com.mx/2026/12/nueva-ley-ambiental-fortalece-sanciones/",
+     "m": "laverdad.com.mx",
+     "f": "2026-12-22"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:4b16866e8605",
+   "detectado": "2026-11-26",
+   "actualizado": "2026-12-22",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Propone Sheinbaum nueva ley para el IMSS-Bienestar",
+   "url": "https://www.tiempo.com.mx/nacional/propone-sheinbaum-nueva-ley-para-el-imss-bienestar/",
+   "medio": "tiempo.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "politica_electoral",
+    "salud",
+    "trabajo"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Propone Sheinbaum nueva ley para el IMSS-Bienestar",
+     "u": "https://www.tiempo.com.mx/nacional/propone-sheinbaum-nueva-ley-para-el-imss-bienestar/",
+     "m": "tiempo.com.mx",
+     "f": "2026-11-26"
+    },
+    {
+     "t": "Propone Sheinbaum nueva ley para el IMSS-Bienestar",
+     "u": "https://www.tiempo.com.mx/local/propone-sheinbaum-nueva-ley-para-el-imss-bienestar/",
+     "m": "tiempo.com.mx",
+     "f": "2026-11-26"
+    },
+    {
+     "t": "Estados que deseen salir del IMSS-Bienestar deben seguir protocolo de nueva ley, explica Sheinbaum previo a elecciones 2027",
+     "u": "https://www.infobae.com/mexico/2026/12/22/estados-que-deseen-salir-del-imss-bienestar-deben-seguir-protocolo-de-nueva-ley-explica-sheinbaum-previo-a-elecciones-2027/",
+     "m": "Infobae México",
+     "f": "2026-12-22"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2027-08"
+   ]
+  },
+  {
+   "id": "AG:40d2f5b5a6dd",
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "La nueva ley IMSS-Bienestar mejorará la salud",
+   "url": "https://pulsoslp.com.mx/slp/la-nueva-ley-imss-bienestar-mejorara-la-salud/2121132",
+   "medio": "pulsoslp.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "trabajo",
+    "salud"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "La nueva ley IMSS-Bienestar mejorará la salud",
+     "u": "https://pulsoslp.com.mx/slp/la-nueva-ley-imss-bienestar-mejorara-la-salud/2121132",
+     "m": "pulsoslp.com.mx",
+     "f": "2026-12-22"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
    ]
   },
   {
@@ -1612,40 +1735,6 @@
    "ventana": [
     "2027-01",
     "2027-03"
-   ]
-  },
-  {
-   "id": "AG:0f70a9532def",
-   "detectado": "2026-12-10",
-   "actualizado": "2026-12-10",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "anunciada",
-   "etapa_nombre": "Ley o reforma nueva en discusión pública",
-   "probabilidad": 0.45,
-   "horizonte_meses": "1–9",
-   "titulo": "Adiós a la Profepa como la conocemos: México tendrá nueva ley ambiental con sanciones más duras",
-   "url": "https://www.infobae.com/mexico/2026/12/10/adios-a-la-profepa-como-la-conocemos-mexico-tendra-nueva-ley-ambiental-con-sanciones-mas-duras/",
-   "medio": "Infobae México",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "medio_ambiente"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Adiós a la Profepa como la conocemos: México tendrá nueva ley ambiental con sanciones más duras",
-     "u": "https://www.infobae.com/mexico/2026/12/10/adios-a-la-profepa-como-la-conocemos-mexico-tendra-nueva-ley-ambiental-con-sanciones-mas-duras/",
-     "m": "Infobae México",
-     "f": "2026-12-10"
-    }
-   ],
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-09"
    ]
   },
   {
@@ -3296,47 +3385,6 @@
    "ventana": [
     "2026-12",
     "2027-05"
-   ]
-  },
-  {
-   "id": "AG:4b16866e8605",
-   "detectado": "2026-11-26",
-   "actualizado": "2026-11-26",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "anunciada",
-   "etapa_nombre": "Ley o reforma nueva en discusión pública",
-   "probabilidad": 0.45,
-   "horizonte_meses": "1–9",
-   "titulo": "Propone Sheinbaum nueva ley para el IMSS-Bienestar",
-   "url": "https://www.tiempo.com.mx/nacional/propone-sheinbaum-nueva-ley-para-el-imss-bienestar/",
-   "medio": "tiempo.com.mx",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "salud",
-    "trabajo"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Propone Sheinbaum nueva ley para el IMSS-Bienestar",
-     "u": "https://www.tiempo.com.mx/nacional/propone-sheinbaum-nueva-ley-para-el-imss-bienestar/",
-     "m": "tiempo.com.mx",
-     "f": "2026-11-26"
-    },
-    {
-     "t": "Propone Sheinbaum nueva ley para el IMSS-Bienestar",
-     "u": "https://www.tiempo.com.mx/local/propone-sheinbaum-nueva-ley-para-el-imss-bienestar/",
-     "m": "tiempo.com.mx",
-     "f": "2026-11-26"
-    }
-   ],
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2026-12",
-    "2027-08"
    ]
   },
   {
