@@ -529,3 +529,15 @@ def test_infantil_solo_promete_planes_si_las_notas_son_planes():
     planes = [{"titulo": "Talleres gratis de vacaciones en el Museo de Historia Natural"},
               {"titulo": "Festival navideño en el parque para niñas y niños"}, ciencia[0]]
     assert S.tema_para(tema, planes)["gancho"] == "Planes geniales para la familia"
+
+
+def test_tecnologia_solo_promete_probar_si_las_notas_son_productos():
+    # 22-dic-2026: el reel decía «Tecnología que vas a querer probar» con notas de controles de chips y ciberataques.
+    tema = [t for t in S.config()["temas"] if t["seccion"] == "tecnologia"][0]
+    politica = [{"titulo": "China acusa a Estados Unidos de coaccionar a países con controles de chips"},
+                {"titulo": "Australia alerta de una segunda ola de ciberataques con herramientas de IA"},
+                {"titulo": "Un experimento con agentes de OpenAI organiza una boda virtual"}]
+    assert "probar" not in S.tema_para(tema, politica)["gancho"]
+    productos = [{"titulo": "Samsung lanza su nuevo celular plegable en México"},
+                 {"titulo": "WhatsApp estrena una función para editar fotos con IA"}, politica[0]]
+    assert S.tema_para(tema, productos)["gancho"] == "Tecnología que vas a querer probar"
