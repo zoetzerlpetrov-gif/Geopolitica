@@ -35,7 +35,7 @@
   {
    "seccion": "tecnologia",
    "nombre": "Tecnología",
-   "gancho": "Tecnología que vas a querer probar",
+   "gancho": "Lo que pasa hoy en tecnología",
    "hashtags": [
     "tecnologia",
     "inteligenciaartificial",
@@ -43,6 +43,16 @@
    ],
    "icono": "🤖",
    "ligero": true,
+   "variante": {
+    "patron": "lanza\\w*|lanzamiento|presenta\\w*|estrena\\w*|nuev[oa]s? (celular|telefono|smartphone|iphone|app|aplicacion|funcion|modelo|version|consola|laptop|reloj|gadget)\\w*|ya (puedes|se puede)|como (usar|activar|descargar)|actualizacion|disponible|gratis|probamos|review|gadgets?|smartwatch|audifonos|consola",
+    "nombre": "Para probar",
+    "gancho": "Tecnología que vas a querer probar",
+    "hashtags": [
+     "tecnologia",
+     "gadgets",
+     "apps"
+    ]
+   },
    "requiere": "\\b(tecnolog\\w*|ia|inteligencia artificial|ai|chatgpt|openai|gemini|google|apple|microsoft|meta|amazon|nvidia|samsung|tesla|spacex|celular(es)?|smartphones?|iphone|android|apps?|aplicaci\\w+|software|internet|redes sociales|robots?|robotica|chips?|semiconductor\\w*|computadoras?|startups?|5g|satelit\\w*|ciber\\w*|digital(es)?|algoritmo\\w*|videojuegos?|tech|technology|artificial intelligence)\\b"
   },
   {
