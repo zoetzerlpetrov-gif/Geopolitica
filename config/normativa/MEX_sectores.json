@@ -433,15 +433,16 @@
     },
     {
      "id": "especies_protegidas",
-     "nombre": "Especies en riesgo y comercio internacional: NOM-059-SEMARNAT-2010, Ley General de Vida Silvestre, CITES y medidas del Alto Golfo de California (vaquita marina y totoaba)",
+     "nombre": "Especies en riesgo y comercio internacional: NOM-059-SEMARNAT-2026 (sustituye a la de 2010; verificar transitorios), Ley General de Vida Silvestre, CITES y medidas del Alto Golfo de California (vaquita marina y totoaba)",
      "sigla": "NOM-059 · LGVS · CITES",
      "tipo": "NOM",
      "autoridad": "SEMARNAT; PROFEPA; SEMAR",
      "url": "https://www.sinec.gob.mx/SINEC/",
-     "ultima_reforma": "verificar",
+     "ultima_reforma": "2026-12-21 (NOM-059-SEMARNAT-2026 publicada en el DOF; verificar entrada en vigor y si cambia la lista de especies)",
      "aplica": "Pesquerías con captura incidental de especies protegidas; exportadores de productos marinos.",
      "obligaciones": [
       "No capturar, poseer ni comerciar especies listadas en riesgo sin autorización.",
+      "Revisar si las especies que la empresa captura, maneja o afecta cambiaron de categoría con la NOM-059-SEMARNAT-2026 (DOF 21-12-2026; verificar la lista oficial).",
       "Respetar las restricciones de artes y zonas en el Alto Golfo de California (zona de tolerancia cero; verificar acuerdo vigente).",
       "Obtener permisos CITES para exportar especies listadas.",
       "Evaluar requisitos de mercados de destino (p. ej., medidas de EE. UU. sobre mamíferos marinos y tortugas; verificar) que pueden bloquear exportaciones."
