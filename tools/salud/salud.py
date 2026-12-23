@@ -98,14 +98,19 @@ ENFERMEDADES = [
     ("otra_infeccion", "Otra infección (virus, bacteria u hongo)", "otra", r"\bvirus\b|\bvirales?\b|\bviral\b|bacteri|\bhongos?\b|\bfung(al|us|i)\b|pat[oó]geno|pathogen"),
 ]
 _ENF = [(i, n, g, re.compile(x, re.I)) for i, n, g, x in ENFERMEDADES]
-LABORATORIO = re.compile(r"(fuga|filtraci[oó]n|escape|leak|accident|incident|accidente|incidente)\w* (de |en |at |in )?(un |a |the |el )?(laboratorio|lab\b|laboratory)|"
-                         r"lab[- ]leak|laboratory[- ](leak|accident|incident|acquired)|bioseguridad|biosafety (breach|incident|lapse)|biosecurity breach", re.I)
+# Con \b: «Centrifugadora de laboratorio» (anuncio) no es una «fuga», ni «Slab-Leak» (plomería) un «lab leak» (23-dic-2026).
+LABORATORIO = re.compile(r"\b(fuga|filtraci[oó]n|escape|leak|accident|incident|accidente|incidente)\w* (de |en |at |in )?(un |a |the |el )?(laboratorio|lab\b|laboratory)|"
+                         r"\blab[- ]leak|laboratory[- ](leak|accident|incident|acquired)|bioseguridad|biosafety (breach|incident|lapse)|biosecurity breach", re.I)
 CONTEXTO = re.compile(r"brote|outbreak|positiv|epidemi|pandemi|casos|cases|contagi|infect|muert|deaths?\b|died|dead\b|hospitaliz|alerta|alert|emergenc|"
                       r"aumento|surge|spike|rise in|rising|record|r[eé]cord|cluster|confirm|detect|spread|propaga|vigilancia|warning|aviso", re.I)
 NO_ES = re.compile(r"vaccine (stock|maker|shares)|acciones de|stock price|\bnfl\b|\bnba\b|football|f[uú]tbol|pel[ií]cula|\bfilm\b|serie de tv|"
                    r"videojuego|video game|flu season tips|computer virus|virus inform[aá]tico|malware|ransomware|"
                    # Golpe de calor o agotamiento: no es un brote de una enfermedad (p. ej. corredores hospitalizados por calor).
-                   r"points to heat|blamed on heat|heat[- ]?(stroke|exhaustion|related|illness)|golpe de calor|insolaci[oó]n|por el calor", re.I)
+                   r"points to heat|blamed on heat|heat[- ]?(stroke|exhaustion|related|illness)|golpe de calor|insolaci[oó]n|por el calor|"
+                   # Fin de un brote: no es un brote nuevo (23-dic-2026: «Kenya declares end of Ebola outbreak» salió como «primeros reportes»).
+                   r"\b(declares?|declared|declara|declaran?|declar[oó]) (the |el |la )?(end|fin)\b|\bend of (the |an? )?(\w+ ){0,2}(outbreak|epidemic)|"
+                   r"\bends? (its |the |first |second |an? )?(\w+ ){0,2}(outbreak|epidemic)|(outbreak|epidemic) (is )?over\b|"
+                   r"\b\w+[- ]free\b.{0,40}\b(after|tras|sin)\b|\blibres? de (ébola|ebola|sarampi[oó]n|c[oó]lera|polio)|fin del brote|termina el brote|concluye el brote|da por (terminado|concluido)", re.I)
 GRAVE = re.compile(r"muert|deaths?\b|died|dead\b|fallec|emergenc|record|r[eé]cord|cientos|hundreds|miles|thousands|epidemia|epidemic|pandemi", re.I)
 
 
