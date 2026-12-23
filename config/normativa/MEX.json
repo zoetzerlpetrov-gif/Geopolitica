@@ -1636,7 +1636,7 @@
           "tipo": "ley",
           "autoridad": "SEMARNAT; PROFEPA; ASEA para hidrocarburos",
           "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGEEPA.pdf",
-          "ultima_reforma": "2026-01-19 (última reforma de la ley según la Cámara de Diputados)",
+          "ultima_reforma": "2026-12-22 (decreto DOF 22-12-2026 que expide la Ley General de Bienestar Animal y reforma la LGEEPA; verificar artículos) · antes 2026-01-19",
           "aplica": "Obras y actividades de jurisdicción federal; fuentes fijas de emisiones federales; la regulación local aplica al resto.",
           "obligaciones": [
             "Obtener autorización de impacto ambiental (MIA) antes de iniciar las obras o actividades del art. 28.",
@@ -2868,7 +2868,8 @@
             "Presentar el informe anual de desempeño del SASISOPA.",
             "Obtener autorizaciones de impacto ambiental del sector y cumplir condicionantes.",
             "Notificar incidentes y accidentes en los plazos de las disposiciones.",
-            "Contratar seguros de responsabilidad conforme a las DACG de la ASEA."
+            "Contratar seguros de responsabilidad conforme a las DACG de la ASEA.",
+            "Distribuidores de turbosina y gasavión en aeródromos: cumplir la NOM-025-ASEA-2026 (DOF 22-12-2026; verificar entrada en vigor y requisitos)."
           ],
           "tramites": [
             {
@@ -3220,7 +3221,7 @@
           "tipo": "ley",
           "autoridad": "Secretaría de Salud; COFEPRIS",
           "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGS.pdf",
-          "ultima_reforma": "2026-01-15",
+          "ultima_reforma": "2026-12-22 (decreto DOF 22-12-2026; también expide la Ley de Servicios de Salud del IMSS-Bienestar; verificar artículos) · antes 2026-01-15",
           "aplica": "Fabricantes, importadores, distribuidores y comercializadores de medicamentos, dispositivos médicos y otros insumos para la salud.",
           "obligaciones": [
             "Obtener registro sanitario antes de comercializar (vigencia de 5 años; prórrogas de hasta 10 años tras la reforma de 2026; la falta de solicitud en plazo es causal de cancelación).",
@@ -4596,7 +4597,7 @@
           "tipo": "ley",
           "autoridad": "SENASICA",
           "url": "https://www.gob.mx/senasica",
-          "ultima_reforma": "2024-05-21 (última reforma de la ley según la Cámara de Diputados)",
+          "ultima_reforma": "2026-12-22 (decreto DOF 22-12-2026 reforma la Ley Federal de Sanidad Animal junto con la nueva Ley General de Bienestar Animal; verificar) · antes 2024-05-21",
           "aplica": "Procesadores de cárnicos, importadores de productos agropecuarios.",
           "obligaciones": [
             "Certificación TIF cuando se procesan cárnicos para comercio federal o exportación.",
