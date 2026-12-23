@@ -137,3 +137,20 @@ def test_golpe_de_calor_no_es_brote_y_santa_barbara_no_es_santa_fe():
     assert T.nomenclator().ubicar("Santa Barbara hospital outbreak")[0] != "Santa Fe"
     ft = S.fila_a_feature(_fila("Dengue cases rise in Santa Fe province"), "ingles")
     assert ft["properties"]["pais_iso3"] == "ARG"  # «Dengue» ya no se confunde con Denguélé
+
+
+def test_no_son_brotes_anuncios_plomeria_ni_fin_de_brote():
+    """23-dic-2026: el reel de brotes dijo «Ébola en Kenia: primeros reportes» con notas de que el brote TERMINÓ,
+    e «Incidente de bioseguridad en laboratorio» con un anuncio de centrifugadora («Centrifugadora» contiene «fuga»)
+    y uno de plomería («Slab-Leak» contiene «lab-leak»)."""
+    for t in ["Centrifugadora De Laboratorio INTUBUYING – 8 Tubos De 15 Ml, 4000 RPM",
+              "Desert Hot Springs Slab-Leak Detection: A Local Plumber Guide",
+              "Kenya declares end of Ebola outbreak after 42-day countdown",
+              "Nigerian government declares country Ebola-free after 42 days with no new infections",
+              "Kenya Ends First Ebola Outbreak as Congo Epidemic Continues",
+              "Kenia declara el fin del brote de ébola"]:
+        assert S.tipo_de_titulo(t) is None, t
+    assert S.tipo_de_titulo("Lab leak suspected after workers infected in Wuhan")[0] == "laboratorio"
+    assert S.tipo_de_titulo("Fuga en laboratorio expone a trabajadores a bacteria")[0] == "laboratorio"
+    assert S.tipo_de_titulo("Ebola cases top 13,400 at 7-month mark: Africa CDC")[0] == "ebola"
+    assert S.tipo_de_titulo("Marburg outbreak in Ethiopia: 3 deaths confirmed")[0] == "marburgo"
