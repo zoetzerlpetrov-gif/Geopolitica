@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-22T20:33:13Z",
- "agregadas_hoy": 1,
+ "generado_utc": "2026-12-23T09:04:41Z",
+ "agregadas_hoy": 2,
  "resumen": {
   "en_curso": 95,
   "federal": 91,
@@ -25,9 +25,9 @@
    "otros": 33,
    "trabajo": 9,
    "energia": 9,
+   "telecom_internet": 8,
    "vivienda": 8,
    "medio_ambiente": 8,
-   "telecom_internet": 8,
    "salud": 7,
    "migracion": 6,
    "agua": 5,
@@ -35,16 +35,16 @@
    "transporte": 5,
    "seguridad_justicia": 4,
    "mujeres_igualdad": 4,
-   "educacion": 3,
    "cultura_deporte": 3,
+   "educacion": 3,
    "animales": 3,
-   "politica_electoral": 2,
    "impuestos_dinero": 2,
+   "politica_electoral": 2,
    "familia_civil": 2,
    "bancos_pagos": 1,
    "ninez": 1
   },
-  "desmentidas": 2
+  "desmentidas": 4
  },
  "gdelt_historico": false,
  "proximo_periodo": {
@@ -177,6 +177,147 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:216c5d3feb05",
+   "detectado": "2026-11-26",
+   "actualizado": "2026-12-23",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_congreso",
+   "etapa_nombre": "Aprobada por el Congreso; falta publicar en el DOF",
+   "probabilidad": 0.93,
+   "horizonte_meses": "0–1",
+   "titulo": "Senado avala nueva ley del IMSS-Bienestar; la turnan al Ejecutivo para su publicación",
+   "url": "https://www.eleconomista.com.mx/politica/senado-avala-nueva-ley-imss-bienestar-turnan-ejecutivo-publicacion-20261208-848026.html",
+   "medio": "El Economista",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "farmaceutico",
+    "seguros"
+   ],
+   "temas": [
+    "cultura_deporte",
+    "impuestos_dinero",
+    "salud",
+    "telecom_internet",
+    "trabajo"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Diputados aprueban cambios a reforma de seguros médicos",
+     "u": "https://tribuna.com.mx/politica-y-economia/2026/12/10/camara-de-diputados-aprueba-modificaciones-a-la-reforma-de-seguros-de-gastos-medicos-mayores_733114/",
+     "m": "tribuna.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Concretan reforma a aseguradoras; Diputados avalan cambios del Senado y la envían al Ejecutivo – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/concretan-reforma-a-aseguradoras-diputados-avalan-cambios-del-senado-y-la-envian-al-ejecutivo/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Diputados aprueban sin cambios reforma a seguros de gastos médicos mayores",
+     "u": "https://mvsnoticias.com/nacional/2026/12/10/diputados-aprueban-sin-cambios-reforma-a-seguros-de-gastos-medicos-mayores-756465.html",
+     "m": "MVS Noticias",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Diputados avalan la reforma de gastos médicos, pero anuncian que realizarán \"adecuaciones\" en febrero",
+     "u": "https://politica.expansion.mx/congreso/2026/12/10/diputados-avalan-la-reforma-de-gastos-medicos",
+     "m": "Expansión Política",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "Cierra cine mexicano 2026 con dos apuestas; crean nueva ley y estímulo fiscal – Periódico Zócalo",
+     "u": "https://www.zocalo.com.mx/cierra-cine-mexicano-2026-con-dos-apuestas-crean-nueva-ley-y-estimulo-fiscal/",
+     "m": "zocalo.com.mx",
+     "f": "2026-12-12"
+    },
+    {
+     "t": "Diputados aprueban reforma a seguros médicos; Morena promete nuevos ajustes en febrero",
+     "u": "https://www.termometroenlinea.com.mx/vernoticiasN.php?artid=135829&cat=254",
+     "m": "termometroenlinea.com.mx",
+     "f": "2026-12-11"
+    },
+    {
+     "t": "Diputados aprueban reforma a seguros de gastos médicos; ¿a partir de qué edad se puede contratar uno para la tercera edad?",
+     "u": "https://www.ejecentral.com.mx/nuestro-eje/diputados-aprueban-reforma-a-seguros-de-gastos-medicos-a-partir-de-que-edad-se-puede-contratar-uno-para-la-tercera-edad",
+     "m": "ejecentral.com.mx",
+     "f": "2026-12-11"
+    },
+    {
+     "t": "Nueva Ley del IMSS-Bienestar formaliza centralización de servicios de salud en México",
+     "u": "https://www.globalmedia.mx/articles/nueva_ley_del_imss_bienestar_formaliza_centralizacion_de_servicios_de_salud_en_mexico",
+     "m": "globalmedia.mx",
+     "f": "2026-12-23"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2026-12"
+   ]
+  },
+  {
+   "id": "AG:dc99c67779e0",
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "fuente": "Monitor de noticias (verificación)",
+   "ambito": "federal",
+   "etapa": "desmentida",
+   "etapa_nombre": "Rumor o versión desmentida por un verificador o por la autoridad",
+   "probabilidad": 0.02,
+   "horizonte_meses": "—",
+   "titulo": "Guía para no perderse en la constitución del Congreso y del Senado de hoy",
+   "url": "https://www.newtral.es/guia-constitucion-congreso-y-senado-preguntas/20261223/",
+   "medio": "Newtral",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "desmentida",
+   "notas": [
+    {
+     "t": "Guía para no perderse en la constitución del Congreso y del Senado de hoy",
+     "u": "https://www.newtral.es/guia-constitucion-congreso-y-senado-preguntas/20261223/",
+     "m": "Newtral",
+     "f": "2026-12-23"
+    }
+   ],
+   "confirmacion": "desmentida o matizada por un verificador",
+   "ventana": null
+  },
+  {
+   "id": "AG:9c41c9e4d222",
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "fuente": "Monitor de noticias (verificación)",
+   "ambito": "federal",
+   "etapa": "desmentida",
+   "etapa_nombre": "Rumor o versión desmentida por un verificador o por la autoridad",
+   "probabilidad": 0.02,
+   "horizonte_meses": "—",
+   "titulo": "Qué ocurre si un diputado no jura la Constitución: esto es lo que dice la normativa",
+   "url": "https://www.newtral.es/diputado-jura-consitucion-congreso/20261223/",
+   "medio": "Newtral",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [],
+   "estado": "desmentida",
+   "notas": [
+    {
+     "t": "Qué ocurre si un diputado no jura la Constitución: esto es lo que dice la normativa",
+     "u": "https://www.newtral.es/diputado-jura-consitucion-congreso/20261223/",
+     "m": "Newtral",
+     "f": "2026-12-23"
+    }
+   ],
+   "confirmacion": "desmentida o matizada por un verificador",
+   "ventana": null
+  },
   {
    "id": "AG:1f57204471eb",
    "detectado": "2026-12-22",
@@ -317,8 +458,8 @@
    "leyes_ids": [],
    "sectores": [],
    "temas": [
-    "trabajo",
-    "salud"
+    "salud",
+    "trabajo"
    ],
    "estado": "en curso",
    "notas": [
@@ -1124,89 +1265,6 @@
    "confirmacion": "un solo medio (sin confirmar)",
    "ventana": null,
    "motivo": "ley o reforma de otro país"
-  },
-  {
-   "id": "AG:216c5d3feb05",
-   "detectado": "2026-11-26",
-   "actualizado": "2026-12-12",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "aprobada_congreso",
-   "etapa_nombre": "Aprobada por el Congreso; falta publicar en el DOF",
-   "probabilidad": 0.93,
-   "horizonte_meses": "0–1",
-   "titulo": "Senado avala nueva ley del IMSS-Bienestar; la turnan al Ejecutivo para su publicación",
-   "url": "https://www.eleconomista.com.mx/politica/senado-avala-nueva-ley-imss-bienestar-turnan-ejecutivo-publicacion-20261208-848026.html",
-   "medio": "El Economista",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [
-    "farmaceutico",
-    "seguros"
-   ],
-   "temas": [
-    "cultura_deporte",
-    "impuestos_dinero",
-    "salud",
-    "telecom_internet",
-    "trabajo"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Cámara de Diputados aprueba reforma seguros médicos mayoritarios",
-     "u": "https://pulsoslp.com.mx/nacional/camara-de-diputados-aprueba-reforma-seguros-medicos-mayoritarios/2116717",
-     "m": "pulsoslp.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Diputados aprueban cambios a reforma de seguros médicos",
-     "u": "https://tribuna.com.mx/politica-y-economia/2026/12/10/camara-de-diputados-aprueba-modificaciones-a-la-reforma-de-seguros-de-gastos-medicos-mayores_733114/",
-     "m": "tribuna.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Concretan reforma a aseguradoras; Diputados avalan cambios del Senado y la envían al Ejecutivo – Periódico Zócalo",
-     "u": "https://www.zocalo.com.mx/concretan-reforma-a-aseguradoras-diputados-avalan-cambios-del-senado-y-la-envian-al-ejecutivo/",
-     "m": "zocalo.com.mx",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Diputados aprueban sin cambios reforma a seguros de gastos médicos mayores",
-     "u": "https://mvsnoticias.com/nacional/2026/12/10/diputados-aprueban-sin-cambios-reforma-a-seguros-de-gastos-medicos-mayores-756465.html",
-     "m": "MVS Noticias",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Diputados avalan la reforma de gastos médicos, pero anuncian que realizarán \"adecuaciones\" en febrero",
-     "u": "https://politica.expansion.mx/congreso/2026/12/10/diputados-avalan-la-reforma-de-gastos-medicos",
-     "m": "Expansión Política",
-     "f": "2026-12-10"
-    },
-    {
-     "t": "Cierra cine mexicano 2026 con dos apuestas; crean nueva ley y estímulo fiscal – Periódico Zócalo",
-     "u": "https://www.zocalo.com.mx/cierra-cine-mexicano-2026-con-dos-apuestas-crean-nueva-ley-y-estimulo-fiscal/",
-     "m": "zocalo.com.mx",
-     "f": "2026-12-12"
-    },
-    {
-     "t": "Diputados aprueban reforma a seguros médicos; Morena promete nuevos ajustes en febrero",
-     "u": "https://www.termometroenlinea.com.mx/vernoticiasN.php?artid=135829&cat=254",
-     "m": "termometroenlinea.com.mx",
-     "f": "2026-12-11"
-    },
-    {
-     "t": "Diputados aprueban reforma a seguros de gastos médicos; ¿a partir de qué edad se puede contratar uno para la tercera edad?",
-     "u": "https://www.ejecentral.com.mx/nuestro-eje/diputados-aprueban-reforma-a-seguros-de-gastos-medicos-a-partir-de-que-edad-se-puede-contratar-uno-para-la-tercera-edad",
-     "m": "ejecentral.com.mx",
-     "f": "2026-12-11"
-    }
-   ],
-   "confirmacion": "varios medios",
-   "ventana": [
-    "2026-12",
-    "2026-12"
-   ]
   },
   {
    "id": "AG:96e53dd47419",
