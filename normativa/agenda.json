@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-23T09:04:41Z",
- "agregadas_hoy": 2,
+ "generado_utc": "2026-12-23T20:12:15Z",
+ "agregadas_hoy": 1,
  "resumen": {
   "en_curso": 95,
   "federal": 91,
@@ -36,15 +36,15 @@
    "seguridad_justicia": 4,
    "mujeres_igualdad": 4,
    "cultura_deporte": 3,
-   "educacion": 3,
    "animales": 3,
+   "educacion": 3,
    "impuestos_dinero": 2,
    "politica_electoral": 2,
    "familia_civil": 2,
    "bancos_pagos": 1,
    "ninez": 1
   },
-  "desmentidas": 4
+  "desmentidas": 5
  },
  "gdelt_historico": false,
  "proximo_periodo": {
@@ -261,6 +261,52 @@
    ]
   },
   {
+   "id": "AG:541a719d8cb1",
+   "detectado": "2026-11-19",
+   "actualizado": "2026-12-23",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Nueva Ley de Bienestar Animal: estos son los cambios tras el reconocimiento de toda la fauna como seres sintientes",
+   "url": "https://oem.com.mx/elsoldemexico/mexico/nueva-ley-de-bienestar-animal-estos-son-los-cambios-tras-el-reconocimiento-de-toda-la-fauna-como-seres-sintientes-33218729",
+   "medio": "El Sol de México",
+   "leyes": [],
+   "sectores": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Nueva Ley de Bienestar Animal: estos son los cambios tras el reconocimiento de toda la fauna como seres sintientes",
+     "u": "https://oem.com.mx/elsoldemexico/mexico/nueva-ley-de-bienestar-animal-estos-son-los-cambios-tras-el-reconocimiento-de-toda-la-fauna-como-seres-sintientes-33218729",
+     "m": "El Sol de México",
+     "f": "2026-11-19"
+    },
+    {
+     "t": "Buscan armonizar la nueva ley de bienestar animal",
+     "u": "https://www.cuartopoder.mx/chiapas/buscan-armonizar-la-nueva-ley-de-bienestar-animal/599275",
+     "m": "cuartopoder.mx",
+     "f": "2026-11-25"
+    },
+    {
+     "t": "Arresto o multas de hasta 234 mil 620 pesos: qué dice la nueva Ley de Bienestar Animal en México",
+     "u": "https://www.infobae.com/mexico/2026/12/23/arresto-o-multas-de-hasta-234-mil-620-pesos-que-dice-la-nueva-ley-de-bienestar-animal-en-mexico/",
+     "m": "Infobae México",
+     "f": "2026-12-23"
+    }
+   ],
+   "temas": [
+    "animales"
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2027-08"
+   ],
+   "leyes_ids": []
+  },
+  {
    "id": "AG:dc99c67779e0",
    "detectado": "2026-12-23",
    "actualizado": "2026-12-23",
@@ -311,6 +357,37 @@
     {
      "t": "Qué ocurre si un diputado no jura la Constitución: esto es lo que dice la normativa",
      "u": "https://www.newtral.es/diputado-jura-consitucion-congreso/20261223/",
+     "m": "Newtral",
+     "f": "2026-12-23"
+    }
+   ],
+   "confirmacion": "desmentida o matizada por un verificador",
+   "ventana": null
+  },
+  {
+   "id": "AG:9188c30062d5",
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "fuente": "Monitor de noticias (verificación)",
+   "ambito": "federal",
+   "etapa": "desmentida",
+   "etapa_nombre": "Rumor o versión desmentida por un verificador o por la autoridad",
+   "probabilidad": 0.02,
+   "horizonte_meses": "—",
+   "titulo": "Adiós al partido, pero no al escaño: qué dice la ley sobre los diputados que dejan sus siglas",
+   "url": "https://www.newtral.es/partido-escano-diputado/20261223/",
+   "medio": "Newtral",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "politica_electoral"
+   ],
+   "estado": "desmentida",
+   "notas": [
+    {
+     "t": "Adiós al partido, pero no al escaño: qué dice la ley sobre los diputados que dejan sus siglas",
+     "u": "https://www.newtral.es/partido-escano-diputado/20261223/",
      "m": "Newtral",
      "f": "2026-12-23"
     }
@@ -3444,46 +3521,6 @@
     "2026-12",
     "2027-05"
    ]
-  },
-  {
-   "id": "AG:541a719d8cb1",
-   "detectado": "2026-11-19",
-   "actualizado": "2026-11-25",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "anunciada",
-   "etapa_nombre": "Ley o reforma nueva en discusión pública",
-   "probabilidad": 0.45,
-   "horizonte_meses": "1–9",
-   "titulo": "Nueva Ley de Bienestar Animal: estos son los cambios tras el reconocimiento de toda la fauna como seres sintientes",
-   "url": "https://oem.com.mx/elsoldemexico/mexico/nueva-ley-de-bienestar-animal-estos-son-los-cambios-tras-el-reconocimiento-de-toda-la-fauna-como-seres-sintientes-33218729",
-   "medio": "El Sol de México",
-   "leyes": [],
-   "sectores": [],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Nueva Ley de Bienestar Animal: estos son los cambios tras el reconocimiento de toda la fauna como seres sintientes",
-     "u": "https://oem.com.mx/elsoldemexico/mexico/nueva-ley-de-bienestar-animal-estos-son-los-cambios-tras-el-reconocimiento-de-toda-la-fauna-como-seres-sintientes-33218729",
-     "m": "El Sol de México",
-     "f": "2026-11-19"
-    },
-    {
-     "t": "Buscan armonizar la nueva ley de bienestar animal",
-     "u": "https://www.cuartopoder.mx/chiapas/buscan-armonizar-la-nueva-ley-de-bienestar-animal/599275",
-     "m": "cuartopoder.mx",
-     "f": "2026-11-25"
-    }
-   ],
-   "temas": [
-    "animales"
-   ],
-   "confirmacion": "varios medios",
-   "ventana": [
-    "2026-12",
-    "2027-08"
-   ],
-   "leyes_ids": []
   },
   {
    "id": "AG:9f1f02ebae39",
