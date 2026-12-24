@@ -1508,7 +1508,7 @@
           "tipo": "ley",
           "autoridad": "PROFECO",
           "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
-          "ultima_reforma": "2025-12-23 (última reforma de la ley según la Cámara de Diputados) · antes registrado: 2025-12-12",
+          "ultima_reforma": "2026-12-23 (decreto DOF 23-12-2026 que reforma LFPC, Ley sobre el Contrato de Seguro, LISF, LPDUSF y LGS; artículos por verificar; montos de operaciones y multas actualizados para 2027 por acuerdo de la Profeco del mismo día) · antes 2025-12-23",
           "aplica": "Proveedores de bienes y servicios a consumidores (incluido el comercio electrónico).",
           "obligaciones": [
             "Informar precios totales y condiciones de forma veraz y respetarlos (arts. 7 y 7 Bis).",
@@ -3221,7 +3221,7 @@
           "tipo": "ley",
           "autoridad": "Secretaría de Salud; COFEPRIS",
           "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGS.pdf",
-          "ultima_reforma": "2026-12-22 (decreto DOF 22-12-2026; también expide la Ley de Servicios de Salud del IMSS-Bienestar; verificar artículos) · antes 2026-01-15",
+          "ultima_reforma": "2026-12-23 (otro decreto DOF 23-12-2026 junto con la LFPC y leyes de seguros; verificar) · 2026-12-22 (decreto DOF 22-12-2026; también expide la Ley de Servicios de Salud del IMSS-Bienestar; verificar artículos) · antes 2026-01-15",
           "aplica": "Fabricantes, importadores, distribuidores y comercializadores de medicamentos, dispositivos médicos y otros insumos para la salud.",
           "obligaciones": [
             "Obtener registro sanitario antes de comercializar (vigencia de 5 años; prórrogas de hasta 10 años tras la reforma de 2026; la falta de solicitud en plazo es causal de cancelación).",
@@ -3817,7 +3817,7 @@
           "tipo": "ley",
           "autoridad": "CNSF; SHCP",
           "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISF.pdf",
-          "ultima_reforma": "2025-11-14 (última reforma de la ley según la Cámara de Diputados)",
+          "ultima_reforma": "2026-12-23 (decreto DOF 23-12-2026 que reforma LFPC, Ley sobre el Contrato de Seguro, LISF, LPDUSF y LGS; artículos por verificar) · antes 2025-11-14",
           "aplica": "Instituciones de seguros, fianzas, sociedades mutualistas e intermediarios.",
           "obligaciones": [
             "Mantener el requerimiento de capital de solvencia, fondos propios admisibles y capital mínimo pagado.",
@@ -3888,7 +3888,7 @@
           "tipo": "ley",
           "autoridad": "CNSF; CONDUSEF; tribunales",
           "url": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
-          "ultima_reforma": "2013-04-04 (última reforma de la ley según la Cámara de Diputados)",
+          "ultima_reforma": "2026-12-23 (decreto DOF 23-12-2026 que reforma LFPC, Ley sobre el Contrato de Seguro, LISF, LPDUSF y LGS; artículos por verificar) · antes 2013-04-04",
           "aplica": "Contratos de seguro.",
           "obligaciones": [
             "Entregar póliza y condiciones generales al asegurado.",
@@ -3946,7 +3946,7 @@
           "tipo": "ley",
           "autoridad": "CONDUSEF",
           "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPDUSF.pdf",
-          "ultima_reforma": "2025-11-14 (última reforma de la ley según la Cámara de Diputados)",
+          "ultima_reforma": "2026-12-23 (decreto DOF 23-12-2026 que reforma LFPC, Ley sobre el Contrato de Seguro, LISF, LPDUSF y LGS; artículos por verificar) · antes 2025-11-14",
           "aplica": "Instituciones de seguros y fianzas.",
           "obligaciones": [
             "Mantener la Unidad Especializada de Atención a Usuarios (UNE) y responder reclamaciones en plazo.",
@@ -4181,7 +4181,7 @@
           "tipo": "ley",
           "autoridad": "CONDUSEF; Banxico",
           "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPDUSF.pdf",
-          "ultima_reforma": "2025-11-14 (última reforma de la ley según la Cámara de Diputados)",
+          "ultima_reforma": "2026-12-23 (decreto DOF 23-12-2026 que reforma LFPC, Ley sobre el Contrato de Seguro, LISF, LPDUSF y LGS; artículos por verificar) · antes 2025-11-14",
           "aplica": "Instituciones financieras.",
           "obligaciones": [
             "Mantener la UNE y responder reclamaciones en plazo.",

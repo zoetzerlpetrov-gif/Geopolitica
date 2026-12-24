@@ -846,7 +846,7 @@
           "tipo": "ley",
           "autoridad": "FinCEN",
           "url": "https://www.fincen.gov/resources/statutes-and-regulations",
-          "ultima_reforma": "verificar",
+          "ultima_reforma": "2026-12-23 (FinCEN: regla final del programa de denunciantes con incentivos y protecciones, en vigor el 2027-01-22)",
           "aplica": "Instituciones financieras definidas (bancos, MSB, casas de bolsa, casinos, aseguradoras de productos cubiertos, comerciantes de metales preciosos). Cualquier negocio que reciba más de 10 000 USD en efectivo debe presentar el Formulario 8300.",
           "obligaciones": [
             "Instituciones financieras: programa AML/CFT con controles internos, oficial de cumplimiento, capacitación y prueba independiente.",
@@ -1375,7 +1375,7 @@
           "tipo": "ley",
           "autoridad": "EPA, Office of Chemical Safety and Pollution Prevention",
           "url": "https://www.epa.gov/tsca-pfas-reporting",
-          "ultima_reforma": "2026-04-13",
+          "ultima_reforma": "2026-12-23 (EPA: reglas finales sobre el procedimiento de evaluación de riesgos y prórroga al 2027-12-31 de plazos para el tricloroetileno) · antes 2026-04-13",
           "aplica": "Fabricantes e importadores de sustancias químicas, mezclas y, en ciertos casos, artículos; procesadores; exportadores.",
           "obligaciones": [
             "Verificar que cada sustancia esté en el Inventario TSCA o aplique una exención antes de fabricar o importar.",
