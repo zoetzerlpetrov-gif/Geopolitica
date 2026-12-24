@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-23T20:12:15Z",
- "agregadas_hoy": 1,
+ "generado_utc": "2026-12-24T09:16:42Z",
+ "agregadas_hoy": 2,
  "resumen": {
-  "en_curso": 95,
-  "federal": 91,
+  "en_curso": 96,
+  "federal": 92,
   "estatal": 4,
-  "publicadas": 3,
+  "publicadas": 4,
   "alta_probabilidad": 40,
   "por_sector": {
-   "sin sector": 71,
+   "sin sector": 72,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -25,22 +25,23 @@
    "otros": 33,
    "trabajo": 9,
    "energia": 9,
-   "telecom_internet": 8,
    "vivienda": 8,
+   "telecom_internet": 8,
    "medio_ambiente": 8,
    "salud": 7,
    "migracion": 6,
    "agua": 5,
    "empresas": 5,
    "transporte": 5,
+   "cultura_deporte": 4,
    "seguridad_justicia": 4,
    "mujeres_igualdad": 4,
-   "cultura_deporte": 3,
    "animales": 3,
    "educacion": 3,
    "impuestos_dinero": 2,
    "politica_electoral": 2,
    "familia_civil": 2,
+   "agricultura": 1,
    "bancos_pagos": 1,
    "ninez": 1
   },
@@ -178,6 +179,82 @@
  },
  "senales": [
   {
+   "id": "AG:0964c7e9795e",
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Trump firma la nueva Ley de Agricultura con apoyos por un valor de 1.4 billones de dólares",
+   "url": "https://plazadearmas.com.mx/trump-firma-la-nueva-ley-de-agricultura-con-apoyos-por-un-valor-de-1-4-billones-de-dolares/",
+   "medio": "plazadearmas.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "agricultura",
+    "cultura_deporte"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Trump firma la nueva Ley de Agricultura con apoyos por un valor de 1.4 billones de dólares",
+     "u": "https://plazadearmas.com.mx/trump-firma-la-nueva-ley-de-agricultura-con-apoyos-por-un-valor-de-1-4-billones-de-dolares/",
+     "m": "plazadearmas.com.mx",
+     "f": "2026-12-24"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
+  {
+   "id": "AG:1f57204471eb",
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-23",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "por_entrar_en_vigor",
+   "etapa_nombre": "Ya aprobada o publicada; entra en vigor más adelante",
+   "probabilidad": 0.97,
+   "horizonte_meses": "según la fecha",
+   "titulo": "El gobierno de la CDMX publica la Ley de Rentas, entrará en vigor en junio",
+   "url": "https://politica.expansion.mx/cdmx/2026/12/21/ley-rentas-justas-cdmx-tope-aumentos-reglas-vigor",
+   "medio": "Expansión Política",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "El gobierno de la CDMX publica la Ley de Rentas, entrará en vigor en junio",
+     "u": "https://politica.expansion.mx/cdmx/2026/12/21/ley-rentas-justas-cdmx-tope-aumentos-reglas-vigor",
+     "m": "Expansión Política",
+     "f": "2026-12-22"
+    },
+    {
+     "t": "DOF declara 2027 como Año de Gertrudis Bocanegra; decreto entrará en vigor el 1 de enero",
+     "u": "https://www.eluniversal.com.mx/nacion/dof-declara-2027-como-ano-de-gertrudis-bocanegra-decreto-entrara-en-vigor-el-1-de-enero/",
+     "m": "eluniversal.com.mx",
+     "f": "2026-12-23"
+    }
+   ],
+   "vigor_desde": "2027-06",
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-06",
+    "2027-06"
+   ]
+  },
+  {
    "id": "AG:216c5d3feb05",
    "detectado": "2026-11-26",
    "actualizado": "2026-12-23",
@@ -307,6 +384,44 @@
    "leyes_ids": []
   },
   {
+   "id": "AG:b308cd0afdda",
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Clúster médico especifica recomendaciones con nueva Ley General de Salud",
+   "url": "https://www.globalmedia.mx/articles/cluster_medico_especifica_recomendaciones_con_nueva_ley_general_de_salud",
+   "medio": "globalmedia.mx",
+   "leyes": [
+    "Ley General de Salud (reforma de enero de 2026)"
+   ],
+   "leyes_ids": [
+    "MEX:lgs"
+   ],
+   "sectores": [
+    "farmaceutico"
+   ],
+   "temas": [
+    "salud"
+   ],
+   "estado": "publicada",
+   "notas": [
+    {
+     "t": "Clúster médico especifica recomendaciones con nueva Ley General de Salud",
+     "u": "https://www.globalmedia.mx/articles/cluster_medico_especifica_recomendaciones_con_nueva_ley_general_de_salud",
+     "m": "globalmedia.mx",
+     "f": "2026-12-23"
+    }
+   ],
+   "publicada_el": "2026-12-23",
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": null
+  },
+  {
    "id": "AG:dc99c67779e0",
    "detectado": "2026-12-23",
    "actualizado": "2026-12-23",
@@ -394,41 +509,6 @@
    ],
    "confirmacion": "desmentida o matizada por un verificador",
    "ventana": null
-  },
-  {
-   "id": "AG:1f57204471eb",
-   "detectado": "2026-12-22",
-   "actualizado": "2026-12-22",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "por_entrar_en_vigor",
-   "etapa_nombre": "Ya aprobada o publicada; entra en vigor más adelante",
-   "probabilidad": 0.97,
-   "horizonte_meses": "según la fecha",
-   "titulo": "El gobierno de la CDMX publica la Ley de Rentas, entrará en vigor en junio",
-   "url": "https://politica.expansion.mx/cdmx/2026/12/21/ley-rentas-justas-cdmx-tope-aumentos-reglas-vigor",
-   "medio": "Expansión Política",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "vivienda"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "El gobierno de la CDMX publica la Ley de Rentas, entrará en vigor en junio",
-     "u": "https://politica.expansion.mx/cdmx/2026/12/21/ley-rentas-justas-cdmx-tope-aumentos-reglas-vigor",
-     "m": "Expansión Política",
-     "f": "2026-12-22"
-    }
-   ],
-   "vigor_desde": "2027-06",
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-06",
-    "2027-06"
-   ]
   },
   {
    "id": "AG:0f70a9532def",

@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-23T20:11:02Z",
+ "generado_utc": "2026-12-24T09:15:11Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
@@ -15,7 +15,7 @@
    "estado": "ok",
    "nuevas": 10,
    "error": "",
-   "hasta": "2026-12-23"
+   "hasta": "2026-12-24"
   },
   "CAN": {
    "fuente": "Canada Gazette, Parte II",
@@ -23,15 +23,15 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-23"
+   "hasta": "2026-12-24"
   },
   "EUR": {
    "fuente": "Oficina de Publicaciones de la UE (Cellar)",
    "ok": true,
    "estado": "ok",
-   "nuevas": 0,
+   "nuevas": 1,
    "error": "",
-   "hasta": "2026-12-23"
+   "hasta": "2026-12-24"
   },
   "JPN": {
    "fuente": "e-Gov, API de leyes v2",
@@ -39,15 +39,15 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-23"
+   "hasta": "2026-12-24"
   },
   "RUS": {
    "fuente": "Portal oficial de publicación de actos jurídicos",
    "ok": true,
    "estado": "ok",
-   "nuevas": 3,
+   "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-23"
+   "hasta": "2026-12-24"
   },
   "ARG": {
    "fuente": "Boletín Oficial, primera sección",
@@ -55,7 +55,7 @@
    "estado": "ok",
    "nuevas": 0,
    "error": "",
-   "hasta": "2026-12-23"
+   "hasta": "2026-12-24"
   }
  },
  "sin_fuente": {
@@ -77,13 +77,13 @@
   "MDO": "Sanciones: revisión semanal manual en OFAC, el mapa de sanciones de la UE y la ONU."
  },
  "ultima_fecha": {
-  "USA": "2026-12-23",
-  "CAN": "2026-12-23",
-  "EUR": "2026-12-23",
-  "JPN": "2026-12-23",
-  "RUS": "2026-12-23",
+  "USA": "2026-12-24",
+  "CAN": "2026-12-24",
+  "EUR": "2026-12-24",
+  "JPN": "2026-12-24",
+  "RUS": "2026-12-24",
   "MEX": "2026-12-23",
-  "ARG": "2026-12-23"
+  "ARG": "2026-12-24"
  },
  "desactualizadas": [],
  "por_pais": {
@@ -95,12 +95,17 @@
   "RUS": {
    "total": 188,
    "alto": 26,
-   "ultimos_30d": 163
+   "ultimos_30d": 161
   },
   "MEX": {
    "total": 612,
    "alto": 57,
    "ultimos_30d": 55
+  },
+  "EUR": {
+   "total": 101,
+   "alto": 16,
+   "ultimos_30d": 42
   },
   "ARG": {
    "total": 1,
@@ -111,12 +116,7 @@
    "total": 5,
    "alto": 0,
    "ultimos_30d": 4
-  },
-  "EUR": {
-   "total": 100,
-   "alto": 16,
-   "ultimos_30d": 42
   }
  },
- "agregadas_hoy": 10
+ "agregadas_hoy": 1
 }
