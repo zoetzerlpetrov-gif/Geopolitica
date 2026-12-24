@@ -541,3 +541,24 @@ def test_tecnologia_solo_promete_probar_si_las_notas_son_productos():
     productos = [{"titulo": "Samsung lanza su nuevo celular plegable en México"},
                  {"titulo": "WhatsApp estrena una función para editar fotos con IA"}, politica[0]]
     assert S.tema_para(tema, productos)["gancho"] == "Tecnología que vas a querer probar"
+
+
+def test_corrupcion_y_tips_de_salud_solo_si_las_notas_lo_son():
+    # 24-dic-2026: «Corrupción y señalamientos» salió con «Morena acusa al PAN de faltar a su palabra» e «INE mantiene
+    # abiertas 348 investigaciones»; «Tips de salud que sí sirven» con el fin del brote de ébola en Kenia.
+    temas = {t["seccion"]: t for t in S.config()["temas"]}
+    pol = temas["politica_mx"]
+    generales = [{"titulo": "Morena acusa al PAN de faltar a su palabra de no aliarse con el PRI"},
+                 {"titulo": "INE mantiene abiertas 348 investigaciones"},
+                 {"titulo": "La presidenta Sheinbaum aumenta sus viajes"}]
+    assert "Corrupción" not in S.tema_para(pol, generales)["gancho"]
+    corrupcion = [{"titulo": "Detienen a regidor de Morena por presunto fraude"},
+                  {"titulo": "ASF detecta desvío de 300 millones en Segalmex"}, generales[0]]
+    assert S.tema_para(pol, corrupcion)["gancho"].startswith("Corrupción")
+    sal = temas["salud"]
+    noticias = [{"titulo": "Kenia declara fin del brote de ébola tras 42 días sin casos"},
+                {"titulo": "3 obstáculos para reformas en salud en el nuevo Congreso"}]
+    assert "Tips" not in S.tema_para(sal, noticias)["gancho"]
+    tips = [{"titulo": "Cinco consejos para dormir mejor en vacaciones"},
+            {"titulo": "Cómo prevenir enfermedades respiratorias en invierno"}]
+    assert S.tema_para(sal, tips)["gancho"] == "Tips de salud que sí sirven"

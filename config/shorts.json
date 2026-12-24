@@ -72,13 +72,19 @@
   {
    "seccion": "salud",
    "nombre": "Salud",
-   "gancho": "Tips de salud que sí sirven",
+   "gancho": "Lo que hay que saber de salud hoy",
    "hashtags": [
     "salud",
     "bienestar",
     "ciencia"
    ],
-   "icono": "🩺"
+   "icono": "🩺",
+   "variante": {
+    "patron": "consejos?|tips?|recomendaciones|recomienda|como (prevenir|evitar|cuidar|mejorar|reducir|bajar|dormir)|beneficios|habitos|ejercicio|dormir mejor|alimentacion|que comer|hidrata|estiramient|caminar|prevenir",
+    "nombre": "Tips de salud",
+    "gancho": "Tips de salud que sí sirven",
+    "hashtags": ["salud", "bienestar", "tips"]
+   }
   },
   {
    "seccion": "conspiracion",
@@ -186,7 +192,7 @@
    "icono": "🏛️",
    "excluye": "\\b(mananera|conferencia matutina|(claudia )?sheinbaum (destaca|presume|inaugura|anuncia|informa|da avances|celebra|entrega|encabeza|visita|recorre|supervisa|agradece|felicita)|la presidenta (destaca|presume|inaugura|anuncia|informa|celebra|entrega|encabeza|visita|recorre))\\b",
    "variante": {
-    "patron": "corrup|nepotis|soborn|moches|desvio|empresas? fantasma|peculado|enriquecimiento|trafico de influencias|lavado de dinero|\\basf\\b|\\bfgr\\b|\\buif\\b|investigan?|senalad|acusa|denuncia",
+    "patron": "corrup|nepotis|soborn|moches|desvio|empresas? fantasma|peculado|malversa|fraude|enriquecimiento|trafico de influencias|lavado de dinero|extincion de dominio|\\basf\\b|\\bfgr\\b|\\buif\\b|orden de aprehension contra (el |la )?(ex)?(alcald|gobernad|funcionari|diputad|senador|regidor|edil)",
     "nombre": "Corrupción y señalamientos",
     "gancho": "Corrupción y señalamientos: lo que se investiga hoy",
     "icono": "🔍",
