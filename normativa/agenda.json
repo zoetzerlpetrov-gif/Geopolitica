@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-24T09:16:42Z",
- "agregadas_hoy": 2,
+ "generado_utc": "2026-12-24T20:15:33Z",
+ "agregadas_hoy": 0,
  "resumen": {
   "en_curso": 96,
   "federal": 92,
@@ -25,10 +25,10 @@
    "otros": 33,
    "trabajo": 9,
    "energia": 9,
+   "salud": 8,
    "vivienda": 8,
    "telecom_internet": 8,
    "medio_ambiente": 8,
-   "salud": 7,
    "migracion": 6,
    "agua": 5,
    "empresas": 5,
@@ -179,6 +179,54 @@
  },
  "senales": [
   {
+   "id": "AG:1f57204471eb",
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-24",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "por_entrar_en_vigor",
+   "etapa_nombre": "Ya aprobada o publicada; entra en vigor más adelante",
+   "probabilidad": 0.97,
+   "horizonte_meses": "según la fecha",
+   "titulo": "El gobierno de la CDMX publica la Ley de Rentas, entrará en vigor en junio",
+   "url": "https://politica.expansion.mx/cdmx/2026/12/21/ley-rentas-justas-cdmx-tope-aumentos-reglas-vigor",
+   "medio": "Expansión Política",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "salud",
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "El gobierno de la CDMX publica la Ley de Rentas, entrará en vigor en junio",
+     "u": "https://politica.expansion.mx/cdmx/2026/12/21/ley-rentas-justas-cdmx-tope-aumentos-reglas-vigor",
+     "m": "Expansión Política",
+     "f": "2026-12-22"
+    },
+    {
+     "t": "DOF declara 2027 como Año de Gertrudis Bocanegra; decreto entrará en vigor el 1 de enero",
+     "u": "https://www.eluniversal.com.mx/nacion/dof-declara-2027-como-ano-de-gertrudis-bocanegra-decreto-entrara-en-vigor-el-1-de-enero/",
+     "m": "eluniversal.com.mx",
+     "f": "2026-12-23"
+    },
+    {
+     "t": "Entra en vigor reforma a seguros de gastos médicos mayores: Gobierno analizará impactos en febrero",
+     "u": "https://www.infobae.com/mexico/2026/12/24/entra-en-vigor-reforma-a-seguros-de-gastos-medicos-mayores-gobierno-analizaran-impactos-en-febrero/",
+     "m": "Infobae México",
+     "f": "2026-12-24"
+    }
+   ],
+   "vigor_desde": "2027-06",
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-06",
+    "2027-06"
+   ]
+  },
+  {
    "id": "AG:0964c7e9795e",
    "detectado": "2026-12-24",
    "actualizado": "2026-12-24",
@@ -211,47 +259,6 @@
    "ventana": [
     "2027-01",
     "2027-09"
-   ]
-  },
-  {
-   "id": "AG:1f57204471eb",
-   "detectado": "2026-12-22",
-   "actualizado": "2026-12-23",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "por_entrar_en_vigor",
-   "etapa_nombre": "Ya aprobada o publicada; entra en vigor más adelante",
-   "probabilidad": 0.97,
-   "horizonte_meses": "según la fecha",
-   "titulo": "El gobierno de la CDMX publica la Ley de Rentas, entrará en vigor en junio",
-   "url": "https://politica.expansion.mx/cdmx/2026/12/21/ley-rentas-justas-cdmx-tope-aumentos-reglas-vigor",
-   "medio": "Expansión Política",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "vivienda"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "El gobierno de la CDMX publica la Ley de Rentas, entrará en vigor en junio",
-     "u": "https://politica.expansion.mx/cdmx/2026/12/21/ley-rentas-justas-cdmx-tope-aumentos-reglas-vigor",
-     "m": "Expansión Política",
-     "f": "2026-12-22"
-    },
-    {
-     "t": "DOF declara 2027 como Año de Gertrudis Bocanegra; decreto entrará en vigor el 1 de enero",
-     "u": "https://www.eluniversal.com.mx/nacion/dof-declara-2027-como-ano-de-gertrudis-bocanegra-decreto-entrara-en-vigor-el-1-de-enero/",
-     "m": "eluniversal.com.mx",
-     "f": "2026-12-23"
-    }
-   ],
-   "vigor_desde": "2027-06",
-   "confirmacion": "varios medios",
-   "ventana": [
-    "2027-06",
-    "2027-06"
    ]
   },
   {
