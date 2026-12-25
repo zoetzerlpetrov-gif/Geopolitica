@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-25T09:30:34Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-25T20:09:17Z",
+ "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 96,
-  "federal": 92,
+  "en_curso": 97,
+  "federal": 93,
   "estatal": 4,
   "publicadas": 4,
   "alta_probabilidad": 40,
   "por_sector": {
-   "sin sector": 72,
+   "sin sector": 73,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -30,14 +30,14 @@
    "telecom_internet": 8,
    "medio_ambiente": 8,
    "migracion": 6,
+   "cultura_deporte": 5,
    "agua": 5,
    "empresas": 5,
    "transporte": 5,
-   "cultura_deporte": 4,
+   "educacion": 4,
    "seguridad_justicia": 4,
    "mujeres_igualdad": 4,
    "animales": 3,
-   "educacion": 3,
    "impuestos_dinero": 2,
    "politica_electoral": 2,
    "familia_civil": 2,
@@ -178,6 +178,41 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:bb54acaa39df",
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Bibliotecas de CDMX ampliarán su oferta cultural y educativa tras reforma a la Ley de Educación",
+   "url": "https://www.infobae.com/mexico/2026/12/25/bibliotecas-de-cdmx-ampliaran-su-oferta-cultural-y-educativa-tras-reforma-a-la-ley-de-educacion/",
+   "medio": "Infobae México",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "educacion",
+    "cultura_deporte"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Bibliotecas de CDMX ampliarán su oferta cultural y educativa tras reforma a la Ley de Educación",
+     "u": "https://www.infobae.com/mexico/2026/12/25/bibliotecas-de-cdmx-ampliaran-su-oferta-cultural-y-educativa-tras-reforma-a-la-ley-de-educacion/",
+     "m": "Infobae México",
+     "f": "2026-12-25"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
   {
    "id": "AG:1f57204471eb",
    "detectado": "2026-12-22",
