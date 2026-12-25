@@ -48,7 +48,10 @@ ENFERMEDADES = [
     ("antrax", "Ántrax", "grave", r"[aá]ntrax|anthrax"),
     ("mpox", "Mpox", "grave", r"\bmpox|monkeypox|viruela (del mono|s[ií]mica)"),
     ("viruela", "Viruela", "grave", r"\bsmallpox\b|\bviruela\b(?! (del mono|s[ií]mica|del simio))"),
-    ("hemorragica", "Fiebre hemorrágica (otra)", "grave", r"fiebre hemorr[aá]gica|hemorrhagic fever|\bmachupo|\bchapare|\bhanta"),
+    # 25-dic-2026: el hantavirus salía como «Fiebre hemorrágica (otra)» en el reel, y «Alerta roja en el Chapare» (región de
+    # Bolivia, crecida de ríos) contaba como el virus Chapare.
+    ("hantavirus", "Hantavirus", "grave", r"\bhanta\w*"),
+    ("hemorragica", "Fiebre hemorrágica", "grave", r"fiebre hemorr[aá]gica|hemorrhagic fever|\bmachupo|virus (de )?chapare|chapare virus"),
     ("rift", "Fiebre del Valle del Rift", "grave", r"valle del rift|rift valley fever"),
     ("superbacteria", "Superbacteria / resistencia a antibióticos", "grave", r"superbacteria|superbug|resistente a (los )?antibi[oó]ticos|drug[- ]resistant|"
      r"antimicrobial resistance|resistencia antimicrobiana|candida auris|\bc\. ?auris|\bkpc\b|carbapenem"),

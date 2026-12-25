@@ -55,6 +55,7 @@ DESCRIPCION = {
     "mpox": "Virus que causa fiebre y ronchas con ampollas; se contagia por contacto cercano piel con piel",
     "viruela": "Enfermedad erradicada en 1980; cualquier caso sería una emergencia mundial",
     "hemorragica": "Fiebre por virus que puede causar sangrados; varios los transmiten roedores",
+    "hantavirus": "Virus que transmiten los roedores silvestres; se contagia al respirar polvo con su orina o excremento",
     "rift": "Virus que pasa del ganado y los mosquitos a las personas; causa fiebre y a veces daño en ojos o hígado",
     "superbacteria": "Bacterias u hongos que ya no responden a los antibióticos comunes; se contagian sobre todo en hospitales",
     "estreptococo": "Bacteria que causa anginas y escarlatina; en casos raros infecta la piel y el músculo y avanza muy rápido",
@@ -223,7 +224,7 @@ def focos(oficial, noticias, ahora=None, horas=72, n=5):
 
 # Lo que justifica un short de alerta aunque no sea el día de Salud: algo desconocido, un incidente de laboratorio,
 # una superbacteria o un aviso oficial de nivel alto que apareció en los últimos días.
-ALERTA = {"indeterminada", "laboratorio", "superbacteria", "ebola", "marburgo", "nipah", "viruela", "hemorragica"}
+ALERTA = {"indeterminada", "laboratorio", "superbacteria", "ebola", "marburgo", "nipah", "viruela", "hemorragica", "hantavirus"}
 
 
 def eco(x, lista):

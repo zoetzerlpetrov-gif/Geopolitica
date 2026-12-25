@@ -154,3 +154,13 @@ def test_no_son_brotes_anuncios_plomeria_ni_fin_de_brote():
     assert S.tipo_de_titulo("Fuga en laboratorio expone a trabajadores a bacteria")[0] == "laboratorio"
     assert S.tipo_de_titulo("Ebola cases top 13,400 at 7-month mark: Africa CDC")[0] == "ebola"
     assert S.tipo_de_titulo("Marburg outbreak in Ethiopia: 3 deaths confirmed")[0] == "marburgo"
+
+
+def test_hantavirus_con_su_nombre_y_chapare_region_no_es_virus():
+    """25-dic-2026: el reel decía «Fiebre hemorrágica (otra)» para el hantavirus de San Martín de los Andes, y «Alerta roja
+    en el Chapare» (crecida de ríos en Bolivia) contaba como fiebre hemorrágica."""
+    t = S.tipo_de_titulo("Confirman un caso de hantavirus en San Martín de los Andes y activan el protocolo")
+    assert t[0] == "hantavirus" and t[1] == "Hantavirus"
+    assert S.tipo_de_titulo("Alerta roja en el Chapare: advierten posibles desbordes de los ríos Ichilo y Chapare") is None
+    assert S.tipo_de_titulo("Brote de fiebre hemorrágica deja 3 muertos en Bolivia")[1] == "Fiebre hemorrágica"
+    assert all("(otra)" not in n for _, n, _, _ in S.ENFERMEDADES if _ != "otra_infeccion")
