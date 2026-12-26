@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-26T09:02:07Z",
- "agregadas_hoy": 1,
+ "generado_utc": "2026-12-26T19:08:57Z",
+ "agregadas_hoy": 0,
  "resumen": {
   "en_curso": 98,
   "federal": 94,
@@ -25,8 +25,8 @@
    "otros": 33,
    "trabajo": 9,
    "energia": 9,
-   "salud": 8,
    "vivienda": 8,
+   "salud": 8,
    "telecom_internet": 8,
    "medio_ambiente": 8,
    "migracion": 6,
@@ -178,6 +178,64 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:405a92a664a0",
+   "detectado": "2026-12-14",
+   "actualizado": "2026-12-26",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Aprueban nueva ley de rentas en CDMX",
+   "url": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
+   "medio": "am.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aprueban nueva ley de rentas en CDMX",
+     "u": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
+     "m": "am.com.mx",
+     "f": "2026-12-14"
+    },
+    {
+     "t": "Nueva Ley de Rentas en CDMX: ¿qué es y qué cambia para inquilinos y propietarios?",
+     "u": "https://www.yucatan.com.mx/mexico/2026/12/16/cdmx-aprueba-ley-de-rentas-justas-que-es-y-que-cambiara-para-inquilinos-y-propietarios.html",
+     "m": "yucatan.com.mx",
+     "f": "2026-12-16"
+    },
+    {
+     "t": "¿La renta puede subir si cambia el inquilino? Esto establece la nueva Ley de Rentas en CDMX",
+     "u": "https://expansion.mx/finanzas-personales/2026/12/16/aumento-renta-cdmx-cambio-inquilino",
+     "m": "Expansión",
+     "f": "2026-12-16"
+    },
+    {
+     "t": "Nueva ley de rentas en CDMX podría desalentar la inversión inmobiliaria, advierte sector privado",
+     "u": "https://www.eleconomista.com.mx/empresas/nueva-ley-rentas-cdmx-desalentar-inversion-inmobiliaria-advierte-sector-privado-20261220-849936.html",
+     "m": "El Economista",
+     "f": "2026-12-20"
+    },
+    {
+     "t": "Nueva Ley de Rentas en CDMX: ¿cuándo entra en vigor y qué cambiará para los inquilinos?",
+     "u": "https://www.eleconomista.com.mx/econohabitat/nueva-ley-rentas-cdmx-entra-vigor-cambiara-inquilinos-20261226-850506.html",
+     "m": "El Economista",
+     "f": "2026-12-26"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
   {
    "id": "AG:b0985fadc0c2",
    "detectado": "2026-12-25",
@@ -811,58 +869,6 @@
     }
    ],
    "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-09"
-   ]
-  },
-  {
-   "id": "AG:405a92a664a0",
-   "detectado": "2026-12-14",
-   "actualizado": "2026-12-20",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "anunciada",
-   "etapa_nombre": "Ley o reforma nueva en discusión pública",
-   "probabilidad": 0.45,
-   "horizonte_meses": "1–9",
-   "titulo": "Aprueban nueva ley de rentas en CDMX",
-   "url": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
-   "medio": "am.com.mx",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "vivienda"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Aprueban nueva ley de rentas en CDMX",
-     "u": "https://www.am.com.mx/nacional/2026/12/14/aprueban-ley-que-limita-aumentos-de-renta-a-la-inflacion-en-cdmx-1877344.html",
-     "m": "am.com.mx",
-     "f": "2026-12-14"
-    },
-    {
-     "t": "Nueva Ley de Rentas en CDMX: ¿qué es y qué cambia para inquilinos y propietarios?",
-     "u": "https://www.yucatan.com.mx/mexico/2026/12/16/cdmx-aprueba-ley-de-rentas-justas-que-es-y-que-cambiara-para-inquilinos-y-propietarios.html",
-     "m": "yucatan.com.mx",
-     "f": "2026-12-16"
-    },
-    {
-     "t": "¿La renta puede subir si cambia el inquilino? Esto establece la nueva Ley de Rentas en CDMX",
-     "u": "https://expansion.mx/finanzas-personales/2026/12/16/aumento-renta-cdmx-cambio-inquilino",
-     "m": "Expansión",
-     "f": "2026-12-16"
-    },
-    {
-     "t": "Nueva ley de rentas en CDMX podría desalentar la inversión inmobiliaria, advierte sector privado",
-     "u": "https://www.eleconomista.com.mx/empresas/nueva-ley-rentas-cdmx-desalentar-inversion-inmobiliaria-advierte-sector-privado-20261220-849936.html",
-     "m": "El Economista",
-     "f": "2026-12-20"
-    }
-   ],
-   "confirmacion": "varios medios",
    "ventana": [
     "2027-01",
     "2027-09"

@@ -1,11 +1,11 @@
 {
- "generado_utc": "2026-12-26T08:58:54Z",
+ "generado_utc": "2026-12-26T19:05:36Z",
  "fuentes": {
   "MEX": {
    "fuente": "Diario Oficial de la Federación y Cámara de Diputados",
    "ok": true,
    "estado": "ok",
-   "nuevas": 12,
+   "nuevas": 7,
    "error": "",
    "hasta": "2026-12-25"
   },
@@ -13,7 +13,7 @@
    "fuente": "Federal Register (API oficial)",
    "ok": true,
    "estado": "ok",
-   "nuevas": 4,
+   "nuevas": 0,
    "error": "",
    "hasta": "2026-12-26"
   },
