@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-25T20:09:17Z",
+ "generado_utc": "2026-12-26T09:02:07Z",
  "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 97,
-  "federal": 93,
+  "en_curso": 98,
+  "federal": 94,
   "estatal": 4,
   "publicadas": 4,
-  "alta_probabilidad": 40,
+  "alta_probabilidad": 41,
   "por_sector": {
-   "sin sector": 73,
+   "sin sector": 74,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -34,10 +34,10 @@
    "agua": 5,
    "empresas": 5,
    "transporte": 5,
+   "animales": 4,
    "educacion": 4,
    "seguridad_justicia": 4,
    "mujeres_igualdad": 4,
-   "animales": 3,
    "impuestos_dinero": 2,
    "politica_electoral": 2,
    "familia_civil": 2,
@@ -179,6 +179,40 @@
  },
  "senales": [
   {
+   "id": "AG:b0985fadc0c2",
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "aprobada_camara",
+   "etapa_nombre": "Aprobada en una cámara (minuta)",
+   "probabilidad": 0.8,
+   "horizonte_meses": "1–3",
+   "titulo": "Congreso aprueba nueva ley para proteger a animales de trabajo; prohíben su abandono tras el retiro",
+   "url": "https://www.excelsior.com.mx/nacional/congreso-aprueba-nueva-ley-para-proteger-animales-trabajo-prohiben-abandono-tras-retiro",
+   "medio": "excelsior.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "animales"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Congreso aprueba nueva ley para proteger a animales de trabajo; prohíben su abandono tras el retiro",
+     "u": "https://www.excelsior.com.mx/nacional/congreso-aprueba-nueva-ley-para-proteger-animales-trabajo-prohiben-abandono-tras-retiro",
+     "m": "excelsior.com.mx",
+     "f": "2026-12-25"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-03"
+   ]
+  },
+  {
    "id": "AG:bb54acaa39df",
    "detectado": "2026-12-25",
    "actualizado": "2026-12-25",
@@ -195,8 +229,8 @@
    "leyes_ids": [],
    "sectores": [],
    "temas": [
-    "educacion",
-    "cultura_deporte"
+    "cultura_deporte",
+    "educacion"
    ],
    "estado": "en curso",
    "notas": [
