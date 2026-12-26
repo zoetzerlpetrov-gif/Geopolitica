@@ -306,3 +306,15 @@ def test_cada_tanda_de_la_rotacion_toca_todos_los_continentes():
         return any(lat0 <= la <= lat1 and lon0 <= lo <= lon1 for la, lo in tanda)
     assert hay(35, 60, -10, 30) and hay(20, 45, 100, 145) and hay(-40, -10, 110, 155) and hay(-35, 35, -10, 40) and hay(-35, 6, -80, -40)
     assert sorted(A.PUNTOS_ROTATIVOS) == sorted(p for r in A.REGIONES_ROTATIVAS for p in r)
+
+
+def test_cobertura_buques_avisa_si_la_fuente_solo_trae_una_zona():
+    # 26-dic-2026: AISStream llevaba días mandando casi solo buques de Noruega; en México la capa se veía vacía.
+    noruega = [[i, "", 5.0 + i % 10, 60.0 + i % 5] + [None] * 14 for i in range(95)]
+    otros = [[1000 + i, "", -95.0, 19.0] + [None] * 14 for i in range(5)]
+    c = v.cobertura_buques(noruega + otros)
+    assert c["regiones"]["Norte de Europa"] == 95 and c["regiones"]["México, Centroamérica y el Caribe"] == 5
+    assert "Norte de Europa" in c["aviso"] and "95 %" in c["aviso"]
+    mundo = noruega[:30] + [[2000 + i, "", -95.0, 19.0] + [None] * 14 for i in range(30)] + [[3000 + i, "", 120.0, 20.0] + [None] * 14 for i in range(30)]
+    assert v.cobertura_buques(mundo)["aviso"] is None
+    assert v.cobertura_buques([])["aviso"] is None

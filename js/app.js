@@ -2377,6 +2377,7 @@ async function iniciarMovimiento(catalogo) {
         <span class="chip estado-${esc(cat.subtipos[0].estado_dato)}">${tipo === "satelites" ? "Estimado" : "Retrasado"}</span></label>
       <div class="meta">${ok ? `${(p.objetos || 0).toLocaleString("es-MX")} objetos · actualizado ${esc((p.actualizado_utc || "").replace("T", " ").slice(0, 16))} UTC${p.estado && p.estado !== "ok" ? " · la última actualización falló: se muestran los datos anteriores" : ""}`
         : esc(p?.error || "Aún no hay instantánea (workflow «Datos en movimiento»)")}</div>
+      ${ok && p.nota ? `<p class="meta aviso-cobertura">⚠️ ${esc(p.nota)}</p>` : ""}
       ${tipo === "satelites" ? '<p class="meta">Fuentes por subtipo: SatNOGS DB (CC BY-SA 4.0), SpaceX/SupGP y catálogos anteriores. Posiciones estimadas con SGP4; cada fuente conserva su época y ventana de uso. Los grupos pueden compartir objetos.</p>' : ""}
       ${ok ? `<details><summary>Subtipos (${subs.length})</summary>${subs.map(filaSubtipo).join("")}${tipo === "satelites" ? `<p class="meta">SpaceX/SupGP: órbitas dentro de su ventana de uso; lanzamientos GCAT (J. McDowell, CC BY 4.0); el inventario no equivale a órbitas utilizables. Publicación SpaceX: ${esc((metaSpaceX?.generado_utc || "").slice(0,16))} UTC. Se omiten automáticamente los modelos vencidos. <a href="https://docs.space-safety.starlink.com/docs/space-safety-articles/starlink_cola_conops/" target="_blank" rel="noopener noreferrer">Fuente y formato</a></p>${panelSpaceX()}` : ""}</details>` : ""}
     </div></details>`;
