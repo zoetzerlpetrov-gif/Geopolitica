@@ -664,6 +664,40 @@ def conservar_buques(nuevas, previo, t, maximo=BUQUES_CONSERVAR_S):
     return out
 
 
+# Regiones gruesas para saber si la fuente cubre el mundo o solo una zona (26-dic-2026: AISStream llevaba días mandando
+# casi solo buques de Noruega; la capa se encendía pero en México se veía vacía y parecía que no funcionaba).
+REGIONES_MAR = [
+    ("Norte de Europa", lambda lon, lat: lat >= 54 and -30 <= lon <= 45),
+    ("Europa y el Mediterráneo", lambda lon, lat: 30 <= lat < 54 and -30 <= lon <= 45),
+    ("Norteamérica", lambda lon, lat: lat >= 24 and lon < -30),
+    ("México, Centroamérica y el Caribe", lambda lon, lat: 5 <= lat < 24 and lon < -30),
+    ("Sudamérica", lambda lon, lat: lat < 5 and lon < -30),
+    ("África", lambda lon, lat: lat < 30 and -30 <= lon <= 45),
+    ("Medio Oriente y el océano Índico", lambda lon, lat: 45 < lon <= 95),
+    ("Asia oriental y Oceanía", lambda lon, lat: lon > 95),
+]
+CONCENTRACION_AVISO = 0.8
+
+
+def cobertura_buques(filas, i_lon=2, i_lat=3):
+    """{'regiones': {nombre: n}, 'aviso': texto o None}. Aviso si una sola región junta el 80 % o más de los buques."""
+    cuenta = {}
+    for f in filas:
+        lon, lat = f[i_lon], f[i_lat]
+        if lon is None or lat is None:
+            continue
+        nombre = next((n for n, dentro in REGIONES_MAR if dentro(lon, lat)), "otras")
+        cuenta[nombre] = cuenta.get(nombre, 0) + 1
+    total = sum(cuenta.values())
+    aviso = None
+    if total:
+        top, n = max(cuenta.items(), key=lambda x: x[1])
+        if top != "otras" and n / total >= CONCENTRACION_AVISO:
+            aviso = (f"Ahora la fuente AIS solo trae buques de la zona «{top}» ({round(100 * n / total)} % del total); "
+                     "en otras regiones la capa puede verse vacía.")
+    return {"regiones": dict(sorted(cuenta.items(), key=lambda x: -x[1])), "aviso": aviso}
+
+
 def buques(segundos=None):
     segundos = segundos or int(os.environ.get("BUQUES_VENTANA_S", BUQUES_VENTANA_S))
     clave = os.environ.get("AISSTREAM_API_KEY")
@@ -707,7 +741,8 @@ def buques(segundos=None):
     escribir("buques-estatico.json", {"generado_utc": ahora(), "ttl_h": ESTATICO_TTL_H, "b": cache})
     escribir("buques.json", {"generado_utc": ahora(), "campos": CAMPOS_BUQUE,
                              "fuentes": {"aisstream": len(filas)}, "ventana_s": segundos, "oidos_ahora": len(frescas),
-                             "conservados_s": BUQUES_CONSERVAR_S, "con_estaticos": sum(1 for f in filas if f[10]), "b": filas})
+                             "conservados_s": BUQUES_CONSERVAR_S, "con_estaticos": sum(1 for f in filas if f[10]),
+                             "cobertura": cobertura_buques(filas), "b": filas})
     actualizar_rastros_buques(frescas, t)
     return len(filas)
 
@@ -874,6 +909,11 @@ def main(pedidos):
         try:
             n = fn()
             estado["pasos"][nombre] = {"estado": "ok", "objetos": n, "actualizado_utc": ahora(), "segundos": round(time.time() - t0)}
+            if nombre == "buques":
+                aviso = (leer("buques.json", {}).get("cobertura") or {}).get("aviso")
+                if aviso:
+                    estado["pasos"][nombre]["nota"] = aviso
+                    print(f"::warning title=Buques::{aviso}")
         except Exception as e:  # noqa: BLE001
             prev = estado["pasos"].get(nombre, {})
             prev.update({"estado": "error", "error": str(e)[:300], "intento_utc": ahora()})
