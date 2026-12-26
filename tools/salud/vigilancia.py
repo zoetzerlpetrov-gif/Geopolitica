@@ -28,6 +28,26 @@ def _paises():
 PAISES = _paises()
 
 
+def _paises_es():
+    """Nombre del país (en inglés o español, sin acentos) → nombre en español."""
+    try:
+        g = json.load(open(os.path.join(RAIZ, "config", "gazetteer.json"), encoding="utf-8"))["paises"]
+    except (OSError, ValueError, KeyError):
+        return {}
+    out = {}
+    for v in g.values():
+        for n in (v.get("en"), v.get("es")):
+            if n and v.get("es"):
+                out["".join(c for c in unicodedata.normalize("NFD", n.lower()) if unicodedata.category(c) != "Mn")] = v["es"]
+    # Nombres cortos que usa GDELT y no vienen en el gazetteer.
+    out.update({"united states": "Estados Unidos", "usa": "Estados Unidos", "united kingdom": "Reino Unido", "uk": "Reino Unido",
+                "russia": "Rusia", "south korea": "Corea del Sur", "north korea": "Corea del Norte"})
+    return out
+
+
+PAISES_ES = _paises_es()
+
+
 def _base(t):
     return "".join(c for c in unicodedata.normalize("NFD", str(t).lower()) if unicodedata.category(c) != "Mn").strip()
 
@@ -138,22 +158,42 @@ def cifras(titulo):
     return ", ".join(out[:2])
 
 
-def es_brote(titulo):
-    """Mismo criterio que tools/salud/salud.py (si no se puede importar, se acepta)."""
+SIN_CRITERIO = object()
+
+
+def clasificar(titulo):
+    """(id, nombre, grupo) con las reglas actuales de tools/salud/salud.py; None si ya no es un brote; SIN_CRITERIO si
+    no se puede importar. Los datos guardan 14 días de notas con la clasificación de su día (26-dic-2026: el reel seguía
+    diciendo «Fiebre hemorrágica (otra)» un día después de separar el hantavirus)."""
     try:
         import sys
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import salud as S  # noqa: E402
-        return S.tipo_de_titulo(titulo) is not None
+        return S.tipo_de_titulo(titulo)
     except Exception:  # noqa: BLE001
-        return True
+        return SIN_CRITERIO
+
+
+def es_brote(titulo):
+    """Mismo criterio que tools/salud/salud.py (si no se puede importar, se acepta)."""
+    return clasificar(titulo) is not None
+
+
+def pais_de(x):
+    """País del foco para no repetir un mismo brote: ISO3 si lo hay; si no, la última parte del lugar
+    («Neuquen, Neuquén, Argentina» → «argentina»)."""
+    if x.get("pais_iso3"):
+        return x["pais_iso3"]
+    partes = [p.strip() for p in str(x.get("lugar_completo") or x.get("lugar") or "").split(",") if p.strip()]
+    return _base(partes[-1]) if partes else ""
 
 
 def lugar_publico(lugar, iso3="", precision="", titulo=""):
     """Lugar para decirlo en público sin inventar: si la nota solo nombra una ciudad o región y no el país, se dice el
     nombre tal cual (una «Santa Bárbara» puede ser de EUA, Honduras, Chile o México); con el país en el titular, ambos."""
     if precision == "país" or not lugar:
-        return lugar_corto(lugar, iso3)
+        corto = lugar_corto(lugar, iso3)
+        return PAISES_ES.get(_base(corto), corto) if corto else corto
     pais = PAISES.get(iso3 or "", "")
     if pais and _base(pais.split(" (")[0]) in _base(titulo):
         return lugar_corto(lugar, iso3)
@@ -192,13 +232,16 @@ def focos(oficial, noticias, ahora=None, horas=72, n=5):
         url = p.get("url") or (enlaces[0].get("url") if enlaces else "")
         nota = por_url.get(url) or p
         titulo = nota.get("title") or p.get("title") or ""
-        if titulo and not es_brote(titulo):  # reglas actuales (los datos pueden ser de una versión anterior)
+        tipo = clasificar(titulo) if titulo else SIN_CRITERIO
+        if tipo is None:  # reglas actuales (los datos pueden ser de una versión anterior)
             continue
-        out.append({"enfermedad": p["enfermedad"], "lugar": lugar_publico(nota.get("state"), nota.get("pais_iso3"), nota.get("precision"), titulo),
-                    "pais_iso3": nota.get("pais_iso3") or p.get("pais_iso3") or "", "grupo": p.get("grupo") or "otra",
-                    "grave": (p.get("grupo") in GRAVES) or bool(p.get("severe")), "nuevo": bool(ini and ini >= limite), "notas": int(p.get("notas") or 1),
+        enfermedad, grupo, kind = (tipo[1], tipo[2], tipo[0]) if tipo is not SIN_CRITERIO else (p["enfermedad"], p.get("grupo") or "otra", p.get("kind") or "")
+        out.append({"enfermedad": enfermedad, "lugar": lugar_publico(nota.get("state"), nota.get("pais_iso3"), nota.get("precision"), titulo),
+                    "lugar_completo": nota.get("state") or "",
+                    "pais_iso3": nota.get("pais_iso3") or p.get("pais_iso3") or "", "grupo": grupo,
+                    "grave": (grupo in GRAVES) or bool(p.get("severe")), "nuevo": bool(ini and ini >= limite), "notas": int(p.get("notas") or 1),
                     "fuente": nota.get("source") or p.get("source") or "", "url": url, "fecha": fin, "oficial": False,
-                    "nivel": 0, "kind": p.get("kind") or "", "cifras": cifras(titulo), "inicio": ini or fin})
+                    "nivel": 0, "kind": kind, "cifras": cifras(titulo), "inicio": ini or fin})
     for f in (oficial or {}).get("features", []):
         p = f.get("properties") or {}
         fecha = _fecha(p.get("date"))
@@ -208,13 +251,25 @@ def focos(oficial, noticias, ahora=None, horas=72, n=5):
                     "grave": p.get("grupo") in GRAVES or (p.get("nivel") or 0) >= 3, "nuevo": True, "notas": 1,
                     "fuente": (p.get("fuente") or "").split(" · ")[0], "url": p.get("url") or "", "fecha": fecha, "oficial": True, "nivel": p.get("nivel") or 0,
                     "kind": p.get("enf_id") or "", "cifras": cifras(p.get("title") or ""), "inicio": fecha})
-    # Una sola entrada por enfermedad y país (gana la oficial, luego la de más notas).
-    vistos, unicos = set(), []
+    # Una sola entrada por enfermedad y país (gana la oficial, luego la de más notas). Sin ISO3, el país sale del lugar:
+    # el mismo caso de hantavirus salía como «Neuquén» y «Los Andes» (26-dic-2026).
+    vistos, unicos = {}, []
     for x in sorted(out, key=lambda x: (not x["oficial"], -x["notas"])):
-        k = (x["enfermedad"], x["pais_iso3"] or x["lugar"])
+        k = (x["enfermedad"], pais_de(x) or x["lugar"])
         if k not in vistos:
-            vistos.add(k)
+            vistos[k] = x
             unicos.append(x)
+            continue
+        # El mismo brote con lugares distintos del mismo país (los geocodificadores no coinciden): se suman las notas y
+        # se dice solo el país, que sí es seguro.
+        y = vistos[k]
+        if not y["oficial"] and not x["oficial"]:
+            y["notas"] += x["notas"]
+            y["nuevo"] = y["nuevo"] or x["nuevo"]
+            if x["lugar"] != y["lugar"]:
+                partes = [q.strip() for q in str(y.get("lugar_completo") or "").split(",") if q.strip()]
+                ultimo = partes[-1] if partes else y["lugar"]
+                y["lugar"] = PAISES.get(y.get("pais_iso3") or "", "") or PAISES_ES.get(_base(ultimo), ultimo)
     # Primero los dos focos graves que más se mencionan (brotes en curso); luego los nuevos, aunque apenas empiecen.
     en_curso = sorted((x for x in unicos if x["grave"] and not x["nuevo"]), key=lambda x: (-(x["nivel"] or 0), -x["notas"]))[:2]
     nuevos = sorted((x for x in unicos if x["nuevo"]), key=lambda x: (eco(x, unicos), not x["grave"], -(x["nivel"] or 0), -x["notas"], -x["fecha"].timestamp()))

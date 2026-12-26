@@ -164,3 +164,23 @@ def test_hantavirus_con_su_nombre_y_chapare_region_no_es_virus():
     assert S.tipo_de_titulo("Alerta roja en el Chapare: advierten posibles desbordes de los ríos Ichilo y Chapare") is None
     assert S.tipo_de_titulo("Brote de fiebre hemorrágica deja 3 muertos en Bolivia")[1] == "Fiebre hemorrágica"
     assert all("(otra)" not in n for _, n, _, _ in S.ENFERMEDADES if _ != "otra_infeccion")
+
+
+def test_vigilancia_reclasifica_notas_viejas_y_junta_el_mismo_brote_por_pais():
+    """26-dic-2026: el reel repetía el mismo caso de hantavirus como «Fiebre hemorrágica (otra) en Los Andes»,
+    «Hantavirus en Neuquen» y «Fiebre hemorrágica (otra) en Neuquen» (notas guardadas con la clasificación vieja)."""
+    import vigilancia as V
+    from datetime import datetime, timezone
+
+    def f(enf, titulo, state, notas, url):
+        return {"properties": {"enfermedad": enf, "grupo": "grave", "kind": "hemorragica", "title": titulo, "state": state,
+                               "pais_iso3": "", "precision": "ciudad", "notas": notas, "url": url,
+                               "desde": "2026-12-25T10:00:00Z", "date": "2026-12-25T15:00:00Z"}}
+    noticias = {"features": [
+        f("Fiebre hemorrágica (otra)", "Confirman caso de hantavirus en San Martín de los Andes", "Los Andes, Mendoza, Argentina", 4, "a"),
+        f("Hantavirus", "Alerta sanitaria en Neuquén por hantavirus", "Neuquen, Neuquén, Argentina", 3, "b"),
+        f("Fiebre hemorrágica (otra)", "Alerta por hantavirus en Neuquén: joven grave", "Neuquen, Neuquén, Argentina", 3, "c")]}
+    fs = V.focos({}, noticias, ahora=datetime(2026, 12, 26, 12, tzinfo=timezone.utc))
+    assert len(fs) == 1
+    assert fs[0]["enfermedad"] == "Hantavirus" and fs[0]["lugar"] == "Argentina" and fs[0]["notas"] == 10
+    assert "(otra)" not in V.frase(fs[0])
