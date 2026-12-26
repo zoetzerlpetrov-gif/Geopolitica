@@ -1,0 +1,456 @@
+{
+ "generado_utc": "2026-12-26T06:43:50Z",
+ "aviso": "",
+ "canal": {
+  "suscriptores": 3,
+  "vistas": 3362,
+  "videos": 95,
+  "titulo": "Brújula Diaria"
+ },
+ "videos": [
+  {
+   "id": "ku5Z841iwwc",
+   "titulo": "🔎 Bulos y teorías: ¿qué hay de cierto? | Teorías y verificaciones hoy #Shorts",
+   "fecha": "2026-12-25",
+   "privacidad": "private",
+   "vistas": 0,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "ulmd6_wT8VY",
+   "titulo": "🦠 Brotes que hay que tener en la mira | Vigilancia de brotes hoy #Shorts",
+   "fecha": "2026-12-25",
+   "privacidad": "private",
+   "vistas": 0,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1wUySgz26d0",
+   "titulo": "🏠 Vivienda: lo que conviene saber hoy | Bienes raíces hoy #Shorts",
+   "fecha": "2026-12-25",
+   "privacidad": "private",
+   "vistas": 0,
+   "me_gusta": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "D08W0jDiHJc",
+   "titulo": "Brújula Diaria · Viernes 25 de diciembre de 2026 · México y el mundo #noticias #mexico ",
+   "fecha": "2026-12-25",
+   "privacidad": "public",
+   "vistas": 2,
+   "me_gusta": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "3_S-zmfJPqI",
+   "titulo": "🛒 Lo que está subiendo de precio | Precios hoy #Shorts",
+   "fecha": "2026-12-24",
+   "privacidad": "public",
+   "vistas": 88,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "BP7rHoricRQ",
+   "titulo": "🌎 Buenas noticias para el planeta | Planeta y futuro hoy #Shorts",
+   "fecha": "2026-12-24",
+   "privacidad": "public",
+   "vistas": 11,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "2kUgG4Lmxvc",
+   "titulo": "🔍 Corrupción y señalamientos: lo que se investiga hoy | Corrupción y señalamientos hoy #Shorts",
+   "fecha": "2026-12-24",
+   "privacidad": "public",
+   "vistas": 173,
+   "me_gusta": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "cFb8-2pKgVc",
+   "titulo": "🦠 Brotes que hay que tener en la mira | Vigilancia de brotes hoy #Shorts",
+   "fecha": "2026-12-24",
+   "privacidad": "public",
+   "vistas": 90,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "qFIj-ik3zow",
+   "titulo": "🩺 Tips de salud que sí sirven | Salud hoy #Shorts #salud #noticias",
+   "fecha": "2026-12-24",
+   "privacidad": "public",
+   "vistas": 85,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "pNW3Lnssb0E",
+   "titulo": "Brújula Diaria · Jueves 24 de diciembre de 2026 · México y el mundo",
+   "fecha": "2026-12-24",
+   "privacidad": "public",
+   "vistas": 7,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "IeZxoTYPTU0",
+   "titulo": "Brújula Diaria · Miércoles 23 de diciembre de 2026 · México y el mundo",
+   "fecha": "2026-12-23",
+   "privacidad": "public",
+   "vistas": 2,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "u_slJ_7eKWQ",
+   "titulo": "🤖 Tecnología que vas a querer probar | Tecnología hoy #Shorts #openai #chatgpt #ia #ias #noticias",
+   "fecha": "2026-12-22",
+   "privacidad": "public",
+   "vistas": 12,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "m4l8XXi5ntM",
+   "titulo": "🛡️ Que no te estafen: 3 alertas de hoy | Estafas y ciberseguridad hoy #Shorts #estafas #noticias",
+   "fecha": "2026-12-22",
+   "privacidad": "public",
+   "vistas": 17,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "m_jTk8p84Xw",
+   "titulo": "🦠 Brotes que hay que tener en la mira | Vigilancia de brotes hoy #Shorts #virus #bacteria #noticias",
+   "fecha": "2026-12-22",
+   "privacidad": "public",
+   "vistas": 76,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "2FkJEZv_MLc",
+   "titulo": "Brújula Diaria · Martes 22 de diciembre de 2026 · México y el mundo #morena #mexico #noticias",
+   "fecha": "2026-12-22",
+   "privacidad": "public",
+   "vistas": 15,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "KTzWFK4MGrE",
+   "titulo": "🎬 Lo que está dando de qué hablar en espectáculos | Espectáculos hoy #Shorts #sorprendente",
+   "fecha": "2026-12-21",
+   "privacidad": "public",
+   "vistas": 36,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "Iu4plCqSGTg",
+   "titulo": "⛅ ¿Paraguas o bloqueador? El clima que viene | Clima hoy #Shorts #clima #tornado #lluvia #inundacion",
+   "fecha": "2026-12-21",
+   "privacidad": "public",
+   "vistas": 67,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "DYH7noop0VU",
+   "titulo": "🦠 Brotes que hay que tener en la mira | Vigilancia de brotes hoy #Shorts #virus #bacteria #noticias",
+   "fecha": "2026-12-21",
+   "privacidad": "public",
+   "vistas": 122,
+   "me_gusta": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "wQSVu9CbBdE",
+   "titulo": "Brújula Diaria · Lunes 21 de diciembre de 2026 · México y el mundo #noticias #corrupcion #mexico",
+   "fecha": "2026-12-21",
+   "privacidad": "public",
+   "vistas": 5,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "1fBUQagOYDA",
+   "titulo": "🍽️ ¿Antojo de viajar? Esto te va a encantar | Gastronomía y viajes hoy #Shorts #navidad #vacaciones",
+   "fecha": "2026-12-20",
+   "privacidad": "public",
+   "vistas": 24,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "moroIPdibY4",
+   "titulo": "🦠 Brotes que hay que tener en la mira | Vigilancia de brotes hoy #Shorts",
+   "fecha": "2026-12-20",
+   "privacidad": "public",
+   "vistas": 2,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "iPK8bOnPCv4",
+   "titulo": "Brújula Diaria · Domingo 20 de diciembre de 2026 · México y el mundo #noticias #ultimahora ",
+   "fecha": "2026-12-20",
+   "privacidad": "public",
+   "vistas": 9,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "aZEzoulIFco",
+   "titulo": "🏠 Vivienda: lo que conviene saber hoy | Bienes raíces hoy #Shorts #casa #hipoteca #interes",
+   "fecha": "2026-12-19",
+   "privacidad": "public",
+   "vistas": 17,
+   "me_gusta": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "nRMp_70I7K8",
+   "titulo": "🎈 Noticias curiosas para niñas y niños | Para niñas y niños hoy #Shorts #curiosidades #niños",
+   "fecha": "2026-12-19",
+   "privacidad": "public",
+   "vistas": 72,
+   "me_gusta": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "FMeIzhF7Oao",
+   "titulo": "Brújula Diaria · Sábado 19 de diciembre de 2026 · México y el mundo #corrupción #politicos #mexico ",
+   "fecha": "2026-12-19",
+   "privacidad": "public",
+   "vistas": 6,
+   "me_gusta": 1,
+   "comentarios": 0
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-11-25",
+   "suscriptores": 1,
+   "vistas": 27,
+   "videos": 8,
+   "publicos": 8
+  },
+  {
+   "fecha": "2026-11-26",
+   "suscriptores": 1,
+   "vistas": 30,
+   "videos": 8,
+   "publicos": 8
+  },
+  {
+   "fecha": "2026-11-27",
+   "suscriptores": 1,
+   "vistas": 32,
+   "videos": 8,
+   "publicos": 8
+  },
+  {
+   "fecha": "2026-11-28",
+   "suscriptores": 1,
+   "vistas": 70,
+   "videos": 11,
+   "publicos": 11
+  },
+  {
+   "fecha": "2026-11-29",
+   "suscriptores": 1,
+   "vistas": 108,
+   "videos": 12,
+   "publicos": 12
+  },
+  {
+   "fecha": "2026-11-30",
+   "suscriptores": 1,
+   "vistas": 185,
+   "videos": 14,
+   "publicos": 14
+  },
+  {
+   "fecha": "2026-12-01",
+   "suscriptores": 1,
+   "vistas": 312,
+   "videos": 17,
+   "publicos": 17
+  },
+  {
+   "fecha": "2026-12-02",
+   "suscriptores": 1,
+   "vistas": 377,
+   "videos": 22,
+   "publicos": 22
+  },
+  {
+   "fecha": "2026-12-04",
+   "suscriptores": 2,
+   "vistas": 1088,
+   "videos": 24,
+   "publicos": 23
+  },
+  {
+   "fecha": "2026-12-05",
+   "suscriptores": 2,
+   "vistas": 1206,
+   "videos": 26,
+   "publicos": 23
+  },
+  {
+   "fecha": "2026-12-06",
+   "suscriptores": 2,
+   "vistas": 1489,
+   "videos": 28,
+   "publicos": 23
+  },
+  {
+   "fecha": "2026-12-07",
+   "suscriptores": 2,
+   "vistas": 1505,
+   "videos": 30,
+   "publicos": 24
+  },
+  {
+   "fecha": "2026-12-08",
+   "suscriptores": 2,
+   "vistas": 1590,
+   "videos": 32,
+   "publicos": 25
+  },
+  {
+   "fecha": "2026-12-09",
+   "suscriptores": 2,
+   "vistas": 1670,
+   "videos": 35,
+   "publicos": 23
+  },
+  {
+   "fecha": "2026-12-10",
+   "suscriptores": 3,
+   "vistas": 1724,
+   "videos": 42,
+   "publicos": 24
+  },
+  {
+   "fecha": "2026-12-11",
+   "suscriptores": 3,
+   "vistas": 1781,
+   "videos": 47,
+   "publicos": 24
+  },
+  {
+   "fecha": "2026-12-12",
+   "suscriptores": 3,
+   "vistas": 1849,
+   "videos": 48,
+   "publicos": 22
+  },
+  {
+   "fecha": "2026-12-13",
+   "suscriptores": 3,
+   "vistas": 1854,
+   "videos": 51,
+   "publicos": 24
+  },
+  {
+   "fecha": "2026-12-14",
+   "suscriptores": 3,
+   "vistas": 1964,
+   "videos": 53,
+   "publicos": 21
+  },
+  {
+   "fecha": "2026-12-15",
+   "suscriptores": 3,
+   "vistas": 2028,
+   "videos": 60,
+   "publicos": 21
+  },
+  {
+   "fecha": "2026-12-16",
+   "suscriptores": 3,
+   "vistas": 2054,
+   "videos": 63,
+   "publicos": 24
+  },
+  {
+   "fecha": "2026-12-17",
+   "suscriptores": 3,
+   "vistas": 2081,
+   "videos": 64,
+   "publicos": 21
+  },
+  {
+   "fecha": "2026-12-18",
+   "suscriptores": 3,
+   "vistas": 2266,
+   "videos": 70,
+   "publicos": 24
+  },
+  {
+   "fecha": "2026-12-19",
+   "suscriptores": 3,
+   "vistas": 2347,
+   "videos": 73,
+   "publicos": 24
+  },
+  {
+   "fecha": "2026-12-20",
+   "suscriptores": 3,
+   "vistas": 2414,
+   "videos": 76,
+   "publicos": 24
+  },
+  {
+   "fecha": "2026-12-21",
+   "suscriptores": 3,
+   "vistas": 2567,
+   "videos": 80,
+   "publicos": 25
+  },
+  {
+   "fecha": "2026-12-22",
+   "suscriptores": 3,
+   "vistas": 2573,
+   "videos": 83,
+   "publicos": 25
+  },
+  {
+   "fecha": "2026-12-23",
+   "suscriptores": 3,
+   "vistas": 2864,
+   "videos": 87,
+   "publicos": 25
+  },
+  {
+   "fecha": "2026-12-24",
+   "suscriptores": 3,
+   "vistas": 2896,
+   "videos": 88,
+   "publicos": 22
+  },
+  {
+   "fecha": "2026-12-25",
+   "suscriptores": 3,
+   "vistas": 2938,
+   "videos": 94,
+   "publicos": 25
+  },
+  {
+   "fecha": "2026-12-26",
+   "suscriptores": 3,
+   "vistas": 3362,
+   "videos": 95,
+   "publicos": 22
+  }
+ ]
+}
