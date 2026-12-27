@@ -474,6 +474,9 @@ def test_temas_ligeros_y_ciber_descartan_notas_de_otro_tema():
              ("gastronomia_viajes", "Cae banda tras robar 120 mil pesos a restaurante de Cumbres en Monterrey", False),
              ("gastronomia_viajes", "Lenia Batres solicita que se haga pública la información sobre sus viajes y viáticos", False),
              ("gastronomia_viajes", "Presenta Sheinbaum plan de turismo comunitario sin intermediarios", True),
+             # 27-dic-2026: «Gastronomía y viajes» leyó una nota política sobre un viaje de un senador.
+             ("gastronomia_viajes", "Ciudadanos críticos con Fernández Noroña durante su viaje en Argentina", False),
+             ("gastronomia_viajes", "Los mejores tacos de canasta para probar en tu viaje a la CDMX", True),
              ("clima", "River Plate se proclama campeón en Argentina y pone fin a su sequía de títulos", False),
              ("clima", "Hasta cuándo seguirán las lluvias en Buenos Aires, según el Servicio Meteorológico Nacional", True),
              ("tecnologia", "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?", False),

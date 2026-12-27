@@ -17,7 +17,7 @@
    "icono": "🍽️",
    "ligero": true,
    "requiere": "\\b(gastronom\\w*|restaurantes?|comida|platillos?|cocina|chefs?|recetas?|tacos?|mole|cafe|vinos?|cerveza|mezcal|tequila|postres?|panader\\w*|viaj\\w*|turis\\w*|vuelos?|aerolineas?|aeropuertos?|hoteles?|hospedaje|destinos?|playas?|vacaciones|pueblos? magicos?|museos?|cruceros?|parques? nacionales?|food|travel\\w*|touris\\w*|airlines?|flights?|hotels?|cuisine|recipes?|beach(es)?)\\b",
-   "excluye": "\\b(robo|robar|roban|robaron|asalt\\w*|banda|detenid\\w*|asesin\\w*|balacera|extorsi\\w*|secuestr\\w*|homicidio|futbol\\w*|deportes?|sports?|gol(es)?|jugador(es)?|liga|club|torneo|campeonato|campeon(a|es)?|titulos?|penal(es|tis)?|copa|supercopa|partido|estadio|entrenador|fichaje|director tecnico|viaticos|ministr[ao]s?|diputad\\w*|senador\\w*|funcionari\\w*|lenia batres)\\b"
+   "excluye": "\\b(robo|robar|roban|robaron|asalt\\w*|banda|detenid\\w*|asesin\\w*|balacera|extorsi\\w*|secuestr\\w*|homicidio|futbol\\w*|deportes?|sports?|gol(es)?|jugador(es)?|liga|club|torneo|campeonato|campeon(a|es)?|titulos?|penal(es|tis)?|copa|supercopa|partido|estadio|entrenador|fichaje|director tecnico|viaticos|ministr[ao]s?|diputad\\w*|senador\\w*|funcionari\\w*|lenia batres|norona|legislador\\w*|abuche\\w*|increpa\\w*|criticos con|morena|panistas?|priistas?)\\b"
   },
   {
    "seccion": "espectaculos",
