@@ -1,0 +1,324 @@
+{
+ "generado_utc": "2026-12-27T01:43:10Z",
+ "fuente": "SIMAT, SEDEMA (Gobierno de la CDMX)",
+ "url": "https://www.aire.cdmx.gob.mx/",
+ "hora_reporte": "19:00 h, Sábado 26 de diciembre de 2026",
+ "indice": "Buena",
+ "nivel": 0,
+ "contaminantes": "O3,NO2,SO2,CO,PM10,PM2.5",
+ "riesgo": "Bajo",
+ "estaciones": [
+  {
+   "clave": "AJM",
+   "lugar": "Tlalpan",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,SO2,PM10,PM2.5"
+  },
+  {
+   "clave": "BJU",
+   "lugar": "Benito Juárez",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,CO,PM10,PM2.5"
+  },
+  {
+   "clave": "CAM",
+   "lugar": "Azcapotzalco",
+   "entidad": "CDMX",
+   "nivel": null,
+   "categoria": "Sin dato",
+   "parametros": ""
+  },
+  {
+   "clave": "CCA",
+   "lugar": "Coyoacán",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,CO,PM2.5"
+  },
+  {
+   "clave": "CUA",
+   "lugar": "Cuajimalpa",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,CO,PM10"
+  },
+  {
+   "clave": "GAM",
+   "lugar": "Gustavo A. Madero",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,PM10,PM2.5"
+  },
+  {
+   "clave": "HGM",
+   "lugar": "Cuauhtémoc",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,CO"
+  },
+  {
+   "clave": "IZT",
+   "lugar": "Iztacalco",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,CO,PM10"
+  },
+  {
+   "clave": "MER",
+   "lugar": "Venustiano Carranza",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,CO,PM10,PM2.5"
+  },
+  {
+   "clave": "MGH",
+   "lugar": "Miguel Hidalgo",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,CO"
+  },
+  {
+   "clave": "PED",
+   "lugar": "Álvaro Obregón",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,CO,PM10,PM2.5"
+  },
+  {
+   "clave": "SFE",
+   "lugar": "Cuajimalpa",
+   "entidad": "CDMX",
+   "nivel": null,
+   "categoria": "Sin dato",
+   "parametros": ""
+  },
+  {
+   "clave": "SAC",
+   "lugar": "Iztapalapa",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,CO"
+  },
+  {
+   "clave": "TAH",
+   "lugar": "Tláhuac",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,CO,PM10"
+  },
+  {
+   "clave": "UAX",
+   "lugar": "Coyoacán",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "NO2,SO2,CO,PM2.5"
+  },
+  {
+   "clave": "UIZ",
+   "lugar": "Iztapalapa",
+   "entidad": "CDMX",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,SO2"
+  },
+  {
+   "clave": "ATI",
+   "lugar": "Atizapán",
+   "entidad": "Estado de México",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,CO,PM10"
+  },
+  {
+   "clave": "CHO",
+   "lugar": "Chalco",
+   "entidad": "Estado de México",
+   "nivel": null,
+   "categoria": "Sin dato",
+   "parametros": ""
+  },
+  {
+   "clave": "CUT",
+   "lugar": "Cuautitlán Izcalli",
+   "entidad": "Estado de México",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,CO,PM10"
+  },
+  {
+   "clave": "FAC",
+   "lugar": "Naucalpan",
+   "entidad": "Estado de México",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,CO,PM10"
+  },
+  {
+   "clave": "FAR",
+   "lugar": "Nezahualcóyotl",
+   "entidad": "Estado de México",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,SO2,PM2.5"
+  },
+  {
+   "clave": "LLA",
+   "lugar": "Ecatepec",
+   "entidad": "Estado de México",
+   "nivel": null,
+   "categoria": "Sin dato",
+   "parametros": ""
+  },
+  {
+   "clave": "LPR",
+   "lugar": "Anexo de Tlalnepantla",
+   "entidad": "Estado de México",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,SO2,CO"
+  },
+  {
+   "clave": "NEZ",
+   "lugar": "Nezahualcóyotl",
+   "entidad": "Estado de México",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,CO,PM10,PM2.5"
+  },
+  {
+   "clave": "SAG",
+   "lugar": "Ecatepec",
+   "entidad": "Estado de México",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,CO"
+  },
+  {
+   "clave": "TLA",
+   "lugar": "Tlalnepantla",
+   "entidad": "Estado de México",
+   "nivel": null,
+   "categoria": "Sin dato",
+   "parametros": ""
+  },
+  {
+   "clave": "TLI",
+   "lugar": "Tultitlán",
+   "entidad": "Estado de México",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,CO"
+  },
+  {
+   "clave": "VIF",
+   "lugar": "Coacalco",
+   "entidad": "Estado de México",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2,PM10"
+  },
+  {
+   "clave": "XAL",
+   "lugar": "Ecatepec",
+   "entidad": "Estado de México",
+   "nivel": 0,
+   "categoria": "Buena",
+   "parametros": "O3,NO2,SO2"
+  }
+ ],
+ "pronostico": {
+  "hoy": "Mala",
+  "manana": null
+ },
+ "contingencia": null,
+ "hoy_no_circulan": null,
+ "concentraciones": {
+  "o3": {
+   "nombre": "Ozono (O₃)",
+   "unidad": "ppb",
+   "fecha": "2026-12-26",
+   "hora": 19,
+   "valores": {
+    "ACO": 37,
+    "AJM": 40,
+    "ATI": 33,
+    "BJU": 50,
+    "CCA": 52,
+    "CUA": 35,
+    "CUT": 22,
+    "FAC": 43,
+    "FAR": 44,
+    "GAM": 43,
+    "HGM": 46,
+    "INN": 32,
+    "IZT": 39,
+    "LPR": 33,
+    "MER": 34,
+    "MGH": 40,
+    "NEZ": 40,
+    "PED": 45,
+    "SAC": 37,
+    "SAG": 30,
+    "TAH": 44,
+    "TLI": 38,
+    "UIZ": 47,
+    "VIF": 30,
+    "XAL": 39
+   }
+  },
+  "pm2": {
+   "nombre": "PM2.5",
+   "unidad": "µg/m³",
+   "fecha": "2026-12-26",
+   "hora": 19,
+   "valores": {
+    "AJM": 7,
+    "BJU": 14,
+    "CCA": 3,
+    "FAR": 22,
+    "GAM": 22,
+    "INN": 6,
+    "MER": 17,
+    "PED": 9,
+    "UAX": 14
+   }
+  },
+  "pm10": {
+   "nombre": "PM10",
+   "unidad": "µg/m³",
+   "fecha": "2026-12-26",
+   "hora": 19,
+   "valores": {
+    "ACO": 46,
+    "AJM": 16,
+    "ATI": 61,
+    "BJU": 34,
+    "CUA": 24,
+    "CUT": 48,
+    "FAC": 46,
+    "GAM": 44,
+    "INN": 13,
+    "IZT": 41,
+    "MER": 38,
+    "PED": 15,
+    "TAH": 42,
+    "VIF": 62
+   }
+  }
+ }
+}
