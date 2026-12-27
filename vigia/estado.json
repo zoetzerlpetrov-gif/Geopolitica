@@ -1,0 +1,1789 @@
+{
+ "nivel": "normal",
+ "racha_integridad": 0,
+ "ultima_senal_cf": null,
+ "generado_utc": "2026-12-27T02:41:15Z",
+ "proteccion": false,
+ "nivel_zona_previo": null,
+ "motivos": [],
+ "detalle": {
+  "hora": "2026-12-27T02:41:15Z",
+  "sitios": [
+   {
+    "sitio": "Cloudflare Pages",
+    "url": "https://dominus-osint.pages.dev/",
+    "estado": 200,
+    "ms": 82,
+    "ok": true,
+    "integro": true,
+    "transformaciones": [],
+    "hash_publicado": "f9ef1ab3d2303dc62ca2047ac0245ae5b7c99afb4bb560c27413eb3d0cdd194d",
+    "hash_comparable": "f9ef1ab3d2303dc62ca2047ac0245ae5b7c99afb4bb560c27413eb3d0cdd194d",
+    "hash_repositorio": "f9ef1ab3d2303dc62ca2047ac0245ae5b7c99afb4bb560c27413eb3d0cdd194d"
+   },
+   {
+    "sitio": "dominusosint.com",
+    "url": "https://dominusosint.com/",
+    "estado": 200,
+    "ms": 96,
+    "ok": true,
+    "integro": true,
+    "transformaciones": [
+     "Cloudflare Web Analytics: beacon conocido (revisión 2026-11-22)"
+    ],
+    "hash_publicado": "58fbd5f18bb6b9b46e46044c36e3d6b7a4d58f9358b6597ce4c56829c086620b",
+    "hash_comparable": "f9ef1ab3d2303dc62ca2047ac0245ae5b7c99afb4bb560c27413eb3d0cdd194d",
+    "hash_repositorio": "f9ef1ab3d2303dc62ca2047ac0245ae5b7c99afb4bb560c27413eb3d0cdd194d"
+   },
+   {
+    "sitio": "Worker admin",
+    "url": "https://admin.dominusosint.com/legal/datos.json",
+    "estado": 200,
+    "ms": 192,
+    "ok": true
+   }
+  ],
+  "cloudflare": null,
+  "github": {
+   "commits_extranos": [],
+   "alertas": {
+    "code_scanning": 21,
+    "secret_scanning": null,
+    "dependabot": null
+   }
+  },
+  "avisos": [
+   "Cloudflare: GraphQL 200: [{'message': \"Actor 'com.cloudflare.api.token.f0f693febd93a3cee595ade88ec22413' does not have permission 'com.cloudflare.api.account.zone.analytics.read' for zone 604bc03e9737"
+  ]
+ },
+ "historial": [
+  {
+   "hora": "2026-12-23T05:41:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T06:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T06:18:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T06:41:27Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T07:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T07:18:26Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T07:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T08:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T08:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T08:41:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T09:01:20Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T09:18:19Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T09:41:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T10:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T10:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T10:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T10:43:55Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T11:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T11:18:31Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T11:41:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T12:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T12:18:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T12:41:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T13:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T13:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T13:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T14:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T14:18:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T14:41:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T15:01:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T15:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T15:41:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T16:01:20Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T16:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T16:41:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T17:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T17:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T17:36:34Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T18:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T18:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T18:41:21Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T19:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T19:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T19:41:21Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T20:01:11Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T20:18:34Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T20:41:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T21:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T21:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T21:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T22:01:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T22:09:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T22:21:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T22:41:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T23:01:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T23:18:24Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-23T23:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T00:01:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T00:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T00:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T01:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T01:18:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T01:41:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T02:01:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T02:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T02:33:44Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T03:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T03:18:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T03:41:32Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T04:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T04:18:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T04:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T05:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T05:18:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T05:41:33Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T06:01:19Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T06:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T06:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T07:01:19Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T07:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T07:41:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T08:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T08:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T08:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T09:01:30Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T09:16:53Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T09:41:32Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T10:01:30Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T10:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T10:41:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T11:01:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T11:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T11:41:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T12:01:24Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T12:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T12:41:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T13:01:26Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T13:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T13:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T14:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T14:18:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T14:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T15:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T15:18:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T15:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T16:01:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T16:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T16:36:54Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T17:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T17:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T17:41:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T18:01:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T18:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T18:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T19:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T19:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T19:41:11Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T20:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T20:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T20:41:24Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T21:01:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T21:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T21:29:27Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T21:41:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T22:01:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T22:18:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T22:41:40Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T23:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T23:18:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-24T23:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T00:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T00:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T00:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T01:01:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T01:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T01:39:25Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T02:01:31Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T02:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T02:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T03:01:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T03:18:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T03:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T04:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T04:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T04:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T05:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T05:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T05:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T06:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T06:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T06:41:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T07:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T07:18:22Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T07:42:10Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T08:01:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T08:05:34Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T08:18:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T08:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T09:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T09:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T09:41:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T10:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T10:18:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T10:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T11:01:19Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T11:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T11:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T12:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T12:18:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T12:41:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T13:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T13:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T13:41:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T14:01:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T14:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T14:41:27Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T15:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T15:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T15:39:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T16:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T16:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T16:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T17:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T17:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T17:41:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T18:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T18:18:24Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T18:41:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T19:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T19:18:28Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T19:41:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T20:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T20:18:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T20:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T20:51:41Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T21:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T21:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T21:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T22:01:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T22:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T22:41:25Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T23:01:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T23:18:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-25T23:41:25Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T00:01:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T00:18:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T00:41:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T00:49:53Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T01:01:23Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T01:18:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T01:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T02:01:28Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T02:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T02:41:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T03:01:29Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T03:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T03:41:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T04:01:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T04:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T04:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T05:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T05:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T05:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T06:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T06:18:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T06:41:27Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T06:48:23Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T07:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T07:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T07:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T08:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T08:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T08:41:27Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T09:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T09:18:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T09:41:24Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T10:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T10:18:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T10:41:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T11:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T11:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T11:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T12:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T12:18:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T12:41:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T13:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T13:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T13:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T13:48:32Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T14:01:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T14:18:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T14:41:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T15:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T15:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T15:41:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T16:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T16:18:13Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T16:41:24Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T17:01:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T17:18:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T17:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T18:01:19Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T18:28:32Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T18:41:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T19:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T19:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T19:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T20:01:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T20:18:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T20:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T21:01:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T21:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T21:41:18Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T22:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T22:17:33Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T22:41:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T23:01:17Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T23:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-26T23:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-27T00:01:21Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-27T00:18:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-27T00:41:14Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-27T01:01:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-27T01:18:16Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-27T01:40:33Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-27T02:01:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-27T02:18:12Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  },
+  {
+   "hora": "2026-12-27T02:41:15Z",
+   "nivel": "normal",
+   "solicitudes": null,
+   "firewall": null
+  }
+ ]
+}
