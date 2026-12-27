@@ -1,0 +1,495 @@
+{
+ "generado_utc": "2026-12-27T02:23:54Z",
+ "oficial_utc": "2026-12-26T22:29:01Z",
+ "nivel": "atención",
+ "motivos": [
+  "La OMS agregó PJ.2.1 a sus variantes bajo monitoreo (VUM) el 2026-11-19.",
+  "En EUA, PJ.2.1 pasó de 19.6 % a 42.5 % de los casos secuenciados (CDC)."
+ ],
+ "oms": {
+  "voc": [],
+  "voi": [
+   {
+    "linaje": "JN.1",
+    "clado": "24A",
+    "designada": "2023-12-18",
+    "url": "https://www.who.int/docs/default-source/coronaviruse/18122023_jn.1_ire_clean.pdf?sfvrsn=6103754a_3"
+   }
+  ],
+  "vum": [
+   {
+    "linaje": "PQ.16.1.1",
+    "clado": "25B",
+    "designada": "2026-07-27",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/21072026_pq1611_ire.pdf?sfvrsn=5d73f0b_4"
+   },
+   {
+    "linaje": "NB.1.8.1",
+    "clado": "25B",
+    "designada": "2025-05-23",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/23052025_nb.1.8.1_ire.pdf?sfvrsn=7b14df58_5"
+   },
+   {
+    "linaje": "XFG",
+    "clado": "25C",
+    "designada": "2025-06-25",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/25062025_xfg_ire.pdf?sfvrsn=260a9981_4"
+   },
+   {
+    "linaje": "BA.3.2",
+    "clado": "25I",
+    "designada": "2025-12-05",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/05122025_ba.3.2_ire.pdf?sfvrsn=a29c3612_4"
+   },
+   {
+    "linaje": "PJ.2.1",
+    "clado": "",
+    "designada": "2026-11-19",
+    "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
+   }
+  ],
+  "al_dia": {
+   "voi": "2 December 2024",
+   "vum": "19 November 2026"
+  }
+ },
+ "oms_url": "https://www.who.int/activities/tracking-SARS-CoV-2-variants",
+ "cdc": {
+  "periodo": "2026-11-21",
+  "anterior": "2026-10-24",
+  "linajes": [
+   {
+    "linaje": "PJ.2.1",
+    "pct": 42.5,
+    "antes": 19.6,
+    "cambio": 22.9,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "SW.2",
+    "pct": 9.9,
+    "antes": 19.2,
+    "cambio": -9.3,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "SB.1.1",
+    "pct": 9.9,
+    "antes": 8.3,
+    "cambio": 1.6,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "TA.1",
+    "pct": 7.6,
+    "antes": 5.8,
+    "cambio": 1.8,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "RV.1",
+    "pct": 6.5,
+    "antes": 7.3,
+    "cambio": -0.8,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "BA.3.2",
+    "pct": 5.8,
+    "antes": 4.4,
+    "cambio": 1.4,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "RW.1.1",
+    "pct": 3.8,
+    "antes": 5.3,
+    "cambio": -1.5,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "ST.1",
+    "pct": 2.8,
+    "antes": 1.9,
+    "cambio": 0.9,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "NB.1.8.1",
+    "pct": 2.1,
+    "antes": 3.2,
+    "cambio": -1.1,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "RF.5.4",
+    "pct": 1.6,
+    "antes": 3.1,
+    "cambio": -1.5,
+    "nuevo": false,
+    "estatus_oms": null
+   }
+  ],
+  "url": "https://covid.cdc.gov/covid-data-tracker/#variant-proportions"
+ },
+ "variantes_en_noticias": [
+  {
+   "linaje": "PJ.2.1",
+   "notas": 4,
+   "estatus_oms": "VUM"
+  }
+ ],
+ "noticias": [
+  {
+   "original": "Italy reports nearly 900 COVID hospitalisations amid spread of Perijove variant",
+   "url": "https://www.sangbadpratidin.in/world/italy-reports-nearly-900-covid-hospitalisations-amid-spread-of-perijove-variant/pid/1492052/",
+   "medio": "sangbadpratidin.in",
+   "fecha": "2026-12-26T18:30:00Z",
+   "lugar": "Rimini, Emilia-Romagna, Italy",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Italia registra casi 900 hospitalizaciones por COVID con expansión de la variante Perijove",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Variante da Covid-19 que preocupa cientistas foi confirmada em Ponta Grossa",
+   "url": "https://arede.info/ponta-grossa/701454/variante-da-covid-19-que-preocupa-cientistas-foi-confirmada-em-ponta-grossa",
+   "medio": "arede.info",
+   "fecha": "2026-12-26T17:30:00Z",
+   "lugar": "Brasilia",
+   "variante": true,
+   "idioma": "pt",
+   "titulo": "Variante de Covid-19 que preocupa a ciencia se registró en Ponta Grossa",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://dol.com.br/noticias/brasil/971862/nova-variante-da-covid-19-se-espalha-por-todo-brasil-alerta-fiocruz",
+   "medio": "dol.com.br",
+   "fecha": "2026-12-25T17:30:00Z",
+   "lugar": "Fiocruz, Estado Do Rio, Brazil",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Nova variante da Covid-19 se espalha por todo Brasil, alerta Fiocruz",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Variante PJ.2.1 da Covid avança pelo Brasil; veja alerta",
+   "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/25/covid-grave-avanca-em-13-estados-e-coloca-mg-e-outros-5-em-alerta-ou-risco-veja-a-lista-completa",
+   "medio": "otempo.com.br",
+   "fecha": "2026-12-25T12:15:00Z",
+   "lugar": "Brasilia",
+   "variante": true,
+   "idioma": "pt",
+   "titulo": "La variante PJ.2.1 del Covid avanza por Brasil; vea el aviso",
+   "traducido": true,
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 42.5 % de los casos secuenciados (CDC, periodo al 2026-11-21)."
+  },
+  {
+   "original": "Fiocruz detecta avanço da variante PJ.2.1 da Covid-19 em todo o território nacional",
+   "url": "https://www.brasil247.com/saude/fiocruz-detecta-avanco-da-variante-pj-2-1-da-covid-19-em-todo-o-territorio-nacional/",
+   "medio": "brasil247.com",
+   "fecha": "2026-12-24T22:15:00Z",
+   "lugar": "Fiocruz, Estado Do Rio, Brazil",
+   "variante": true,
+   "idioma": "pt",
+   "titulo": "Fiocruz detecta avance de la variante PJ.2.1 de Covid-19 en todo el territorio nacional",
+   "traducido": true,
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 42.5 % de los casos secuenciados (CDC, periodo al 2026-11-21)."
+  },
+  {
+   "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732427-nova-variante-da-covid-se-espalha-no-brasil-segundo-fiocruz-numero-de-casos-cresce-no-pais.html",
+   "medio": "diariodepernambuco.com.br",
+   "fecha": "2026-12-24T22:15:00Z",
+   "lugar": "Fiocruz, Estado Do Rio, Brazil",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Nova variante da covid se espalha no Brasil, segundo Fiocruz; número de casos cresce no País",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://gauchazh.clicrbs.com.br/saude/noticia/2026/12/nova-variante-da-covid-se-espalha-no-brasil-numero-de-casos-cresce-no-pais-cmy1xhmcn01a5017mgvw90ks3.html",
+   "medio": "clicrbs.com.br",
+   "fecha": "2026-12-24T19:30:00Z",
+   "lugar": "Brasilia",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Nova variante da covid se espalha no Brasil; número de casos cresce no país",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Italy's COVID‑19 Hospitalisations Surge as PJ.2.1 Variant Spreads Across Europe",
+   "url": "https://kenya-today.com/report-italys-covid19-hospitalisations-surge-as-pj21-variant-spreads-across-europe-47499/",
+   "medio": "kenya-today.com",
+   "fecha": "2026-12-24T19:15:00Z",
+   "lugar": "Rimini, Emilia-Romagna, Italy",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Las internaciones por COVID-19 en Italia aumentan mientras se extiende la variante PJ.2.1 por Europa",
+   "traducido": true,
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 42.5 % de los casos secuenciados (CDC, periodo al 2026-11-21). Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Covid cases surge in Australia as new variant raises concern ahead of Christmas",
+   "url": "https://www.thenews.com.pk/latest/1428867-covid-cases-surge-in-australia-as-new-variant-raises-concern-ahead-of-christmas",
+   "medio": "thenews.com.pk",
+   "fecha": "2026-12-24T09:45:00Z",
+   "lugar": "Sídney",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Casos de Covid aumentan en Australia por una variante nueva que genera preocupación antes de Navidad",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
+   "medio": "theguardian.com",
+   "fecha": "2026-12-24T06:15:00Z",
+   "lugar": "Sídney",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Casos de Covid aumentan en la espera por Navidad mientras la nueva variante se extiende en Australia",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Sydney's Christmas COVID surge driven by new variant",
+   "url": "https://cedarnews.net/newstasks/1330808/sydneys-christmas-covid-surge-driven-new-variant/",
+   "medio": "cedarnews.net",
+   "fecha": "2026-12-24T01:45:00Z",
+   "lugar": "Sídney",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "La oleada de COVID en Navidad en Sydney se debe a una variante nueva",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "COVID-19 surge in Australia: Why experts are warning of a new summer wave fuelled by the PJ.2.1 variant",
+   "url": "https://www.watoday.com.au/national/victoria/covid-crashes-christmas-as-experts-warn-of-summer-wave-20261224-p61og8.html",
+   "medio": "watoday.com.au",
+   "fecha": "2026-12-24T01:30:00Z",
+   "lugar": "Sídney",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "El COVID-19 surge en Australia: expertos advierten de una nueva ola de verano impulsada por la variante PJ.2.1",
+   "traducido": true,
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 42.5 % de los casos secuenciados (CDC, periodo al 2026-11-21). Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "City Urges Residents to Remain Vigilant Following Detection of New COVID-19 Variant - The City of Johannesburg Metropolitan Municipality",
+   "url": "https://www.joburg.org.za/media-statement/city-urges-residents-to-remain-vigilant-following-detection-of-new-covid-19-variant/",
+   "medio": "joburg.org.za",
+   "fecha": "2026-12-23T07:30:00Z",
+   "lugar": "City",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Johannesburgo exige a los residentes que sigan atentos tras detectar una nueva variante del COVID-19",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://wapa.pe/ocio/2026/12/22/variante-pj21-covid19-sintomas-riesgos-recomendaciones-oms-peru-2082212",
+   "medio": "wapa.pe",
+   "fecha": "2026-12-23T00:00:00Z",
+   "lugar": "Perú",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Alerta por nueva variante del COVID-19: la OMS la vigila y crece la preocupación en Perú",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Johannesburg residents urged not to spread misinformation about new COVID-19 variant",
+   "url": "https://www.jacarandafm.com/news/news/johannesburg-warns-against-covid-19-misinformation/",
+   "medio": "jacarandafm.com",
+   "fecha": "2026-12-22T09:15:00Z",
+   "lugar": "Johannesburgo",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Los habitantes de Johannesburgo se le insta a no difundir información falsa sobre una nueva variante del COVID-19",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://fmbolivia.com.bo/nacional/bolivia-confirma-dos-casos-de-un-nuevo-sublinaje-de-covid-19-en-santa-cruz-y-chuquisaca-22114",
+   "medio": "fmbolivia.com.bo",
+   "fecha": "2026-12-21T19:30:00Z",
+   "lugar": "Santa Cruz de la Sierra",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Bolivia confirma dos casos de un nuevo sublinaje de Covid-19 en Santa Cruz y Chuquisaca",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://eju.tv/2026/12/detectan-un-sublinaje-de-covid-19-en-dos-departamentos-de-bolivia-que-se-sabe/",
+   "medio": "eju.tv",
+   "fecha": "2026-12-21T14:30:00Z",
+   "lugar": "Santa Cruz de la Sierra",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Detectan un sublinaje de Covid-19 en dos departamentos de Bolivia: ¿qué se sabe?",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Starr County Health Authority tracks new COVID-19 variant as cases rise in the Valley",
+   "url": "https://www.krgv.com/news/starr-county-health-authority-tracks-new-covid-19-variant-as-cases-rise-in-the-valley/",
+   "medio": "krgv.com",
+   "fecha": "2026-12-20T04:15:00Z",
+   "lugar": "Starr County, Texas, United States",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Autoridad de Salud de Starr County monitorea nueva variante del COVID-19 mientras aumentan los casos en el Valle",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "url": "https://www.que.es/2026/12/26/auditoria-residencias-covid-onu-mas-madrid/",
+   "medio": "que.es",
+   "fecha": "2026-12-27T00:15:00Z",
+   "lugar": "Madrid, Madrid, Spain",
+   "variante": false,
+   "idioma": "es",
+   "titulo": "Más Madrid pide a la ONU una auditoría residencias Covid de los protocolos de la pandemia",
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "url": "https://www.lacuarta.com/mundo/noticia/se-encienden-las-alarmas-en-china-por-nuevos-casos-de-coronavirus-una-persona-murio/",
+   "medio": "lacuarta.com",
+   "fecha": "2026-12-26T21:15:00Z",
+   "lugar": "China",
+   "variante": false,
+   "idioma": "es",
+   "titulo": "Se encienden las alarmas en China por nuevos casos de Coronavirus: una persona murió",
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "End Of The Uncanny Valley? The COVID-19 Pandemic Made Us Love Machines More",
+   "url": "https://science20.com/news_staff/end_of_the_uncanny_valley_the_covid19_pandemic_made_us_love_machines_more-253625",
+   "medio": "science20.com",
+   "fecha": "2026-12-26T21:00:00Z",
+   "lugar": "Rimini, Emilia-Romagna, Italy",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Fin del valle inquietante? La pandemia de COVID-19 nos hizo enamorarnos más de las máquinas",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Covid e influenza in aumento in Italia: crescono i ricoveri e le infezioni respiratorie",
+   "url": "https://www.bresciaoggi.it/rubriche/salute-e-benessere/covid-e-influenza-in-aumento-in-italia-crescono-i-ricoveri-e-le-infezioni-respiratorie-1.13222321",
+   "medio": "bresciaoggi.it",
+   "fecha": "2026-12-26T19:00:00Z",
+   "lugar": "Rimini, Emilia-Romagna, Italy",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Covid y influenza en aumento en Italia: suben los ingresos y las infecciones respiratorias",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Covid geri mi geldi, koronavirüs salgını mı başlıyor, pandemi olur mu, belirtileri nelerdir, Türkiye'de görüldü mü? DSÖ'den vaka artışı ve yeni varyant açıklaması",
+   "url": "https://www.haberturk.com/bilgi/foto/covid-geri-mi-geldi-koronavirus-salgini-mi-basliyor-dso-den-vaka-artisi-ve-yeni-varyant-aciklamasi-3937457",
+   "medio": "haberturk.com",
+   "fecha": "2026-12-26T18:30:00Z",
+   "lugar": "Turquía",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "El Covid vuelve, ¿está empezando de nuevo la pandemia? Síntomas, casos en Turquía y declaración de la OMS sobre aumento de casos y nueva variante",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Casos de Covid-19 continuam aumentando em Mato Grosso, diz Fiocruz",
+   "url": "https://www.sonoticias.com.br/geral/casos-de-covid-19-continuam-aumentando-em-mato-grosso-diz-fiocruz/",
+   "medio": "sonoticias.com.br",
+   "fecha": "2026-12-26T18:00:00Z",
+   "lugar": "Fiocruz, Estado Do Rio, Brazil",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Casos de Covid-19 siguen aumentando en Mato Grosso, indica Fiocruz",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Boletim diário da covid-19 registra novos casos em Vitória da Conquista - Diário do Sudoeste da Bahia %",
+   "url": "https://www.dsvc.com.br/boletim-diario-da-covid-19-registra-novos-casos-em-vitoria-da-conquista/",
+   "medio": "dsvc.com.br",
+   "fecha": "2026-12-26T13:15:00Z",
+   "lugar": "Brasilia",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Boletín diario de covid-19 registra nuevos casos en Vitória da Conquista - Diario del Sudoeste de la Bahía",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "url": "https://sintesis.mx/2026/12/25/disminuyen-infecciones-respiratorias-hidalgo-aumentan-muertes-covid-19/",
+   "medio": "sintesis.mx",
+   "fecha": "2026-12-25T22:45:00Z",
+   "lugar": "Hidalgo",
+   "variante": false,
+   "idioma": "es",
+   "titulo": "Disminuyen 6.8% las infecciones respiratorias en Hidalgo; aumentan las muertes por Covid-19",
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Covid and influenza infections jump in Switzerland - Shafaqna English | International Shia News & Fatwas",
+   "url": "https://en.shafaqna.com/502443/covid-and-influenza-infections-jump-in-switzerland/",
+   "medio": "shafaqna.com",
+   "fecha": "2026-12-25T16:45:00Z",
+   "lugar": "Rimini, Emilia-Romagna, Italy",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Infecciones por covid y influenza aumentan en Suiza",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Flu and COVID-19 hospital admissions surge in Greece",
+   "url": "https://news.az/news/flu-and-covid-19-hospital-admissions-surge-in-greece",
+   "medio": "news.az",
+   "fecha": "2026-12-25T15:30:00Z",
+   "lugar": "Grecia",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Aumentan las internaciones por influenza y COVID-19 en Grecia",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Covid-19 avança no País e coloca Mato Grosso do Sul entre estados com mais casos graves | Notícias de Campo Grande e MS",
+   "url": "https://www.capitalnews.com.br/cotidiano/saude-e-bem-estar/covid-19-avanca-no-pais-e-coloca-mato-grosso-do-sul-entre-estados-com-mais-casos-graves/452235",
+   "medio": "capitalnews.com.br",
+   "fecha": "2026-12-25T14:45:00Z",
+   "lugar": "Brasilia",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Covid-19 avanza en el país y deja a Mato Grosso do Sul entre los estados con más casos graves | Noticias de Campo Grande y MS",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Brasil registra 412 mil casos de Covid-19 em 2026, alerta Ministério da Saúde",
+   "url": "https://www.portalaz.com.br/noticia/geral/101029/brasil-registra-412-mil-casos-de-covid-19-em-2026-alerta-ministerio-da-saude/",
+   "medio": "portalaz.com.br",
+   "fecha": "2026-12-25T14:30:00Z",
+   "lugar": "Brasilia",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Brasil registra 412 mil casos de Covid-19 en 2026, advierte el Ministerio de Salud",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  }
+ ]
+}

@@ -1,0 +1,1021 @@
+{
+ "generado_utc": "2026-12-27T02:18:58Z",
+ "nota": "Indicador propio (docs/INDICADORES.md). Base: historial de 30 días.",
+ "paises": {
+  "AFG": {
+   "indice": 100,
+   "eventos": 188,
+   "A": 332.53
+  },
+  "AGO": {
+   "indice": 46,
+   "eventos": 15,
+   "A": 15.26
+  },
+  "AIA": {
+   "indice": 20,
+   "eventos": 2,
+   "A": 5.65
+  },
+  "ALB": {
+   "indice": 97,
+   "eventos": 81,
+   "A": 91.19
+  },
+  "ARE": {
+   "indice": 100,
+   "eventos": 94,
+   "A": 137.61
+  },
+  "ARG": {
+   "indice": 100,
+   "eventos": 137,
+   "A": 154.65
+  },
+  "ARM": {
+   "indice": 100,
+   "eventos": 90,
+   "A": 147.47
+  },
+  "ASM": {
+   "indice": 13,
+   "eventos": 3,
+   "A": 3.47
+  },
+  "ATG": {
+   "indice": 32,
+   "eventos": 6,
+   "A": 9.63
+  },
+  "AUS": {
+   "indice": 100,
+   "eventos": 1060,
+   "A": 1570.27
+  },
+  "AUT": {
+   "indice": 91,
+   "eventos": 60,
+   "A": 59.96
+  },
+  "AZE": {
+   "indice": 100,
+   "eventos": 111,
+   "A": 141.21
+  },
+  "BDI": {
+   "indice": 76,
+   "eventos": 18,
+   "A": 35.73
+  },
+  "BEL": {
+   "indice": 100,
+   "eventos": 116,
+   "A": 153.66
+  },
+  "BEN": {
+   "indice": 57,
+   "eventos": 12,
+   "A": 21.36
+  },
+  "BFA": {
+   "indice": 57,
+   "eventos": 8,
+   "A": 21.22
+  },
+  "BGD": {
+   "indice": 100,
+   "eventos": 412,
+   "A": 751.46
+  },
+  "BGR": {
+   "indice": 82,
+   "eventos": 23,
+   "A": 42.21
+  },
+  "BHR": {
+   "indice": 92,
+   "eventos": 45,
+   "A": 62.18
+  },
+  "BHS": {
+   "indice": 96,
+   "eventos": 47,
+   "A": 79.04
+  },
+  "BIH": {
+   "indice": 30,
+   "eventos": 3,
+   "A": 8.8
+  },
+  "BLR": {
+   "indice": 78,
+   "eventos": 27,
+   "A": 37.34
+  },
+  "BLZ": {
+   "indice": 98,
+   "eventos": 47,
+   "A": 92.8
+  },
+  "BMU": {
+   "indice": 65,
+   "eventos": 16,
+   "A": 26.42
+  },
+  "BOL": {
+   "indice": 80,
+   "eventos": 35,
+   "A": 39.78
+  },
+  "BRA": {
+   "indice": 100,
+   "eventos": 232,
+   "A": 279.99
+  },
+  "BRB": {
+   "indice": 78,
+   "eventos": 23,
+   "A": 38.35
+  },
+  "BRN": {
+   "indice": 20,
+   "eventos": 3,
+   "A": 5.58
+  },
+  "BTN": {
+   "indice": 10,
+   "eventos": 5,
+   "A": 2.59
+  },
+  "BWA": {
+   "indice": 53,
+   "eventos": 16,
+   "A": 18.92
+  },
+  "CAF": {
+   "indice": 46,
+   "eventos": 10,
+   "A": 15.22
+  },
+  "CAN": {
+   "indice": 100,
+   "eventos": 1026,
+   "A": 1378.37
+  },
+  "CHE": {
+   "indice": 97,
+   "eventos": 80,
+   "A": 87.82
+  },
+  "CHL": {
+   "indice": 99,
+   "eventos": 117,
+   "A": 131.58
+  },
+  "CHN": {
+   "indice": 100,
+   "eventos": 1227,
+   "A": 1385.5
+  },
+  "CIV": {
+   "indice": 14,
+   "eventos": 4,
+   "A": 3.79
+  },
+  "CMR": {
+   "indice": 60,
+   "eventos": 16,
+   "A": 22.9
+  },
+  "COD": {
+   "indice": 98,
+   "eventos": 51,
+   "A": 98.48
+  },
+  "COG": {
+   "indice": 100,
+   "eventos": 74,
+   "A": 146.26
+  },
+  "COK": {
+   "indice": 25,
+   "eventos": 4,
+   "A": 7.11
+  },
+  "COL": {
+   "indice": 100,
+   "eventos": 165,
+   "A": 299.3
+  },
+  "CPV": {
+   "indice": 35,
+   "eventos": 3,
+   "A": 10.93
+  },
+  "CRI": {
+   "indice": 79,
+   "eventos": 49,
+   "A": 39.59
+  },
+  "CUB": {
+   "indice": 100,
+   "eventos": 392,
+   "A": 840.13
+  },
+  "CYM": {
+   "indice": 30,
+   "eventos": 5,
+   "A": 8.98
+  },
+  "CYP": {
+   "indice": 94,
+   "eventos": 45,
+   "A": 70.8
+  },
+  "CZE": {
+   "indice": 83,
+   "eventos": 23,
+   "A": 44.49
+  },
+  "DEU": {
+   "indice": 100,
+   "eventos": 388,
+   "A": 495.04
+  },
+  "DJI": {
+   "indice": 75,
+   "eventos": 21,
+   "A": 34.44
+  },
+  "DNK": {
+   "indice": 98,
+   "eventos": 68,
+   "A": 103.16
+  },
+  "DOM": {
+   "indice": 75,
+   "eventos": 29,
+   "A": 34.39
+  },
+  "DZA": {
+   "indice": 87,
+   "eventos": 22,
+   "A": 51.93
+  },
+  "ECU": {
+   "indice": 100,
+   "eventos": 85,
+   "A": 135.34
+  },
+  "EGY": {
+   "indice": 100,
+   "eventos": 113,
+   "A": 136.61
+  },
+  "ERI": {
+   "indice": 34,
+   "eventos": 11,
+   "A": 10.22
+  },
+  "ESH": {
+   "indice": 1,
+   "eventos": 1,
+   "A": 0.37
+  },
+  "ESP": {
+   "indice": 100,
+   "eventos": 469,
+   "A": 315.11
+  },
+  "EST": {
+   "indice": 67,
+   "eventos": 39,
+   "A": 27.79
+  },
+  "ETH": {
+   "indice": 99,
+   "eventos": 66,
+   "A": 115.68
+  },
+  "FIN": {
+   "indice": 100,
+   "eventos": 88,
+   "A": 284.32
+  },
+  "FJI": {
+   "indice": 88,
+   "eventos": 45,
+   "A": 53.42
+  },
+  "FLK": {
+   "indice": 1,
+   "eventos": 3,
+   "A": 0.21
+  },
+  "FRA": {
+   "indice": 100,
+   "eventos": 544,
+   "A": 680.8
+  },
+  "FSM": {
+   "indice": 4,
+   "eventos": 1,
+   "A": 0.97
+  },
+  "GAB": {
+   "indice": 32,
+   "eventos": 4,
+   "A": 9.57
+  },
+  "GBR": {
+   "indice": 100,
+   "eventos": 1478,
+   "A": 2039.45
+  },
+  "GEO": {
+   "indice": 56,
+   "eventos": 18,
+   "A": 20.59
+  },
+  "GGY": {
+   "indice": 54,
+   "eventos": 13,
+   "A": 19.52
+  },
+  "GHA": {
+   "indice": 100,
+   "eventos": 334,
+   "A": 500.67
+  },
+  "GIN": {
+   "indice": 54,
+   "eventos": 12,
+   "A": 19.33
+  },
+  "GMB": {
+   "indice": 88,
+   "eventos": 44,
+   "A": 53.93
+  },
+  "GNB": {
+   "indice": 23,
+   "eventos": 3,
+   "A": 6.39
+  },
+  "GNQ": {
+   "indice": 31,
+   "eventos": 7,
+   "A": 9.25
+  },
+  "GRC": {
+   "indice": 100,
+   "eventos": 155,
+   "A": 236.74
+  },
+  "GRD": {
+   "indice": 36,
+   "eventos": 6,
+   "A": 11.29
+  },
+  "GRL": {
+   "indice": 76,
+   "eventos": 20,
+   "A": 35.87
+  },
+  "GTM": {
+   "indice": 93,
+   "eventos": 51,
+   "A": 68.23
+  },
+  "GUM": {
+   "indice": 64,
+   "eventos": 12,
+   "A": 25.78
+  },
+  "GUY": {
+   "indice": 98,
+   "eventos": 58,
+   "A": 100.62
+  },
+  "HKG": {
+   "indice": 90,
+   "eventos": 41,
+   "A": 57.1
+  },
+  "HND": {
+   "indice": 89,
+   "eventos": 28,
+   "A": 55.71
+  },
+  "HRV": {
+   "indice": 17,
+   "eventos": 9,
+   "A": 4.67
+  },
+  "HTI": {
+   "indice": 100,
+   "eventos": 100,
+   "A": 136.35
+  },
+  "HUN": {
+   "indice": 72,
+   "eventos": 31,
+   "A": 32.06
+  },
+  "IDN": {
+   "indice": 100,
+   "eventos": 241,
+   "A": 314.2
+  },
+  "IMN": {
+   "indice": 2,
+   "eventos": 1,
+   "A": 0.47
+  },
+  "IND": {
+   "indice": 100,
+   "eventos": 2881,
+   "A": 4213.18
+  },
+  "IRL": {
+   "indice": 100,
+   "eventos": 364,
+   "A": 555.28
+  },
+  "IRN": {
+   "indice": 100,
+   "eventos": 912,
+   "A": 1298.99
+  },
+  "IRQ": {
+   "indice": 100,
+   "eventos": 208,
+   "A": 418.89
+  },
+  "ISL": {
+   "indice": 85,
+   "eventos": 22,
+   "A": 46.87
+  },
+  "ISR": {
+   "indice": 100,
+   "eventos": 1025,
+   "A": 1630.8
+  },
+  "ITA": {
+   "indice": 100,
+   "eventos": 242,
+   "A": 354.99
+  },
+  "JAM": {
+   "indice": 100,
+   "eventos": 86,
+   "A": 133.62
+  },
+  "JEY": {
+   "indice": 90,
+   "eventos": 34,
+   "A": 58.11
+  },
+  "JOR": {
+   "indice": 100,
+   "eventos": 94,
+   "A": 148.84
+  },
+  "JPN": {
+   "indice": 100,
+   "eventos": 399,
+   "A": 584.43
+  },
+  "KAZ": {
+   "indice": 75,
+   "eventos": 28,
+   "A": 34.91
+  },
+  "KEN": {
+   "indice": 100,
+   "eventos": 311,
+   "A": 418.51
+  },
+  "KGZ": {
+   "indice": 80,
+   "eventos": 33,
+   "A": 40.11
+  },
+  "KHM": {
+   "indice": 94,
+   "eventos": 43,
+   "A": 70.84
+  },
+  "KIR": {
+   "indice": 0,
+   "eventos": 1,
+   "A": 0.1
+  },
+  "KNA": {
+   "indice": 30,
+   "eventos": 5,
+   "A": 9.06
+  },
+  "KOR": {
+   "indice": 100,
+   "eventos": 221,
+   "A": 307.92
+  },
+  "KWT": {
+   "indice": 100,
+   "eventos": 83,
+   "A": 190.36
+  },
+  "LAO": {
+   "indice": 12,
+   "eventos": 5,
+   "A": 3.24
+  },
+  "LBN": {
+   "indice": 100,
+   "eventos": 385,
+   "A": 684.21
+  },
+  "LBR": {
+   "indice": 90,
+   "eventos": 43,
+   "A": 56.65
+  },
+  "LBY": {
+   "indice": 99,
+   "eventos": 71,
+   "A": 105.38
+  },
+  "LCA": {
+   "indice": 13,
+   "eventos": 4,
+   "A": 3.44
+  },
+  "LKA": {
+   "indice": 100,
+   "eventos": 225,
+   "A": 309.59
+  },
+  "LTU": {
+   "indice": 47,
+   "eventos": 15,
+   "A": 15.72
+  },
+  "LUX": {
+   "indice": 48,
+   "eventos": 18,
+   "A": 16.27
+  },
+  "LVA": {
+   "indice": 53,
+   "eventos": 20,
+   "A": 18.98
+  },
+  "MAC": {
+   "indice": 6,
+   "eventos": 2,
+   "A": 1.64
+  },
+  "MAR": {
+   "indice": 91,
+   "eventos": 46,
+   "A": 60.16
+  },
+  "MCO": {
+   "indice": 12,
+   "eventos": 6,
+   "A": 3.3
+  },
+  "MDA": {
+   "indice": 31,
+   "eventos": 11,
+   "A": 9.25
+  },
+  "MDG": {
+   "indice": 50,
+   "eventos": 10,
+   "A": 17.44
+  },
+  "MDV": {
+   "indice": 68,
+   "eventos": 13,
+   "A": 28.35
+  },
+  "MEX": {
+   "indice": 100,
+   "eventos": 9296,
+   "A": 6226.48
+  },
+  "MHL": {
+   "indice": 26,
+   "eventos": 4,
+   "A": 7.56
+  },
+  "MKD": {
+   "indice": 80,
+   "eventos": 20,
+   "A": 40.3
+  },
+  "MLI": {
+   "indice": 61,
+   "eventos": 12,
+   "A": 23.24
+  },
+  "MLT": {
+   "indice": 94,
+   "eventos": 46,
+   "A": 70.37
+  },
+  "MMR": {
+   "indice": 97,
+   "eventos": 53,
+   "A": 91.14
+  },
+  "MNE": {
+   "indice": 21,
+   "eventos": 5,
+   "A": 5.88
+  },
+  "MNG": {
+   "indice": 51,
+   "eventos": 7,
+   "A": 17.69
+  },
+  "MNP": {
+   "indice": 7,
+   "eventos": 3,
+   "A": 1.76
+  },
+  "MOZ": {
+   "indice": 99,
+   "eventos": 42,
+   "A": 108.32
+  },
+  "MRT": {
+   "indice": 29,
+   "eventos": 5,
+   "A": 8.66
+  },
+  "MSR": {
+   "indice": 2,
+   "eventos": 1,
+   "A": 0.4
+  },
+  "MUS": {
+   "indice": 57,
+   "eventos": 16,
+   "A": 20.97
+  },
+  "MWI": {
+   "indice": 100,
+   "eventos": 96,
+   "A": 141.03
+  },
+  "MYS": {
+   "indice": 100,
+   "eventos": 233,
+   "A": 292.24
+  },
+  "NAM": {
+   "indice": 90,
+   "eventos": 30,
+   "A": 56.64
+  },
+  "NER": {
+   "indice": 98,
+   "eventos": 44,
+   "A": 96.99
+  },
+  "NGA": {
+   "indice": 100,
+   "eventos": 1093,
+   "A": 1740.25
+  },
+  "NIC": {
+   "indice": 25,
+   "eventos": 10,
+   "A": 7.29
+  },
+  "NLD": {
+   "indice": 100,
+   "eventos": 142,
+   "A": 178.65
+  },
+  "NOR": {
+   "indice": 96,
+   "eventos": 56,
+   "A": 82.52
+  },
+  "NPL": {
+   "indice": 100,
+   "eventos": 134,
+   "A": 209.07
+  },
+  "NZL": {
+   "indice": 100,
+   "eventos": 207,
+   "A": 328.68
+  },
+  "OMN": {
+   "indice": 100,
+   "eventos": 71,
+   "A": 137.55
+  },
+  "PAK": {
+   "indice": 100,
+   "eventos": 818,
+   "A": 1308.55
+  },
+  "PAN": {
+   "indice": 89,
+   "eventos": 39,
+   "A": 56.03
+  },
+  "PCN": {
+   "indice": 10,
+   "eventos": 1,
+   "A": 2.73
+  },
+  "PER": {
+   "indice": 99,
+   "eventos": 82,
+   "A": 119.63
+  },
+  "PHL": {
+   "indice": 100,
+   "eventos": 384,
+   "A": 472.24
+  },
+  "PLW": {
+   "indice": 4,
+   "eventos": 3,
+   "A": 1.07
+  },
+  "PNG": {
+   "indice": 59,
+   "eventos": 16,
+   "A": 22.32
+  },
+  "POL": {
+   "indice": 100,
+   "eventos": 131,
+   "A": 182.63
+  },
+  "PRI": {
+   "indice": 30,
+   "eventos": 19,
+   "A": 8.99
+  },
+  "PRK": {
+   "indice": 98,
+   "eventos": 74,
+   "A": 104.33
+  },
+  "PRT": {
+   "indice": 99,
+   "eventos": 69,
+   "A": 105.31
+  },
+  "PRY": {
+   "indice": 86,
+   "eventos": 42,
+   "A": 49.87
+  },
+  "PSE": {
+   "indice": 100,
+   "eventos": 852,
+   "A": 1393.7
+  },
+  "PYF": {
+   "indice": 18,
+   "eventos": 3,
+   "A": 4.86
+  },
+  "QAT": {
+   "indice": 96,
+   "eventos": 78,
+   "A": 77.62
+  },
+  "ROU": {
+   "indice": 100,
+   "eventos": 79,
+   "A": 140.17
+  },
+  "RUS": {
+   "indice": 100,
+   "eventos": 931,
+   "A": 1734.64
+  },
+  "RWA": {
+   "indice": 75,
+   "eventos": 31,
+   "A": 34.43
+  },
+  "SAU": {
+   "indice": 100,
+   "eventos": 310,
+   "A": 566.68
+  },
+  "SDN": {
+   "indice": 100,
+   "eventos": 180,
+   "A": 343.03
+  },
+  "SEN": {
+   "indice": 79,
+   "eventos": 36,
+   "A": 38.82
+  },
+  "SGP": {
+   "indice": 100,
+   "eventos": 150,
+   "A": 205.96
+  },
+  "SLE": {
+   "indice": 40,
+   "eventos": 11,
+   "A": 12.57
+  },
+  "SLV": {
+   "indice": 94,
+   "eventos": 47,
+   "A": 71.03
+  },
+  "SOM": {
+   "indice": 100,
+   "eventos": 120,
+   "A": 235.85
+  },
+  "SRB": {
+   "indice": 100,
+   "eventos": 126,
+   "A": 248.18
+  },
+  "SSD": {
+   "indice": 99,
+   "eventos": 59,
+   "A": 123.94
+  },
+  "SUR": {
+   "indice": 8,
+   "eventos": 3,
+   "A": 2.11
+  },
+  "SVK": {
+   "indice": 32,
+   "eventos": 8,
+   "A": 9.81
+  },
+  "SVN": {
+   "indice": 2,
+   "eventos": 1,
+   "A": 0.5
+  },
+  "SWE": {
+   "indice": 99,
+   "eventos": 59,
+   "A": 105.51
+  },
+  "SWZ": {
+   "indice": 26,
+   "eventos": 1,
+   "A": 7.51
+  },
+  "SYC": {
+   "indice": 19,
+   "eventos": 4,
+   "A": 5.2
+  },
+  "SYR": {
+   "indice": 100,
+   "eventos": 177,
+   "A": 304.86
+  },
+  "TCD": {
+   "indice": 100,
+   "eventos": 42,
+   "A": 195.98
+  },
+  "TGO": {
+   "indice": 68,
+   "eventos": 19,
+   "A": 28.76
+  },
+  "THA": {
+   "indice": 100,
+   "eventos": 148,
+   "A": 214.74
+  },
+  "TJK": {
+   "indice": 20,
+   "eventos": 6,
+   "A": 5.49
+  },
+  "TKM": {
+   "indice": 23,
+   "eventos": 9,
+   "A": 6.69
+  },
+  "TON": {
+   "indice": 36,
+   "eventos": 7,
+   "A": 11.26
+  },
+  "TTO": {
+   "indice": 94,
+   "eventos": 47,
+   "A": 72.18
+  },
+  "TUN": {
+   "indice": 82,
+   "eventos": 31,
+   "A": 42.4
+  },
+  "TUR": {
+   "indice": 100,
+   "eventos": 208,
+   "A": 284.11
+  },
+  "TWN": {
+   "indice": 100,
+   "eventos": 144,
+   "A": 189.19
+  },
+  "TZA": {
+   "indice": 77,
+   "eventos": 31,
+   "A": 36.23
+  },
+  "UGA": {
+   "indice": 100,
+   "eventos": 137,
+   "A": 177.96
+  },
+  "UKR": {
+   "indice": 100,
+   "eventos": 737,
+   "A": 1472.17
+  },
+  "URY": {
+   "indice": 22,
+   "eventos": 7,
+   "A": 6.36
+  },
+  "USA": {
+   "indice": 100,
+   "eventos": 9223,
+   "A": 13748.89
+  },
+  "UZB": {
+   "indice": 49,
+   "eventos": 13,
+   "A": 17.0
+  },
+  "VEN": {
+   "indice": 100,
+   "eventos": 261,
+   "A": 339.06
+  },
+  "VNM": {
+   "indice": 100,
+   "eventos": 149,
+   "A": 185.74
+  },
+  "VUT": {
+   "indice": 16,
+   "eventos": 5,
+   "A": 4.36
+  },
+  "WSM": {
+   "indice": 36,
+   "eventos": 8,
+   "A": 11.35
+  },
+  "XKX": {
+   "indice": 90,
+   "eventos": 38,
+   "A": 57.88
+  },
+  "YEM": {
+   "indice": 100,
+   "eventos": 267,
+   "A": 588.64
+  },
+  "ZAF": {
+   "indice": 100,
+   "eventos": 362,
+   "A": 541.51
+  },
+  "ZMB": {
+   "indice": 61,
+   "eventos": 15,
+   "A": 23.74
+  },
+  "ZWE": {
+   "indice": 100,
+   "eventos": 109,
+   "A": 210.82
+  }
+ }
+}
