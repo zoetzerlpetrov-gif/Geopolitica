@@ -6,7 +6,8 @@ on:
   schedule:
     - cron: "29 5 * * 1"  # horario en UTC; se vuelve a registrar en main el 2026-10-08 (GitHub no lo había activado)
   push:
-    branches-ignore: [main]
+    # pruebas y uat son copias de main: si corre ahí, sube datos a esas ramas y ya no se pueden sincronizar con main (28-dic-2026).
+    branches-ignore: [main, pruebas, uat]
     paths: ["tools/entidades/**", ".github/workflows/entidades.yml"]
 
 permissions:
