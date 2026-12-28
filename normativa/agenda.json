@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-28T10:19:30Z",
+ "generado_utc": "2026-12-28T23:58:32Z",
  "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 100,
-  "federal": 96,
+  "en_curso": 101,
+  "federal": 97,
   "estatal": 4,
   "publicadas": 4,
   "alta_probabilidad": 42,
   "por_sector": {
-   "sin sector": 76,
+   "sin sector": 77,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -23,8 +23,8 @@
   },
   "por_tema": {
    "otros": 34,
+   "trabajo": 10,
    "salud": 9,
-   "trabajo": 9,
    "energia": 9,
    "vivienda": 8,
    "telecom_internet": 8,
@@ -229,6 +229,44 @@
     "2027-08"
    ],
    "leyes_ids": []
+  },
+  {
+   "id": "AG:827286c49aa4",
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Hostigamiento laboral digital: ¿qué propone la reforma a la Ley Federal del Trabajo? – Publimetro México",
+   "url": "https://www.publimetro.com.mx/noticias/2026/12/28/tu-jefe-te-intimida-por-whatsapp-fuera-del-horario-laboral-asi-buscan-protegerte-en-mexico/",
+   "medio": "publimetro.com.mx",
+   "leyes": [
+    "Ley Federal del Trabajo"
+   ],
+   "leyes_ids": [
+    "MEX:lft"
+   ],
+   "sectores": [],
+   "temas": [
+    "trabajo"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Hostigamiento laboral digital: ¿qué propone la reforma a la Ley Federal del Trabajo? – Publimetro México",
+     "u": "https://www.publimetro.com.mx/noticias/2026/12/28/tu-jefe-te-intimida-por-whatsapp-fuera-del-horario-laboral-asi-buscan-protegerte-en-mexico/",
+     "m": "publimetro.com.mx",
+     "f": "2026-12-28"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
   },
   {
    "id": "AG:1d22987de8bb",
