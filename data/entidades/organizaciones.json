@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-28T15:35:04Z",
+ "generado_utc": "2026-12-28T14:42:16Z",
  "fuente": "Wikidata (CC0)",
  "registros": [
   {
@@ -22860,9 +22860,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q4689766",
    "sede": {
-    "lat": 30.0444,
-    "lon": 31.2358,
-    "ciudad": "El Cairo"
+    "lat": 30.1333,
+    "lon": 31.3,
+    "ciudad": "Heliópolis"
    },
    "indices": [],
    "personas": [],
@@ -22892,13 +22892,13 @@
    "nombre": "African Wildlife Foundation",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "UGA",
+   "pais_iso3": "KEN",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q4689959",
    "sede": {
-    "lat": 1.28,
-    "lon": 32.39,
-    "ciudad": "Uganda"
+    "lat": -1.2864,
+    "lon": 36.8172,
+    "ciudad": "Nairobi"
    },
    "indices": [],
    "personas": [],
@@ -30194,7 +30194,7 @@
    "nombre": "Unión Africana",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "ZAF",
+   "pais_iso3": "ETH",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q7159",
    "sede": {
@@ -30486,9 +30486,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q731200",
    "sede": {
-    "lat": 47.5,
-    "lon": -120.5,
-    "ciudad": "Washington"
+    "lat": 48.5343,
+    "lon": -123.0171,
+    "ciudad": "Friday Harbor"
    },
    "indices": [],
    "personas": [],
@@ -32408,9 +32408,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q826700",
    "sede": {
-    "lat": 48.8567,
-    "lon": 2.3522,
-    "ciudad": "París"
+    "lat": 48.8544,
+    "lon": 2.2933,
+    "ciudad": "Carré Suffren"
    },
    "indices": [],
    "personas": [],
@@ -32762,13 +32762,13 @@
    "nombre": "Agencia de Naciones Unidas para los Refugiados de Palestina en Oriente Próximo",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "PSE",
+   "pais_iso3": "JOR",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q846656",
    "sede": {
-    "lat": 31.5075,
-    "lon": 34.4597,
-    "ciudad": "Gaza"
+    "lat": 31.95,
+    "lon": 35.9333,
+    "ciudad": "Amán"
    },
    "indices": [],
    "personas": [],
@@ -43106,8 +43106,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q24237654",
-    "Q108444479"
+    "Q108444479",
+    "Q24237654"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43139,8 +43139,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q316901",
-    "Q107422711"
+    "Q107422711",
+    "Q316901"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43156,9 +43156,9 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q21001195",
     "Q3052772",
-    "Q93244592"
+    "Q93244592",
+    "Q21001195"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43174,8 +43174,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q1951896",
-    "Q57655"
+    "Q57655",
+    "Q1951896"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43207,8 +43207,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q7035479",
-    "Q3553274"
+    "Q3553274",
+    "Q7035479"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43224,8 +43224,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q43274",
-    "Q17177542"
+    "Q17177542",
+    "Q43274"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43241,8 +43241,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q335697",
-    "Q43274"
+    "Q43274",
+    "Q335697"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43258,8 +43258,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q64576653",
-    "Q78869"
+    "Q78869",
+    "Q64576653"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43275,8 +43275,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q12850075",
-    "Q57371"
+    "Q57371",
+    "Q12850075"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43292,8 +43292,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q27329764",
-    "Q107136851"
+    "Q107136851",
+    "Q27329764"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43309,8 +43309,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q336599",
-    "Q155004"
+    "Q155004",
+    "Q336599"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43326,10 +43326,10 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q24951128",
     "Q29035",
     "Q3241966",
-    "Q16669148"
+    "Q16669148",
+    "Q24951128"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43345,8 +43345,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q114341246",
-    "Q114835874"
+    "Q114835874",
+    "Q114341246"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43362,8 +43362,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q116763154",
-    "Q7686199"
+    "Q7686199",
+    "Q116763154"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43379,8 +43379,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q26257557",
-    "Q433338"
+    "Q433338",
+    "Q26257557"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43396,8 +43396,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q58140",
-    "Q57352"
+    "Q57352",
+    "Q58140"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43413,8 +43413,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q43274",
-    "Q7183082"
+    "Q7183082",
+    "Q43274"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43430,10 +43430,10 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q387491",
     "Q297825",
     "Q5528031",
-    "Q13081568"
+    "Q13081568",
+    "Q387491"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43449,8 +43449,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q56235580",
-    "Q2866"
+    "Q2866",
+    "Q56235580"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43466,8 +43466,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q6266369",
-    "Q43274"
+    "Q43274",
+    "Q6266369"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43515,8 +43515,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q6827147",
-    "Q9333540"
+    "Q9333540",
+    "Q6827147"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43548,8 +43548,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57376",
-    "Q7849613"
+    "Q7849613",
+    "Q57376"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43581,8 +43581,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57758",
-    "Q88310768"
+    "Q88310768",
+    "Q57758"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43598,8 +43598,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q192533",
-    "Q43274"
+    "Q43274",
+    "Q192533"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43647,8 +43647,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q4414390",
-    "Q15031"
+    "Q15031",
+    "Q4414390"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43664,8 +43664,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57413",
-    "Q3434569"
+    "Q3434569",
+    "Q57413"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43681,8 +43681,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57272",
-    "Q60441515"
+    "Q60441515",
+    "Q57272"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43698,8 +43698,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q29032770",
-    "Q63967715"
+    "Q63967715",
+    "Q29032770"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43715,8 +43715,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57418",
-    "Q4752077"
+    "Q4752077",
+    "Q57418"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43764,8 +43764,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57649",
-    "Q139594211"
+    "Q139594211",
+    "Q57649"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43797,8 +43797,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q79358625",
-    "Q1932603"
+    "Q1932603",
+    "Q79358625"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43830,8 +43830,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q10819807",
-    "Q2080040"
+    "Q2080040",
+    "Q10819807"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43847,8 +43847,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q566257",
-    "Q76658"
+    "Q76658",
+    "Q566257"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43864,9 +43864,9 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57390",
     "Q57683",
-    "Q10522744"
+    "Q10522744",
+    "Q57390"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43882,8 +43882,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q122208779",
-    "Q57823"
+    "Q57823",
+    "Q122208779"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43915,8 +43915,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q133540883",
-    "Q2821166"
+    "Q2821166",
+    "Q133540883"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43948,8 +43948,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q54901515",
-    "Q307871"
+    "Q307871",
+    "Q54901515"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43981,8 +43981,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q6070218",
-    "Q191045"
+    "Q191045",
+    "Q6070218"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -43998,8 +43998,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q1789192",
-    "Q16407395"
+    "Q16407395",
+    "Q1789192"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44015,8 +44015,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q50365049",
-    "Q124831090"
+    "Q124831090",
+    "Q50365049"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44032,8 +44032,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q6029546",
-    "Q503143"
+    "Q503143",
+    "Q6029546"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44049,8 +44049,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q981549",
-    "Q109012733"
+    "Q109012733",
+    "Q981549"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44066,8 +44066,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q20089181",
-    "Q3052772"
+    "Q3052772",
+    "Q20089181"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44099,8 +44099,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q122067521",
-    "Q57856"
+    "Q57856",
+    "Q122067521"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44116,8 +44116,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q269909",
-    "Q43274"
+    "Q43274",
+    "Q269909"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44133,8 +44133,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q27885302",
-    "Q711893"
+    "Q711893",
+    "Q27885302"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44150,8 +44150,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q718601",
-    "Q50678"
+    "Q50678",
+    "Q718601"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44167,8 +44167,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q108418519",
-    "Q22209348"
+    "Q22209348",
+    "Q108418519"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44200,10 +44200,10 @@
    "sede": null,
    "indices": [],
    "personas": [
+    "Q627337",
     "Q57424",
     "Q16855164",
-    "Q16908893",
-    "Q627337"
+    "Q16908893"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44219,8 +44219,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57385",
-    "Q129263796"
+    "Q129263796",
+    "Q57385"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44236,8 +44236,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q552751",
-    "Q20995518"
+    "Q20995518",
+    "Q552751"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44253,8 +44253,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q43274",
-    "Q112679881"
+    "Q112679881",
+    "Q43274"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44286,8 +44286,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q98053664",
-    "Q64840184"
+    "Q64840184",
+    "Q98053664"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44319,8 +44319,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q11685764",
-    "Q57687"
+    "Q57687",
+    "Q11685764"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44336,8 +44336,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q124846311",
-    "Q131140314"
+    "Q131140314",
+    "Q124846311"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44353,8 +44353,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q124488292",
-    "Q788903"
+    "Q788903",
+    "Q124488292"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44386,8 +44386,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q1058",
-    "Q19901232"
+    "Q19901232",
+    "Q1058"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44403,8 +44403,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q920403",
-    "Q5052598"
+    "Q5052598",
+    "Q920403"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44420,8 +44420,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q2919350",
-    "Q5933752"
+    "Q5933752",
+    "Q2919350"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44437,8 +44437,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q115579547",
-    "Q3700793"
+    "Q3700793",
+    "Q115579547"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44454,8 +44454,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q108856371",
-    "Q24494577"
+    "Q24494577",
+    "Q108856371"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44471,8 +44471,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q983258",
-    "Q796885"
+    "Q796885",
+    "Q983258"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44488,8 +44488,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q451791",
-    "Q3956186"
+    "Q3956186",
+    "Q451791"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44505,8 +44505,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q43274",
-    "Q505200"
+    "Q505200",
+    "Q43274"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44522,8 +44522,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57464",
-    "Q97011032"
+    "Q97011032",
+    "Q57464"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44539,8 +44539,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q1705028",
-    "Q217096"
+    "Q217096",
+    "Q1705028"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44556,8 +44556,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q124436646",
-    "Q200881"
+    "Q200881",
+    "Q124436646"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44589,9 +44589,9 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q25597826",
     "Q4060344",
     "Q23810819",
+    "Q25597826",
     "Q29865128",
     "Q37777535",
     "Q96338578",
@@ -44613,8 +44613,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q13024351",
-    "Q57319"
+    "Q57319",
+    "Q13024351"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44646,8 +44646,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q43274",
-    "Q113443525"
+    "Q113443525",
+    "Q43274"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44663,8 +44663,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q12612463",
-    "Q55082182"
+    "Q55082182",
+    "Q12612463"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44680,8 +44680,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q12243161",
-    "Q12219691"
+    "Q12219691",
+    "Q12243161"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44697,8 +44697,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q58323",
-    "Q104914585"
+    "Q104914585",
+    "Q58323"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44714,8 +44714,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q29033962",
-    "Q638463"
+    "Q638463",
+    "Q29033962"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44747,8 +44747,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q105319610",
-    "Q105319569"
+    "Q105319569",
+    "Q105319610"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44764,8 +44764,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q43274",
-    "Q7184214"
+    "Q7184214",
+    "Q43274"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44781,8 +44781,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q129676165",
-    "Q57454"
+    "Q57454",
+    "Q129676165"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44798,8 +44798,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q4777855",
-    "Q98298397"
+    "Q98298397",
+    "Q4777855"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44815,8 +44815,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57537",
-    "Q114588964"
+    "Q114588964",
+    "Q57537"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44832,8 +44832,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q1936326",
-    "Q9268379"
+    "Q9268379",
+    "Q1936326"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44849,8 +44849,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q592101",
-    "Q161319"
+    "Q161319",
+    "Q592101"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44866,8 +44866,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q115604300",
-    "Q3047551"
+    "Q3047551",
+    "Q115604300"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44883,8 +44883,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57553",
-    "Q3067221"
+    "Q3067221",
+    "Q57553"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44900,8 +44900,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q29934395",
-    "Q3910"
+    "Q3910",
+    "Q29934395"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44917,8 +44917,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q140480413",
-    "Q15071069"
+    "Q15071069",
+    "Q140480413"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44934,8 +44934,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q136500275",
-    "Q138678989"
+    "Q138678989",
+    "Q136500275"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -44999,8 +44999,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q46675558",
-    "Q12277168"
+    "Q12277168",
+    "Q46675558"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45016,8 +45016,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q98497406",
-    "Q113577661"
+    "Q113577661",
+    "Q98497406"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45033,8 +45033,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q37860840",
-    "Q1647394"
+    "Q1647394",
+    "Q37860840"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45050,8 +45050,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q3331362",
-    "Q3462649"
+    "Q3462649",
+    "Q3331362"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45067,8 +45067,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q101225458",
-    "Q104417661"
+    "Q104417661",
+    "Q101225458"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45084,8 +45084,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q110962738",
-    "Q27058418"
+    "Q27058418",
+    "Q110962738"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45101,8 +45101,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q97058466",
-    "Q6761049"
+    "Q6761049",
+    "Q97058466"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45118,8 +45118,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q12241106",
-    "Q66793577"
+    "Q66793577",
+    "Q12241106"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45135,8 +45135,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q131403499",
-    "Q3401447"
+    "Q3401447",
+    "Q131403499"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45152,8 +45152,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q7176020",
-    "Q16202782"
+    "Q16202782",
+    "Q7176020"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45169,8 +45169,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q2657043",
-    "Q299574"
+    "Q299574",
+    "Q2657043"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45186,8 +45186,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q527020",
-    "Q5360975"
+    "Q5360975",
+    "Q527020"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45203,8 +45203,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q120965176",
-    "Q2646711"
+    "Q2646711",
+    "Q120965176"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45252,8 +45252,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q154952",
-    "Q28860866"
+    "Q28860866",
+    "Q154952"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45269,8 +45269,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q467948",
-    "Q165241"
+    "Q165241",
+    "Q467948"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45286,8 +45286,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q3183124",
-    "Q315500"
+    "Q315500",
+    "Q3183124"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45319,8 +45319,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q74370310",
-    "Q43274"
+    "Q43274",
+    "Q74370310"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45352,8 +45352,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57373",
-    "Q2096387"
+    "Q2096387",
+    "Q57373"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45433,8 +45433,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q6138903",
-    "Q43274"
+    "Q43274",
+    "Q6138903"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45450,8 +45450,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q946",
-    "Q17704749"
+    "Q17704749",
+    "Q946"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45467,8 +45467,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q16905281",
-    "Q56226"
+    "Q56226",
+    "Q16905281"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45484,8 +45484,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q11764394",
-    "Q1580316"
+    "Q1580316",
+    "Q11764394"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45517,8 +45517,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q127998",
-    "Q20423278"
+    "Q20423278",
+    "Q127998"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45534,8 +45534,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q1855372",
-    "Q23020336"
+    "Q23020336",
+    "Q1855372"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45551,8 +45551,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q121140873",
-    "Q11163124"
+    "Q11163124",
+    "Q121140873"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45568,8 +45568,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q4298520",
-    "Q7747"
+    "Q7747",
+    "Q4298520"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45585,8 +45585,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q1231345",
-    "Q135454730"
+    "Q135454730",
+    "Q1231345"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45618,8 +45618,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q63111184",
-    "Q27654948"
+    "Q27654948",
+    "Q63111184"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45651,8 +45651,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q6504758",
-    "Q983752"
+    "Q983752",
+    "Q6504758"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45668,8 +45668,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q6180897",
-    "Q43274"
+    "Q43274",
+    "Q6180897"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45685,8 +45685,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q283829",
-    "Q23728768"
+    "Q23728768",
+    "Q283829"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45735,8 +45735,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q319153",
-    "Q112598575"
+    "Q112598575",
+    "Q319153"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45752,8 +45752,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q42478807",
-    "Q142195374"
+    "Q142195374",
+    "Q42478807"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45785,8 +45785,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q27982047",
-    "Q131749390"
+    "Q131749390",
+    "Q27982047"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45818,8 +45818,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57606",
-    "Q17330556"
+    "Q17330556",
+    "Q57606"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45835,8 +45835,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57627",
-    "Q12797332"
+    "Q12797332",
+    "Q57627"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45852,8 +45852,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q1780398",
-    "Q45068"
+    "Q45068",
+    "Q1780398"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45869,8 +45869,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57340",
-    "Q123342092"
+    "Q123342092",
+    "Q57340"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45918,9 +45918,9 @@
    "sede": null,
    "indices": [],
    "personas": [
+    "Q16206405",
     "Q57350",
-    "Q4710950",
-    "Q16206405"
+    "Q4710950"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45936,8 +45936,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q6169516",
-    "Q4414"
+    "Q4414",
+    "Q6169516"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45953,8 +45953,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q548733",
-    "Q13026319"
+    "Q13026319",
+    "Q548733"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -45970,8 +45970,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57366",
-    "Q15222839"
+    "Q15222839",
+    "Q57366"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46003,8 +46003,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q11509",
-    "Q11665"
+    "Q11665",
+    "Q11509"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46020,8 +46020,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q5437258",
-    "Q208497"
+    "Q208497",
+    "Q5437258"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46054,8 +46054,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q16120878",
-    "Q108892374"
+    "Q108892374",
+    "Q16120878"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46087,8 +46087,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q5441662",
-    "Q43274"
+    "Q43274",
+    "Q5441662"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46104,8 +46104,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q3847080",
-    "Q5116472"
+    "Q5116472",
+    "Q3847080"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46137,8 +46137,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q57274",
-    "Q62481397"
+    "Q62481397",
+    "Q57274"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46154,8 +46154,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q124101558",
-    "Q3874799"
+    "Q3874799",
+    "Q124101558"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46219,8 +46219,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q109385659",
-    "Q6109517"
+    "Q6109517",
+    "Q109385659"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46269,8 +46269,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q10831196",
-    "Q10806940"
+    "Q10806940",
+    "Q10831196"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46286,8 +46286,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q16190741",
-    "Q113239716"
+    "Q113239716",
+    "Q16190741"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46303,9 +46303,9 @@
    "sede": null,
    "indices": [],
    "personas": [
+    "Q32014514",
     "Q57723",
-    "Q5446290",
-    "Q32014514"
+    "Q5446290"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46321,8 +46321,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q13036897",
-    "Q441633"
+    "Q441633",
+    "Q13036897"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46338,8 +46338,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q12213376",
-    "Q68837007"
+    "Q68837007",
+    "Q12213376"
    ],
    "fuente": "wikidata",
    "url_fuente": null
@@ -46371,8 +46371,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q717185",
-    "Q18352991"
+    "Q18352991",
+    "Q717185"
    ],
    "fuente": "wikidata",
    "url_fuente": null

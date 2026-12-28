@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-28T15:35:04Z",
+ "generado_utc": "2026-12-28T14:42:16Z",
  "pasos": {
   "jefes": {
    "estado": "ok",
@@ -32,11 +32,11 @@
    "archivo": "data/entidades/organismos.geojson",
    "formato": "geojson",
    "objetos": 2199,
-   "bytes": 536558,
+   "bytes": 536580,
    "fuente": "wikidata",
    "estado": "ok",
    "error": null,
-   "actualizado_utc": "2026-12-28T15:35:04Z"
+   "actualizado_utc": "2026-12-28T14:42:16Z"
   }
  }
 }
