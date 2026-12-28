@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-28T14:42:16Z",
+ "generado_utc": "2026-12-28T15:29:55Z",
  "fuente": "Wikidata (CC0)",
  "registros": [
   {
@@ -7615,13 +7615,13 @@
    "nombre": "Sociedad Europea de Cardiología",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "FRA",
+   "pais_iso3": "BEL",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q1376977",
    "sede": {
-    "lat": 43.6222,
-    "lon": 7.05,
-    "ciudad": "Sophia Antípolis"
+    "lat": 50.8467,
+    "lon": 4.3517,
+    "ciudad": "Bruselas"
    },
    "indices": [],
    "personas": [],
@@ -8231,9 +8231,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q141130987",
    "sede": {
-    "lat": 47.4606,
-    "lon": 18.9578,
-    "ciudad": "Budaörs"
+    "lat": 47.4983,
+    "lon": 19.0408,
+    "ciudad": "Budapest"
    },
    "indices": [],
    "personas": [],
@@ -13537,9 +13537,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q192177",
    "sede": {
-    "lat": 41.3884,
-    "lon": 2.117,
-    "ciudad": "Palacio Real de Pedralbes"
+    "lat": 41.3825,
+    "lon": 2.1769,
+    "ciudad": "Barcelona"
    },
    "indices": [],
    "personas": [],
@@ -19196,13 +19196,13 @@
    "nombre": "International Association of Ultrarunners",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "GBR",
+   "pais_iso3": "MCO",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q3081913",
    "sede": {
-    "lat": 51.5072,
-    "lon": -0.1275,
-    "ciudad": "Londres"
+    "lat": 43.731,
+    "lon": 7.4248,
+    "ciudad": "Ciudad de Mónaco"
    },
    "indices": [],
    "personas": [],
@@ -22860,9 +22860,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q4689766",
    "sede": {
-    "lat": 30.1333,
-    "lon": 31.3,
-    "ciudad": "Heliópolis"
+    "lat": 30.0444,
+    "lon": 31.2358,
+    "ciudad": "El Cairo"
    },
    "indices": [],
    "personas": [],
@@ -22892,13 +22892,13 @@
    "nombre": "African Wildlife Foundation",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "KEN",
+   "pais_iso3": "UGA",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q4689959",
    "sede": {
-    "lat": -1.2864,
-    "lon": 36.8172,
-    "ciudad": "Nairobi"
+    "lat": 1.28,
+    "lon": 32.39,
+    "ciudad": "Uganda"
    },
    "indices": [],
    "personas": [],
@@ -29860,9 +29860,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q699152",
    "sede": {
-    "lat": 48.2347,
-    "lon": 16.4169,
-    "ciudad": "Vienna International Centre"
+    "lat": 48.2083,
+    "lon": 16.3725,
+    "ciudad": "Viena"
    },
    "indices": [],
    "personas": [],
@@ -30108,9 +30108,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q7100663",
    "sede": {
-    "lat": 50.4353,
-    "lon": -3.5625,
-    "ciudad": "Paignton"
+    "lat": 51.5072,
+    "lon": -0.1275,
+    "ciudad": "Londres"
    },
    "indices": [],
    "personas": [],
@@ -30486,9 +30486,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q731200",
    "sede": {
-    "lat": 48.5343,
-    "lon": -123.0171,
-    "ciudad": "Friday Harbor"
+    "lat": 47.5,
+    "lon": -120.5,
+    "ciudad": "Washington"
    },
    "indices": [],
    "personas": [],
@@ -32408,9 +32408,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q826700",
    "sede": {
-    "lat": 48.8544,
-    "lon": 2.2933,
-    "ciudad": "Carré Suffren"
+    "lat": 48.8567,
+    "lon": 2.3522,
+    "ciudad": "París"
    },
    "indices": [],
    "personas": [],
@@ -45517,8 +45517,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q20423278",
-    "Q127998"
+    "Q127998",
+    "Q20423278"
    ],
    "fuente": "wikidata",
    "url_fuente": null
