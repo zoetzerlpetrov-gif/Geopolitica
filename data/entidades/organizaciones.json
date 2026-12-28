@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-28T14:42:16Z",
+ "generado_utc": "2026-12-28T15:31:24Z",
  "fuente": "Wikidata (CC0)",
  "registros": [
   {
@@ -5967,9 +5967,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q127981543",
    "sede": {
-    "lat": -6.1619,
-    "lon": 106.857,
-    "ciudad": "Kemayoran"
+    "lat": -6.17,
+    "lon": 106.82,
+    "ciudad": "Yakarta Central"
    },
    "indices": [],
    "personas": [],
@@ -12295,9 +12295,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q176815",
    "sede": {
-    "lat": 46.2333,
-    "lon": 6.1167,
-    "ciudad": "Grand-Saconnex"
+    "lat": 46.2,
+    "lon": 6.15,
+    "ciudad": "Ginebra"
    },
    "indices": [],
    "personas": [],
@@ -16496,9 +16496,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q2534166",
    "sede": {
-    "lat": 51.4995,
-    "lon": -0.1333,
-    "ciudad": "Westminster"
+    "lat": 51.5072,
+    "lon": -0.1275,
+    "ciudad": "Londres"
    },
    "indices": [],
    "personas": [],
@@ -17738,9 +17738,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q283639",
    "sede": {
-    "lat": 46.2333,
-    "lon": 6.1167,
-    "ciudad": "Grand-Saconnex"
+    "lat": 46.218,
+    "lon": 6.166,
+    "ciudad": "Ginebra"
    },
    "indices": [],
    "personas": [],
@@ -22694,13 +22694,13 @@
    "nombre": "Unión Europea",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "FRA",
+   "pais_iso3": "LUX",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q458",
    "sede": {
-    "lat": 48.5733,
-    "lon": 7.7522,
-    "ciudad": "Estrasburgo"
+    "lat": 49.6114,
+    "lon": 6.13,
+    "ciudad": "Luxemburgo"
    },
    "indices": [],
    "personas": [],
@@ -22892,13 +22892,13 @@
    "nombre": "African Wildlife Foundation",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "KEN",
+   "pais_iso3": "UGA",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q4689959",
    "sede": {
-    "lat": -1.2864,
-    "lon": 36.8172,
-    "ciudad": "Nairobi"
+    "lat": 1.28,
+    "lon": 32.39,
+    "ciudad": "Uganda"
    },
    "indices": [],
    "personas": [],
@@ -30486,9 +30486,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q731200",
    "sede": {
-    "lat": 48.5343,
-    "lon": -123.0171,
-    "ciudad": "Friday Harbor"
+    "lat": 47.5,
+    "lon": -120.5,
+    "ciudad": "Washington"
    },
    "indices": [],
    "personas": [],
@@ -31354,13 +31354,13 @@
    "nombre": "Intelsat",
    "subtipo": "organismos_internacionales",
    "sector": null,
-   "pais_iso3": "BMU",
+   "pais_iso3": "LUX",
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q778126",
    "sede": {
-    "lat": 32.295,
-    "lon": -64.7831,
-    "ciudad": "Hamilton"
+    "lat": 49.6114,
+    "lon": 6.13,
+    "ciudad": "Luxemburgo"
    },
    "indices": [],
    "personas": [],
@@ -42680,9 +42680,9 @@
    "lei": null,
    "wikidata": "https://www.wikidata.org/wiki/Q939743",
    "sede": {
-    "lat": 48.595,
+    "lat": 48.5949,
     "lon": 7.7719,
-    "ciudad": "Palacio de Europa"
+    "ciudad": "Consejo de Europa"
    },
    "indices": [],
    "personas": [],
@@ -45517,8 +45517,8 @@
    "sede": null,
    "indices": [],
    "personas": [
-    "Q20423278",
-    "Q127998"
+    "Q127998",
+    "Q20423278"
    ],
    "fuente": "wikidata",
    "url_fuente": null

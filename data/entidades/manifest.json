@@ -1,10 +1,10 @@
 {
- "generado_utc": "2026-12-28T14:42:16Z",
+ "generado_utc": "2026-12-28T15:31:24Z",
  "pasos": {
   "jefes": {
    "estado": "ok",
    "registros": 343,
-   "segundos": 1
+   "segundos": 0
   },
   "organismos": {
    "estado": "ok",
@@ -14,7 +14,7 @@
   "organismos_amplio": {
    "estado": "ok",
    "registros": 1427,
-   "segundos": 1
+   "segundos": 2
   },
   "bolsas": {
    "estado": "ok",
@@ -32,11 +32,11 @@
    "archivo": "data/entidades/organismos.geojson",
    "formato": "geojson",
    "objetos": 2199,
-   "bytes": 536580,
+   "bytes": 536540,
    "fuente": "wikidata",
    "estado": "ok",
    "error": null,
-   "actualizado_utc": "2026-12-28T14:42:16Z"
+   "actualizado_utc": "2026-12-28T15:31:24Z"
   }
  }
 }
