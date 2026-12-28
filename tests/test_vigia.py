@@ -66,3 +66,18 @@ def test_autoauditoria_nuevas_verificaciones():
     assert A.datos_personales_publicos(cfg)["estado"] == "cumple"
     ejemplo = "APP" + "_USR-" + "1" * 16 + "-111111-abc"   # armado en partes para que el propio detector no lo marque aquí
     assert A.PATRONES_SECRETO.search(f"token {ejemplo}")
+
+
+def test_flujos_que_suben_a_main_firman_como_github_actions_bot():
+    """28-dic-2026: «entidades.yml» firmaba con actions@users.noreply.github.com; GitHub lo asocia a la cuenta «actions»
+    (ajena) y el vigía dio alerta por un commit legítimo. Los flujos que suben a la rama del evento (main) deben firmar
+    con la identidad oficial, que el vigía permite."""
+    import glob
+    import re as _re
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    for ruta in glob.glob(os.path.join(raiz, ".github", "workflows", "*.yml")):
+        texto = open(ruta, encoding="utf-8").read()
+        if _re.search(r'git push[^\n]*HEAD:\$\{GITHUB_REF', texto):
+            assert "41898282+github-actions[bot]@users.noreply.github.com" in texto, ruta
+            assert "actions@users.noreply.github.com\"" not in texto.replace("41898282+github-actions[bot]@users.noreply.github.com\"", ""), ruta
+    assert "github-actions[bot]" in V.AUTORES
