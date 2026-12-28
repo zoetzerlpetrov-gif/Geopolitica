@@ -1,14 +1,14 @@
 {
- "generado_utc": "2026-12-27T19:10:29Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-28T10:19:30Z",
+ "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 99,
-  "federal": 95,
+  "en_curso": 100,
+  "federal": 96,
   "estatal": 4,
   "publicadas": 4,
   "alta_probabilidad": 42,
   "por_sector": {
-   "sin sector": 75,
+   "sin sector": 76,
    "manufactura_immex": 9,
    "seguros": 8,
    "hidrocarburos": 6,
@@ -30,11 +30,11 @@
    "telecom_internet": 8,
    "medio_ambiente": 8,
    "migracion": 6,
+   "animales": 5,
    "cultura_deporte": 5,
    "agua": 5,
    "empresas": 5,
    "transporte": 5,
-   "animales": 4,
    "educacion": 4,
    "seguridad_justicia": 4,
    "mujeres_igualdad": 4,
@@ -178,6 +178,92 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:541a719d8cb1",
+   "detectado": "2026-11-19",
+   "actualizado": "2026-12-28",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Nueva Ley de Bienestar Animal: estos son los cambios tras el reconocimiento de toda la fauna como seres sintientes",
+   "url": "https://oem.com.mx/elsoldemexico/mexico/nueva-ley-de-bienestar-animal-estos-son-los-cambios-tras-el-reconocimiento-de-toda-la-fauna-como-seres-sintientes-33218729",
+   "medio": "El Sol de México",
+   "leyes": [],
+   "sectores": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Nueva Ley de Bienestar Animal: estos son los cambios tras el reconocimiento de toda la fauna como seres sintientes",
+     "u": "https://oem.com.mx/elsoldemexico/mexico/nueva-ley-de-bienestar-animal-estos-son-los-cambios-tras-el-reconocimiento-de-toda-la-fauna-como-seres-sintientes-33218729",
+     "m": "El Sol de México",
+     "f": "2026-11-19"
+    },
+    {
+     "t": "Buscan armonizar la nueva ley de bienestar animal",
+     "u": "https://www.cuartopoder.mx/chiapas/buscan-armonizar-la-nueva-ley-de-bienestar-animal/599275",
+     "m": "cuartopoder.mx",
+     "f": "2026-11-25"
+    },
+    {
+     "t": "Arresto o multas de hasta 234 mil 620 pesos: qué dice la nueva Ley de Bienestar Animal en México",
+     "u": "https://www.infobae.com/mexico/2026/12/23/arresto-o-multas-de-hasta-234-mil-620-pesos-que-dice-la-nueva-ley-de-bienestar-animal-en-mexico/",
+     "m": "Infobae México",
+     "f": "2026-12-23"
+    },
+    {
+     "t": "Nueva Ley de Bienestar Animal: ¿qué cambia en la protección de las mascotas en México?",
+     "u": "https://www.razon.com.mx/mexico/2026/12/08/nueva-ley-de-bienestar-animal-que-cambia-en-la-proteccion-de-las-mascotas-en-mexico/",
+     "m": "razon.com.mx",
+     "f": "2026-12-28"
+    }
+   ],
+   "temas": [
+    "animales"
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2026-12",
+    "2027-08"
+   ],
+   "leyes_ids": []
+  },
+  {
+   "id": "AG:1d22987de8bb",
+   "detectado": "2026-12-27",
+   "actualizado": "2026-12-27",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Establece nueva ley obligaciones para tutores de mascotas - Quadratín",
+   "url": "https://morelos.quadratin.com.mx/establece-nueva-ley-obligaciones-para-tutores-de-mascotas/",
+   "medio": "quadratin.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "animales"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Establece nueva ley obligaciones para tutores de mascotas - Quadratín",
+     "u": "https://morelos.quadratin.com.mx/establece-nueva-ley-obligaciones-para-tutores-de-mascotas/",
+     "m": "quadratin.com.mx",
+     "f": "2026-12-27"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
   {
    "id": "AG:405a92a664a0",
    "detectado": "2026-12-14",
@@ -522,52 +608,6 @@
     "2026-12",
     "2026-12"
    ]
-  },
-  {
-   "id": "AG:541a719d8cb1",
-   "detectado": "2026-11-19",
-   "actualizado": "2026-12-23",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "anunciada",
-   "etapa_nombre": "Ley o reforma nueva en discusión pública",
-   "probabilidad": 0.45,
-   "horizonte_meses": "1–9",
-   "titulo": "Nueva Ley de Bienestar Animal: estos son los cambios tras el reconocimiento de toda la fauna como seres sintientes",
-   "url": "https://oem.com.mx/elsoldemexico/mexico/nueva-ley-de-bienestar-animal-estos-son-los-cambios-tras-el-reconocimiento-de-toda-la-fauna-como-seres-sintientes-33218729",
-   "medio": "El Sol de México",
-   "leyes": [],
-   "sectores": [],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Nueva Ley de Bienestar Animal: estos son los cambios tras el reconocimiento de toda la fauna como seres sintientes",
-     "u": "https://oem.com.mx/elsoldemexico/mexico/nueva-ley-de-bienestar-animal-estos-son-los-cambios-tras-el-reconocimiento-de-toda-la-fauna-como-seres-sintientes-33218729",
-     "m": "El Sol de México",
-     "f": "2026-11-19"
-    },
-    {
-     "t": "Buscan armonizar la nueva ley de bienestar animal",
-     "u": "https://www.cuartopoder.mx/chiapas/buscan-armonizar-la-nueva-ley-de-bienestar-animal/599275",
-     "m": "cuartopoder.mx",
-     "f": "2026-11-25"
-    },
-    {
-     "t": "Arresto o multas de hasta 234 mil 620 pesos: qué dice la nueva Ley de Bienestar Animal en México",
-     "u": "https://www.infobae.com/mexico/2026/12/23/arresto-o-multas-de-hasta-234-mil-620-pesos-que-dice-la-nueva-ley-de-bienestar-animal-en-mexico/",
-     "m": "Infobae México",
-     "f": "2026-12-23"
-    }
-   ],
-   "temas": [
-    "animales"
-   ],
-   "confirmacion": "varios medios",
-   "ventana": [
-    "2026-12",
-    "2027-08"
-   ],
-   "leyes_ids": []
   },
   {
    "id": "AG:b308cd0afdda",
