@@ -81,3 +81,16 @@ def test_flujos_que_suben_a_main_firman_como_github_actions_bot():
             assert "41898282+github-actions[bot]@users.noreply.github.com" in texto, ruta
             assert "actions@users.noreply.github.com\"" not in texto.replace("41898282+github-actions[bot]@users.noreply.github.com\"", ""), ruta
     assert "github-actions[bot]" in V.AUTORES
+
+
+def test_flujos_que_suben_a_su_rama_no_corren_en_pruebas_ni_uat():
+    """28-dic-2026: al sincronizar pruebas y uat con main, «entidades.yml» corrió en esas ramas y les subió datos; ya no
+    se podían igualar con main sin forzar. Un flujo con «push» que sube commits a su propia rama debe ignorarlas."""
+    import glob
+    import re as _re
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    for ruta in glob.glob(os.path.join(raiz, ".github", "workflows", "*.yml")):
+        texto = open(ruta, encoding="utf-8").read()
+        if _re.search(r'git push[^\n]*HEAD:\$\{GITHUB_REF', texto) and _re.search(r"(?m)^  push:", texto):
+            ignora = _re.search(r"branches-ignore:\s*\[([^\]]*)\]", texto)
+            assert ignora and {"main", "pruebas", "uat"} <= {x.strip() for x in ignora.group(1).split(",")}, ruta
