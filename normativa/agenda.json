@@ -1,6 +1,6 @@
 {
- "generado_utc": "2026-12-29T10:02:30Z",
- "agregadas_hoy": 1,
+ "generado_utc": "2026-12-29T21:36:07Z",
+ "agregadas_hoy": 0,
  "resumen": {
   "en_curso": 102,
   "federal": 98,
@@ -179,6 +179,46 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:d5f3532b1794",
+   "detectado": "2026-12-10",
+   "actualizado": "2026-12-29",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "anunciada",
+   "etapa_nombre": "Ley o reforma nueva en discusión pública",
+   "probabilidad": 0.45,
+   "horizonte_meses": "1–9",
+   "titulo": "Nueva Ley Catastral 2027: quiénes pagarían más predial – Publimetro México",
+   "url": "https://www.publimetro.com.mx/nacional/2026/12/10/nueva-ley-catastral-predial-2027/",
+   "medio": "publimetro.com.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [],
+   "temas": [
+    "vivienda"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Nueva Ley Catastral 2027: quiénes pagarían más predial – Publimetro México",
+     "u": "https://www.publimetro.com.mx/nacional/2026/12/10/nueva-ley-catastral-predial-2027/",
+     "m": "publimetro.com.mx",
+     "f": "2026-12-10"
+    },
+    {
+     "t": "La nueva Ley Catastral en México traerá cambios en casas, terrenos y predial en 2027: así impactará a propietarios",
+     "u": "https://politica.expansion.mx/mexico/2026/12/29/cambios-predial-2027-nueva-ley-catastral-mexico",
+     "m": "Expansión Política",
+     "f": "2026-12-29"
+    }
+   ],
+   "confirmacion": "varios medios",
+   "ventana": [
+    "2027-01",
+    "2027-09"
+   ]
+  },
   {
    "id": "AG:91827a9d58e0",
    "detectado": "2026-12-29",
@@ -2224,40 +2264,6 @@
      "t": "Avanza nueva ley ambiental en San Lázaro",
      "u": "https://www.eleconomista.com.mx/politica/avanza-nueva-ley-ambiental-san-lazaro-20261210-848290.html",
      "m": "El Economista",
-     "f": "2026-12-10"
-    }
-   ],
-   "confirmacion": "un solo medio (sin confirmar)",
-   "ventana": [
-    "2027-01",
-    "2027-09"
-   ]
-  },
-  {
-   "id": "AG:d5f3532b1794",
-   "detectado": "2026-12-10",
-   "actualizado": "2026-12-10",
-   "fuente": "Monitor de noticias (titular)",
-   "ambito": "federal",
-   "etapa": "anunciada",
-   "etapa_nombre": "Ley o reforma nueva en discusión pública",
-   "probabilidad": 0.45,
-   "horizonte_meses": "1–9",
-   "titulo": "Nueva Ley Catastral 2027: quiénes pagarían más predial – Publimetro México",
-   "url": "https://www.publimetro.com.mx/nacional/2026/12/10/nueva-ley-catastral-predial-2027/",
-   "medio": "publimetro.com.mx",
-   "leyes": [],
-   "leyes_ids": [],
-   "sectores": [],
-   "temas": [
-    "vivienda"
-   ],
-   "estado": "en curso",
-   "notas": [
-    {
-     "t": "Nueva Ley Catastral 2027: quiénes pagarían más predial – Publimetro México",
-     "u": "https://www.publimetro.com.mx/nacional/2026/12/10/nueva-ley-catastral-predial-2027/",
-     "m": "publimetro.com.mx",
      "f": "2026-12-10"
     }
    ],
