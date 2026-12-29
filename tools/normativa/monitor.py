@@ -197,6 +197,10 @@ def indice(cats, claves):
 
 
 def _contiene(texto, clave):
+    # Números de leyes rusas («7-фз»): con letras cirílicas no entraban a la regla de abajo y «477-фз» contenía «7-фз»
+    # (29-dic-2026: decenas de leyes rusas quedaron ligadas a «Residuos mineros» y al sector minería).
+    if re.fullmatch(r"\d+-фз", clave):
+        return re.search(rf"(?<![\w-]){re.escape(clave)}(?![\w])", texto) is not None
     if re.fullmatch(r"[a-z0-9\-./ ]+", clave) and (len(clave) <= 5 or " " not in clave):
         return re.search(rf"(?<![\w]){re.escape(clave)}(?![\w])", texto) is not None
     return clave in texto

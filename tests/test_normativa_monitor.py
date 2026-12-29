@@ -101,3 +101,12 @@ def test_fuente_bloqueada_por_robots(tmp_path):
     M.construir(str(tmp_path), ahora=AHORA, leer=leer_falso, permitido=lambda u: "federalregister" not in u, dof={"dias": {}}, fuentes=fuentes_prueba(), pausa=0)
     est = json.load(open(tmp_path / "estado.json", encoding="utf-8"))
     assert est["fuentes"]["USA"]["ok"] is False and "robots" in est["fuentes"]["USA"]["error"]
+
+
+def test_numero_de_ley_rusa_completo():
+    """29-dic-2026: «№ 477-ФЗ» (ley de publicidad) quedó ligada a la ficha «7-FZ» (residuos mineros) porque la clave
+    cirílica «7-фз» se buscaba como subcadena."""
+    assert not M._contiene("федеральный закон от 28.12.2026 № 477-фз о рекламе", "7-фз")
+    assert not M._contiene("закон № 489-фз", "89-фз")
+    assert M._contiene("федеральный закон от 10.01.2002 № 7-фз об охране окружающей среды", "7-фз")
+    assert M._contiene("закон № 89-фз «об отходах»", "89-фз")
