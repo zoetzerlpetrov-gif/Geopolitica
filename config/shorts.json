@@ -167,6 +167,7 @@
     "prevencion"
    ],
    "icono": "🛡️",
+   "excluye": "\\b(viol[oóa]\\w*|violaci\\w+|abuso sexual|muere|murio|asesin\\w*|homicidio|feminicidio|cadaver|balacera|secuestr\\w*)\\b",
    "requiere": "\\b(ciber\\w*|hacke\\w*|hackers?|malware|ransomware|phishing|smishing|vishing|virus informatico|filtraci\\w+|datos personales|contrasenas?|estafas? (digital\\w*|telefonic\\w*|en linea|virtual\\w*)|fraudes? (digital\\w*|en linea|cibernetic\\w*|bancari\\w*|telefonic\\w*)|banca (digital|en linea|movil)|suplant\\w*|whatsapp|sms|correos? electronicos?|enlaces?|apps?|aplicaci\\w+|internet|en linea|online|deepfakes?|inteligencia artificial|ia|cuentas? bancarias?|tarjetas?|clonaci\\w+|spoofing|cyber\\w*|data breach|scam\\w*|hack\\w*)\\b"
   },
   {
