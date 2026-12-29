@@ -1,9 +1,9 @@
 {
- "generado_utc": "2026-12-28T23:58:32Z",
+ "generado_utc": "2026-12-29T10:02:30Z",
  "agregadas_hoy": 1,
  "resumen": {
-  "en_curso": 101,
-  "federal": 97,
+  "en_curso": 102,
+  "federal": 98,
   "estatal": 4,
   "publicadas": 4,
   "alta_probabilidad": 42,
@@ -15,6 +15,7 @@
    "energia_electrica": 5,
    "automotriz": 3,
    "comercio_minorista": 2,
+   "telecom": 1,
    "farmaceutico": 1,
    "construccion": 1,
    "aeronautico": 1,
@@ -22,7 +23,7 @@
    "transporte_pasajeros": 1
   },
   "por_tema": {
-   "otros": 34,
+   "otros": 35,
    "trabajo": 10,
    "salud": 9,
    "energia": 9,
@@ -178,6 +179,40 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:91827a9d58e0",
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29",
+   "fuente": "Monitor de noticias (titular)",
+   "ambito": "federal",
+   "etapa": "iniciativa",
+   "etapa_nombre": "Iniciativa presentada",
+   "probabilidad": 0.15,
+   "horizonte_meses": "3–18",
+   "titulo": "Impulsa diputado Andrés Villegas iniciativa para expedir la Ley de Atención e Inclusión del Espectro Autista en Puebla",
+   "url": "https://sintesis.mx/2026/12/28/impulsa-diputado-andres-villegas-iniciativa-para-expedir-la-ley-de-atencion-e-inclusion-del-espectro-autista-en-puebla/",
+   "medio": "sintesis.mx",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "telecom"
+   ],
+   "temas": [],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Impulsa diputado Andrés Villegas iniciativa para expedir la Ley de Atención e Inclusión del Espectro Autista en Puebla",
+     "u": "https://sintesis.mx/2026/12/28/impulsa-diputado-andres-villegas-iniciativa-para-expedir-la-ley-de-atencion-e-inclusion-del-espectro-autista-en-puebla/",
+     "m": "sintesis.mx",
+     "f": "2026-12-29"
+    }
+   ],
+   "confirmacion": "un solo medio (sin confirmar)",
+   "ventana": [
+    "2027-03",
+    "2028-06"
+   ]
+  },
   {
    "id": "AG:541a719d8cb1",
    "detectado": "2026-11-19",
