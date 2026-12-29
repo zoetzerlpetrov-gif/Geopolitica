@@ -487,6 +487,9 @@ def test_temas_ligeros_y_ciber_descartan_notas_de_otro_tema():
              ("cultura", "México será invitado de honor en la Feria del Libro de Guatemala 2027", True),
              ("ciberseguridad", "Detenidos 5 miembros de organización especializada en robos con fuerza, hurtos y estafa, uno en Toledo", False),
              ("ciberseguridad", "Casos de robos y estafas a través de la banca digital suben en 129%", True),
+             # 29-dic-2026: «Que no te estafen» leyó una nota de un delito violento (suplantó la identidad de su hermano).
+             ("ciberseguridad", "Muere dominicano que violó menor y hermano al que suplantó", False),
+             ("ciberseguridad", "La DGT alerta de fraude por correo y SMS sobre multas", True),
              # 14-dic-2026: «Espectáculos» leyó un premio de turismo del vino y una contratación en una empresa.
              ("espectaculos", "Baja California gana premio de turismo del vino en FIBEGA Awards 2026", False),
              ("espectaculos", "Breakaway contrata a Piper Heitzler como jefa de ingresos", False),
