@@ -1,20 +1,20 @@
 {
- "generado_utc": "2026-12-30T09:51:15Z",
- "agregadas_hoy": 0,
+ "generado_utc": "2026-12-30T20:55:39Z",
+ "agregadas_hoy": 5,
  "resumen": {
-  "en_curso": 102,
-  "federal": 98,
+  "en_curso": 107,
+  "federal": 103,
   "estatal": 4,
   "publicadas": 4,
-  "alta_probabilidad": 42,
+  "alta_probabilidad": 47,
   "por_sector": {
    "sin sector": 77,
-   "manufactura_immex": 9,
+   "manufactura_immex": 14,
    "seguros": 8,
-   "hidrocarburos": 6,
-   "energia_electrica": 5,
-   "automotriz": 3,
-   "comercio_minorista": 2,
+   "hidrocarburos": 7,
+   "energia_electrica": 6,
+   "automotriz": 5,
+   "comercio_minorista": 4,
    "telecom": 1,
    "farmaceutico": 1,
    "construccion": 1,
@@ -24,18 +24,18 @@
   },
   "por_tema": {
    "otros": 35,
+   "salud": 12,
+   "energia": 11,
    "trabajo": 10,
-   "salud": 9,
-   "energia": 9,
    "vivienda": 8,
    "telecom_internet": 8,
    "medio_ambiente": 8,
+   "empresas": 7,
+   "transporte": 7,
    "migracion": 6,
    "animales": 5,
    "cultura_deporte": 5,
    "agua": 5,
-   "empresas": 5,
-   "transporte": 5,
    "educacion": 4,
    "seguridad_justicia": 4,
    "mujeres_igualdad": 4,
@@ -179,6 +179,196 @@
   "outsourcing_servicios_especializados": "Servicios especializados (subcontratación) y agencias de colocación"
  },
  "senales": [
+  {
+   "id": "AG:41d6b0441215",
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "fuente": "Diario Oficial de la Federación (sumario)",
+   "ambito": "federal",
+   "etapa": "consulta",
+   "etapa_nombre": "Proyecto en consulta pública",
+   "probabilidad": 0.75,
+   "horizonte_meses": "1–6",
+   "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-048-SE-2026, Instrumentos de medición-Equipos registradores de tiempo-Requisitos de control metrológico, especificaciones metrológicas y métodos de prueba (cancelará a la NOM-048-SCFI- 1997).",
+   "url": "https://dof.gob.mx/index.php?year=2026&month=12&day=30",
+   "medio": "DOF",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "comercio_minorista",
+    "manufactura_immex"
+   ],
+   "temas": [
+    "empresas",
+    "salud"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-048-SE-2026, Instrumentos de medición-Equipos registradores de tiempo-Requisitos de control metrológico, especificaciones metrológicas y métodos de prueba (cancelará a la NOM-048-SCFI- 1997).",
+     "u": "https://dof.gob.mx/index.php?year=2026&month=12&day=30",
+     "m": "DOF",
+     "f": "2026-12-30"
+    }
+   ],
+   "confirmacion": "oficial (DOF)",
+   "ventana": [
+    "2027-01",
+    "2027-06"
+   ]
+  },
+  {
+   "id": "AG:2c5c4f6fb070",
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "fuente": "Diario Oficial de la Federación (sumario)",
+   "ambito": "federal",
+   "etapa": "consulta",
+   "etapa_nombre": "Proyecto en consulta pública",
+   "probabilidad": 0.75,
+   "horizonte_meses": "1–6",
+   "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-071-SE-2026, Prácticas comerciales-Atención médica por cobro directo (cancelará a la NOM- 071-SCFI-2008).",
+   "url": "https://dof.gob.mx/index.php?year=2026&month=12&day=30",
+   "medio": "DOF",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "manufactura_immex"
+   ],
+   "temas": [
+    "salud"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-071-SE-2026, Prácticas comerciales-Atención médica por cobro directo (cancelará a la NOM- 071-SCFI-2008).",
+     "u": "https://dof.gob.mx/index.php?year=2026&month=12&day=30",
+     "m": "DOF",
+     "f": "2026-12-30"
+    }
+   ],
+   "confirmacion": "oficial (DOF)",
+   "ventana": [
+    "2027-01",
+    "2027-06"
+   ]
+  },
+  {
+   "id": "AG:06928e0e7fce",
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "fuente": "Diario Oficial de la Federación (sumario)",
+   "ambito": "federal",
+   "etapa": "consulta",
+   "etapa_nombre": "Proyecto en consulta pública",
+   "probabilidad": 0.75,
+   "horizonte_meses": "1–6",
+   "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-122-SE-2026, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados (cancela a la NOM-122-SCFI-2010).",
+   "url": "https://dof.gob.mx/index.php?year=2026&month=12&day=30",
+   "medio": "DOF",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "automotriz",
+    "comercio_minorista",
+    "manufactura_immex"
+   ],
+   "temas": [
+    "empresas",
+    "transporte"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-122-SE-2026, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados (cancela a la NOM-122-SCFI-2010).",
+     "u": "https://dof.gob.mx/index.php?year=2026&month=12&day=30",
+     "m": "DOF",
+     "f": "2026-12-30"
+    }
+   ],
+   "confirmacion": "oficial (DOF)",
+   "ventana": [
+    "2027-01",
+    "2027-06"
+   ]
+  },
+  {
+   "id": "AG:1e060e304a44",
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "fuente": "Diario Oficial de la Federación (sumario)",
+   "ambito": "federal",
+   "etapa": "consulta",
+   "etapa_nombre": "Proyecto en consulta pública",
+   "probabilidad": 0.75,
+   "horizonte_meses": "1–6",
+   "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-268-SE-2026, Electromovilidad-Vehículos eléctricos de baja y mediana velocidad-Requisitos de seguridad: especificaciones técnicas y dispositivos de seguridad.",
+   "url": "https://dof.gob.mx/index.php?year=2026&month=12&day=30",
+   "medio": "DOF",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "automotriz",
+    "energia_electrica",
+    "manufactura_immex"
+   ],
+   "temas": [
+    "energia",
+    "transporte"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-268-SE-2026, Electromovilidad-Vehículos eléctricos de baja y mediana velocidad-Requisitos de seguridad: especificaciones técnicas y dispositivos de seguridad.",
+     "u": "https://dof.gob.mx/index.php?year=2026&month=12&day=30",
+     "m": "DOF",
+     "f": "2026-12-30"
+    }
+   ],
+   "confirmacion": "oficial (DOF)",
+   "ventana": [
+    "2027-01",
+    "2027-06"
+   ]
+  },
+  {
+   "id": "AG:ae00ace6c900",
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "fuente": "Diario Oficial de la Federación (sumario)",
+   "ambito": "federal",
+   "etapa": "consulta",
+   "etapa_nombre": "Proyecto en consulta pública",
+   "probabilidad": 0.75,
+   "horizonte_meses": "1–6",
+   "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-269-SE-2026, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto volumétrico máximo de 250 L/min-Especificaciones, métodos de prueba, inspección y verificación (canc",
+   "url": "https://dof.gob.mx/index.php?year=2026&month=12&day=30",
+   "medio": "DOF",
+   "leyes": [],
+   "leyes_ids": [],
+   "sectores": [
+    "hidrocarburos",
+    "manufactura_immex"
+   ],
+   "temas": [
+    "salud",
+    "energia"
+   ],
+   "estado": "en curso",
+   "notas": [
+    {
+     "t": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-269-SE-2026, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto volumétrico máximo de 250 L/min-Especificaciones, métodos de prueba, inspección y verificación (canc",
+     "u": "https://dof.gob.mx/index.php?year=2026&month=12&day=30",
+     "m": "DOF",
+     "f": "2026-12-30"
+    }
+   ],
+   "confirmacion": "oficial (DOF)",
+   "ventana": [
+    "2027-01",
+    "2027-06"
+   ]
+  },
   {
    "id": "AG:d5f3532b1794",
    "detectado": "2026-12-10",
