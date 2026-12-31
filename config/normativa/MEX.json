@@ -1631,18 +1631,19 @@
       "leyes": [
         {
           "id": "lgeepa",
-          "nombre": "Ley General del Equilibrio Ecológico y la Protección al Ambiente",
+          "nombre": "Ley General de Protección Ecológica y Justicia Ambiental (expedida en el DOF el 2026-12-30; abroga la Ley General del Equilibrio Ecológico y la Protección al Ambiente, LGEEPA)",
           "sigla": "LGEEPA",
           "tipo": "ley",
           "autoridad": "SEMARNAT; PROFEPA; ASEA para hidrocarburos",
           "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGEEPA.pdf",
-          "ultima_reforma": "2026-12-22 (decreto DOF 22-12-2026 que expide la Ley General de Bienestar Animal y reforma la LGEEPA; verificar artículos) · antes 2026-01-19",
+          "ultima_reforma": "2026-12-30 (nueva ley que abroga la LGEEPA; entrada en vigor, transitorios y artículos equivalentes por verificar) · LGEEPA: última reforma 2026-12-22",
           "aplica": "Obras y actividades de jurisdicción federal; fuentes fijas de emisiones federales; la regulación local aplica al resto.",
           "obligaciones": [
             "Obtener autorización de impacto ambiental (MIA) antes de iniciar las obras o actividades del art. 28.",
             "Tramitar la Licencia Ambiental Única o licencia de funcionamiento para fuentes fijas de jurisdicción federal (art. 111 Bis).",
             "Presentar la Cédula de Operación Anual (COA) para el Registro de Emisiones y Transferencia de Contaminantes.",
-            "Cumplir los términos y condicionantes de las autorizaciones e informar su seguimiento."
+            "Cumplir los términos y condicionantes de las autorizaciones e informar su seguimiento.",
+            "Verificar: las obligaciones de esta ficha vienen de la LGEEPA abrogada el 2026-12-30; confirmar sus equivalentes (artículos, trámites y plazos) y los transitorios en la nueva Ley General de Protección Ecológica y Justicia Ambiental."
           ],
           "tramites": [
             {
