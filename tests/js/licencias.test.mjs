@@ -138,3 +138,14 @@ test("enlaces mezclados o pegados dos veces siguen llevando a la vista de pago y
   assert.equal(vistaActual("?vista=admin", undefined), "completa");
   assert.equal(vistaActual("?q=vista=pago", undefined), "completa");
 });
+
+test("En movimiento no nombra los buques donde son solo de administración (30-dic-2026)", async () => {
+  const L = await import("../../js/licencias.js");
+  const admin = L.textosMovimiento();
+  assert.equal(admin.titulo, "Aviones, barcos y satélites");
+  assert.match(admin.nota, /^Aeronaves y buques:/);
+  const pago = L.textosMovimiento(new Set(["buques"]));
+  assert.equal(pago.titulo, "Aviones y satélites");
+  assert.doesNotMatch(`${pago.titulo} ${pago.nota} ${pago.tutorial}`, /buque|barco/i);
+  assert.equal(pago.tutorial, "Aviones (ADS-B) y satélites (órbitas calculadas)");
+});

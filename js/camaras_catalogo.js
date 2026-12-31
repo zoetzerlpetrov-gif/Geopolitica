@@ -1,7 +1,7 @@
 import { htmlFichaCamara, rellenarCamaraSingapur } from './capas.js?v=146';
 import { iniciarPreviewsCamaras } from './camaras_preview.js';
 import { iniciarCamarasVideo } from './camaras_video.js';
-import { camaraParaVistaComercial } from './licencias.js?v=146';
+import { camaraParaVistaComercial } from './licencias.js?v=147';
 
 export function tienePreviewCamara(p) {
   return Boolean((Array.isArray(p.imgs) && p.imgs.length) || p.hls || p.mp4 || p.embed || p.yt || p.sg);

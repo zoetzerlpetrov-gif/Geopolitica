@@ -159,3 +159,16 @@ export function familiasPago(familias, r) {
 /** Subtipos de una categoría en movimiento que se pueden mostrar (satélites: fuentes aprobadas y acceso expreso a las efemérides públicas del operador). */
 // Acceso a los datos públicos del operador solicitado por administración; no cambia la verificación de licencia de otras fuentes.
 export const subtiposPago = (subtipos, r) => subtipos.filter((s) => !s.fuente || r.fuenteOk(s.fuente) || (s.fuente === "spacex_public" && s.acceso_publico_operador === true));
+
+
+/** Textos del bloque «En movimiento» según lo que el plan puede ver. Los buques son solo de administración
+ *  (comercial_licencias.json → movimiento_solo_admin): en la versión de pago no se nombran (pedido del 30-dic-2026). */
+export function textosMovimiento(ocultos = new Set()) {
+  const aviones = !ocultos.has("aeronaves"), barcos = !ocultos.has("buques");
+  const partes = [aviones && "Aviones", barcos && "barcos", "satélites"].filter(Boolean);
+  const titulo = partes.length > 1 ? `${partes.slice(0, -1).join(", ")} y ${partes.at(-1)}` : partes[0];
+  const conInst = [aviones && "Aeronaves", barcos && (aviones ? "buques" : "Buques")].filter(Boolean);
+  const nota = `${conInst.length ? `${conInst.join(" y ")}: instantánea cada 20 min, solo lo visible (máx. 5,000). ` : ""}Satélites: posición calculada en tu navegador.`;
+  const tutorial = `${[aviones && "Aviones (ADS-B)", barcos && "buques (AIS)", "satélites (órbitas calculadas)"].filter(Boolean).join(", ").replace(/, ([^,]*)$/, " y $1")}`;
+  return { titulo: titulo.charAt(0).toUpperCase() + titulo.slice(1), nota, tutorial };
+}

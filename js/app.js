@@ -21,7 +21,7 @@ import { idsNuevos, sonar, iniciarSonido, PARPADEO_EV_MS } from "./avisos.js";
 import { areasDeSubtemas, clavesSub, claveOtros, pasaSub, religionesEn, RELIGIONES } from "./temas.js";
 import * as M3 from "./modelos3d.js";
 import * as BC from "./base_capas.js";
-import * as LIC from "./licencias.js?v=146";
+import * as LIC from "./licencias.js?v=147";
 import { precioCorto } from "./planes.js";
 import { gruposSpaceX, totalConSpaceX } from "./spacex-orbitas.js";
 import { panelSpaceX, pasesSpaceX, resultadosSpaceX, trayectoriaSpaceX } from "./spacex-ui.js";
@@ -2332,6 +2332,10 @@ async function iniciarMovimiento(catalogo) {
   const estado = await getJSON("data/vivos/estado.json", { bust: true }).catch(() => ({ pasos: {} }));
   const avisos = {};
   const rv = await vistaLista;
+  // Título y nota del bloque sin nombrar lo que el plan no ve (buques: solo administración).
+  const txtMov = LIC.textosMovimiento(rv?.movimiento || new Set());
+  if ($("b-mov-tit")) $("b-mov-tit").textContent = txtMov.titulo;
+  if ($("b-mov-nota")) $("b-mov-nota").textContent = txtMov.nota;
   mov = new Movimiento(api.map, {
     catalogo: rv ? { ...catalogo, categorias: catalogo.categorias.map((c) => c.id === "satelites" ? { ...c, subtipos: LIC.subtiposPago(c.subtipos, rv) } : c) } : catalogo,
     onCambio: () => avisarPresupuesto(),

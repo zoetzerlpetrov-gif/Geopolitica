@@ -2,7 +2,7 @@
 // (config/tutorial_inventario.json, generado con tools/tutorial/inventario.cjs) y buscador dentro de la página.
 import { esc, getJSON, sinAcentos, MIN_BUSQUEDA } from "./util.js";
 import { htmlInventario, coincide, esOpcionAdmin } from "./tutorial-logica.js";
-import { vistaActual, restricciones } from "./licencias.js";
+import { vistaActual, restricciones, textosMovimiento } from "./licencias.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -12,6 +12,8 @@ const capitulos = [...document.querySelectorAll("section[data-tema]")].filter((s
 if (pago) capitulos.forEach((s, i) => { const h = s.querySelector("h2"); h.textContent = h.textContent.replace(/^\d+\.\s*/, `${i + 1}. `); });
 $("tut-indice").innerHTML = capitulos.map((s) => `<li><a href="#${esc(s.id)}">${esc(s.querySelector("h2").textContent)}</a></li>`).join("");
 
+let ocultosMov = new Set();  // capas en movimiento que el plan no ve (buques): no se nombran en el tutorial
+
 /** Qué opciones del inventario son solo de administración (solo se calcula en la versión de pago). */
 async function filtroAdmin() {
   if (!pago) return () => false;
@@ -19,6 +21,7 @@ async function filtroAdmin() {
   const r = restricciones(lic, null, planes);
   const nombres = new Set([...CAPAS.filter((c) => r.riesgos.has(c.id)).map((c) => c.nombre),
     ...(planes.solo_admin || []).filter((x) => x.tipo === "capa").map((x) => String(x.nombre).split(" · ").pop())]);
+  ocultosMov = r.movimiento;
   const MOV = { aeronaves: "Aeronaves", buques: "Buques" };
   const fragmentos = [...[...r.movimiento].map((id) => MOV[id]).filter(Boolean), "Global Fishing Watch"];
   return (t) => esOpcionAdmin(t, nombres, fragmentos);
@@ -30,6 +33,13 @@ try {
   for (const d of document.querySelectorAll("[data-inv]")) {
     const grupo = inv.panel.find((g) => g.titulo.includes(d.dataset.inv));
     if (grupo) d.insertAdjacentHTML("beforeend", `<div class="inv"><p class="meta">Todas las opciones de este grupo (lista generada el ${esc(inv.generado)}):</p>${htmlInventario(grupo, 0, ocultar)}</div>`);
+  }
+  // Versión de pago sin buques: el bloque se llama «Aviones y satélites» y la explicación no los menciona.
+  if (ocultosMov.size) {
+    const t = textosMovimiento(ocultosMov), base = textosMovimiento();
+    for (const b of document.querySelectorAll(".grupo-inv > b")) if (b.textContent === base.titulo) b.textContent = t.titulo;
+    const p = document.querySelector('[data-inv="En movimiento"] > p');
+    if (p && p.firstChild?.nodeType === 3) p.firstChild.textContent = p.firstChild.textContent.replace(base.tutorial, t.tutorial).replace("; carga, pasaje, petroleros", "");
   }
 } catch (e) {
   $("tut-secciones").innerHTML = `<li class="meta">No se pudo cargar la lista de opciones (${esc(e.message)}).</li>`;
