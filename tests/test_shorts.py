@@ -568,3 +568,15 @@ def test_corrupcion_y_tips_de_salud_solo_si_las_notas_lo_son():
     tips = [{"titulo": "Cinco consejos para dormir mejor en vacaciones"},
             {"titulo": "Cómo prevenir enfermedades respiratorias en invierno"}]
     assert S.tema_para(sal, tips)["gancho"] == "Tips de salud que sí sirven"
+
+
+def test_cultura_solo_promete_planes_si_las_notas_son_planes():
+    # 30-dic-2026: «Planes culturales que no te puedes perder» salió con teatro social, turismo en Japón y una nota sobre novelas.
+    tema = [t for t in S.config()["temas"] if t["seccion"] == "cultura"][0]
+    notas = [{"titulo": "El teatro nacional explora la realidad social a través de clásicos y obras contemporáneas"},
+             {"titulo": "Japón atrae turistas por su cultura, comida, paisajes y clubes de anfitriones"},
+             {"titulo": "¿Escribir novelas puede ser considerado un delito?"}]
+    assert "Planes" not in S.tema_para(tema, notas)["gancho"]
+    planes = [{"titulo": "Inaugura el Museo Tamayo exposición de arte contemporáneo con entrada libre"},
+              {"titulo": "Festival de jazz en Coyoacán este fin de semana"}, notas[0]]
+    assert S.tema_para(tema, planes)["gancho"] == "Planes culturales que no te puedes perder"
