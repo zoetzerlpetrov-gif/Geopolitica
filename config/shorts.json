@@ -58,12 +58,18 @@
   {
    "seccion": "cultura",
    "nombre": "Cultura",
-   "gancho": "Planes culturales que no te puedes perder",
+   "gancho": "Lo que pasa hoy en cultura",
    "hashtags": [
     "cultura",
     "teatro",
     "arte"
    ],
+   "variante": {
+    "patron": "estren\\w*|exposici\\w+|festival\\w*|concierto\\w*|funcion(es)?|cartelera|feria|temporada|entrada (libre|gratuita)|gratis|boletos|fin de semana|inaugura\\w*|abre sus puertas|presenta\\w* en|se presenta",
+    "nombre": "Planes culturales",
+    "gancho": "Planes culturales que no te puedes perder",
+    "hashtags": ["cultura", "planes", "arte"]
+   },
    "icono": "🎭",
    "ligero": true,
    "requiere": "\\b(cultur\\w*|museos?|arte|artistas?|exposici\\w+|libros?|literatura|escritor\\w*|novelas?|poes\\w*|poetas?|teatro|danza|ballet|musica|musicos?|conciertos?|orquesta|opera|cine|peliculas?|festival\\w*|patrimonio|arqueolog\\w*|tradici\\w+|feria del libro|pintur\\w*|fotograf\\w*|zona arqueologica)\\b",
