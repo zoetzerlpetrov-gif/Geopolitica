@@ -1,6 +1,6 @@
 {
   "nota": "Lista curada de conflictos armados activos para la capa «Zonas de conflicto». Resúmenes propios y breves con hechos de contexto (fechas de inicio y partes principales); la situación cambia, por eso la ficha agrega las noticias recientes del monitor y los videos. Revisar la lista cada trimestre. Regiones: nombres de Natural Earth 1:10m admin-1; 'paises' toma el país completo. La zona marca dónde se concentran los combates o la violencia; NO indica quién controla el territorio.",
-  "revisado": "2026-12-02",
+  "revisado": "2027-01-01",
   "conflictos": [
     {"id": "ucrania", "nombre": "Guerra Rusia–Ucrania", "desde": "2022-02-24", "intensidad": "alta",
      "partes": ["Rusia", "Ucrania"],
@@ -22,6 +22,38 @@
      "nota_regiones": "Mount Lebanon incluye los suburbios del sur de Beirut (Dahiyeh), blanco frecuente de bombardeos.",
      "palabras": ["hezbolá", "hezbollah", "líbano", "lebanon", "libanés", "libanesa", "lebanese", "beirut", "dahiyeh", "nabatieh", "becá", "bekaa", "litani", "sidón", "sidon"],
      "videos": "Líbano Hezbolá Israel"},
+    {
+     "id": "iran",
+     "nombre": "Guerra de EUA e Israel contra Irán y bloqueo del Estrecho de Ormuz",
+     "desde": "2026-02-28",
+     "intensidad": "alta",
+     "partes": [
+      "Estados Unidos",
+      "Israel",
+      "Irán"
+     ],
+     "resumen": "EUA e Israel iniciaron ataques coordinados contra Irán el 28 de febrero de 2026; Irán respondió contra bases de EUA en la región. Desde abril de 2026 EUA bloquea los puertos iraníes y la navegación en el Estrecho de Ormuz es el principal frente; hubo un alto el fuego entre abril y julio que no se sostuvo, y en diciembre de 2026 seguían los ataques a buques en el estrecho.",
+     "paises": [
+      "IRN"
+     ],
+     "palabras": [
+      "irán",
+      "iran",
+      "iraní",
+      "iraníes",
+      "iranian",
+      "teherán",
+      "tehran",
+      "ormuz",
+      "hormuz",
+      "golfo pérsico",
+      "persian gulf",
+      "guardia revolucionaria",
+      "irgc",
+      "bandar abbas"
+     ],
+     "videos": "Irán Estados Unidos Ormuz"
+    },
     {"id": "sudan", "nombre": "Sudán: Fuerzas Armadas vs. Fuerzas de Apoyo Rápido", "desde": "2023-04-15", "intensidad": "alta",
      "partes": ["Fuerzas Armadas de Sudán (SAF)", "Fuerzas de Apoyo Rápido (RSF)"],
      "resumen": "Guerra entre el ejército y el grupo paramilitar RSF desde el 15 de abril de 2023. Los combates más intensos ocurren en Jartum, Darfur y Kordofán. Es una de las mayores crisis de desplazamiento y hambre del mundo según la ONU.",
