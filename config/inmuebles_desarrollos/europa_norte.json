@@ -22,10 +22,6 @@
             "https://www.finlex.fi/fi/laki/alkup/2019/20190470"
           ],
           [
-            "Vero.fi: impuesto de transmisión (varainsiirtovero)",
-            "https://www.vero.fi/henkiloasiakkaat/asunto/asunnon-osto-ja-myynti/varainsiirtovero/"
-          ],
-          [
             "Skanska Kodit: velaton hinta y préstamo de la sociedad",
             "https://kodit.skanska.fi/artikkelit/rahoitus/"
           ],
@@ -90,10 +86,6 @@
         "residencia": "Comprar no da residencia. Estancia de 90/180 días Schengen.",
         "fuentes": [
           [
-            "Skatteverket / Lantmäteriet: stämpelskatt y lagfart",
-            "https://www.lantmateriet.se/sv/fastigheter/andra-agare/lagfart/"
-          ],
-          [
             "Naturvårdsverket: strandskydd",
             "https://www.naturvardsverket.se/vagledning-och-stod/skyddad-natur/strandskydd/"
           ],
@@ -124,7 +116,7 @@
         },
         {
           "nombre": "Peab Bostad",
-          "url": "https://www.peab.se/bostad/",
+          "enlace_retirado": "2027-01-02 (la página ya no existe: 404)",
           "segmento": "medio",
           "regiones": "Nacional (precios no revisados en esta ronda; URL verificar)"
         }
@@ -158,10 +150,6 @@
           [
             "Lovdata: konsesjonsloven",
             "https://lovdata.no/dokument/NL/lov/2003-11-28-98"
-          ],
-          [
-            "Kartverket: dokumentavgift",
-            "https://www.kartverket.no/eiendom/kjop-og-salg/dokumentavgift"
           ],
           [
             "Regjeringen: 100-metersbeltet",
@@ -224,10 +212,6 @@
           [
             "Belastingdienst: tarifas de overdrachtsbelasting",
             "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/overdrachtsbelasting/tarieven_overdrachtsbelasting"
-          ],
-          [
-            "Wijzer in geldzaken: cambios 2026 en vivienda",
-            "https://www.wijzeringeldzaken.nl/actueel/veranderingen-in-2026-op-het-gebied-van-wonen/dit-verandert-er-in-2026-op-het-gebied-van-wonen.pdf"
           ],
           [
             "Overstroomik: riesgo de inundación",
