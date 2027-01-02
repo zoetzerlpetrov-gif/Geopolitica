@@ -314,10 +314,6 @@
         "residencia": "Comprar no da residencia. No comunitarios: permiso para rentistas (≥55 años en algunos cantones) o tributación a forfait (lump-sum) con interés cantonal; procesos discrecionales.",
         "fuentes": [
           [
-            "Oficina Federal de Justicia – Lex Koller (verificar ruta exacta)",
-            "https://www.bj.admin.ch/bj/de/home/wirtschaft/grundstueckerwerb.html"
-          ],
-          [
             "ch.ch – compra de inmuebles y subastas cantonales",
             "https://www.ch.ch/"
           ],
@@ -999,7 +995,7 @@
       "m2_hasta": null,
       "recamaras": "verificar",
       "entrega": "subasta 2026-11-19",
-      "url": "https://www.astegiudiziarie.it/vendita-asta-fabbricato-rurale-anghiari-frazione-toppole-casale-n-76-vocabolo-poderuzzo-l2337392-p1316617",
+      "enlace_retirado": "2027-01-02 (la página ya no existe: 404)",
       "fuente": "subasta oficial",
       "visto": "2026-10-22",
       "nota": "Precio base 281.600 €, oferta mínima 211.200 €; ofertas hasta 18/11/2026 13:00, audiencia 19/11/2026 (venta sin incanto, modalidad sincrona mista). Precio bajó desde 440.000 € (mar-2026). Leer perizia: estado y ocupación. Coordenadas aproximadas (centro de ciudad/zona conocido); no se pudo geocodificar con Nominatim en esta sesión.",
