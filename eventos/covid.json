@@ -1,0 +1,501 @@
+{
+ "generado_utc": "2027-01-02T15:27:47Z",
+ "oficial_utc": "2027-01-02T12:28:55Z",
+ "nivel": "atención",
+ "motivos": [
+  "La OMS agregó PJ.2.1 a sus variantes bajo monitoreo (VUM) el 2026-11-19.",
+  "En EUA, PJ.2.1 pasó de 19.6 % a 42.5 % de los casos secuenciados (CDC)."
+ ],
+ "oms": {
+  "voc": [],
+  "voi": [
+   {
+    "linaje": "JN.1",
+    "clado": "24A",
+    "designada": "2023-12-18",
+    "url": "https://www.who.int/docs/default-source/coronaviruse/18122023_jn.1_ire_clean.pdf?sfvrsn=6103754a_3"
+   }
+  ],
+  "vum": [
+   {
+    "linaje": "PQ.16.1.1",
+    "clado": "25B",
+    "designada": "2026-07-27",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/21072026_pq1611_ire.pdf?sfvrsn=5d73f0b_4"
+   },
+   {
+    "linaje": "NB.1.8.1",
+    "clado": "25B",
+    "designada": "2025-05-23",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/23052025_nb.1.8.1_ire.pdf?sfvrsn=7b14df58_5"
+   },
+   {
+    "linaje": "XFG",
+    "clado": "25C",
+    "designada": "2025-06-25",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/25062025_xfg_ire.pdf?sfvrsn=260a9981_4"
+   },
+   {
+    "linaje": "BA.3.2",
+    "clado": "25I",
+    "designada": "2025-12-05",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/05122025_ba.3.2_ire.pdf?sfvrsn=a29c3612_4"
+   },
+   {
+    "linaje": "PJ.2.1",
+    "clado": "",
+    "designada": "2026-11-19",
+    "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
+   }
+  ],
+  "al_dia": {
+   "voi": "2 December 2024",
+   "vum": "19 November 2026"
+  }
+ },
+ "oms_url": "https://www.who.int/activities/tracking-SARS-CoV-2-variants",
+ "cdc": {
+  "periodo": "2026-11-21",
+  "anterior": "2026-10-24",
+  "linajes": [
+   {
+    "linaje": "PJ.2.1",
+    "pct": 42.5,
+    "antes": 19.6,
+    "cambio": 22.9,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "SW.2",
+    "pct": 9.9,
+    "antes": 19.2,
+    "cambio": -9.3,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "SB.1.1",
+    "pct": 9.9,
+    "antes": 8.3,
+    "cambio": 1.6,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "TA.1",
+    "pct": 7.6,
+    "antes": 5.8,
+    "cambio": 1.8,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "RV.1",
+    "pct": 6.5,
+    "antes": 7.3,
+    "cambio": -0.8,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "BA.3.2",
+    "pct": 5.8,
+    "antes": 4.4,
+    "cambio": 1.4,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "RW.1.1",
+    "pct": 3.8,
+    "antes": 5.3,
+    "cambio": -1.5,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "ST.1",
+    "pct": 2.8,
+    "antes": 1.9,
+    "cambio": 0.9,
+    "nuevo": false,
+    "estatus_oms": null
+   },
+   {
+    "linaje": "NB.1.8.1",
+    "pct": 2.1,
+    "antes": 3.2,
+    "cambio": -1.1,
+    "nuevo": false,
+    "estatus_oms": "VUM"
+   },
+   {
+    "linaje": "RF.5.4",
+    "pct": 1.6,
+    "antes": 3.1,
+    "cambio": -1.5,
+    "nuevo": false,
+    "estatus_oms": null
+   }
+  ],
+  "url": "https://covid.cdc.gov/covid-data-tracker/#variant-proportions"
+ },
+ "variantes_en_noticias": [
+  {
+   "linaje": "PJ.2.1",
+   "notas": 1,
+   "estatus_oms": "VUM"
+  }
+ ],
+ "noticias": [
+  {
+   "original": "New COVID-19 variant detected in Trinidad",
+   "url": "https://barbadostoday.bb/2027/01/01/new-covid-19-variant-detected-in-trinidad/",
+   "medio": "barbadostoday.bb",
+   "fecha": "2027-01-02T08:45:00Z",
+   "lugar": "Trinidad",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Se detecta una variante del coronavirus en Trinidad",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "LOWEST ALERT, 'ONLY' 2 NEW COVID VARIANT CASES",
+   "url": "https://www.tv6tnt.com/news/7pmnews/lowest-alert-only-2-new-covid-variant-cases/article_31caba5d-fe25-46b3-8a0e-c1e64f0aaa75.html",
+   "medio": "tv6tnt.com",
+   "fecha": "2027-01-01T12:15:00Z",
+   "lugar": "Dryden",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "ALERTA MÍNIMA: SOLO 2 CASOS DE VARIANTES DE COVID",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "În Italia, pacienții infectați cu noua variantă de Covid, Perijove, au depășit cazurile de gripă",
+   "url": "https://www.antena3.ro/externe/in-italia-pacientii-infectati-cu-noua-varianta-de-covid-au-depasit-cazurile-de-gripa-816687.html",
+   "medio": "antena3.ro",
+   "fecha": "2026-12-31T22:30:00Z",
+   "lugar": "Foggia",
+   "variante": true,
+   "idioma": "fr",
+   "titulo": "En Italia, los pacientes infectados con la nueva variante de covid, Perijove, superan los casos de gripe",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "url": "https://pt.euronews.com/2026/12/31/italia-casos-de-covid-superam-gripe-sazonal-com-variante-perijove",
+   "medio": "euronews.com",
+   "fecha": "2026-12-31T22:30:00Z",
+   "lugar": "Foggia",
+   "variante": true,
+   "idioma": "es",
+   "titulo": "Itália: casos de Covid superam gripe sazonal com variante Perijove",
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Egypt, health minister says no cases of new Covid variant detected",
+   "url": "https://www.italpress.com/egypt-health-minister-says-no-cases-of-new-covid-variant-detected/",
+   "medio": "italpress.com",
+   "fecha": "2026-12-30T15:45:00Z",
+   "lugar": "Egipto",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Egipto afirma que no han detectado casos de nueva variante del coronavirus",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "What is Covid's Perijove variant? Symptoms, global spread and India status explained",
+   "url": "https://www.moneycontrol.com/health-and-fitness/what-is-covid-s-perijove-variant-symptoms-global-spread-and-india-status-explained-article-14113116.html",
+   "medio": "moneycontrol.com",
+   "fecha": "2026-12-29T11:45:00Z",
+   "lugar": "India",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "¿Qué es la variante Perijove de Covid? Síntomas, expansión global y situación en India explicados",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "FDA Changes COVID Test Rules as Perijove Variant Spreads",
+   "url": "https://www.newsweek.com/pro/health-care/fda-changes-covid-test-rules-as-perijove-variant-spreads-12886284",
+   "medio": "newsweek.com",
+   "fecha": "2026-12-29T11:45:00Z",
+   "lugar": "Çankiri",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "La FDA modifica las reglas para pruebas de COVID mientras se extiende la variante Perijove",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Greece Orders Masks in All Hospitals as Flu and COVID-19 Surge Strains Emergency Rooms",
+   "url": "https://www.iefimerida.gr/english/greece-orders-masks-all-hospitals-flu-and-covid-19-surge-strains-emergency-rooms",
+   "medio": "iefimerida.gr",
+   "fecha": "2026-12-29T08:30:00Z",
+   "lugar": "Grecia",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Grecia ordena mascarillas en todos los hospitales por aumento de influenza y COVID-19 que sobrecarga las salas de emergencia",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave. Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "New Covid variant Perijove spreads to 24 countries: Has it reached India, and what are the symptoms?",
+   "url": "https://www.moneycontrol.com/world/new-covid-variant-perijove-spreads-to-24-countries-has-it-reached-india-and-what-are-the-symptoms-article-14112850.html",
+   "medio": "moneycontrol.com",
+   "fecha": "2026-12-29T05:45:00Z",
+   "lugar": "India",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Nueva variante del covid Perijove se extiende a 24 países: ¿Ha llegado a la India y cuáles son los síntomas?",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "New COVID-19 variant Perijove spreads to over 18 countries: Should India be worried?",
+   "url": "https://www.ibtimes.co.in/new-covid-19-variant-perijove-spreads-over-18-countries-should-india-be-worried-909564",
+   "medio": "ibtimes.co.in",
+   "fecha": "2026-12-28T20:30:00Z",
+   "lugar": "India",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Nueva variante del COVID-19 Perijove se extiende a más de 18 países: ¿Debe India preocuparse?",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "Brasil registra quase 165 mil casos de Covid e lidera ranking mundial da OMS; variante já circula em MT",
+   "url": "https://www.expressomt.com.br/noticia/brasil-registra-quase-165-mil-casos-de-covid-e-lidera-ranking-mundial-da-oms-variante-ja-circula-em-mt/2112449",
+   "medio": "expressomt.com.br",
+   "fecha": "2026-12-28T16:30:00Z",
+   "lugar": "Uberaba",
+   "variante": true,
+   "idioma": "pt",
+   "titulo": "Brasil registra casi 165 mil casos de Covid y lidera el ranking mundial de la OMS; la variante ya circula en Mato Grosso",
+   "traducido": true,
+   "explicacion": "No nombra la variante. La más reciente que agregó la OMS a su vigilancia es PJ.2.1 (VUM, 2026-11-19); es probable que se refiera a ella, pero la nota no lo confirma. Una variante nueva no es necesariamente más grave."
+  },
+  {
+   "original": "New Covid Variant PJ.2.1 Spreads Overseas: Should India Be Worried Ahead Of New Year?",
+   "url": "https://www.oneindia.com/india/new-covid-variant-pj-2-1-spreads-overseas-should-india-be-worried-ahead-of-new-year-8301977.html",
+   "medio": "oneindia.com",
+   "fecha": "2026-12-28T09:45:00Z",
+   "lugar": "India",
+   "variante": true,
+   "idioma": "en",
+   "titulo": "Nueva variante del coronavirus PJ.2.1 se propaga fuera de India: ¿Debería India preocuparse antes de Año Nuevo?",
+   "traducido": true,
+   "explicacion": "PJ.2.1 es variante bajo monitoreo (VUM) desde el 2026-11-19: la OMS la vigila, pero no tiene evidencia de que sea más grave ni de que evada las vacunas más que otras. En EUA es el 42.5 % de los casos secuenciados (CDC, periodo al 2026-11-21)."
+  },
+  {
+   "original": "Allarme Covid, la Sicilia ha il record dei casi",
+   "url": "https://www.tempostretto.it/news/allarme-covid-la-sicilia-ha-il-record-dei-casi.html",
+   "medio": "tempostretto.it",
+   "fecha": "2027-01-02T11:15:00Z",
+   "lugar": "Foggia",
+   "variante": false,
+   "idioma": "it",
+   "titulo": "Alerta por Covid, Sicilia registra récord de casos",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "url": "https://sanluishoy.com.mx/ciudad/suben-en-sl-3-5-casos-de-covid-19/156253/",
+   "medio": "sanluishoy.com.mx",
+   "fecha": "2027-01-02T10:30:00Z",
+   "lugar": "San Luis",
+   "variante": false,
+   "idioma": "es",
+   "titulo": "Suben en SL 3.5 % casos de COVID-19 › San Luis Hoy",
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Mesa County sees surge in flu, COVID-19 hospitalizations",
+   "url": "https://www.gjsentinel.com/lifestyle/health_and_wellness/mesa-county-sees-surge-in-flu-covid-19-hospitalizations/article_7aa1e902-434a-4fa2-8fac-8cf8a13daf0b.html",
+   "medio": "gjsentinel.com",
+   "fecha": "2027-01-02T09:15:00Z",
+   "lugar": "Mesa County, Colorado, United States",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "El condado de Mesa registra un aumento en hospitalizaciones por gripe y COVID-19",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "url": "https://es.euronews.com/2027/01/02/gripe-y-coronavirus-mascarilla-obligatoria-en-hospitales-grecia",
+   "medio": "euronews.com",
+   "fecha": "2027-01-02T03:30:00Z",
+   "lugar": "Grecia",
+   "variante": false,
+   "idioma": "es",
+   "titulo": "Grecia impone la mascarilla en los hospitales tras un aumento del 250% en los ingresos por gripe y COVID-19",
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Covid-19: casos graves crescem em dez estados e internações continuam em alta no Rio de Janeiro e Mato Grosso",
+   "url": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
+   "medio": "abril.com.br",
+   "fecha": "2027-01-01T22:30:00Z",
+   "lugar": "Uberaba",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Covid-19: casos graves aumentan en diez estados y las internaciones siguen en aumento en Río de Janeiro y Mato Grosso",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Fiji with highest COVID infection rate aims to have Australians back within months",
+   "url": "https://pina.com.fj/2021/09/08/fiji-with-highest-covid-infection-rate-aims-to-have-australians-back-within-months/",
+   "medio": "pina.com.fj",
+   "fecha": "2027-01-01T20:00:00Z",
+   "lugar": "Fiji",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Fiji con la tasa más alta de infecciones por COVID busca tener de regreso a los australianos dentro de meses",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "url": "https://oaxaca.quadratin.com.mx/suma-oaxaca-47-casos-de-covid-19-y-llaman-a-reforzar-la-vacunacion/",
+   "medio": "quadratin.com.mx",
+   "fecha": "2027-01-01T17:15:00Z",
+   "lugar": "Oaxaca de Juárez",
+   "variante": false,
+   "idioma": "es",
+   "titulo": "Suma Oaxaca 47 casos de Covid-19 y llaman a reforzar la vacunación",
+   "explicacion": "Trata de vacunas: en México, la Secretaría de Salud publica a quién y dónde se aplica la vacuna de temporada."
+  },
+  {
+   "original": "Coronavirus 'Camel flu' from China claims fourth victim as WHO issues damning confirmation",
+   "url": "https://www.dailystar.co.uk/news/latest-news/coronavirus-camel-flu-china-claims-38029461",
+   "medio": "dailystar.co.uk",
+   "fecha": "2027-01-01T14:15:00Z",
+   "lugar": "China",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "El 'flu de camello' originario de China registra su cuarto fallecido mientras la OMS emite una confirmación severa",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Casos de covid-19 seguem em alta no Brasil; veja os Estados mais afetados - 01/01/2027",
+   "url": "https://www.dgabc.com.br/Noticia/4377321/casos-de-covid-19-seguem-em-alta-no-brasil-veja-os-estados-mais-afetados",
+   "medio": "dgabc.com.br",
+   "fecha": "2027-01-01T12:45:00Z",
+   "lugar": "Uberaba",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Casos de covid-19 siguen en aumento en Brasil; vea los estados más afectados",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "url": "https://www.elcolombiano.com/colombia/salud/nuevos-casos-de-coronavirus-covid-19-en-colombia-BF12602605",
+   "medio": "elcolombiano.com",
+   "fecha": "2027-01-01T12:30:00Z",
+   "lugar": "Colombia",
+   "variante": false,
+   "idioma": "es",
+   "titulo": "Nuevos casos de coronavirus covid-19 en Colombia",
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Doctors Warn New Year's Celebrations Could Fuel Greece's Flu and COVID-19 Surge﻿",
+   "url": "https://www.iefimerida.gr/english/doctors-warn-new-years-celebrations-could-fuel-greeces-flu-and-covid-19-surge",
+   "medio": "iefimerida.gr",
+   "fecha": "2027-01-01T11:30:00Z",
+   "lugar": "Grecia",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Médicos advierten que las celebraciones de Año Nuevo podrían alimentar la subida de gripe y COVID-19 en Grecia",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "California Hit by 'Tripledemic' of Flu, COVID and RSV as Flu Deaths Reach 553: Symptoms and What to Know",
+   "url": "https://www.ibtimes.com.au/california-tripledemic-flu-covid-rsv-spread-1882634",
+   "medio": "ibtimes.com.au",
+   "fecha": "2027-01-01T11:15:00Z",
+   "lugar": "Californians, United States",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "California afectada por la \"trípedida\" de gripe, COVID-19 y RSV; muertes por gripe alcanzan 553",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "url": "https://www.telemundochicago.com/noticias/salud/coronavirus/illinois-registra-en-24-horas-cifra-record-de-15415-nuevos-casos-de-covid-19/2134076/",
+   "medio": "telemundochicago.com",
+   "fecha": "2027-01-01T11:15:00Z",
+   "lugar": "Illinois",
+   "variante": false,
+   "idioma": "es",
+   "titulo": "Illinois notifica 3,874 nuevos casos de COVID-19 y 31 muertes más este viernes – Telemundo Chicago",
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Macau gambling hub records slowest post-Covid growth",
+   "url": "https://www.manilatimes.net/2027/01/01/business/foreign-business/macau-gambling-hub-records-slowest-post-covid-growth/2499795",
+   "medio": "manilatimes.net",
+   "fecha": "2027-01-01T11:15:00Z",
+   "lugar": "Macao",
+   "variante": false,
+   "idioma": "otro",
+   "titulo": "El centro de apuestas de Macao registra el crecimiento más lento después de la pandemia",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "Manicaland records 14 suspected Covid-19 cases",
+   "url": "https://www.newzimbabwe.com/manicaland-records-14-suspected-covid-19-cases/",
+   "medio": "newzimbabwe.com",
+   "fecha": "2027-01-01T07:30:00Z",
+   "lugar": "Manicaland",
+   "variante": false,
+   "idioma": "otro",
+   "titulo": "Manicaland registra 14 casos sospechosos de covid-19",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  },
+  {
+   "original": "San Diego County's emergency departments are flooded with flu, COVID cases – San Diego Union-Tribune",
+   "url": "https://www.sandiegouniontribune.com/2026/12/31/san-diego-countys-emergency-departments-are-flooded-with-flu-covid-cases-2/",
+   "medio": "sandiegouniontribune.com",
+   "fecha": "2027-01-01T01:45:00Z",
+   "lugar": "San Diego, California, United States",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "Los servicios de emergencia del condado de San Diego se llenan de casos de gripe y COVID – San Diego Union-Tribune",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Is flu spreading in Wisconsin? What about COVID and RSV?",
+   "url": "https://www.fox6now.com/news/is-flu-spreading-wisconsin-what-about-covid-rsv",
+   "medio": "fox6now.com",
+   "fecha": "2027-01-01T00:15:00Z",
+   "lugar": "Wisconsin, United States",
+   "variante": false,
+   "idioma": "en",
+   "titulo": "¿Se está propagando la gripe en Wisconsin? ¿Y el COVID-19 y el RSV?",
+   "traducido": true,
+   "explicacion": "Nota sobre COVID-19. Verifica los datos con la autoridad sanitaria."
+  },
+  {
+   "original": "Covid-19 no Brasil: saiba quais faixas etárias concentram a maioria das hospitalizações hoje",
+   "url": "https://veja.abril.com.br/saude/covid-19-no-brasil-saiba-quais-faixas-etarias-concentram-a-maioria-das-hospitalizacoes-hoje/",
+   "medio": "abril.com.br",
+   "fecha": "2026-12-31T23:00:00Z",
+   "lugar": "Uberaba",
+   "variante": false,
+   "idioma": "pt",
+   "titulo": "Covid-19 en Brasil: ¿cuáles son las edades que más concentran hospitalizaciones hoy?",
+   "traducido": true,
+   "explicacion": "Habla de más casos u hospitalizaciones en un lugar: confírmalo con la autoridad de salud local; en temporada de frío es habitual y no implica por sí mismo una variante nueva."
+  }
+ ]
+}

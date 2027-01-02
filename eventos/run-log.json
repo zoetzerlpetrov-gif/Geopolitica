@@ -1,0 +1,437 @@
+{
+ "generado_utc": "2027-01-02T15:18:54Z",
+ "modo": "produccion",
+ "cron": "17 * * * *",
+ "intervalo_minutos": 60,
+ "proxima_ejecucion_utc": "2027-01-02T16:17:00Z",
+ "eventos_total": 3251,
+ "eventos_nuevos": 52,
+ "candidatos": 1058,
+ "descartados": {
+  "fuera_de_ventana": 156,
+  "fuera_de_tema": 12,
+  "sin_clasificar": 233,
+  "imagenes_portada": 45
+ },
+ "historial_borrados": 0,
+ "calidad": {
+  "eventos": 3251,
+  "sin_pais": 105,
+  "confianza_baja": 240,
+  "verificados": 33,
+  "con_varias_fuentes": 701,
+  "impacto_mexico": 751,
+  "confianza_media": 0.63,
+  "por_area": {
+   "seguridad": 1972,
+   "instituciones": 306,
+   "geoeconomia": 229,
+   "tecnologia": 129,
+   "clima": 128,
+   "identidad": 113,
+   "regional": 90,
+   "geografia": 85,
+   "energia": 85,
+   "riesgo": 44,
+   "demografia": 43,
+   "infraestructura": 16,
+   "salud_nrbq": 11
+  },
+  "por_tipo_fuente": {
+   "noticia": 1408,
+   "base_datos": 1800,
+   "analisis": 0,
+   "red_social": 43
+  }
+ },
+ "ejemplos_sin_clasificar": [
+  {
+   "titulo": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Truck explosion in New York City injures eight people",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Trump signs legislation to ban Chinese cars from US market",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Former Liberia vice-president ordered back to prison over drug charges",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "'The toughest year for Cubans' - BBC reports from Havana",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "'This is no way to live': Cubans call for change after US strikes",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "Car leaves path of destruction in Colorado craft store crash",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "titulo": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "fuente": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "resumen_ia": {
+  "proveedor": "local",
+  "modelo": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "resumidos": 2,
+  "rechazados": 4,
+  "motivos": {
+   "copia": 4
+  },
+  "errores": [],
+  "pendientes": 0
+ },
+ "fuentes": [
+  {
+   "id": "gdelt",
+   "nombre": "GDELT 2.0",
+   "estado": "ok",
+   "eventos": 216,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "bbc",
+   "nombre": "BBC World",
+   "estado": "ok",
+   "eventos": 42,
+   "segundos": 0.4,
+   "error": null
+  },
+  {
+   "id": "dw",
+   "nombre": "DW Español",
+   "estado": "ok",
+   "eventos": 15,
+   "segundos": 0.4,
+   "error": null
+  },
+  {
+   "id": "france24",
+   "nombre": "France 24 Español",
+   "estado": "ok",
+   "eventos": 24,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "elpais",
+   "nombre": "El País Internacional",
+   "estado": "error",
+   "eventos": 0,
+   "segundos": 0.1,
+   "error": "PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+  },
+  {
+   "id": "aljazeera",
+   "nombre": "Al Jazeera",
+   "estado": "ok",
+   "eventos": 25,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "crisisgroup",
+   "nombre": "International Crisis Group",
+   "estado": "error",
+   "eventos": 0,
+   "segundos": 0.0,
+   "error": "PermissionError: el robots.txt del sitio no permite leer este feed: se omite"
+  },
+  {
+   "id": "cidob_bluesky",
+   "nombre": "CIDOB (Bluesky)",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 0.5,
+   "error": null
+  },
+  {
+   "id": "mastodon_geopolitics",
+   "nombre": "Mastodon #geopolitics",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 1.1,
+   "error": null
+  },
+  {
+   "id": "onu_noticias",
+   "nombre": "Noticias ONU",
+   "estado": "ok",
+   "eventos": 30,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "jornada_politica",
+   "nombre": "La Jornada · Política",
+   "estado": "ok",
+   "eventos": 26,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "jornada_economia",
+   "nombre": "La Jornada · Economía",
+   "estado": "ok",
+   "eventos": 6,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "jornada_estados",
+   "nombre": "La Jornada · Estados",
+   "estado": "ok",
+   "eventos": 9,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "infobae_mx",
+   "nombre": "Infobae México",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.5,
+   "error": null
+  },
+  {
+   "id": "eleconomista",
+   "nombre": "El Economista",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "elfinanciero",
+   "nombre": "El Financiero",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "expansion",
+   "nombre": "Expansión",
+   "estado": "ok",
+   "eventos": 37,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "expansion_politica",
+   "nombre": "Expansión Política",
+   "estado": "ok",
+   "eventos": 39,
+   "segundos": 0.8,
+   "error": null
+  },
+  {
+   "id": "elsoldemexico",
+   "nombre": "El Sol de México",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.7,
+   "error": null
+  },
+  {
+   "id": "zeta",
+   "nombre": "Zeta Tijuana",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "piedepagina",
+   "nombre": "Pie de Página",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 1.0,
+   "error": null
+  },
+  {
+   "id": "mvs",
+   "nombre": "MVS Noticias",
+   "estado": "ok",
+   "eventos": 70,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "latinus",
+   "nombre": "Latinus",
+   "estado": "ok",
+   "eventos": 80,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "informador",
+   "nombre": "El Informador",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 0.3,
+   "error": null
+  },
+  {
+   "id": "bbc_mundo",
+   "nombre": "BBC Mundo",
+   "estado": "ok",
+   "eventos": 34,
+   "segundos": 0.2,
+   "error": null
+  },
+  {
+   "id": "eltiempo_mundo",
+   "nombre": "El Tiempo · Mundo (Colombia)",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "oms",
+   "nombre": "OMS · Noticias",
+   "estado": "ok",
+   "eventos": 25,
+   "segundos": 0.8,
+   "error": null
+  },
+  {
+   "id": "nasa",
+   "nombre": "NASA · Noticias",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "climatehome",
+   "nombre": "Climate Home News",
+   "estado": "error",
+   "eventos": 0,
+   "segundos": 0.2,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "bleepingcomputer",
+   "nombre": "BleepingComputer",
+   "estado": "ok",
+   "eventos": 15,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "techcrunch",
+   "nombre": "TechCrunch",
+   "estado": "ok",
+   "eventos": 20,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "oilprice",
+   "nombre": "OilPrice",
+   "estado": "ok",
+   "eventos": 15,
+   "segundos": 0.6,
+   "error": null
+  },
+  {
+   "id": "defensenews",
+   "nombre": "Defense News",
+   "estado": "ok",
+   "eventos": 10,
+   "segundos": 0.1,
+   "error": null
+  },
+  {
+   "id": "oms",
+   "nombre": "OMS · brotes de enfermedades",
+   "estado": "error",
+   "eventos": 0,
+   "segundos": 0.6,
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
+  },
+  {
+   "id": "ifrc",
+   "nombre": "Cruz Roja · emergencias (IFRC GO)",
+   "estado": "ok",
+   "eventos": 40,
+   "segundos": 1.2,
+   "error": null
+  }
+ ],
+ "errores": [
+  "elpais: PermissionError: el robots.txt del sitio no permite leer este feed: se omite",
+  "crisisgroup: PermissionError: el robots.txt del sitio no permite leer este feed: se omite",
+  "climatehome: HTTPError: HTTP Error 403: Forbidden",
+  "oms: HTTPError: HTTP Error 500: Internal Server Error"
+ ],
+ "reportes": {
+  "mexico": {
+   "fecha": "2027-01-02",
+   "total": 192,
+   "pdf": true,
+   "ia": false
+  },
+  "global": {
+   "fecha": "2027-01-02",
+   "total": 1246,
+   "pdf": true,
+   "ia": false
+  }
+ }
+}
